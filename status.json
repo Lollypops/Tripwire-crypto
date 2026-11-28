@@ -1,10 +1,17 @@
 {
- "updated": 1795908601,
+ "updated": 1795908902,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "A pingback from an article on encryption upgrades relays that Scott Aaronson wrote he had heard many rumors that OpenAI or Anthropic might have found a way to factor large numbers, which is secondhand and unverified.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10362#comment-2045141",
+     "opus_confidence": null
+    },
     {
      "summary": "A commenter relays an FT leader and Bank of England Governor Andrew Bailey comments on AI and quantum threats to RSA, calling it close to a 'five alarm fire' while urging faster upgrades rather than panic.",
      "level": "rumour",
@@ -31,13 +38,6 @@
      "level": "rumour",
      "source": "x:1434825574195859458",
      "link": "https://x.com/i/web/status/2125665035825627277",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A retweet of @zkDragon's commentary on circulating cryptography-break rumours, which appears to downplay them (factoring only connects to pairings, and even a 1-billion-factor speedup 'still\u2026' falls short), but the text is truncated and no actual break claim is verified.",
-     "level": "rumour",
-     "source": "x:1013834266906714112",
-     "link": "https://x.com/i/web/status/2125781218512060865",
      "opus_confidence": null
     }
    ],
@@ -279,9 +279,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 8.9,
-   "day": -3.0,
-   "week": 1.8,
+   "yes": 9.1,
+   "day": -3.5,
+   "week": 1.9,
    "volume": 524422,
    "closed": false,
    "disputed": false,
@@ -291,7 +291,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 41.5,
-   "day": -22.0,
+   "day": -22.5,
    "week": -37.0,
    "volume": 804959,
    "closed": false,
@@ -335,7 +335,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.9,
-   "day": 0.0,
+   "day": 0.1,
    "week": 0.1,
    "volume": 199507,
    "closed": false,
