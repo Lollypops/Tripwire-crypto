@@ -1,5 +1,5 @@
 {
- "updated": 1795898101,
+ "updated": 1795898401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -166,6 +166,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates whether NP\u2229co-NP = P might be resolved first, as a possible source of unspecified 'bombshells' that could break encryption; it is hypothetical, with no claim of an actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10379#comment-2045127",
+     "opus_confidence": null
+    },
+    {
      "summary": "Tracked expert @Vinod_MIT pushes back on speculation about P=NP, saying there is no indication of a practical algorithm for all NP problems and pointing to recent superlinear circuit lower bounds.",
      "level": "none",
      "source": "x:883024018009456640",
@@ -191,13 +198,6 @@
      "level": "none",
      "source": "x:1122808800573050881",
      "link": "https://x.com/i/web/status/2108821646681284830",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter (not Aaronson) on a post about a VP \u2260 VNP result argues that P \u2260 NP is not close, says an effective P = NP would be a sudden but unlikely bombshell, and reports no break of any cryptographic primitive.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2044841",
      "opus_confidence": null
     }
    ],
@@ -280,7 +280,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 9.4,
-   "day": -3.1,
+   "day": -2.9,
    "week": 3.8,
    "volume": 520503,
    "closed": false,
@@ -290,14 +290,14 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 77.0,
-   "day": 11.0,
-   "week": 4.0,
+   "yes": 75.0,
+   "day": 9.5,
+   "week": 2.0,
    "volume": 745138,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "red"
+   "flag": "amber"
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
@@ -323,14 +323,14 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.8,
-   "day": -4.3,
-   "week": -1.4,
+   "yes": 3.5,
+   "day": -5.4,
+   "week": -1.7,
    "volume": 4104,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
