@@ -1,5 +1,5 @@
 {
- "updated": 1795892402,
+ "updated": 1795892701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -280,19 +280,19 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 8.9,
-   "day": -5.5,
+   "day": -3.7,
    "week": 3.3,
    "volume": 519240,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 71.0,
-   "day": 8.5,
-   "week": -2.0,
+   "yes": 71.5,
+   "day": 8.0,
+   "week": -1.5,
    "volume": 742452,
    "closed": false,
    "disputed": true,
@@ -323,14 +323,14 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.7,
-   "day": -2.1,
-   "week": -1.5,
+   "yes": 3.0,
+   "day": -5.8,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
