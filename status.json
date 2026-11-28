@@ -1,5 +1,5 @@
 {
- "updated": 1795905301,
+ "updated": 1795905602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -124,6 +124,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Vinod_MIT replies in a thread that FrodoKEM, a plain LWE-based public-key scheme, is a reasonable alternative and that module LWE is not a monolith; he reports no break or weakening.",
+     "level": "none",
+     "source": "x:883024018009456640",
+     "link": "https://x.com/i/web/status/2126807095580508646",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author gives general commentary that Ring-LWE has more exploitable structure than unstructured LWE, without reporting or claiming any new break or weakening.",
      "level": "none",
      "source": "x:883024018009456640",
@@ -149,13 +156,6 @@
      "level": "rumour",
      "source": "x:420308365",
      "link": "https://x.com/i/web/status/2126448259765776700",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Tracked expert @nic_carter relays, secondhand and unverified, that 'chat' thinks a linked item is a quantum attack on Ring-LWE, a lattice assumption.",
-     "level": "rumour",
-     "source": "x:420308365",
-     "link": "https://x.com/i/web/status/2126442746193825829",
      "opus_confidence": null
     }
    ],
@@ -290,9 +290,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 43.0,
-   "day": -21.0,
-   "week": -35.5,
+   "yes": 42.5,
+   "day": -21.5,
+   "week": -36.0,
    "volume": 788255,
    "closed": false,
    "disputed": true,
@@ -323,9 +323,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.2,
-   "day": -2.0,
-   "week": -2.0,
+   "yes": 3.4,
+   "day": -1.8,
+   "week": -1.8,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -335,7 +335,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.9,
-   "day": 0.1,
+   "day": 0.0,
    "week": 0.1,
    "volume": 199507,
    "closed": false,
