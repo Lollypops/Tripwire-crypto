@@ -1,5 +1,5 @@
 {
- "updated": 1795898401,
+ "updated": 1795898702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -290,10 +290,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 75.0,
-   "day": 9.5,
-   "week": 2.0,
-   "volume": 745138,
+   "yes": 72.5,
+   "day": 7.0,
+   "week": -0.5,
+   "volume": 750943,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
