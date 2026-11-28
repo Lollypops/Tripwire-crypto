@@ -1,5 +1,5 @@
 {
- "updated": 1795899901,
+ "updated": 1795900202,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -282,7 +282,7 @@
    "yes": 9.4,
    "day": -2.9,
    "week": 2.2,
-   "volume": 520503,
+   "volume": 520543,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -293,7 +293,7 @@
    "yes": 72.0,
    "day": 7.0,
    "week": -6.5,
-   "volume": 751168,
+   "volume": 754457,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -323,9 +323,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.4,
-   "day": -5.5,
-   "week": -1.8,
+   "yes": 2.9,
+   "day": -5.8,
+   "week": -2.4,
    "volume": 4104,
    "closed": false,
    "disputed": false,
