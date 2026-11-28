@@ -1,5 +1,5 @@
 {
- "updated": 1795896001,
+ "updated": 1795896302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -124,6 +124,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author gives general commentary that Ring-LWE has more exploitable structure than unstructured LWE, without reporting or claiming any new break or weakening.",
+     "level": "none",
+     "source": "x:883024018009456640",
+     "link": "https://x.com/i/web/status/2126766988085395936",
+     "opus_confidence": null
+    },
+    {
      "summary": "Tracked expert Vinod (@Vinod_MIT) says he knows of no indication of any weakness in LWE, including quantum attacks, and is unsure which talk is being referenced.",
      "level": "none",
      "source": "x:883024018009456640",
@@ -149,13 +156,6 @@
      "level": "rumour",
      "source": "x:420308365",
      "link": "https://x.com/i/web/status/2126442746193825829",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An eprint shows the Distorted McEliece Public Key assumption of Dyseryn-Francati-Venturi pseudorandom codes is false for full-support Raw Reed-Solomon codes, since a parity check distinguishes the key, but it gives no key recovery or ciphertext-level break and does not affect standard deployed cryptography.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3068",
      "opus_confidence": null
     }
    ],
@@ -291,7 +291,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 71.5,
-   "day": 8.0,
+   "day": 5.5,
    "week": -1.5,
    "volume": 744501,
    "closed": false,
@@ -323,9 +323,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.8,
-   "day": -6.4,
-   "week": -2.4,
+   "yes": 3.0,
+   "day": -5.1,
+   "week": -2.2,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -335,7 +335,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.9,
-   "day": 0.0,
+   "day": -0.1,
    "week": 0.1,
    "volume": 199507,
    "closed": false,
