@@ -1,5 +1,5 @@
 {
- "updated": 1795961701,
+ "updated": 1795962001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -131,6 +131,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author asks others to elaborate on an implied suggestion that LWE might be broken by AI, expressing skepticism and not endorsing or asserting any break.",
+     "level": "rumour",
+     "source": "x:@hashbreaker",
+     "link": "https://x.com/hashbreaker/status/2127043309382341010",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author asks a clarifying question about whether a claim that Ring-LWE structure has been exploited by fast (sometimes quantum) algorithms refers to attacks on related problems sharing some of that structure, without claiming or endorsing any new break.",
      "level": "none",
      "source": "x:@hashbreaker",
@@ -156,13 +163,6 @@
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3087",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Vinod_MIT replies in a thread that FrodoKEM, a plain LWE-based public-key scheme, is a reasonable alternative and that module LWE is not a monolith; he reports no break or weakening.",
-     "level": "none",
-     "source": "x:883024018009456640",
-     "link": "https://x.com/i/web/status/2126807095580508646",
      "opus_confidence": null
     }
    ],
@@ -255,6 +255,13 @@
  },
  "watch": [
   {
+   "expert": "Daniel J. Bernstein",
+   "card": "lattice",
+   "summary": "The author asks others to elaborate on an implied suggestion that LWE might be broken by AI, expressing skepticism and not endorsing or asserting any break.",
+   "link": "https://x.com/hashbreaker/status/2127043309382341010",
+   "t": 1795961725.5678272
+  },
+  {
    "expert": "Vinod Vaikuntanathan",
    "card": "general",
    "summary": "The author argues that frontier AI models must be used to cryptanalyze existing cryptographic primitives, because human failure to break them has been the main evidence of their security, but reports no actual break.",
@@ -318,9 +325,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 40.5,
-   "day": -37.0,
-   "week": -27.0,
+   "yes": 39.0,
+   "day": -38.5,
+   "week": -28.5,
    "volume": 854445,
    "closed": false,
    "disputed": true,
@@ -351,9 +358,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.4,
-   "day": -5.5,
-   "week": -1.8,
+   "yes": 3.1,
+   "day": -5.8,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
