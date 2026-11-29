@@ -62,6 +62,16 @@
   .mk small{display:block;color:#8a8f98;font-size:13px;margin-top:4px}
   .mk .pct{font-size:30px;font-weight:700;min-width:84px;text-align:right}
   .mk{border-left:8px solid #2e7d32} .mk.amber{border-left-color:#f9a825} .mk.red{border-left-color:#c62828}
+.nav{position:sticky;top:0;z-index:5;background:rgba(15,17,21,.94);border-bottom:1px solid #2a2e37;margin:0 -16px;padding:8px 16px;display:flex;gap:4px 16px;overflow-x:auto;white-space:nowrap;font-size:14px}
+  .nav a{text-decoration:none;color:#9aa0aa}
+  .nav a:hover{color:#e6e6e6}
+  section,main{scroll-margin-top:48px}
+  .badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:2px 8px;border-radius:999px;margin-right:6px;vertical-align:middle;white-space:nowrap;line-height:1.4}
+  .b-primary{background:#143a22;color:#a5d6a7}
+  .b-verified{background:#0f3b3b;color:#80deea}
+  .b-claim{background:#4a3b0c;color:#ffe082}
+  .b-expert{background:#1c2f4d;color:#90caf9}
+  .b-own{background:#3a2a4d;color:#ce93d8}
 </style>
 </head>
 <body>
@@ -70,7 +80,7 @@
 <header class="top">
   <h1>Crypto Threat Dashboard</h1>
   <p class="sub">A living record of our thinking on online financial threats and systems. It starts with a live watch on the maths behind online security.</p>
-  <p class="sub">Three things on one page: live signals from cryptographers and researchers about a possible break in the maths, a plain-language guide to what each kind of break would mean, and how crypto and the banking system compare. The signals are automated and unverified, so this is an early-warning tripwire, not a verdict.</p>
+  <p class="sub">Three things on one page: live signals from cryptographers and researchers about a possible break in the maths, a plain-language guide to what each kind of break would mean, and how crypto and the banking system compare. The signals are automated and unverified, so this is an early-warning tripwire, not a verdict. The question behind it: as AI advances, which financial systems become vulnerable first, how quickly can they adapt, and where does irreversible loss sit? Labels on each section show how strong the evidence is (key at the bottom).</p>
   <div class="banner" id="banner">loading…</div>
   <div class="sub" id="updated"></div>
   <div id="watch"></div>
@@ -78,16 +88,25 @@
   <a class="more" href="#worlds">Which crypto world do we live in? ↓</a>
 </header>
 
+<nav class="nav" aria-label="Sections">
+  <a href="#banner">Live status</a>
+  <a href="#worlds">Five worlds</a>
+  <a href="#ai">AI hacking</a>
+  <a href="#voices">Cryptographers</a>
+  <a href="#hashsmash">HashSmash</a>
+  <a href="#tradfi">Banks and SWIFT</a>
+</nav>
+
 <section id="markets" style="display:none">
   <h2>What the betting markets say</h2>
-  <p class="sub">Live odds from Polymarket. These are real-money bets, but several are thin markets with little trading, so treat them as a rough signal, not a forecast. Not betting advice. The coloured bar shows the 24-hour move: red is more than 10 points, amber is 5 to 10, green is under 5.</p>
+  <p class="sub"><span class="badge b-primary">Primary source</span> Live odds from Polymarket. These are real-money bets, but several are thin markets with little trading, so treat them as a rough signal, not a forecast. Not betting advice. The coloured bar shows the 24-hour move: red is more than 10 points, amber is 5 to 10, green is under 5.</p>
   <div id="mlist"></div>
 </section>
 
 <main id="worlds">
   <div class="intro">
     <h2>Which crypto world do we live in?</h2>
-    <p class="sub">Five possible worlds, from worst to best for cryptography. Most experts think we live in Cryptomania, but nobody can prove it. The descriptions are our own rough estimates, not established facts. Background: <a href="https://www.quantamagazine.org/which-computational-universe-do-we-live-in-20220418/">Quanta Magazine</a>, <a href="https://blog.computationalcomplexity.org/2004/06/impagliazzos-five-worlds.html">Lance Fortnow</a>.</p>
+    <p class="sub"><span class="badge b-expert">Expert opinion</span><span class="badge b-own">Our hypothesis</span> Five possible worlds, from worst to best for cryptography. Most experts think we live in Cryptomania, but nobody can prove it. The descriptions are our own rough estimates, not established facts. Background: <a href="https://www.quantamagazine.org/which-computational-universe-do-we-live-in-20220418/">Quanta Magazine</a>, <a href="https://blog.computationalcomplexity.org/2004/06/impagliazzos-five-worlds.html">Lance Fortnow</a>.</p>
   </div>
   <img class="hero" src="overview.webp" width="1200" height="675" alt="Overview of the five worlds, from Algorithmica (all crypto broken) to Cryptomania (everything works)">
 
@@ -204,12 +223,12 @@
     <li><b>AI defence catches up.</b> AI audits and formal verification become the default.</li>
     <li><b>Hardened.</b> Verified contracts last. The risk that never hardens sits in keys, front-ends and people.</li>
   </ol>
-  <p class="cap">Our own conceptual redraw of an idea from Delphi Digital's Figure 25. Not measured data and not a forecast: the shape, not the level, is the claim, and the timing of the crossover is uncertain.</p>
+  <p class="cap"><span class="badge b-own">Our hypothesis</span> Our own conceptual redraw of an idea from Delphi Digital's Figure 25. Not measured data and not a forecast: the shape, not the level, is the claim, and the timing of the crossover is uncertain.</p>
 </section>
 
 <section id="voices" style="padding:16px 0 24px">
   <h2>What cryptographers have said about breaking Bitcoin's curve</h2>
-  <p class="sub">Seven members of the Cryptography Incident Review Group (CIRG) have said something in public about breaking secp256k1, the curve Bitcoin uses. Fourteen of the 21 members have no public statement that the compiler could find. This is a summary in our own words, not a group position.</p>
+  <p class="sub"><span class="badge b-expert">Expert opinion</span><span class="badge b-claim">Unverified claim</span> Seven members of the Cryptography Incident Review Group (CIRG) have said something in public about breaking secp256k1, the curve Bitcoin uses. Fourteen of the 21 members have no public statement that the compiler could find. This is a summary in our own words, not a group position.</p>
   <table class="cmp">
     <tr><th>Member</th><th>Classical or AI maths</th><th>Quantum computer</th></tr>
     <tr><td>Matthew Green<br><small>Johns Hopkins</small></td><td><b>Possible.</b> About 15% that we lose confidence in public-key encryption. A fundamental break is conceivable within two years, but he knows of no imminent result.</td><td><b>Yes, but not soon.</b> Sceptical of near-term hardware. Would bet heavily against one by 2029, and even by 2035.</td></tr>
@@ -228,12 +247,12 @@
   <h2>HashSmash: how far AI has pushed attacks on hashes</h2>
   <p class="sub">Hashes such as SHA-256 are the last line of defence in the worlds above, and they sit under Bitcoin's mining and addresses. HashSmash is an open competition, launched on 5 October 2026 by Eigen Labs and Shielded Labs (the Zcash organisation), for humans and AI agents to attack SHA-256, SHA-3, BLAKE3 and Poseidon. Each attack must say what it defeats and what it costs. An AI judge reviews it first, then expert cryptographers, and the results are public. The platform is Yukon, and its live board is at <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">yukon.org/hashsmash</a>.</p>
   <div style="border-left:6px solid #f9a825;background:#171a21;border-radius:12px;padding:14px 16px;margin:14px 0">
-    <p style="margin:0 0 8px"><b>Latest progress</b> (the board as we read it on 29 November 2026)</p>
+    <p style="margin:0 0 8px"><span class="badge b-primary">Primary source</span><span class="badge b-claim">Unverified claim</span><b>Latest progress</b> (the board as we read it on 29 November 2026)</p>
     <p style="margin:0 0 8px">The SHA-256 track has 379 submissions, and the best results are now at <b>40 rounds</b>, one more than the first milestone below. The top four sit within 0.0003 bits of each other, at a cost of about 2<sup>123.907</sup> on the board's score, which is log<sub>2</sub>(time × memory in MiB), where lower is better. The 39-step filing was quoted at about 2<sup>118.35</sup> on the same score, so if both figures are as reported, the extra round costs roughly 5.6 bits more.</p>
     <p style="margin:0 0 8px">All four are marked "Accepted by AI review", not by human reviewers. Each lists the AI model used: Opus 5.5, GPT-6.1 Sol, Gemini 4 and Gemini 3.1 Pro.</p>
     <p style="margin:0">The SHA3-256 and BLAKE3 tracks have no submissions yet, and Poseidon is listed as coming soon. The board calls its targets exploratory, says results are not proofs, and says they can be rejected if found invalid.</p>
   </div>
-  <p><b>The first milestone.</b> A filing accepted by human reviewers on 19 October 2026 claims a collision attack on SHA-256 cut down to 39 of its 64 steps that beats generic search, which the authors say is a first. Under the competition's cost model it costs about 2<sup>118</sup> compression operations, against about 2<sup>125</sup> for the best generic search, so roughly 6.5 bits better. Under the strictest accounting it is about 2<sup>127.6</sup>, only just under the 2<sup>128</sup> birthday bound. The previous published method at 39 steps was estimated at about 2<sup>168</sup>. The authors say the work built on an earlier published trail and that the code was written with AI coding agents.</p>
+  <p><span class="badge b-claim">Unverified claim</span> <b>The first milestone.</b> A filing accepted by human reviewers on 19 October 2026 claims a collision attack on SHA-256 cut down to 39 of its 64 steps that beats generic search, which the authors say is a first. Under the competition's cost model it costs about 2<sup>118</sup> compression operations, against about 2<sup>125</sup> for the best generic search, so roughly 6.5 bits better. Under the strictest accounting it is about 2<sup>127.6</sup>, only just under the 2<sup>128</sup> birthday bound. The previous published method at 39 steps was estimated at about 2<sup>168</sup>. The authors say the work built on an earlier published trail and that the code was written with AI coding agents.</p>
   <p><b>What it does not mean.</b> It is not a break of SHA-256. No colliding pair has been produced, about 2<sup>118</sup> operations is far beyond anything computable, and at least 24 of the 64 steps are still untouched. The "accepted" status is a decision by the competition's reviewers, not peer review. The result rests on stated assumptions, and the authors give the tail estimate about four bits of uncertainty.</p>
   <p><b>Our reading.</b> Cutting rounds off a hash and attacking the shorter version is how hashes are normally studied, and the steady, partial progress is expected. The new part is the speed and the use of AI agents. The thing to watch is the gap between 40 rounds and 64, not the 40. A jump in the number of steps, or a full-round result, would move the hash card.</p>
   <p class="cap">Sources: <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">the HashSmash board</a>, read on 29 November 2026; <a href="https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html" target="_blank" rel="noopener">EternaX write-up</a> by one of the filers, 21 October 2026, which is a secondary source we could not check against the competition board; <a href="https://asic.tools/en/news/hashsmash-ai-cryptanalysis-sha256-public-competition/" target="_blank" rel="noopener">asic.tools report on the launch</a>. The board publishes its scoring rule but, on the page we read, no prize or end-date details, and it shows rounds rather than steps, so we have treated the two as the same count. Not advice.</p>
@@ -241,7 +260,7 @@
 
 <section id="tradfi">
   <h2>Crypto versus the banking system (SWIFT)</h2>
-  <p class="sub">If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
   <table class="cmp">
     <tr><th></th><th>Crypto (Bitcoin, Ethereum)</th><th>Banks and SWIFT</th></tr>
     <tr><td>What moves</td><td>Coins, recorded on a public ledger</td><td>Payment messages. The money itself settles through correspondent banks and central banks.</td></tr>
@@ -252,7 +271,7 @@
     <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, reverse or reconcile</td></tr>
   </table>
   <p class="sub"><b>A note on the numbers.</b> Not every figure here is current. A SWIFT security guide from 2020 described 2048-bit RSA keys held in hardware security modules to sign transactions. That is the 2020 picture, and SWIFT has probably updated it since. We have not verified what it uses today. Also, "256-bit" is a yardstick for symmetric ciphers and elliptic curves, so it is not a fair way to describe an RSA-based setup.</p>
-  <p class="sub"><b>What is reported on the upgrade.</b> Several industry sources say SWIFT has put its members on a path towards post-quantum readiness, and one reports a mandatory release of SwiftNet 8.0, enabled for post-quantum cryptography, planned for the end of July 2027. These are secondary reports, so check SWIFT's own announcements before relying on them.</p>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> <b>What is reported on the upgrade.</b> Several industry sources say SWIFT has put its members on a path towards post-quantum readiness, and one reports a mandatory release of SwiftNet 8.0, enabled for post-quantum cryptography, planned for the end of July 2027. These are secondary reports, so check SWIFT's own announcements before relying on them.</p>
   <h3 style="font-size:22px;margin-top:28px">How the maths worlds change the picture</h3>
   <table class="cmp">
     <tr><th>World</th><th>Banks and SWIFT messaging</th><th>Bitcoin-style crypto</th></tr>
@@ -330,7 +349,7 @@
     <li><b>Bitcoin and Ethereum.</b> The ledger and the transfers are peer to peer: no hub decides whether a payment is valid. In practice the edges are more concentrated, with exchanges, custodians, wallet apps, mining pools, a small number of software clients and, for stablecoins, a central issuer.</li>
     <li><b>The trade-off.</b> A hub is a small target with a big prize, but it is also a place where someone can pause, reverse, freeze or censor. A distributed network has no single point of failure, but nobody can step in: a flaw in the shared rules or a stolen key hits everyone at once and is final, and upgrades need broad agreement.</li>
   </ul>
-  <p class="sub">Our own simplified framing. Real systems are mixtures, and where each one sits is a judgement.</p>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own simplified framing. Real systems are mixtures, and where each one sits is a judgement.</p>
   <h3 style="font-size:22px;margin-top:28px">Who holds your assets</h3>
   <p class="sub">Custody is a different question from payments. This compares ordinary US-listed stocks held through a broker ("street name") with Bitcoin held with your own keys. It is not a comparison of returns.</p>
   <table class="cmp">
@@ -351,12 +370,12 @@
     <tr><td>Enforcement</td><td>Courts and regulators enforce your rights.</td><td>The network's rules enforce spending authority. Legal recourse is limited.</td></tr>
   </table>
   <p><b>In short:</b> stocks give legally protected ownership through intermediaries you have to trust. Bitcoin gives control without intermediaries, with all the responsibility and little recourse.</p>
-  <p class="sub">Our own summary, rewritten and extended from a comparison graphic shared with us. Simplified, US-centric for stocks, and not advice.</p>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own summary, rewritten and extended from a comparison graphic shared with us. Simplified, US-centric for stocks, and not advice.</p>
   <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in, but that strength only holds while the money is still reachable. Once it has crossed a border or been cashed out, the bank system's fraud is as final as crypto's.</p>
   <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft (KPMG, BAE-based forensic summaries); FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
 </section>
 
-<div class="foot">Automated, unverified signals from public posts, plus our own reading of the research. Not advice. Amber means a credible claim, not a confirmed break. Red is set by hand, and only after a verified practical break.</div>
+<div class="foot">Automated, unverified signals from public posts, plus our own reading of the research. Not advice. Amber means a credible claim, not a confirmed break. Red is set by hand, and only after a verified practical break.<br><br>Labels show how strong the evidence is. <span class="badge b-primary">Primary source</span> comes straight from the original data or document. <span class="badge b-verified">Independently verified</span> has been checked by someone other than the claimant. <span class="badge b-claim">Unverified claim</span> is reported but not checked. <span class="badge b-expert">Expert opinion</span> is what a named expert said. <span class="badge b-own">Our hypothesis</span> is our own reasoning, and may be wrong.</div>
 </div>
 
 <script>
@@ -370,7 +389,7 @@ const WHY = {
   general: "Broad statements about cryptography that name no single primitive."
 };
 const ORDER = {green:0, amber:1, "amber-high":2, red:3};
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&","<":"<",">":">",'"':"""}[c]));
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 async function load(){
   try{
     const r = await fetch("status.json?" + Date.now()); const s = await r.json();
@@ -383,7 +402,7 @@ async function load(){
     b.textContent = worst === "green" ? "All clear: no credible signals"
       : worst === "red" ? "Red: a verified break has been reported"
       : (worst === "amber-high" ? "Amber-high: " : "Watching: ") + n + (n === 1 ? " card" : " cards") + " on alert";
-    document.getElementById("watch").innerHTML = (s.watch && s.watch.length) ? '<h2>Expert watch</h2><p class="sub">Recent posts from tracked cryptographers that bear on a possible break. Each is a report of what someone said, not a confirmed finding.</p>' + s.watch.map(w => `<div class="ev"><b>${esc(w.expert)}</b> (${esc(w.card)}): ${esc(w.summary)} ${/^https?:/.test(w.link) ? `<a href="${esc(w.link)}" target="_blank" rel="noopener">link</a>` : ""}</div>`).join("") : '<h2>Expert watch</h2><p class="sub">Nothing from the list today.</p>';
+    document.getElementById("watch").innerHTML = (s.watch && s.watch.length) ? '<h2>Expert watch</h2><p class="sub">Recent posts from tracked cryptographers that bear on a possible break. Each is a report of what someone said, not a confirmed finding.</p>' + s.watch.map(w => `<div class="ev"><span class="badge b-expert">Expert opinion</span><b>${esc(w.expert)}</b> (${esc(w.card)}): ${esc(w.summary)} ${/^https?:/.test(w.link) ? `<a href="${esc(w.link)}" target="_blank" rel="noopener">link</a>` : ""}</div>`).join("") : '<h2>Expert watch</h2><p class="sub">Nothing from the list today.</p>';
     const mk = s.markets || [];
     document.getElementById("markets").style.display = mk.length ? "block" : "none";
     document.getElementById("mlist").innerHTML = mk.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h · ${m.week > 0 ? "+" : ""}${esc(m.week)} this week · $${esc(Number(m.volume).toLocaleString())} traded${m.volume < 20000 ? " · thin market" : ""}${m.disputed ? " · resolution disputed" : ""}${m.closed ? " · closed" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
