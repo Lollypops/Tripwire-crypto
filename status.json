@@ -1,5 +1,5 @@
 {
- "updated": 1795964102,
+ "updated": 1795964401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -281,34 +281,6 @@
    "summary": "The author asks a clarifying question about whether a claim that Ring-LWE structure has been exploited by fast (sometimes quantum) algorithms refers to attacks on related problems sharing some of that structure, without claiming or endorsing any new break.",
    "link": "https://x.com/i/web/status/2126996453956465019",
    "t": 1795950626.0665104
-  },
-  {
-   "expert": "@nic_carter",
-   "card": "lattice",
-   "summary": "Nic Carter relays a crowdsourced guess that an unspecified rumoured development is a theoretical quantum attack on lattice-based post-quantum cryptography.",
-   "link": "https://x.com/i/web/status/2126448259765776700",
-   "t": 1795819843.442056
-  },
-  {
-   "expert": "@nic_carter",
-   "card": "lattice",
-   "summary": "Tracked expert @nic_carter relays, secondhand and unverified, that 'chat' thinks a linked item is a quantum attack on Ring-LWE, a lattice assumption.",
-   "link": "https://x.com/i/web/status/2126442746193825829",
-   "t": 1795818646.3293028
-  },
-  {
-   "expert": "@rynorhn",
-   "card": "general",
-   "summary": "The tracked expert relays Scott Aaronson's statements that a major cryptographic breakthrough is expected to be disclosed soon, that it does not immediately threaten RSA, and that rumours of more consequential breaks persist.",
-   "link": "https://x.com/i/web/status/2126428251488669734",
-   "t": 1795815022.984981
-  },
-  {
-   "expert": "@fortnow",
-   "card": "RSA",
-   "summary": "Tracked expert Lance Fortnow says rumors about cryptography are circulating and advises monitoring the RSA Challenge factoring problems as early indicators, with fast progress such as factoring 1536-bit numbers being the alarm threshold.",
-   "link": "https://x.com/i/web/status/2126372061400404338",
-   "t": 1795801822.413654
   }
  ],
  "markets": [
@@ -317,7 +289,7 @@
    "yes": 8.3,
    "day": -0.5,
    "week": 2.7,
-   "volume": 552136,
+   "volume": 552147,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -325,10 +297,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 43.0,
-   "day": -30.5,
-   "week": -24.5,
-   "volume": 854771,
+   "yes": 42.5,
+   "day": -31.0,
+   "week": -25.0,
+   "volume": 855074,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -358,14 +330,14 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.0,
-   "day": -5.1,
-   "week": -2.1,
+   "yes": 3.9,
+   "day": -4.3,
+   "week": -1.4,
    "volume": 4104,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
