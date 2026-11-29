@@ -1,5 +1,5 @@
 {
- "updated": 1795958102,
+ "updated": 1795958402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A blog commenter speculates about P vs NP outcomes, such as a non-constructive proof of P=NP or a practical quasi-polynomial algorithm if P!=NP, without claiming any actual result or break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045180",
+     "opus_confidence": null
+    },
+    {
      "summary": "Replying to a commenter worried about an impending break, Aaronson says nothing new has changed what he wrote in the post and that he still puts P\u2260NP at 96%, so he has not revised his odds.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -198,13 +205,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10379#comment-2044960",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author argues that P vs NP debates are meaningless for practical security, noting that even a hypothetical polynomial-time factoring algorithm with a huge exponent like O((log n)^25) wouldn't weaken RSA in practice, and does not claim any actual break.",
-     "level": "none",
-     "source": "x:1122808800573050881",
-     "link": "https://x.com/i/web/status/2108821646681284830",
      "opus_confidence": null
     }
    ],
@@ -304,9 +304,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 42.5,
-   "day": -36.0,
-   "week": -25.0,
+   "yes": 41.5,
+   "day": -37.0,
+   "week": -26.0,
    "volume": 851161,
    "closed": false,
    "disputed": true,
