@@ -1,5 +1,5 @@
 {
- "updated": 1795930201,
+ "updated": 1795930501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -280,7 +280,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 8.8,
-   "day": -1.0,
+   "day": 1.2,
    "week": 3.3,
    "volume": 545364,
    "closed": false,
