@@ -1,10 +1,17 @@
 {
- "updated": 1795920301,
+ "updated": 1795920602,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "Tracked expert @kostascrypto says the 'AI broke RSA' claims spreading on social media are a game of telephone driven by fear, and he treats them as unreliable rather than as a real break.",
+     "level": "rumour",
+     "source": "x:553899490",
+     "link": "https://x.com/i/web/status/2126869849456431452",
+     "opus_confidence": null
+    },
     {
      "summary": "A pingback from an article on encryption upgrades relays that Scott Aaronson wrote he had heard many rumors that OpenAI or Anthropic might have found a way to factor large numbers, which is secondhand and unverified.",
      "level": "rumour",
@@ -31,13 +38,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10379#comment-2044917",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A retweet of an unverified rumour that frontier AI labs have broken major cryptographic primitives, including 'factoring is in P', with no evidence in the visible text and no sign the retweeter endorses it or is alarmed.",
-     "level": "rumour",
-     "source": "x:1434825574195859458",
-     "link": "https://x.com/i/web/status/2125665035825627277",
      "opus_confidence": null
     }
    ],
@@ -290,9 +290,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 43.5,
-   "day": -35.5,
-   "week": -35.5,
+   "yes": 44.0,
+   "day": -35.0,
+   "week": -35.0,
    "volume": 835421,
    "closed": false,
    "disputed": true,
