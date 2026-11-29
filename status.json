@@ -1,5 +1,5 @@
 {
- "updated": 1795960802,
+ "updated": 1795961101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -211,9 +211,23 @@
    "world": ""
   },
   "general": {
-   "level": "green",
+   "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author argues that frontier AI models must be used to cryptanalyze existing cryptographic primitives, because human failure to break them has been the main evidence of their security, but reports no actual break.",
+     "level": "none",
+     "source": "x:@Vinod_MIT",
+     "link": "https://x.com/Vinod_MIT/status/2127039884624040322",
+     "opus_confidence": 85
+    },
+    {
+     "summary": "The author argues for a large, well-funded effort to attack cryptographic schemes with AI agents now, before adversaries or open-weight models can do so, but claims no actual break.",
+     "level": "none",
+     "source": "x:@Vinod_MIT",
+     "link": "https://x.com/Vinod_MIT/status/2127039885064425578",
+     "opus_confidence": 80
+    },
     {
      "summary": "A commenter jokingly speculates that ongoing rumours of AI breaking internet encryption could revive paper records, without reporting any specific break.",
      "level": "rumour",
@@ -234,26 +248,26 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045016",
      "opus_confidence": null
-    },
-    {
-     "summary": "The tracked expert relays Scott Aaronson's statements that a major cryptographic breakthrough is expected to be disclosed soon, that it does not immediately threaten RSA, and that rumours of more consequential breaks persist.",
-     "level": "rumour",
-     "source": "x:1992435757110415360",
-     "link": "https://x.com/i/web/status/2126428251488669734",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter links an eprint (2026/3020) claiming a deterministic subexponential-time discrete log algorithm and remarks on it casually, without urging action; the rest of the comment is unrelated complexity-theory talk.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2044972",
-     "opus_confidence": null
     }
    ],
-   "world": ""
+   "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Vinod Vaikuntanathan",
+   "card": "general",
+   "summary": "The author argues that frontier AI models must be used to cryptanalyze existing cryptographic primitives, because human failure to break them has been the main evidence of their security, but reports no actual break.",
+   "link": "https://x.com/Vinod_MIT/status/2127039884624040322",
+   "t": 1795960867.1244586
+  },
+  {
+   "expert": "Vinod Vaikuntanathan",
+   "card": "general",
+   "summary": "The author argues for a large, well-funded effort to attack cryptographic schemes with AI agents now, before adversaries or open-weight models can do so, but claims no actual break.",
+   "link": "https://x.com/Vinod_MIT/status/2127039885064425578",
+   "t": 1795960857.500767
+  },
   {
    "expert": "Daniel J. Bernstein",
    "card": "lattice",
