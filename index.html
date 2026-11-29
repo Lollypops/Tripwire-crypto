@@ -69,7 +69,8 @@
 
 <header class="top">
   <h1>Crypto Threat Dashboard</h1>
-  <p class="sub">A live watch on the maths behind online security.</p>
+  <p class="sub">A living record of our thinking on online financial threats and systems. It starts with a live watch on the maths behind online security.</p>
+  <p class="sub">Three things on one page: live signals from cryptographers and researchers about a possible break in the maths, a plain-language guide to what each kind of break would mean, and how crypto and the banking system compare. The signals are automated and unverified, so this is an early-warning tripwire, not a verdict.</p>
   <div class="banner" id="banner">loading…</div>
   <div class="sub" id="updated"></div>
   <div id="watch"></div>
@@ -206,15 +207,47 @@
   <p class="cap">Our own conceptual redraw of an idea from Delphi Digital's Figure 25. Not measured data and not a forecast: the shape, not the level, is the claim, and the timing of the crossover is uncertain.</p>
 </section>
 
+<section id="voices" style="padding:16px 0 24px">
+  <h2>What cryptographers have said about breaking Bitcoin's curve</h2>
+  <p class="sub">Seven members of the Cryptography Incident Review Group (CIRG) have said something in public about breaking secp256k1, the curve Bitcoin uses. Fourteen of the 21 members have no public statement that the compiler could find. This is a summary in our own words, not a group position.</p>
+  <table class="cmp">
+    <tr><th>Member</th><th>Classical or AI maths</th><th>Quantum computer</th></tr>
+    <tr><td>Matthew Green<br><small>Johns Hopkins</small></td><td><b>Possible.</b> About 15% that we lose confidence in public-key encryption. A fundamental break is conceivable within two years, but he knows of no imminent result.</td><td><b>Yes, but not soon.</b> Sceptical of near-term hardware. Would bet heavily against one by 2029, and even by 2035.</td></tr>
+    <tr><td>Vinod Vaikuntanathan<br><small>MIT</small></td><td><b>Possible.</b> A better discrete-log algorithm would not surprise him. No number. It has no impact yet, but that could change.</td><td>Not stated.</td></tr>
+    <tr><td>Stefano Tessaro<br><small>U. Washington</small></td><td><b>Possible.</b> AI may bring classical attacks closer, with public-key crypto targeted first. Many schemes may admit faster-than-brute-force attacks.</td><td>Not stated.</td></tr>
+    <tr><td>Chris Peikert<br><small>U. Michigan</small></td><td><b>Unlikely, but not unthinkable.</b> Thinner security margins are likely. A full break is less likely.</td><td><b>A credible risk.</b> Under 1% by 2029, and 5 to 10% or more by 2031 to 2036.</td></tr>
+    <tr><td>Dan Boneh<br><small>Stanford</small></td><td>No view on elliptic curves. Says the recent AI maths result contained no cryptography.</td><td><b>Yes.</b> Co-authored Google's secp256k1 attack estimate. Unlikely before 2035.</td></tr>
+    <tr><td>Justin Thaler<br><small>Georgetown, a16z</small></td><td><b>No.</b> AI cannot find an algorithm that is not there.</td><td><b>Yes, but not soon.</b> The 2020s are highly unlikely, and even 2035 is ambitious.</td></tr>
+    <tr><td>Ryan Williams<br><small>MIT</small></td><td><b>Not from current results.</b> Had an AI model check his own result, and the cryptosystems appear safe.</td><td>Not stated.</td></tr>
+  </table>
+  <p><b>Our reading.</b> The views are mixed on classical and AI attacks: three say a break is possible, one says unlikely but not unthinkable, two say no or not from current results, and one gave no view. Nobody says a break exists. The quantum estimates are all for the 2030s or later.</p>
+  <p class="cap">Source: a graphic shared in a post by @ercwl on X, 29 November 2026 (<a href="https://x.com/ercwl/status/2127101184595087754" target="_blank" rel="noopener">link</a>), compiled from members' own public statements between December 2025 and November 2026. The graphic says CIRG has published no group position. We could not read the original post ourselves, we have not checked each statement against its source, and the odds are the members' own rough views, not measurements. Not advice.</p>
+</section>
+
+<section id="hashsmash" style="padding:16px 0 24px">
+  <h2>HashSmash: how far AI has pushed attacks on hashes</h2>
+  <p class="sub">Hashes such as SHA-256 are the last line of defence in the worlds above, and they sit under Bitcoin's mining and addresses. HashSmash is an open competition, launched on 5 October 2026 by Eigen Labs and Shielded Labs (the Zcash organisation), for humans and AI agents to attack SHA-256, SHA-3, BLAKE3 and Poseidon. Each attack must say what it defeats and what it costs. An AI judge reviews it first, then expert cryptographers, and the results are public. The platform is Yukon, and its live board is at <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">yukon.org/hashsmash</a>.</p>
+  <div style="border-left:6px solid #f9a825;background:#171a21;border-radius:12px;padding:14px 16px;margin:14px 0">
+    <p style="margin:0 0 8px"><b>Latest progress</b> (the board as we read it on 29 November 2026)</p>
+    <p style="margin:0 0 8px">The SHA-256 track has 379 submissions, and the best results are now at <b>40 rounds</b>, one more than the first milestone below. The top four sit within 0.0003 bits of each other, at a cost of about 2<sup>123.907</sup> on the board's score, which is log<sub>2</sub>(time × memory in MiB), where lower is better. The 39-step filing was quoted at about 2<sup>118.35</sup> on the same score, so if both figures are as reported, the extra round costs roughly 5.6 bits more.</p>
+    <p style="margin:0 0 8px">All four are marked "Accepted by AI review", not by human reviewers. Each lists the AI model used: Opus 5.5, GPT-6.1 Sol, Gemini 4 and Gemini 3.1 Pro.</p>
+    <p style="margin:0">The SHA3-256 and BLAKE3 tracks have no submissions yet, and Poseidon is listed as coming soon. The board calls its targets exploratory, says results are not proofs, and says they can be rejected if found invalid.</p>
+  </div>
+  <p><b>The first milestone.</b> A filing accepted by human reviewers on 19 October 2026 claims a collision attack on SHA-256 cut down to 39 of its 64 steps that beats generic search, which the authors say is a first. Under the competition's cost model it costs about 2<sup>118</sup> compression operations, against about 2<sup>125</sup> for the best generic search, so roughly 6.5 bits better. Under the strictest accounting it is about 2<sup>127.6</sup>, only just under the 2<sup>128</sup> birthday bound. The previous published method at 39 steps was estimated at about 2<sup>168</sup>. The authors say the work built on an earlier published trail and that the code was written with AI coding agents.</p>
+  <p><b>What it does not mean.</b> It is not a break of SHA-256. No colliding pair has been produced, about 2<sup>118</sup> operations is far beyond anything computable, and at least 24 of the 64 steps are still untouched. The "accepted" status is a decision by the competition's reviewers, not peer review. The result rests on stated assumptions, and the authors give the tail estimate about four bits of uncertainty.</p>
+  <p><b>Our reading.</b> Cutting rounds off a hash and attacking the shorter version is how hashes are normally studied, and the steady, partial progress is expected. The new part is the speed and the use of AI agents. The thing to watch is the gap between 40 rounds and 64, not the 40. A jump in the number of steps, or a full-round result, would move the hash card.</p>
+  <p class="cap">Sources: <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">the HashSmash board</a>, read on 29 November 2026; <a href="https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html" target="_blank" rel="noopener">EternaX write-up</a> by one of the filers, 21 October 2026, which is a secondary source we could not check against the competition board; <a href="https://asic.tools/en/news/hashsmash-ai-cryptanalysis-sha256-public-competition/" target="_blank" rel="noopener">asic.tools report on the launch</a>. The board publishes its scoring rule but, on the page we read, no prize or end-date details, and it shows rounds rather than steps, so we have treated the two as the same count. Not advice.</p>
+</section>
+
 <section id="tradfi">
-  <h2>Crypto versus traditional payments (SWIFT)</h2>
+  <h2>Crypto versus the banking system (SWIFT)</h2>
   <p class="sub">If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
   <table class="cmp">
     <tr><th></th><th>Crypto (Bitcoin, Ethereum)</th><th>Banks and SWIFT</th></tr>
     <tr><td>What moves</td><td>Coins, recorded on a public ledger</td><td>Payment messages. The money itself settles through correspondent banks and central banks.</td></tr>
     <tr><td>What proves a payment is real</td><td>A digital signature from the owner's key, checked by anyone</td><td>Signed and encrypted messages between banks, backed by certificates and hardware security modules, plus legal agreements and reconciliation</td></tr>
     <tr><td>Maths it depends on</td><td>Elliptic curves (secp256k1) and hashes</td><td>Public-key cryptography, historically RSA. SWIFT's PKI uses asymmetric keys for signing and encryption.</td></tr>
-    <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, reverse and reconcile. Slower and messier, not immune.</td></tr>
+    <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, reverse and reconcile, provided the money has not already left their reach (see the exit problem below). Slower and messier, not immune.</td></tr>
     <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A post-quantum-ready release is reported for the end of July 2027 (see the schedule below).</td></tr>
     <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, reverse or reconcile</td></tr>
   </table>
@@ -279,11 +312,51 @@
     <figcaption class="cap">Messaging carries the instruction. Settlement is where the money moves, in each currency's home system. Some of these systems are run by central banks and some by private bank-owned operators. Sources: Central Bank of Ireland, ECB and EBA Clearing documents. Simplified, and not a complete map.</figcaption>
   </figure>
   <p class="sub"><b>Still thin.</b> We have only sketched the settlement layer behind SWIFT. We have not looked in depth at how often these controls are tested in practice, or at SWIFT's current detail on key sizes and algorithms. Treat this section as a starting point, and verify against SWIFT's own documents before relying on it.</p>
-  <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in.</p>
+  <h3 style="font-size:22px;margin-top:28px">The exit problem: where fraud becomes final</h3>
+  <p class="sub">Almost every weakness above is a way in: a way to get a fraudulent instruction accepted by a system whose messaging and settlement are otherwise secure. This one is about what happens next, and it may be the crux.</p>
+  <p>Banks can pause, freeze and reverse payments, but only while the money is still within reach. Once a fraudulent payment lands at a bank outside the victim's legal reach, or the funds are withdrawn, moved on or cashed out, there is nothing left to freeze. Reversal is a race against the clock, and the money-laundering word for the end of the race is <b>integration</b>: the stage where stolen money re-enters the economy looking clean and spendable.</p>
+  <ul>
+    <li><b>What defeats reversal.</b> Speed (fast payment rails), borders (banks and courts that will not cooperate), mule accounts (ordinary people or fronts who receive and forward the money), and cash-out routes such as casinos, cash withdrawals, luxury goods and conversion into crypto.</li>
+    <li><b>The 2016 Bangladesh Bank theft.</b> The attackers did not break the messaging maths. They got fraudulent instructions accepted, and most of the money was never recovered because it passed through accounts and casinos in the Philippines. The sources we used say roughly $18 million of the $101 million that went out was recovered.</li>
+    <li><b>Why it matters for the comparison.</b> Banks look much safer than crypto when reversal works, and much less so when it cannot. The attacks on messaging, endpoints, insiders and impersonation matter mainly because a working exit makes them worth doing. Fix the entry points and the exit still decides the loss; close the exit and the entry points are worth far less.</li>
+    <li><b>Crypto has an exit problem too.</b> On-chain transfers are final, but turning stolen coins into spendable money usually goes through exchanges and cash-out services, which can freeze funds and cooperate with investigators. That is where much of the recovery in crypto cases happens. The two systems are less different at the exit than they are at the entry.</li>
+    <li><b>What helps.</b> Fast cross-border cooperation, rapid recall and freeze requests between banks, confirming a payee's name before paying, monitoring for mule accounts, and limits or delays on large first-time payments. All of these buy time, and time is what reversal needs.</li>
+  </ul>
+  <p class="sub">Our own framing, built from the Bangladesh Bank case and general money-laundering concepts. We have not looked at current recall and freeze statistics, which vary widely by country and rail, so treat this as a starting point and not a measured result.</p>
+  <h3 style="font-size:22px;margin-top:28px">Different shapes, different risks</h3>
+  <p class="sub">Networks come in three basic shapes (a scheme from Paul Baran, 1964): <b>centralised</b>, with one hub; <b>decentralised</b>, with several hubs; and <b>distributed</b>, where every node links to a few others and there is no hub. Money systems use different shapes for messaging and for transfer, and that changes what can go wrong.</p>
+  <ul>
+    <li><b>Banks and SWIFT.</b> Messaging runs through one central network. Settlement happens in each currency's home system, often run by a central bank. Correspondent banks act as hubs in between. That is hub-based throughout, with a few points everything passes through.</li>
+    <li><b>Bitcoin and Ethereum.</b> The ledger and the transfers are peer to peer: no hub decides whether a payment is valid. In practice the edges are more concentrated, with exchanges, custodians, wallet apps, mining pools, a small number of software clients and, for stablecoins, a central issuer.</li>
+    <li><b>The trade-off.</b> A hub is a small target with a big prize, but it is also a place where someone can pause, reverse, freeze or censor. A distributed network has no single point of failure, but nobody can step in: a flaw in the shared rules or a stolen key hits everyone at once and is final, and upgrades need broad agreement.</li>
+  </ul>
+  <p class="sub">Our own simplified framing. Real systems are mixtures, and where each one sits is a judgement.</p>
+  <h3 style="font-size:22px;margin-top:28px">Who holds your assets</h3>
+  <p class="sub">Custody is a different question from payments. This compares ordinary US-listed stocks held through a broker ("street name") with Bitcoin held with your own keys. It is not a comparison of returns.</p>
+  <table class="cmp">
+    <tr><th></th><th>Brokerage stocks</th><th>Self-custodied Bitcoin</th></tr>
+    <tr><td>What you hold</td><td>A legal claim on your broker, backed by its records at the depository.</td><td>The private keys that can spend the coins. Legal treatment varies by country.</td></tr>
+    <tr><td>Source of truth</td><td>Private ledgers kept by the broker, clearing firm and depository.</td><td>A public ledger kept by thousands of nodes.</td></tr>
+    <tr><td>Checking your holdings</td><td>You ask the institution.</td><td>You can check on your own node, or rely on a service you use.</td></tr>
+    <tr><td>Who you depend on</td><td>Brokers, clearing firms and depositories.</td><td>No custodian, but your wallet software, hardware, key generation and backups.</td></tr>
+    <tr><td>Moving assets</td><td>Intermediaries process your instruction, and errors can often be corrected.</td><td>You broadcast a signed transaction without approval. A mistake, such as a wrong address, is final.</td></tr>
+    <tr><td>Freezes and restrictions</td><td>Institutions and regulators can freeze accounts and halt trading.</td><td>No one can freeze coins in your own wallet at the protocol level. Exchanges and issuers can freeze what they hold.</td></tr>
+    <tr><td>If you lose access</td><td>Identity checks restore the account, and the institution rebuilds records if needed.</td><td>A backup restores access. With no keys and no backup, the coins are gone for good.</td></tr>
+    <tr><td>Theft and loss</td><td>Regulation and conditional insurance may cover some losses.</td><td>No protocol insurance, and no one can reverse a theft.</td></tr>
+    <tr><td>Cyberattack</td><td>A compromised institution can affect many customers at once.</td><td>Stolen keys affect one wallet. A flaw in shared software or weak key generation can affect many, and a flaw in the maths would affect all.</td></tr>
+    <tr><td>If the maths breaks</td><td>Ownership rests on institutional records and law, so systems can be upgraded and records restored.</td><td>Coins with exposed public keys can be taken, fast and final. The fix needs the whole network to agree.</td></tr>
+    <tr><td>Physical safety</td><td>Holding stocks does not depend on you keeping a secret.</td><td>Holding keys can make you a target for coercion.</td></tr>
+    <tr><td>Inheritance</td><td>An established legal process through the estate and the broker.</td><td>Needs a plan your family can actually carry out. Without one, the coins can be lost.</td></tr>
+    <tr><td>Availability</td><td>Depends on the broker's systems and market hours.</td><td>The network runs continuously. Your access depends on your keys and devices.</td></tr>
+    <tr><td>Enforcement</td><td>Courts and regulators enforce your rights.</td><td>The network's rules enforce spending authority. Legal recourse is limited.</td></tr>
+  </table>
+  <p><b>In short:</b> stocks give legally protected ownership through intermediaries you have to trust. Bitcoin gives control without intermediaries, with all the responsibility and little recourse.</p>
+  <p class="sub">Our own summary, rewritten and extended from a comparison graphic shared with us. Simplified, US-centric for stocks, and not advice.</p>
+  <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in, but that strength only holds while the money is still reachable. Once it has crossed a border or been cashed out, the bank system's fraud is as final as crypto's.</p>
   <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft (KPMG, BAE-based forensic summaries); FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
 </section>
 
-<div class="foot">Automated, unverified signals from public posts. Not advice. Amber means a credible claim, not a confirmed break.</div>
+<div class="foot">Automated, unverified signals from public posts, plus our own reading of the research. Not advice. Amber means a credible claim, not a confirmed break. Red is set by hand, and only after a verified practical break.</div>
 </div>
 
 <script>
@@ -297,7 +370,7 @@ const WHY = {
   general: "Broad statements about cryptography that name no single primitive."
 };
 const ORDER = {green:0, amber:1, "amber-high":2, red:3};
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&","<":"<",">":">",'"':"""}[c]));
 async function load(){
   try{
     const r = await fetch("status.json?" + Date.now()); const s = await r.json();
@@ -310,7 +383,7 @@ async function load(){
     b.textContent = worst === "green" ? "All clear: no credible signals"
       : worst === "red" ? "Red: a verified break has been reported"
       : (worst === "amber-high" ? "Amber-high: " : "Watching: ") + n + (n === 1 ? " card" : " cards") + " on alert";
-    document.getElementById("watch").innerHTML = (s.watch && s.watch.length) ? '<h2>Expert watch</h2>' + s.watch.map(w => `<div class="ev"><b>${esc(w.expert)}</b> (${esc(w.card)}): ${esc(w.summary)} ${/^https?:/.test(w.link) ? `<a href="${esc(w.link)}" target="_blank" rel="noopener">link</a>` : ""}</div>`).join("") : "";
+    document.getElementById("watch").innerHTML = (s.watch && s.watch.length) ? '<h2>Expert watch</h2><p class="sub">Recent posts from tracked cryptographers that bear on a possible break. Each is a report of what someone said, not a confirmed finding.</p>' + s.watch.map(w => `<div class="ev"><b>${esc(w.expert)}</b> (${esc(w.card)}): ${esc(w.summary)} ${/^https?:/.test(w.link) ? `<a href="${esc(w.link)}" target="_blank" rel="noopener">link</a>` : ""}</div>`).join("") : '<h2>Expert watch</h2><p class="sub">Nothing from the list today.</p>';
     const mk = s.markets || [];
     document.getElementById("markets").style.display = mk.length ? "block" : "none";
     document.getElementById("mlist").innerHTML = mk.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h · ${m.week > 0 ? "+" : ""}${esc(m.week)} this week · $${esc(Number(m.volume).toLocaleString())} traded${m.volume < 20000 ? " · thin market" : ""}${m.disputed ? " · resolution disputed" : ""}${m.closed ? " · closed" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
