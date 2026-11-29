@@ -1,5 +1,5 @@
 {
- "updated": 1795958402,
+ "updated": 1795958701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -296,7 +296,7 @@
    "yes": 8.2,
    "day": -0.5,
    "week": 2.6,
-   "volume": 550336,
+   "volume": 550396,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -307,7 +307,7 @@
    "yes": 41.5,
    "day": -37.0,
    "week": -26.0,
-   "volume": 851161,
+   "volume": 853172,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
