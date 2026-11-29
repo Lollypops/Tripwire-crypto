@@ -1,10 +1,17 @@
 {
- "updated": 1795984501,
+ "updated": 1795984802,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author questions why another account keeps floating a hypothetical that Anthropic found a practical RSA break when the cited evidence suggests it did not happen, so this is pushback on a rumour rather than a break claim.",
+     "level": "none",
+     "source": "x:@udiWertheimer",
+     "link": "https://x.com/udiWertheimer/status/2127138996148961447",
+     "opus_confidence": null
+    },
     {
      "summary": "The author relays an unverified rumour, said to have reached Elon Musk, that a frontier AI lab has cracked RSA-2048, and expresses shock at how surreal the news cycle is, without urging action or verifying the claim.",
      "level": "rumour",
@@ -32,13 +39,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045087",
      "opus_confidence": 70
-    },
-    {
-     "summary": "Tracked expert Lance Fortnow says rumors about cryptography are circulating and advises monitoring the RSA Challenge factoring problems as early indicators, with fast progress such as factoring 1536-bit numbers being the alarm threshold.",
-     "level": "rumour",
-     "source": "x:15421904",
-     "link": "https://x.com/i/web/status/2126372061400404338",
-     "opus_confidence": null
     }
    ],
    "world": "Minicrypt"
@@ -289,7 +289,7 @@
    "yes": 8.8,
    "day": -0.6,
    "week": 2.8,
-   "volume": 559048,
+   "volume": 559160,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -300,7 +300,7 @@
    "yes": 44.0,
    "day": -27.5,
    "week": -26.5,
-   "volume": 867225,
+   "volume": 867825,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -330,9 +330,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.8,
-   "day": -0.7,
-   "week": -2.5,
+   "yes": 2.9,
+   "day": -0.5,
+   "week": -2.4,
    "volume": 4104,
    "closed": false,
    "disputed": false,
