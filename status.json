@@ -1,5 +1,5 @@
 {
- "updated": 1795950601,
+ "updated": 1795950902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -124,6 +124,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author asks a clarifying question about whether a claim that Ring-LWE structure has been exploited by fast (sometimes quantum) algorithms refers to attacks on related problems sharing some of that structure, without claiming or endorsing any new break.",
+     "level": "none",
+     "source": "x:@hashbreaker",
+     "link": "https://x.com/i/web/status/2126996453956465019",
+     "opus_confidence": null
+    },
+    {
      "summary": "Hashbreaker asks other researchers, as a hypothetical, what odds they would give LWE staying unbroken for 5 years if Ring-LWE were publicly broken, and whether the answer depends on how \"broken\" is defined; he reports no actual break.",
      "level": "none",
      "source": "x:58326841",
@@ -149,13 +156,6 @@
      "level": "none",
      "source": "x:883024018009456640",
      "link": "https://x.com/i/web/status/2126807095580508646",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author gives general commentary that Ring-LWE has more exploitable structure than unstructured LWE, without reporting or claiming any new break or weakening.",
-     "level": "none",
-     "source": "x:883024018009456640",
-     "link": "https://x.com/i/web/status/2126766988085395936",
      "opus_confidence": null
     }
    ],
@@ -247,6 +247,13 @@
   }
  },
  "watch": [
+  {
+   "expert": "Daniel J. Bernstein",
+   "card": "lattice",
+   "summary": "The author asks a clarifying question about whether a claim that Ring-LWE structure has been exploited by fast (sometimes quantum) algorithms refers to attacks on related problems sharing some of that structure, without claiming or endorsing any new break.",
+   "link": "https://x.com/i/web/status/2126996453956465019",
+   "t": 1795950626.0665104
+  },
   {
    "expert": "@nic_carter",
    "card": "lattice",
