@@ -1,10 +1,17 @@
 {
- "updated": 1795981201,
+ "updated": 1795981501,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author relays an unverified rumour, said to have reached Elon Musk, that a frontier AI lab has cracked RSA-2048, and expresses shock at how surreal the news cycle is, without urging action or verifying the claim.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2127124333017645517",
+     "opus_confidence": null
+    },
     {
      "summary": "Tracked expert @kostascrypto says the 'AI broke RSA' claims spreading on social media are a game of telephone driven by fear, and he treats them as unreliable rather than as a real break.",
      "level": "rumour",
@@ -31,13 +38,6 @@
      "level": "rumour",
      "source": "x:15421904",
      "link": "https://x.com/i/web/status/2126372061400404338",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter relays unverified social-media rumours that OpenAI and Anthropic have found factoring in P, that P=BQP has been proven, that ECC is broken and that Ring-LWE is not quantum-resistant, with no evidence or personal endorsement given.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2044917",
      "opus_confidence": null
     }
    ],
@@ -330,9 +330,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.8,
-   "day": -0.1,
-   "week": -2.4,
+   "yes": 2.9,
+   "day": 0.1,
+   "week": -2.2,
    "volume": 4104,
    "closed": false,
    "disputed": false,
