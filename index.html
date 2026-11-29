@@ -268,7 +268,17 @@
     <li><b>The regulatory box-ticking trap.</b> A bank can pass its SWIFT and DORA attestations while a path from a stolen supplier credential or service account to a payment release remains unexamined.</li>
     <li><b>Fast fraud and limits of recovery.</b> In 2016 only about $18 million of the $101 million that went out was recovered. Reversal works best when it is fast, and faster rails and AI-driven social engineering shrink the time available.</li>
   </ol>
-  <p class="sub"><b>Still thin.</b> We have not looked in depth at the settlement layer behind SWIFT (central bank systems and local payment rails), at how often these controls are tested in practice, or at SWIFT's current detail on key sizes and algorithms. Treat this section as a starting point, and verify against SWIFT's own documents before relying on it.</p>
+  <figure style="margin:28px 0">
+    <img src="swiftrisk.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Diagram of the main risks around SWIFT and the controls that defend against them.">
+    <figcaption class="cap">Where the risks sit around SWIFT. Simplified, and not a complete map.</figcaption>
+  </figure>
+  <h3 style="font-size:22px;margin-top:28px">Messaging is not settlement</h3>
+  <p class="sub">SWIFT carries the payment instruction. The money itself moves in each currency's home system, so a SWIFT failure and a settlement failure are different problems.</p>
+  <figure style="margin:16px 0 28px">
+    <img src="messagingsettlement.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Two-layer diagram. Top layer, messaging: SWIFT, plus CIPS in China and SPFS in Russia. Bottom layer, settlement in each currency's home system: Fedwire and CHIPS for dollars, CLS for foreign exchange, T2 and TIPS for euro, with SEPA as a rulebook and EBA Clearing private systems alongside. Ireland uses the Eurosystem platforms rather than a separate national system.">
+    <figcaption class="cap">Messaging carries the instruction. Settlement is where the money moves, in each currency's home system. Some of these systems are run by central banks and some by private bank-owned operators. Sources: Central Bank of Ireland, ECB and EBA Clearing documents. Simplified, and not a complete map.</figcaption>
+  </figure>
+  <p class="sub"><b>Still thin.</b> We have only sketched the settlement layer behind SWIFT. We have not looked in depth at how often these controls are tested in practice, or at SWIFT's current detail on key sizes and algorithms. Treat this section as a starting point, and verify against SWIFT's own documents before relying on it.</p>
   <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in.</p>
   <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft (KPMG, BAE-based forensic summaries); FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
 </section>
