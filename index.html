@@ -46,6 +46,13 @@
   #ai .cap{color:#8a8f98;font-size:13px}
   #ai ol{padding-left:20px;margin:12px 0}
   #ai li{margin:6px 0}
+  #tradfi{padding:16px 0 24px}
+  #tradfi ol{padding-left:20px;margin:12px 0} #tradfi li{margin:8px 0}
+  #tradfi .cap{color:#8a8f98;font-size:13px}
+  table.cmp{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+  table.cmp td,table.cmp th{border-bottom:1px solid #2a2e37;padding:10px 8px;text-align:left;vertical-align:top}
+  table.cmp td:first-child{font-weight:700;white-space:nowrap}
+  @media (max-width:700px){table.cmp,table.cmp tbody,table.cmp tr,table.cmp td{display:block;width:100%}table.cmp tr:first-child{display:none}table.cmp tr{background:#171a21;border-radius:12px;padding:12px;margin:0 0 12px}table.cmp td{border:0;padding:5px 0}table.cmp td:first-child{font-size:17px;white-space:normal}table.cmp td:nth-child(2)::before{content:"Crypto: ";color:#8a8f98}table.cmp td:nth-child(3)::before{content:"Banks and SWIFT: ";color:#8a8f98}}
   #ai svg{display:block;width:100%;height:auto;margin:16px 0 8px}
   .legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:#cfd3d9;margin:8px 0 4px}
   .legend i{display:inline-block;width:26px;height:4px;border-radius:2px;margin-right:8px;vertical-align:middle}
@@ -157,14 +164,14 @@
 </main>
 
 <section id="ai">
-  <h2>How AI risk may play out for crypto</h2>
-  <p class="sub">One view of how AI-assisted attacks could unfold: crypto is hit first, then hardens faster than traditional finance. Read the shapes, not the numbers.</p>
-  <svg viewBox="0 0 640 370" role="img" aria-label="Conceptual chart of exposure to AI-assisted attacks over time. Crypto starts exposed and peaks early, then falls below traditional finance once AI audits and verification become standard. A floor of risk in keys, front-ends and people never hardens.">
+  <h2>How AI hacking risk may play out for crypto</h2>
+  <p class="sub">One view of how AI-assisted hackers could go after crypto: crypto is hit first, then hardens faster than traditional finance. This chart is about black-hat attacks on code, keys, wallets and websites, such as smart-contract exploits and stolen keys. It is not about a break in the underlying maths of cryptography, such as RSA or elliptic curves falling, or an attack on the messaging protocols built on them. That would be a different outcome with a different timeline, covered by the worlds above. Read the shapes, not the numbers.</p>
+  <svg viewBox="0 0 640 370" role="img" aria-label="Conceptual chart of exposure to AI-assisted hacking over time, not a break in the underlying maths. Crypto starts exposed and peaks early, then falls below traditional finance once AI audits and verification become standard. A floor of risk in keys, front-ends and people never hardens.">
     <rect x="0" y="0" width="640" height="370" rx="14" fill="#171a21"/>
     <rect x="40" y="30" width="200" height="304" fill="#1d212b"/>
     <rect x="240" y="30" width="200" height="304" fill="#171a21"/>
     <rect x="440" y="30" width="180" height="304" fill="#1d212b"/>
-    <text x="40" y="20" font-size="14" fill="#8a8f98">Exposure to AI-assisted attacks (higher is worse)</text>
+    <text x="40" y="20" font-size="14" fill="#8a8f98">Exposure to AI-assisted hackers (higher is worse)</text>
     <text x="52" y="60" font-size="30" font-weight="700" fill="#e6e6e6">1</text>
     <text x="76" y="58" font-size="15" fill="#cfd3d9">Attackers first</text>
     <text x="252" y="60" font-size="30" font-weight="700" fill="#e6e6e6">2</text>
@@ -197,6 +204,73 @@
     <li><b>Hardened.</b> Verified contracts last. The risk that never hardens sits in keys, front-ends and people.</li>
   </ol>
   <p class="cap">Our own conceptual redraw of an idea from Delphi Digital's Figure 25. Not measured data and not a forecast: the shape, not the level, is the claim, and the timing of the crossover is uncertain.</p>
+</section>
+
+<section id="tradfi">
+  <h2>Crypto versus traditional payments (SWIFT)</h2>
+  <p class="sub">If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
+  <table class="cmp">
+    <tr><th></th><th>Crypto (Bitcoin, Ethereum)</th><th>Banks and SWIFT</th></tr>
+    <tr><td>What moves</td><td>Coins, recorded on a public ledger</td><td>Payment messages. The money itself settles through correspondent banks and central banks.</td></tr>
+    <tr><td>What proves a payment is real</td><td>A digital signature from the owner's key, checked by anyone</td><td>Signed and encrypted messages between banks, backed by certificates and hardware security modules, plus legal agreements and reconciliation</td></tr>
+    <tr><td>Maths it depends on</td><td>Elliptic curves (secp256k1) and hashes</td><td>Public-key cryptography, historically RSA. SWIFT's PKI uses asymmetric keys for signing and encryption.</td></tr>
+    <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, reverse and reconcile. Slower and messier, not immune.</td></tr>
+    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A post-quantum-ready release is reported for the end of July 2027 (see the schedule below).</td></tr>
+    <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, reverse or reconcile</td></tr>
+  </table>
+  <p class="sub"><b>A note on the numbers.</b> Not every figure here is current. A SWIFT security guide from 2020 described 2048-bit RSA keys held in hardware security modules to sign transactions. That is the 2020 picture, and SWIFT has probably updated it since. We have not verified what it uses today. Also, "256-bit" is a yardstick for symmetric ciphers and elliptic curves, so it is not a fair way to describe an RSA-based setup.</p>
+  <p class="sub"><b>What is reported on the upgrade.</b> Several industry sources say SWIFT has put its members on a path towards post-quantum readiness, and one reports a mandatory release of SwiftNet 8.0, enabled for post-quantum cryptography, planned for the end of July 2027. These are secondary reports, so check SWIFT's own announcements before relying on them.</p>
+  <h3 style="font-size:22px;margin-top:28px">How the maths worlds change the picture</h3>
+  <table class="cmp">
+    <tr><th>World</th><th>Banks and SWIFT messaging</th><th>Bitcoin-style crypto</th></tr>
+    <tr><td>Cryptomania</td><td>Message signing and encryption hold. The usual work is migrating to post-quantum versions on schedule.</td><td>Signatures hold, with the same migration work ahead.</td></tr>
+    <tr><td>Minicrypt</td><td>The signing and key-exchange layers lose their maths. Hashes and symmetric ciphers hold, so the system would need pre-shared keys and hardware-based trust to carry on.</td><td>Signatures fail, so coins with exposed public keys can be stolen. A hash-based fork is the fix.</td></tr>
+    <tr><td>Algorithmica and Heuristica</td><td>Almost every layer fails, so the system falls back to physical and institutional trust.</td><td>Almost everything fails, including hash-based defences.</td></tr>
+  </table>
+  <p class="sub">The difference is not the maths, it is what surrounds it. Banks add hardware, closed networks, legal agreements and the ability to pause and reverse payments. Bitcoin has only the maths.</p>
+
+  <h3 style="font-size:22px;margin-top:28px">The migration schedule</h3>
+  <table class="cmp">
+    <tr><th>When</th><th>What</th></tr>
+    <tr><td>2024</td><td>NIST finalised its first three post-quantum standards.</td></tr>
+    <tr><td>January 2026</td><td>The G7 Cyber Expert Group, co-chaired by the US Treasury and the Bank of England, published a roadmap for banks and market infrastructure: take stock, assess risk, then migrate in phases.</td></tr>
+    <tr><td>June 2026</td><td>US Executive Order 14412 turned NIST guidance into federal policy. OMB memo M-26-15 (24 June) sets a five-phase schedule running to 2035.</td></tr>
+    <tr><td>24 August 2026</td><td>The US Treasury launched a Quantum-Readiness Task Force for the financial sector.</td></tr>
+    <tr><td>End of July 2027</td><td>SWIFT plans to release SwiftNet 8.0, its post-quantum-enabled network. It is a mandatory major release with no upgrade path from 7.7.</td></tr>
+    <tr><td>About 15 months after 8.0</td><td>Support for release 7.9 ends. That leaves a migration window of months, not years, for more than 11,500 connected institutions.</td></tr>
+    <tr><td>2030</td><td>Draft NIST guidance deprecates RSA and elliptic curves. Federal high-value systems must use post-quantum key establishment by 31 December 2030.</td></tr>
+    <tr><td>31 December 2031</td><td>The same federal systems must use post-quantum digital signatures.</td></tr>
+    <tr><td>2035</td><td>Full disallowance of RSA and elliptic curves targeted under the draft NIST schedule.</td></tr>
+  </table>
+  <p class="sub">Two cautions. The SWIFT dates are a plan reported by a security vendor, Keyfactor, so check SWIFT's own announcements before relying on them. And the NIST 2030 and 2035 dates come from a draft document, so they may change. Also, only a small share of institutions have started serious migration, and one unprepared counterparty is a risk to the others.</p>
+
+  <h3 style="font-size:22px;margin-top:28px">Where the real risk probably sits</h3>
+  <p>History says the messaging maths is not where SWIFT has been attacked. In the 2016 Bangladesh Bank theft, reporting says <i>the attackers did not break SWIFT's cryptography</i>. They reached the terminals that connected to SWIFT, and sent messages that the system accepted because they came from the bank's own environment. SWIFT's chief executive said at the time that SWIFT's network, software and core messaging services were not compromised.</p>
+  <p>So the main risks are at the edges. Each member bank secures its own terminals, which means trust is spread across thousands of endpoints of very different quality.</p>
+  <p><b>SWIFT's own defences.</b> These include dedicated hardware security modules that hold the signing keys, a segmented secure zone for SWIFT systems, multi-factor access, and four-eyes approval on payments. They are required under SWIFT's Customer Security Programme. This hardware and access control is a big part of what protects the value being moved, in addition to the maths.</p>
+  <p><b>Risks that grow with advances in AI and hacking:</b></p>
+  <ol>
+    <li><b>Impersonation.</b> Deepfake voice and video are used to impersonate executives and authorise payments. One 2026 industry paper describes convincing voice and video deepfakes used to authorise payments, redirect funds or extract credentials.</li>
+    <li><b>Targeted phishing at scale.</b> AI removes the old giveaways, such as bad grammar, and automates tailored attacks on staff who hold access.</li>
+    <li><b>Endpoint and credential theft.</b> This is the route used in 2016, and it is the likeliest target for faster, AI-assisted intrusion.</li>
+    <li><b>Speed.</b> Faster payment rails leave less time to detect and stop a fraudulent payment, so the ability to pause and reverse matters more.</li>
+    <li><b>Slow upgrades.</b> Thousands of members must move together. A mandatory post-quantum-ready release is reported for the end of July 2027, with support for the older release ending about 15 months later, so any gap in the middle is a risk.</li>
+    <li><b>Old keys.</b> The 2020 security guide described 2048-bit RSA keys in hardware. Recorded traffic and old signatures could matter later under "harvest now, decrypt later", if the maths weakens.</li>
+  </ol>
+  <h3 style="font-size:22px;margin-top:28px">Other risks the first list missed</h3>
+  <p class="sub">A second pass, drawn from regulators, SWIFT's own framework and security research. Still not exhaustive.</p>
+  <ol>
+    <li><b>Supply chain and service bureaus.</b> Many banks run SWIFT connectivity through a third party. Mandatory controls may then sit with a provider the bank cannot directly audit, yet the bank stays accountable. Suppliers to that provider, such as cloud, middleware and network firms, widen the attack surface without direct oversight. SWIFT's 2026 framework now brings customer connectors into scope.</li>
+    <li><b>Outages, not just theft.</b> The Federal Reserve cites a major bank that could not send or receive SWIFT payment messages for 19 hours. Backups were used, but many payments were delayed and a backlog built up. The IMF and the Financial Stability Board warn that AI can speed up the discovery of weaknesses in shared infrastructure, so disruption could spread between banks faster than they can respond.</li>
+    <li><b>Insiders and approval controls.</b> The four-eyes rule, where a second person approves a payment, can be defeated by collusion, or by an administrator briefly granting someone extra rights to create and approve a payment. Industry material treats this as a known pattern. AI-based impersonation could make recruiting or pressuring staff easier. That last point is my inference, not something a source states.</li>
+    <li><b>Hardware module flaws.</b> The hardware that holds keys is a strength, but not a guarantee. In 2019 researchers at Ledger showed attacks on one vendor's hardware security module, widely used in banks, that let a remote attacker take full control. The EU's CERT noted that passing a standard validation is not enough to prove a module cannot be hacked. A flaw in a widely used model could affect many banks at once.</li>
+    <li><b>Nation-state attackers.</b> The 2016 Bangladesh theft is attributed in court filings to North Korean hackers. One 2026 industry report says that group has since shifted from SWIFT terminal attacks towards cryptocurrency theft, partly because funds are easier to move outside the banking system. That is a good sign for banks, and a bad one for crypto.</li>
+    <li><b>The regulatory box-ticking trap.</b> A bank can pass its SWIFT and DORA attestations while a path from a stolen supplier credential or service account to a payment release remains unexamined.</li>
+    <li><b>Fast fraud and limits of recovery.</b> In 2016 only about $18 million of the $101 million that went out was recovered. Reversal works best when it is fast, and faster rails and AI-driven social engineering shrink the time available.</li>
+  </ol>
+  <p class="sub"><b>Still thin.</b> We have not looked in depth at the settlement layer behind SWIFT (central bank systems and local payment rails), at how often these controls are tested in practice, or at SWIFT's current detail on key sizes and algorithms. Treat this section as a starting point, and verify against SWIFT's own documents before relying on it.</p>
+  <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in.</p>
+  <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft (KPMG, BAE-based forensic summaries); FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
 </section>
 
 <div class="foot">Automated, unverified signals from public posts. Not advice. Amber means a credible claim, not a confirmed break.</div>
