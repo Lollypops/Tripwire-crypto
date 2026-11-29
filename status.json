@@ -1,5 +1,5 @@
 {
- "updated": 1795963502,
+ "updated": 1795963802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -131,6 +131,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper claims improved asymptotic exponents for combinatorial attacks on random subset sum, small-key LWE (Dilithium- and Kyber-style distributions) and information set decoding, though these remain exponential-time and are not practical breaks.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/2997",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author asks others to elaborate on an implied suggestion that LWE might be broken by AI, expressing skepticism and not endorsing or asserting any break.",
      "level": "rumour",
      "source": "x:@hashbreaker",
@@ -156,13 +163,6 @@
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3090",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper presents chord reduction and a chord sieve for enumerating short vectors in infinity-norm boxes, with up to 29x speedups over current enumeration in practical lattice attacks, but no break of lattice assumptions is claimed.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3087",
      "opus_confidence": null
     }
    ],
@@ -358,14 +358,14 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.2,
-   "day": -5.0,
-   "week": -1.9,
+   "yes": 3.4,
+   "day": -4.8,
+   "week": -1.8,
    "volume": 4104,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
