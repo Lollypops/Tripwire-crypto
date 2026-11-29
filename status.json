@@ -1,5 +1,5 @@
 {
- "updated": 1795938001,
+ "updated": 1795938302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -124,6 +124,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper presents chord reduction and a chord sieve for enumerating short vectors in infinity-norm boxes, with up to 29x speedups over current enumeration in practical lattice attacks, but no break of lattice assumptions is claimed.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3087",
+     "opus_confidence": null
+    },
+    {
      "summary": "Vinod_MIT replies in a thread that FrodoKEM, a plain LWE-based public-key scheme, is a reasonable alternative and that module LWE is not a monolith; he reports no break or weakening.",
      "level": "none",
      "source": "x:883024018009456640",
@@ -149,13 +156,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/2908",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter relays a crowdsourced guess that an unspecified rumoured development is a theoretical quantum attack on lattice-based post-quantum cryptography.",
-     "level": "rumour",
-     "source": "x:420308365",
-     "link": "https://x.com/i/web/status/2126448259765776700",
      "opus_confidence": null
     }
    ],
