@@ -1,332 +1,62 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Crypto Threat Dashboard</title>
-<style>
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:system-ui,sans-serif;background:#0f1115;color:#e6e6e6;margin:0;font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
-  .wrap{max-width:1100px;margin:0 auto;padding:0 16px}
-  a{color:#7ab7ff;word-break:break-word}
-  h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:0 0 8px}
-  h2{font-size:clamp(24px,4.5vw,34px);line-height:1.2;margin:0 0 10px}
-  h3{font-size:28px;line-height:1.2;margin:0 0 8px}
-  p{margin:0 0 12px}
-  .sub{color:#9aa0a8}
-  .top{padding:48px 0 40px}
-  .banner{display:inline-block;margin:14px 0 6px;padding:10px 18px;border-radius:999px;font-weight:700;background:#1b3a1f;color:#a5d6a7}
-  .banner.amber{background:#4a3b0c;color:#ffe082}
-  .banner.amber-high{background:#4d2a0a;color:#ffb74d}
-  .banner.red{background:#4d1414;color:#ef9a9a}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:24px}
-  .card{background:#171a21;border-radius:12px;padding:16px;border-left:8px solid #2e7d32}
-  .card.amber{border-color:#f9a825} .card.amber-high{border-color:#ef6c00} .card.red{border-color:#c62828}
-  .lvl{font-weight:700;font-size:15px}
-  .why{color:#9aa0a8;font-size:14px;margin:6px 0 10px}
-  .ev{font-size:15px;margin:8px 0;color:#cfd3d9} .ev a{display:inline-block;padding:4px 0}
-  #watch h2{margin-top:28px}
-  .more{display:inline-block;margin-top:28px;font-size:18px;font-weight:700}
-  .intro{padding:24px 0 8px}
-  .hero{display:block;width:100%;height:auto;border-radius:14px;margin:16px 0 48px}
-  .world{display:grid;gap:18px;margin:0 0 56px;align-items:center}
-  .world img{display:block;width:100%;height:auto;border-radius:14px}
-  .world .n{color:#8a8f98;font-size:14px}
-  @media (min-width:860px){.world{grid-template-columns:1.25fr 1fr;gap:36px}.world:nth-child(even) img{order:2}}
-  table.m{width:100%;border-collapse:collapse;margin:12px 0 8px;font-size:15px}
-  table.m td,table.m th{border-bottom:1px solid #2a2e37;padding:10px 6px;text-align:center}
-  table.m td:first-child,table.m th:first-child{text-align:left}
-  .f{color:#ef9a9a;font-weight:700} .s{color:#a5d6a7;font-weight:700}
-  .sh{display:none}
-  @media (max-width:640px){table.m{font-size:13px}.fl{display:none}.sh{display:inline}table.m td,table.m th{padding:8px 3px}}
-  .foot{color:#8a8f98;font-size:13px;margin:32px 0}
-  #ai{padding:16px 0 24px}
-  #ai img{display:block;width:100%;height:auto;border-radius:12px;margin:16px 0 8px}
-  #ai .cap{color:#8a8f98;font-size:13px}
-  #ai ol{padding-left:20px;margin:12px 0}
-  #ai li{margin:6px 0}
-  #tradfi{padding:16px 0 24px}
-  #tradfi ol{padding-left:20px;margin:12px 0} #tradfi li{margin:8px 0}
-  #tradfi .cap{color:#8a8f98;font-size:13px}
-  table.cmp{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
-  table.cmp td,table.cmp th{border-bottom:1px solid #2a2e37;padding:10px 8px;text-align:left;vertical-align:top}
-  table.cmp td:first-child{font-weight:700;white-space:nowrap}
-  @media (max-width:700px){table.cmp,table.cmp tbody,table.cmp tr,table.cmp td{display:block;width:100%}table.cmp tr:first-child{display:none}table.cmp tr{background:#171a21;border-radius:12px;padding:12px;margin:0 0 12px}table.cmp td{border:0;padding:5px 0}table.cmp td:first-child{font-size:17px;white-space:normal}table.cmp td:nth-child(2)::before{content:"Crypto: ";color:#8a8f98}table.cmp td:nth-child(3)::before{content:"Banks and SWIFT: ";color:#8a8f98}}
-  #ai svg{display:block;width:100%;height:auto;margin:16px 0 8px}
-  .legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:#cfd3d9;margin:8px 0 4px}
-  .legend i{display:inline-block;width:26px;height:4px;border-radius:2px;margin-right:8px;vertical-align:middle}
-  .legend i.dash{background:repeating-linear-gradient(90deg,#e6e6e6 0 6px,transparent 6px 11px)}
-  #markets{padding:8px 0 48px}
-  .mk{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#171a21;border-radius:12px;padding:14px 16px;margin:10px 0}
-  .mk small{display:block;color:#8a8f98;font-size:13px;margin-top:4px}
-  .mk .pct{font-size:30px;font-weight:700;min-width:84px;text-align:right}
-  .mk{border-left:8px solid #2e7d32} .mk.amber{border-left-color:#f9a825} .mk.red{border-left-color:#c62828}
-</style>
-</head>
-<body>
-<div class="wrap">
+# hashsmash_watch.py — alert when the HashSmash board moves: new best cost, more rounds,
+# or another hash track getting its first submissions.  Run with --show to see what it parsed.
+import json, os, re, sys, html, requests
 
-<header class="top">
-  <h1>Crypto Threat Dashboard</h1>
-  <p class="sub">A live watch on the maths behind online security.</p>
-  <div class="banner" id="banner">loading…</div>
-  <div class="sub" id="updated"></div>
-  <div id="watch"></div>
-  <div class="grid" id="grid"></div>
-  <a class="more" href="#worlds">Which crypto world do we live in? ↓</a>
-</header>
+STATE = "hashsmash.json"
+URL = "https://www.yukon.org/hashsmash"
+TRACKS = ["SHA-256", "SHA3-256", "BLAKE3", "Poseidon"]
+MIN_STEP = 0.0001   # ignore changes smaller than this many bits
 
-<section id="markets" style="display:none">
-  <h2>What the betting markets say</h2>
-  <p class="sub">Live odds from Polymarket. These are real-money bets, but several are thin markets with little trading, so treat them as a rough signal, not a forecast. Not betting advice. The coloured bar shows the 24-hour move: red is more than 10 points, amber is 5 to 10, green is under 5.</p>
-  <div id="mlist"></div>
-</section>
+def alert(t):
+    requests.post(f"https://api.telegram.org/bot{os.environ['TG_TOKEN']}/sendMessage",
+                  data={"chat_id": os.environ["TG_CHAT"], "text": t[:4000]}, timeout=20)
 
-<main id="worlds">
-  <div class="intro">
-    <h2>Which crypto world do we live in?</h2>
-    <p class="sub">Five possible worlds, from worst to best for cryptography. Most experts think we live in Cryptomania, but nobody can prove it. The descriptions are our own rough estimates, not established facts. Background: <a href="https://www.quantamagazine.org/which-computational-universe-do-we-live-in-20220418/">Quanta Magazine</a>, <a href="https://blog.computationalcomplexity.org/2004/06/impagliazzos-five-worlds.html">Lance Fortnow</a>.</p>
-  </div>
-  <img class="hero" src="overview.webp" width="1200" height="675" alt="Overview of the five worlds, from Algorithmica (all crypto broken) to Cryptomania (everything works)">
+def get():
+    try:
+        r = requests.get(URL, timeout=30, headers={"User-Agent": "tripwire/1.0"})
+        return r.text if r.status_code == 200 else None
+    except Exception:
+        return None
 
-  <div id="list">
-    <section class="world">
-      <img src="algorithmica.webp" loading="lazy" width="1200" height="675" alt="Algorithmica">
-      <div>
-        <div class="n">World 1 of 5</div>
-        <h3 style="color:#ef9a9a">Algorithmica</h3>
-        <p><b>What it means.</b> A practical, working algorithm solves hard problems fast (P = NP, or NP inside BPP). Essentially all crypto fails.</p>
-        <p><b>Rate of change.</b> Abrupt and total. Rebuilding means going back to physical trust: keys in person, paper, couriers. Years, not months. A secret version is worse, because the damage is silent at first.</p>
-        <p><b>Risks.</b> Payments, banking, registries, software updates and messaging fail together. Fraud and forgery surge.</p>
-      </div>
-    </section>
-    <section class="world">
-      <img src="heuristica.jpg" loading="lazy" width="1200" height="675" alt="Heuristica">
-      <div>
-        <div class="n">World 2 of 5</div>
-        <h3 style="color:#ffcc80">Heuristica</h3>
-        <p><b>What it means.</b> Hard problems exist in theory, but they are easy on average, so real keys still fall.</p>
-        <p><b>Rate of change.</b> Slower and patchier. Attacks get cheaper over months or years, so there is some warning. The weakest systems fall first.</p>
-        <p><b>Risks.</b> The same damage as Algorithmica, plus a long period of not knowing what is still safe.</p>
-      </div>
-    </section>
-    <section class="world">
-      <img src="pessiland.webp" loading="lazy" width="1200" height="675" alt="Pessiland">
-      <div>
-        <div class="n">World 3 of 5</div>
-        <h3 style="color:#bcaaa4">Pessiland</h3>
-        <p><b>What it means.</b> Hard problems exist, but you cannot build crypto from them.</p>
-        <p><b>Rate of change.</b> No single shock, but nothing to rebuild digital trust from either. We rely on physical and institutional trust for good.</p>
-        <p><b>Risks.</b> The digital economy runs on trusted middlemen and in-person checks. High costs and concentrated power.</p>
-      </div>
-    </section>
-    <section class="world">
-      <img src="minicrypt.webp" loading="lazy" width="1200" height="675" alt="Minicrypt">
-      <div>
-        <div class="n">World 4 of 5</div>
-        <h3 style="color:#80cbc4">Minicrypt</h3>
-        <p><b>What it means.</b> Hashes and symmetric crypto survive. Public-key crypto (RSA, elliptic curves) does not.</p>
-        <p><b>Rate of change.</b> A sharp break for signatures and web security, but a known toolkit remains. Rebuilding plausibly takes one to several years. A secret break is the biggest danger.</p>
-        <p><b>Risks.</b> Trust on open networks is lost until rebuilt. Key servers become single points of failure. Anything with an exposed public key, including old signed records and coins, is vulnerable straight away.</p>
-      </div>
-    </section>
-    <section class="world">
-      <img src="cryptomania.webp" loading="lazy" width="1200" height="675" alt="Cryptomania">
-      <div>
-        <div class="n">World 5 of 5</div>
-        <h3 style="color:#a5d6a7">Cryptomania</h3>
-        <p><b>What it means.</b> Everything works. This is the world we presume we are in.</p>
-        <p><b>Rate of change.</b> Gradual and manageable. Migration to post-quantum schemes follows planned timelines.</p>
-        <p><b>Risks.</b> Mostly migration costs and "harvest now, decrypt later" exposure of old recorded data. The real worries are quantum computers or an attack on one specific scheme.</p>
-      </div>
-    </section>
-  </div>
+def parse(raw):
+    # Keep script text too: the numbers may be embedded as JSON rather than shown as markup.
+    text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+    text = re.sub(r"\s+", " ", text)
+    costs = [float(x) for x in re.findall(r"\b(\d{2,3}\.\d{4,})\b", text) if 90 <= float(x) <= 140]
+    rounds = [int(a or b) for a, b in re.findall(r"\b(\d{1,2})\s*[- ]?rounds?\b|\brounds?\W{1,6}(\d{1,2})\b", text, re.I)
+              if 8 <= int(a or b) <= 64]
+    subs = {}
+    for t in TRACKS:
+        m = re.search(re.escape(t) + r".{0,120}?\b(\d[\d,]*)\s+submissions?", text, re.I)
+        if m: subs[t] = int(m.group(1).replace(",", ""))
+    return {"best_cost": min(costs) if costs else None,
+            "max_rounds": max(rounds) if rounds else None,
+            "subs": subs}
 
-  <p class="sub">Not a world of its own: a proof that P = NP with no usable algorithm changes the theory, not day-to-day security. It is worth watching for a usable version.</p>
+def main():
+    raw = get()
+    if raw is None: return              # board unreachable: stay quiet
+    now = parse(raw)
+    if "--show" in sys.argv:
+        print(json.dumps(now, indent=1)); return
+    old = json.load(open(STATE)) if os.path.exists(STATE) else None
+    if old is None:
+        json.dump(now, open(STATE, "w"))
+        msg = ("✅ HashSmash watcher armed — best cost "
+               f"{now['best_cost']}, rounds {now['max_rounds']}, submissions {now['subs']}")
+        if now["best_cost"] is None or now["max_rounds"] is None:
+            msg += "\n⚠️ Could not read cost or rounds from the page. Run: python hashsmash_watch.py --show"
+        alert(msg); return
+    if now["max_rounds"] and old.get("max_rounds") and now["max_rounds"] > old["max_rounds"]:
+        alert(f"🚨 HASHSMASH: more rounds on the board — {now['max_rounds']} (was {old['max_rounds']})\n{URL}")
+    if now["best_cost"] and old.get("best_cost") and now["best_cost"] < old["best_cost"] - MIN_STEP:
+        alert(f"🧮 HASHSMASH: new best cost {now['best_cost']} (was {old['best_cost']})\n{URL}")
+    for t, n in now["subs"].items():
+        if n > 0 and old.get("subs", {}).get(t, 0) == 0 and t != "SHA-256":
+            alert(f"🔔 HASHSMASH: the {t} track now has {n} submission(s)\n{URL}")
+    for k in now:                        # keep the last good reading where a parse found nothing
+        if not now[k] and old.get(k): now[k] = old[k]
+    json.dump(now, open(STATE, "w"))
 
-  <h2 style="margin-top:48px">What survives, what dies</h2>
-  <p class="sub">A rough guide. Columns run in world order: Algorithmica to Cryptomania.</p>
-  <table class="m">
-    <tr><th>Method</th>
-      <th><span class="fl">Algorithmica</span><span class="sh">Alg.</span></th>
-      <th><span class="fl">Heuristica</span><span class="sh">Heu.</span></th>
-      <th><span class="fl">Pessiland</span><span class="sh">Pes.</span></th>
-      <th><span class="fl">Minicrypt</span><span class="sh">Min.</span></th>
-      <th><span class="fl">Cryptomania</span><span class="sh">Cry.</span></th></tr>
-    <tr><td>RSA, elliptic curves, Diffie-Hellman</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td></tr>
-    <tr><td>Lattice schemes (ML-KEM, ML-DSA)</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td></tr>
-    <tr><td>Hash-based signatures</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td><td class="s">Holds</td></tr>
-    <tr><td>SHA-256 and other hashes</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td><td class="s">Holds</td></tr>
-    <tr><td>AES and symmetric ciphers</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td><td class="s">Holds</td></tr>
-  </table>
-  <p>First to go: RSA and elliptic curves. Last line of defence: hashes and AES.</p>
-</main>
-
-<section id="ai">
-  <h2>How AI hacking risk may play out for crypto</h2>
-  <p class="sub">One view of how AI-assisted hackers could go after crypto: crypto is hit first, then hardens faster than traditional finance. This chart is about black-hat attacks on code, keys, wallets and websites, such as smart-contract exploits and stolen keys. It is not about a break in the underlying maths of cryptography, such as RSA or elliptic curves falling, or an attack on the messaging protocols built on them. That would be a different outcome with a different timeline, covered by the worlds above. Read the shapes, not the numbers.</p>
-  <svg viewBox="0 0 640 370" role="img" aria-label="Conceptual chart of exposure to AI-assisted hacking over time, not a break in the underlying maths. Crypto starts exposed and peaks early, then falls below traditional finance once AI audits and verification become standard. A floor of risk in keys, front-ends and people never hardens.">
-    <rect x="0" y="0" width="640" height="370" rx="14" fill="#171a21"/>
-    <rect x="40" y="30" width="200" height="304" fill="#1d212b"/>
-    <rect x="240" y="30" width="200" height="304" fill="#171a21"/>
-    <rect x="440" y="30" width="180" height="304" fill="#1d212b"/>
-    <text x="40" y="20" font-size="14" fill="#8a8f98">Exposure to AI-assisted hackers (higher is worse)</text>
-    <text x="52" y="60" font-size="30" font-weight="700" fill="#e6e6e6">1</text>
-    <text x="76" y="58" font-size="15" fill="#cfd3d9">Attackers first</text>
-    <text x="252" y="60" font-size="30" font-weight="700" fill="#e6e6e6">2</text>
-    <text x="276" y="58" font-size="15" fill="#cfd3d9">Defenders catch up</text>
-    <text x="452" y="60" font-size="30" font-weight="700" fill="#e6e6e6">3</text>
-    <text x="476" y="58" font-size="15" fill="#cfd3d9">Hardened</text>
-    <line x1="40" y1="334" x2="620" y2="334" stroke="#3a3f4a" stroke-width="2"/>
-    <line x1="40" y1="30" x2="40" y2="334" stroke="#3a3f4a" stroke-width="2"/>
-    <path d="M40 255 C 130 252, 230 232, 300 215 C 370 198, 430 182, 500 180 C 550 178, 590 180, 620 181" fill="none" stroke="#9aa0a8" stroke-width="4" stroke-linecap="round"/>
-    <path d="M40 290 C 130 280, 220 278, 300 285 C 400 295, 520 300, 620 300" fill="none" stroke="#e6e6e6" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
-    <path d="M40 170 C 70 140, 100 92, 130 92 C 190 92, 235 165, 300 215 C 360 260, 460 280, 620 290" fill="none" stroke="#4c8dff" stroke-width="4" stroke-linecap="round"/>
-    <text x="130" y="80" font-size="15" text-anchor="middle" fill="#cfd3d9">Peak AI exploit risk</text>
-    <line x1="300" y1="206" x2="300" y2="124" stroke="#8a8f98" stroke-width="2" stroke-dasharray="3 3"/>
-    <circle cx="300" cy="215" r="7" fill="#0f1115" stroke="#ffffff" stroke-width="3"/>
-    <text x="308" y="130" font-size="15" fill="#e6e6e6">Crossover:</text>
-    <text x="308" y="148" font-size="15" fill="#e6e6e6">crypto looks safer</text>
-    <text x="308" y="166" font-size="15" fill="#e6e6e6">than traditional finance</text>
-    <text x="612" y="322" font-size="15" text-anchor="end" fill="#cfd3d9">Risk that never hardens</text>
-    <text x="40" y="356" font-size="15" fill="#8a8f98">Today</text>
-    <text x="620" y="356" font-size="15" text-anchor="end" fill="#8a8f98">Time →</text>
-  </svg>
-  <div class="legend">
-    <span><i style="background:#4c8dff"></i>Crypto (open, immutable code)</span>
-    <span><i style="background:#9aa0a8"></i>Traditional finance (closed, legacy code)</span>
-    <span><i class="dash"></i>Floor: keys, front-ends and people</span>
-  </div>
-  <ol>
-    <li><b>AI offence first.</b> Open code is scanned first, and losses on-chain are final.</li>
-    <li><b>AI defence catches up.</b> AI audits and formal verification become the default.</li>
-    <li><b>Hardened.</b> Verified contracts last. The risk that never hardens sits in keys, front-ends and people.</li>
-  </ol>
-  <p class="cap">Our own conceptual redraw of an idea from Delphi Digital's Figure 25. Not measured data and not a forecast: the shape, not the level, is the claim, and the timing of the crossover is uncertain.</p>
-</section>
-
-<section id="tradfi">
-  <h2>Crypto versus traditional payments (SWIFT)</h2>
-  <p class="sub">If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
-  <table class="cmp">
-    <tr><th></th><th>Crypto (Bitcoin, Ethereum)</th><th>Banks and SWIFT</th></tr>
-    <tr><td>What moves</td><td>Coins, recorded on a public ledger</td><td>Payment messages. The money itself settles through correspondent banks and central banks.</td></tr>
-    <tr><td>What proves a payment is real</td><td>A digital signature from the owner's key, checked by anyone</td><td>Signed and encrypted messages between banks, backed by certificates and hardware security modules, plus legal agreements and reconciliation</td></tr>
-    <tr><td>Maths it depends on</td><td>Elliptic curves (secp256k1) and hashes</td><td>Public-key cryptography, historically RSA. SWIFT's PKI uses asymmetric keys for signing and encryption.</td></tr>
-    <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, reverse and reconcile. Slower and messier, not immune.</td></tr>
-    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A post-quantum-ready release is reported for the end of July 2027 (see the schedule below).</td></tr>
-    <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, reverse or reconcile</td></tr>
-  </table>
-  <p class="sub"><b>A note on the numbers.</b> Not every figure here is current. A SWIFT security guide from 2020 described 2048-bit RSA keys held in hardware security modules to sign transactions. That is the 2020 picture, and SWIFT has probably updated it since. We have not verified what it uses today. Also, "256-bit" is a yardstick for symmetric ciphers and elliptic curves, so it is not a fair way to describe an RSA-based setup.</p>
-  <p class="sub"><b>What is reported on the upgrade.</b> Several industry sources say SWIFT has put its members on a path towards post-quantum readiness, and one reports a mandatory release of SwiftNet 8.0, enabled for post-quantum cryptography, planned for the end of July 2027. These are secondary reports, so check SWIFT's own announcements before relying on them.</p>
-  <h3 style="font-size:22px;margin-top:28px">How the maths worlds change the picture</h3>
-  <table class="cmp">
-    <tr><th>World</th><th>Banks and SWIFT messaging</th><th>Bitcoin-style crypto</th></tr>
-    <tr><td>Cryptomania</td><td>Message signing and encryption hold. The usual work is migrating to post-quantum versions on schedule.</td><td>Signatures hold, with the same migration work ahead.</td></tr>
-    <tr><td>Minicrypt</td><td>The signing and key-exchange layers lose their maths. Hashes and symmetric ciphers hold, so the system would need pre-shared keys and hardware-based trust to carry on.</td><td>Signatures fail, so coins with exposed public keys can be stolen. A hash-based fork is the fix.</td></tr>
-    <tr><td>Algorithmica and Heuristica</td><td>Almost every layer fails, so the system falls back to physical and institutional trust.</td><td>Almost everything fails, including hash-based defences.</td></tr>
-  </table>
-  <p class="sub">The difference is not the maths, it is what surrounds it. Banks add hardware, closed networks, legal agreements and the ability to pause and reverse payments. Bitcoin has only the maths.</p>
-
-  <h3 style="font-size:22px;margin-top:28px">The migration schedule</h3>
-  <table class="cmp">
-    <tr><th>When</th><th>What</th></tr>
-    <tr><td>2024</td><td>NIST finalised its first three post-quantum standards.</td></tr>
-    <tr><td>January 2026</td><td>The G7 Cyber Expert Group, co-chaired by the US Treasury and the Bank of England, published a roadmap for banks and market infrastructure: take stock, assess risk, then migrate in phases.</td></tr>
-    <tr><td>June 2026</td><td>US Executive Order 14412 turned NIST guidance into federal policy. OMB memo M-26-15 (24 June) sets a five-phase schedule running to 2035.</td></tr>
-    <tr><td>24 August 2026</td><td>The US Treasury launched a Quantum-Readiness Task Force for the financial sector.</td></tr>
-    <tr><td>End of July 2027</td><td>SWIFT plans to release SwiftNet 8.0, its post-quantum-enabled network. It is a mandatory major release with no upgrade path from 7.7.</td></tr>
-    <tr><td>About 15 months after 8.0</td><td>Support for release 7.9 ends. That leaves a migration window of months, not years, for more than 11,500 connected institutions.</td></tr>
-    <tr><td>2030</td><td>Draft NIST guidance deprecates RSA and elliptic curves. Federal high-value systems must use post-quantum key establishment by 31 December 2030.</td></tr>
-    <tr><td>31 December 2031</td><td>The same federal systems must use post-quantum digital signatures.</td></tr>
-    <tr><td>2035</td><td>Full disallowance of RSA and elliptic curves targeted under the draft NIST schedule.</td></tr>
-  </table>
-  <p class="sub">Two cautions. The SWIFT dates are a plan reported by a security vendor, Keyfactor, so check SWIFT's own announcements before relying on them. And the NIST 2030 and 2035 dates come from a draft document, so they may change. Also, only a small share of institutions have started serious migration, and one unprepared counterparty is a risk to the others.</p>
-
-  <h3 style="font-size:22px;margin-top:28px">Where the real risk probably sits</h3>
-  <p>History says the messaging maths is not where SWIFT has been attacked. In the 2016 Bangladesh Bank theft, reporting says <i>the attackers did not break SWIFT's cryptography</i>. They reached the terminals that connected to SWIFT, and sent messages that the system accepted because they came from the bank's own environment. SWIFT's chief executive said at the time that SWIFT's network, software and core messaging services were not compromised.</p>
-  <p>So the main risks are at the edges. Each member bank secures its own terminals, which means trust is spread across thousands of endpoints of very different quality.</p>
-  <p><b>SWIFT's own defences.</b> These include dedicated hardware security modules that hold the signing keys, a segmented secure zone for SWIFT systems, multi-factor access, and four-eyes approval on payments. They are required under SWIFT's Customer Security Programme. This hardware and access control is a big part of what protects the value being moved, in addition to the maths.</p>
-  <p><b>Risks that grow with advances in AI and hacking:</b></p>
-  <ol>
-    <li><b>Impersonation.</b> Deepfake voice and video are used to impersonate executives and authorise payments. One 2026 industry paper describes convincing voice and video deepfakes used to authorise payments, redirect funds or extract credentials.</li>
-    <li><b>Targeted phishing at scale.</b> AI removes the old giveaways, such as bad grammar, and automates tailored attacks on staff who hold access.</li>
-    <li><b>Endpoint and credential theft.</b> This is the route used in 2016, and it is the likeliest target for faster, AI-assisted intrusion.</li>
-    <li><b>Speed.</b> Faster payment rails leave less time to detect and stop a fraudulent payment, so the ability to pause and reverse matters more.</li>
-    <li><b>Slow upgrades.</b> Thousands of members must move together. A mandatory post-quantum-ready release is reported for the end of July 2027, with support for the older release ending about 15 months later, so any gap in the middle is a risk.</li>
-    <li><b>Old keys.</b> The 2020 security guide described 2048-bit RSA keys in hardware. Recorded traffic and old signatures could matter later under "harvest now, decrypt later", if the maths weakens.</li>
-  </ol>
-  <h3 style="font-size:22px;margin-top:28px">Other risks the first list missed</h3>
-  <p class="sub">A second pass, drawn from regulators, SWIFT's own framework and security research. Still not exhaustive.</p>
-  <ol>
-    <li><b>Supply chain and service bureaus.</b> Many banks run SWIFT connectivity through a third party. Mandatory controls may then sit with a provider the bank cannot directly audit, yet the bank stays accountable. Suppliers to that provider, such as cloud, middleware and network firms, widen the attack surface without direct oversight. SWIFT's 2026 framework now brings customer connectors into scope.</li>
-    <li><b>Outages, not just theft.</b> The Federal Reserve cites a major bank that could not send or receive SWIFT payment messages for 19 hours. Backups were used, but many payments were delayed and a backlog built up. The IMF and the Financial Stability Board warn that AI can speed up the discovery of weaknesses in shared infrastructure, so disruption could spread between banks faster than they can respond.</li>
-    <li><b>Insiders and approval controls.</b> The four-eyes rule, where a second person approves a payment, can be defeated by collusion, or by an administrator briefly granting someone extra rights to create and approve a payment. Industry material treats this as a known pattern. AI-based impersonation could make recruiting or pressuring staff easier. That last point is my inference, not something a source states.</li>
-    <li><b>Hardware module flaws.</b> The hardware that holds keys is a strength, but not a guarantee. In 2019 researchers at Ledger showed attacks on one vendor's hardware security module, widely used in banks, that let a remote attacker take full control. The EU's CERT noted that passing a standard validation is not enough to prove a module cannot be hacked. A flaw in a widely used model could affect many banks at once.</li>
-    <li><b>Nation-state attackers.</b> The 2016 Bangladesh theft is attributed in court filings to North Korean hackers. One 2026 industry report says that group has since shifted from SWIFT terminal attacks towards cryptocurrency theft, partly because funds are easier to move outside the banking system. That is a good sign for banks, and a bad one for crypto.</li>
-    <li><b>The regulatory box-ticking trap.</b> A bank can pass its SWIFT and DORA attestations while a path from a stolen supplier credential or service account to a payment release remains unexamined.</li>
-    <li><b>Fast fraud and limits of recovery.</b> In 2016 only about $18 million of the $101 million that went out was recovered. Reversal works best when it is fast, and faster rails and AI-driven social engineering shrink the time available.</li>
-  </ol>
-  <figure style="margin:28px 0">
-    <img src="swiftrisk.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Diagram of the main risks around SWIFT and the controls that defend against them.">
-    <figcaption class="cap">Where the risks sit around SWIFT. Simplified, and not a complete map.</figcaption>
-  </figure>
-  <h3 style="font-size:22px;margin-top:28px">Messaging is not settlement</h3>
-  <p class="sub">SWIFT carries the payment instruction. The money itself moves in each currency's home system, so a SWIFT failure and a settlement failure are different problems.</p>
-  <figure style="margin:16px 0 28px">
-    <img src="messagingsettlement.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Two-layer diagram. Top layer, messaging: SWIFT, plus CIPS in China and SPFS in Russia. Bottom layer, settlement in each currency's home system: Fedwire and CHIPS for dollars, CLS for foreign exchange, T2 and TIPS for euro, with SEPA as a rulebook and EBA Clearing private systems alongside. Ireland uses the Eurosystem platforms rather than a separate national system.">
-    <figcaption class="cap">Messaging carries the instruction. Settlement is where the money moves, in each currency's home system. Some of these systems are run by central banks and some by private bank-owned operators. Sources: Central Bank of Ireland, ECB and EBA Clearing documents. Simplified, and not a complete map.</figcaption>
-  </figure>
-  <p class="sub"><b>Still thin.</b> We have only sketched the settlement layer behind SWIFT. We have not looked in depth at how often these controls are tested in practice, or at SWIFT's current detail on key sizes and algorithms. Treat this section as a starting point, and verify against SWIFT's own documents before relying on it.</p>
-  <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in.</p>
-  <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft (KPMG, BAE-based forensic summaries); FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
-</section>
-
-<div class="foot">Automated, unverified signals from public posts. Not advice. Amber means a credible claim, not a confirmed break.</div>
-</div>
-
-<script>
-const WHY = {
-  RSA: "Legacy web certificates, VPNs, signing. Rests on factoring being hard.",
-  ECC: "Modern HTTPS and messaging keys. Rests on elliptic-curve discrete log.",
-  secp256k1: "The curve behind Bitcoin and Ethereum keys.",
-  hash: "Fingerprints for mining, addresses, passwords, integrity.",
-  lattice: "Basis of the new post-quantum standards (ML-KEM, ML-DSA).",
-  PvsNP: "If P = NP in practice, nearly all public-key crypto fails together.",
-  general: "Broad statements about cryptography that name no single primitive."
-};
-const ORDER = {green:0, amber:1, "amber-high":2, red:3};
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-async function load(){
-  try{
-    const r = await fetch("status.json?" + Date.now()); const s = await r.json();
-    document.getElementById("updated").textContent = "Updated " + new Date(s.updated*1000).toLocaleString();
-    const cards = Object.values(s.cards);
-    const worst = cards.reduce((m,c) => (ORDER[c.level] > ORDER[m] ? c.level : m), "green");
-    const n = cards.filter(c => c.level !== "green").length;
-    const b = document.getElementById("banner");
-    b.className = "banner " + worst;
-    b.textContent = worst === "green" ? "All clear: no credible signals"
-      : worst === "red" ? "Red: a verified break has been reported"
-      : (worst === "amber-high" ? "Amber-high: " : "Watching: ") + n + (n === 1 ? " card" : " cards") + " on alert";
-    document.getElementById("watch").innerHTML = (s.watch && s.watch.length) ? '<h2>Expert watch</h2>' + s.watch.map(w => `<div class="ev"><b>${esc(w.expert)}</b> (${esc(w.card)}): ${esc(w.summary)} ${/^https?:/.test(w.link) ? `<a href="${esc(w.link)}" target="_blank" rel="noopener">link</a>` : ""}</div>`).join("") : "";
-    const mk = s.markets || [];
-    document.getElementById("markets").style.display = mk.length ? "block" : "none";
-    document.getElementById("mlist").innerHTML = mk.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h · ${m.week > 0 ? "+" : ""}${esc(m.week)} this week · $${esc(Number(m.volume).toLocaleString())} traded${m.volume < 20000 ? " · thin market" : ""}${m.disputed ? " · resolution disputed" : ""}${m.closed ? " · closed" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
-    document.getElementById("grid").innerHTML = Object.entries(s.cards).map(([name,c]) => `
-      <div class="card ${esc(c.level)}">
-        <div class="lvl">${esc(({PvsNP:"P vs NP",general:"General"})[name]||name)} — ${esc(c.level)}</div>
-        <div class="why">${esc(WHY[name]||"")}</div>
-        ${c.world ? `<div class="ev"><b>Points towards:</b> ${esc(c.world)}${c.world==="unclear" ? "" : " (rough guide)"}</div>` : ""}
-        ${c.note ? `<div class="ev"><b>Note:</b> ${esc(c.note)}</div>` : ""}
-        ${(c.level === "green" ? [] : c.latest).map(e => `<div class="ev">${esc(e.summary)}
-          ${e.opus_confidence!=null ? `(plausibility ${esc(e.opus_confidence)}%)` : ""}
-          ${/^https?:/.test(e.link) ? `<a href="${esc(e.link)}" target="_blank" rel="noopener">source</a>` : ""}</div>`).join("") || '<div class="ev">No credible signals.</div>'}
-      </div>`).join("");
-  }catch(e){ document.getElementById("updated").textContent = "No data yet."; document.getElementById("banner").textContent = "Waiting for data"; }
-}
-load(); setInterval(load, 60000);
-</script>
-</body>
-</html>
+if __name__ == "__main__":
+    main()
