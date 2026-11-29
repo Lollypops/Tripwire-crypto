@@ -1,5 +1,5 @@
 {
- "updated": 1795939201,
+ "updated": 1795939501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,7 +291,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 42.5,
-   "day": -33.0,
+   "day": -30.0,
    "week": -31.0,
    "volume": 847693,
    "closed": false,
