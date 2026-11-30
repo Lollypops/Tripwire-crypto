@@ -1,5 +1,5 @@
 {
- "updated": 1796069402,
+ "updated": 1796069701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -445,7 +445,7 @@
    "yes": 2.2,
    "day": 0.0,
    "week": 0.0,
-   "volume": 28430,
+   "volume": 29531,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -456,7 +456,7 @@
    "yes": 10.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 56520,
+   "volume": 56530,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
