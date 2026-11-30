@@ -1,5 +1,5 @@
 {
- "updated": 1796043302,
+ "updated": 1796043601,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -276,6 +276,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Ari Paul asserts that cryptographic primitives are falling quickly and that RSA, elliptic curve and other popular cryptography face a non-trivial risk of imminent breakage from math advances, without citing a specific break.",
+     "level": "rumour",
+     "source": "x:aridavidpaul",
+     "link": "https://x.com/AriDavidPaul/status/2127380150866133300?a=50yBaLJD_kmG_FxrMPc&s=19",
+     "opus_confidence": 82
+    },
+    {
      "summary": "A commenter argues that harvest-now-decrypt-later makes secrecy asymmetric from authentication, so any acceleration of adversaries harms already-recorded RSA/ECC-protected data, and urges re-encrypting archives and rotating keys; no new break is claimed.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -302,13 +309,6 @@
      "source": "x:@Vinod_MIT",
      "link": "https://x.com/Vinod_MIT/status/2127039884624040322",
      "opus_confidence": 85
-    },
-    {
-     "summary": "The author argues for a large, well-funded effort to attack cryptographic schemes with AI agents now, before adversaries or open-weight models can do so, but claims no actual break.",
-     "level": "none",
-     "source": "x:@Vinod_MIT",
-     "link": "https://x.com/Vinod_MIT/status/2127039885064425578",
-     "opus_confidence": 80
     }
    ],
    "research": [
@@ -332,6 +332,13 @@
   }
  },
  "watch": [
+  {
+   "expert": "Ari Paul",
+   "card": "general",
+   "summary": "Ari Paul asserts that cryptographic primitives are falling quickly and that RSA, elliptic curve and other popular cryptography face a non-trivial risk of imminent breakage from math advances, without citing a specific break.",
+   "link": "https://x.com/AriDavidPaul/status/2127380150866133300?a=50yBaLJD_kmG_FxrMPc&s=19",
+   "t": 1796043335.7372272
+  },
   {
    "expert": "imjustnewatai",
    "card": "RSA",
@@ -430,7 +437,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.5,
+   "yes": 2.9,
    "day": 0.0,
    "week": 0.0,
    "volume": 15471,
