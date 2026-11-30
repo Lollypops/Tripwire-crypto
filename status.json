@@ -1,5 +1,5 @@
 {
- "updated": 1796053802,
+ "updated": 1796054102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -376,7 +376,7 @@
    "yes": 57.5,
    "day": 16.0,
    "week": -12.0,
-   "volume": 1092666,
+   "volume": 1095661,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -428,7 +428,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 3.0,
+   "yes": 2.9,
    "day": 0.0,
    "week": 0.0,
    "volume": 19172,
