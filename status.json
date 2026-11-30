@@ -1,5 +1,5 @@
 {
- "updated": 1795999202,
+ "updated": 1795999501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -215,6 +215,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates about which cryptanalytic breakthroughs (lattice, discrete log, factoring, isogenies) are most likely and what impact each would have, without claiming any actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045238",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author amplifies unverified rumors that Anthropic may have found practical attacks on RSA-2048 and lattice-based cryptography, and lays out hypothetical consequences across the internet, finance, and crypto if the rumors prove true.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -240,13 +247,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045090",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter asks Scott Aaronson whether circulating, less-confident break rumours concern only RSA or also touch post-quantum protocols, without reporting a specific break themselves.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045027",
      "opus_confidence": null
     }
    ],
@@ -297,10 +297,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 72.0,
-   "day": 29.5,
-   "week": 0.5,
-   "volume": 994563,
+   "yes": 67.5,
+   "day": 25.0,
+   "week": -4.0,
+   "volume": 1000557,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
