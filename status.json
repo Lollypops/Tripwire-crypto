@@ -1,10 +1,17 @@
 {
- "updated": 1796030102,
+ "updated": 1796030401,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author asks a hypothetical question about the impact if RSA-2048 were cracked, linking to unseen content, with no concrete evidence of a break and no clear urging of action.",
+     "level": "rumour",
+     "source": "x:imjustnewatai",
+     "link": "https://x.com/imjustnewatai/status/2127235107266416832",
+     "opus_confidence": null
+    },
     {
      "summary": "A blog commenter says Elon Musk now cosigns an unverified claim that a frontier AI lab has cracked 2048-bit RSA, with no technical details, only a link to a tweet.",
      "level": "rumour",
@@ -31,13 +38,6 @@
      "level": "rumour",
      "source": "x:553899490",
      "link": "https://x.com/i/web/status/2126869849456431452",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A pingback from an article on encryption upgrades relays that Scott Aaronson wrote he had heard many rumors that OpenAI or Anthropic might have found a way to factor large numbers, which is secondhand and unverified.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10362#comment-2045141",
      "opus_confidence": null
     }
    ],
@@ -254,6 +254,13 @@
   }
  },
  "watch": [
+  {
+   "expert": "imjustnewatai",
+   "card": "RSA",
+   "summary": "The author asks a hypothetical question about the impact if RSA-2048 were cracked, linking to unseen content, with no concrete evidence of a break and no clear urging of action.",
+   "link": "https://x.com/imjustnewatai/status/2127235107266416832",
+   "t": 1796030133.5340493
+  },
   {
    "expert": "Daniel J. Bernstein",
    "card": "lattice",
