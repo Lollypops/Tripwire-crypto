@@ -1,5 +1,5 @@
 {
- "updated": 1796078101,
+ "updated": 1796078401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates about how someone matched a published hash to a paper title, citing last week's rumors of an LWE-related result, but reports no verified break and urges no action.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045385",
+     "opus_confidence": null
+    },
+    {
      "summary": "An anonymous commenter claims, without evidence or a source, that an Anthropic algorithm would weaken the lattice problem behind PQC in OpenPGP and GnuPG, while admitting it does not break them yet.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045356",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author explains that ML-KEM is already deployed for post-quantum key exchange to counter harvest-now-decrypt-later attacks, with no claim of a new cryptographic break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127501891210715185",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter speculates about how someone matched a published hash to a paper title, citing last week's rumors of an LWE-related result, but reports no verified break and urges no action.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045385"
+    },
     {
      "summary": "An anonymous commenter claims, without evidence or a source, that an Anthropic algorithm would weaken the lattice problem behind PQC in OpenPGP and GnuPG, while admitting it does not break them yet.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "A commenter disputes Scott Aaronson's view that Module-LWE is not post-quantum. They argue that an Anthropic algorithm with cost exp(poly(r)*polylog(n)) may matter little in practice, since NIST standards fix n and vary the rank r.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045367"
-    },
-    {
-     "summary": "The author relays a secondhand Guardian report that Anthropic found a quantum attack on ML-KEM, supposedly by prompting Claude. No technical details or verification are given, and the author only reacts with surprise.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2127506815529467925"
     }
    ],
    "world": "Minicrypt"
@@ -231,6 +231,13 @@
    "level": "green",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter on a post titled 'HOLY SHIT...' asks Scott Aaronson how likely P = NP now is, which hints at a surprising result but gives no claim, evidence or details.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10379#comment-2045382",
+     "opus_confidence": null
+    },
     {
      "summary": "The author claims to have a proof that P=NP, with a paper and LEAN formalization committed via a SHAvite-3 hash, but the hash value is empty and nothing is verifiable, so it reads as a probable joke or troll.",
      "level": "claimed",
@@ -258,16 +265,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10379#comment-2045127",
      "opus_confidence": null
-    },
-    {
-     "summary": "Tracked expert @Vinod_MIT pushes back on speculation about P=NP, saying there is no indication of a practical algorithm for all NP problems and pointing to recent superlinear circuit lower bounds.",
-     "level": "none",
-     "source": "x:883024018009456640",
-     "link": "https://x.com/i/web/status/2126754836674760908",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on a post titled 'HOLY SHIT...' asks Scott Aaronson how likely P = NP now is, which hints at a surprising result but gives no claim, evidence or details.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10379#comment-2045382"
+    },
     {
      "summary": "The author claims to have a proof that P=NP, with a paper and LEAN formalization committed via a SHAvite-3 hash, but the hash value is empty and nothing is verifiable, so it reads as a probable joke or troll.",
      "level": "claimed",
@@ -277,11 +282,6 @@
      "summary": "A blog commenter speculates about P vs NP outcomes, such as a non-constructive proof of P=NP or a practical quasi-polynomial algorithm if P!=NP, without claiming any actual result or break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045180"
-    },
-    {
-     "summary": "Replying to a commenter worried about an impending break, Aaronson says nothing new has changed what he wrote in the post and that he still puts P\u2260NP at 96%, so he has not revised his odds.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045156"
     }
    ],
    "world": ""
@@ -400,7 +400,7 @@
    "yes": 58.5,
    "day": -1.5,
    "week": -14.0,
-   "volume": 1115374,
+   "volume": 1115494,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -430,9 +430,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.2,
-   "day": 0.4,
-   "week": -2.0,
+   "yes": 3.0,
+   "day": 0.1,
+   "week": -2.2,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -452,7 +452,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.8,
+   "yes": 2.1,
    "day": 0.0,
    "week": 0.0,
    "volume": 32622,
@@ -463,10 +463,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 9.0,
+   "yes": 10.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 73198,
+   "volume": 74611,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
