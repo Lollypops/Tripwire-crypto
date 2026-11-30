@@ -1,10 +1,17 @@
 {
- "updated": 1796040302,
+ "updated": 1796040601,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog notes that a rumour about RSA-2048 being broken is still circulating, advises staying calm and practicing crypto-agility, and links to a report on the rumour.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045277",
+     "opus_confidence": null
+    },
     {
      "summary": "The author asks a hypothetical question about the impact if RSA-2048 were cracked, linking to unseen content, with no concrete evidence of a break and no clear urging of action.",
      "level": "rumour",
@@ -32,16 +39,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2127124333017645517",
      "opus_confidence": null
-    },
-    {
-     "summary": "Tracked expert @kostascrypto says the 'AI broke RSA' claims spreading on social media are a game of telephone driven by fear, and he treats them as unreliable rather than as a real break.",
-     "level": "rumour",
-     "source": "x:553899490",
-     "link": "https://x.com/i/web/status/2126869849456431452",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog notes that a rumour about RSA-2048 being broken is still circulating, advises staying calm and practicing crypto-agility, and links to a report on the rumour.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045277"
+    },
     {
      "summary": "The author asks a hypothetical question about the impact if RSA-2048 were cracked, linking to unseen content, with no concrete evidence of a break and no clear urging of action.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "A blog commenter says Elon Musk now cosigns an unverified claim that a frontier AI lab has cracked 2048-bit RSA, with no technical details, only a link to a tweet.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045222"
-    },
-    {
-     "summary": "The author relays an unverified rumour, said to have reached Elon Musk, that a frontier AI lab has cracked RSA-2048, and expresses shock at how surreal the news cycle is, without urging action or verifying the claim.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2127124333017645517"
     }
    ],
    "world": "Minicrypt"
