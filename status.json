@@ -1,5 +1,5 @@
 {
- "updated": 1796069701,
+ "updated": 1796070001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A blog pingback quotes Scott Aaronson calling a quantum attack on ModuleLWE-based systems a huge cryptanalysis development, but not an imminent danger because it needs a quantum computer, has huge constants, and these systems are not used in isolation.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045351",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter clarifies that lattices have not been broken, but says Anthropic (probably) showed a quantum algorithm that could break a subset of lattice signatures under unrealistic assumptions, and argues Bitcoin still needs to add post-quantum cryptography.",
      "level": "claimed",
      "source": "x:@nic_carter",
@@ -194,16 +201,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045326",
      "opus_confidence": 70
-    },
-    {
-     "summary": "A commenter explains that standardization inertia and cost, not cryptographic reasons, explain why structured lattice schemes with small keys are used instead of larger-key, less structured ones; no break is claimed.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045327",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A blog pingback quotes Scott Aaronson calling a quantum attack on ModuleLWE-based systems a huge cryptanalysis development, but not an imminent danger because it needs a quantum computer, has huge constants, and these systems are not used in isolation.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045351"
+    },
     {
      "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
      "level": "rumour",
@@ -213,11 +218,6 @@
      "summary": "Nic Carter argues in a debate that other people's citing of a quantum break of lattices is no reason for Bitcoin to avoid upgrading to post-quantum cryptography. He says he now favours hash-based systems, and he neither verifies nor endorses the break claim itself.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2127491345665409400"
-    },
-    {
-     "summary": "Nic Carter relays Scott Aaronson's summary of a forthcoming Anthropic paper claiming RingLWE and ModuleLWE, which underpin NIST post-quantum standards, are no longer quantumly hard, with Aaronson conditioning this on the claim being correct.",
-     "level": "claimed",
-     "link": "https://x.com/nic_carter/status/2127484097186484545"
     }
    ],
    "world": "Minicrypt"
@@ -376,9 +376,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 8.2,
-   "day": -0.6,
-   "week": 2.5,
+   "yes": 8.3,
+   "day": -0.5,
+   "week": 2.6,
    "volume": 594080,
    "closed": false,
    "disputed": false,
