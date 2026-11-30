@@ -1,5 +1,5 @@
 {
- "updated": 1796064601,
+ "updated": 1796064902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author sarcastically asks whether Bitcoin maximalists are claiming a quantum break of lattice cryptography supports quantum skepticism, which alludes to a lattice-break claim but offers no evidence or details.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127474573008666756",
+     "opus_confidence": null
+    },
+    {
      "summary": "Replying to Zeynep, Nic Carter says abandoning lattice cryptography would be a big deal for the post-quantum migration and that browsers' ML-KEM-768 would have to change, but he cites no evidence of a break and explicitly downplays urgency.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -194,16 +201,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2127425840375869829",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author relays an unverified Reuters report, citing anonymous sources, that Anthropic is preparing an announcement about the security of post-quantum cryptography, and expects a paper soon.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2127422574959227009",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author sarcastically asks whether Bitcoin maximalists are claiming a quantum break of lattice cryptography supports quantum skepticism, which alludes to a lattice-break claim but offers no evidence or details.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2127474573008666756"
+    },
     {
      "summary": "Replying to Zeynep, Nic Carter says abandoning lattice cryptography would be a big deal for the post-quantum migration and that browsers' ML-KEM-768 would have to change, but he cites no evidence of a break and explicitly downplays urgency.",
      "level": "rumour",
@@ -213,11 +218,6 @@
      "summary": "Replying in a thread, the author asserts without evidence or specifics that lattice schemes were shown not to be quantum resistant (though not classically broken), and says PQ work is shifting to hash-based schemes.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2127452589767979429"
-    },
-    {
-     "summary": "The author vaguely hints that increasingly capable AI mathematical systems are about to test the security of post-quantum cryptography, citing no specific break or evidence beyond a linked item.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2127425840375869829"
     }
    ],
    "world": "Minicrypt"
@@ -383,7 +383,7 @@
    "yes": 53.5,
    "day": 11.5,
    "week": -19.0,
-   "volume": 1102553,
+   "volume": 1104325,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -435,10 +435,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 3.1,
+   "yes": 3.2,
    "day": 0.0,
    "week": 0.0,
-   "volume": 21961,
+   "volume": 22234,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -449,7 +449,7 @@
    "yes": 15.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 41104,
+   "volume": 47709,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
