@@ -1,5 +1,5 @@
 {
- "updated": 1796059202,
+ "updated": 1796059501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Replying in a thread, the author asserts without evidence or specifics that lattice schemes were shown not to be quantum resistant (though not classically broken), and says PQ work is shifting to hash-based schemes.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127452589767979429",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author vaguely hints that increasingly capable AI mathematical systems are about to test the security of post-quantum cryptography, citing no specific break or evidence beyond a linked item.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -194,16 +201,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/2997",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author asks others to elaborate on an implied suggestion that LWE might be broken by AI, expressing skepticism and not endorsing or asserting any break.",
-     "level": "rumour",
-     "source": "x:@hashbreaker",
-     "link": "https://x.com/hashbreaker/status/2127043309382341010",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Replying in a thread, the author asserts without evidence or specifics that lattice schemes were shown not to be quantum resistant (though not classically broken), and says PQ work is shifting to hash-based schemes.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2127452589767979429"
+    },
     {
      "summary": "The author vaguely hints that increasingly capable AI mathematical systems are about to test the security of post-quantum cryptography, citing no specific break or evidence beyond a linked item.",
      "level": "rumour",
@@ -213,11 +218,6 @@
      "summary": "The author relays an unverified Reuters report, citing anonymous sources, that Anthropic is preparing an announcement about the security of post-quantum cryptography, and expects a paper soon.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2127422574959227009"
-    },
-    {
-     "summary": "The author says that if a linked, unspecified claim against lattice cryptography fails under scrutiny, lattice cryptographers will say they dodged another bullet. This implies a claim is under examination but gives no details and no endorsement.",
-     "level": "rumour",
-     "link": "https://x.com/hashbreaker/status/2127420221270946094"
     }
    ],
    "world": ""
@@ -376,7 +376,7 @@
    "yes": 55.0,
    "day": 13.5,
    "week": -14.5,
-   "volume": 1096928,
+   "volume": 1097643,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -439,7 +439,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 15.5,
+   "yes": 16.0,
    "day": 0.0,
    "week": 0.0,
    "volume": 15426,
