@@ -1,5 +1,5 @@
 {
- "updated": 1796063702,
+ "updated": 1796064001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -281,6 +281,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter replies to an unseen post, saying the apparent development is not a classical break and gives more reason to be crypto-agile; the text itself contains no specific break claim or evidence.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127471390630752478",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author alludes to an unspecified recent event that undermines confidence in current post-quantum signature candidates. He urges blockchains to make their signature schemes modular and swappable, and expects hash-based schemes to replace ECDSA, but gives no details of any actual break.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -307,16 +314,14 @@
      "source": "x:aridavidpaul",
      "link": "https://x.com/AriDavidPaul/status/2127380150866133300?a=50yBaLJD_kmG_FxrMPc&s=19",
      "opus_confidence": 82
-    },
-    {
-     "summary": "A commenter argues that harvest-now-decrypt-later makes secrecy asymmetric from authentication, so any acceleration of adversaries harms already-recorded RSA/ECC-protected data, and urges re-encrypting archives and rotating keys; no new break is claimed.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=9718#comment-2045246",
-     "opus_confidence": 90
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter replies to an unseen post, saying the apparent development is not a classical break and gives more reason to be crypto-agile; the text itself contains no specific break claim or evidence.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2127471390630752478"
+    },
     {
      "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
      "level": "rumour",
@@ -326,11 +331,6 @@
      "summary": "The author says an AI (Claude) apparently broke an obscure, new-ish cryptographic scheme that nobody uses. He plays down the practical impact but notes it raises the question of what else AI might break.",
      "level": "claimed",
      "link": "https://x.com/udiWertheimer/status/2127390307759116512"
-    },
-    {
-     "summary": "The author amplifies unverified rumors that Anthropic may have found practical attacks on RSA-2048 and lattice-based cryptography, and lays out hypothetical consequences across the internet, finance, and crypto if the rumors prove true.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2127177130404372845"
     }
    ],
    "world": "unclear"
@@ -380,10 +380,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 51.5,
-   "day": 9.5,
-   "week": -21.0,
-   "volume": 1099391,
+   "yes": 52.0,
+   "day": 10.0,
+   "week": -20.5,
+   "volume": 1102553,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -427,7 +427,7 @@
    "yes": 2.1,
    "day": 0.1,
    "week": 0.3,
-   "volume": 199791,
+   "volume": 199860,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-bitcoin-replace-sha-256-before-2027",
@@ -438,7 +438,7 @@
    "yes": 3.4,
    "day": 0.0,
    "week": 0.0,
-   "volume": 19367,
+   "volume": 21961,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -446,10 +446,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 18.5,
+   "yes": 16.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 39378,
+   "volume": 41104,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
