@@ -1,5 +1,5 @@
 {
- "updated": 1796009701,
+ "updated": 1796010002,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -211,9 +211,16 @@
    "world": ""
   },
   "general": {
-   "level": "amber",
+   "level": "amber-high",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter argues that harvest-now-decrypt-later makes secrecy asymmetric from authentication, so any acceleration of adversaries harms already-recorded RSA/ECC-protected data, and urges re-encrypting archives and rotating keys; no new break is claimed.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=9718#comment-2045246",
+     "opus_confidence": 90
+    },
     {
      "summary": "A commenter speculates about which cryptanalytic breakthroughs (lattice, discrete log, factoring, isogenies) are most likely and what impact each would have, without claiming any actual break.",
      "level": "none",
@@ -241,13 +248,6 @@
      "source": "x:@Vinod_MIT",
      "link": "https://x.com/Vinod_MIT/status/2127039885064425578",
      "opus_confidence": 80
-    },
-    {
-     "summary": "A commenter jokingly speculates that ongoing rumours of AI breaking internet encryption could revive paper records, without reporting any specific break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045090",
-     "opus_confidence": null
     }
    ],
    "world": "unclear"
@@ -330,9 +330,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.9,
-   "day": 0.1,
-   "week": -2.2,
+   "yes": 3.1,
+   "day": 0.2,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
