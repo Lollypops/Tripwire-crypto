@@ -1,5 +1,5 @@
 {
- "updated": 1796073602,
+ "updated": 1796073901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -114,6 +114,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Aaronson's blog questions how AI could 'break' a cryptographic hash by guessing plausible inputs, and echoes another commenter's speculation that the real breakthrough might be SHA-256 collision construction, with no evidence offered.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045370",
+     "opus_confidence": null
+    },
+    {
      "summary": "A reply says a hash preimage 'has been found', but it names no hash function, gives no evidence, and the text is truncated, so it could refer to a puzzle or be a joke rather than a real break.",
      "level": "rumour",
      "source": "x:@kudinov_mikhail",
@@ -140,16 +147,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3071",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint analyzes the 'target quotient' technique against homogeneous MQ signature schemes (UOV, SNOVA, QR-UOV), reporting only marginal attack-cost savings of about 0.05-4.6 bits, so no practical break and no urgent action is implied.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3056",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Aaronson's blog questions how AI could 'break' a cryptographic hash by guessing plausible inputs, and echoes another commenter's speculation that the real breakthrough might be SHA-256 collision construction, with no evidence offered.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045370"
+    },
     {
      "summary": "A reply says a hash preimage 'has been found', but it names no hash function, gives no evidence, and the text is truncated, so it could refer to a puzzle or be a joke rather than a real break.",
      "level": "rumour",
@@ -167,6 +172,13 @@
    "level": "amber-high",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter disputes Scott Aaronson's view that Module-LWE is not post-quantum. They argue that an Anthropic algorithm with cost exp(poly(r)*polylog(n)) may matter little in practice, since NIST standards fix n and vary the rank r.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045367",
+     "opus_confidence": null
+    },
     {
      "summary": "The author relays a secondhand Guardian report that Anthropic found a quantum attack on ML-KEM, supposedly by prompting Claude. No technical details or verification are given, and the author only reacts with surprise.",
      "level": "rumour",
@@ -194,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045351",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter clarifies that lattices have not been broken, but says Anthropic (probably) showed a quantum algorithm that could break a subset of lattice signatures under unrealistic assumptions, and argues Bitcoin still needs to add post-quantum cryptography.",
-     "level": "claimed",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127493248608538659",
-     "opus_confidence": 60
     }
    ],
    "research": [
+    {
+     "summary": "A commenter disputes Scott Aaronson's view that Module-LWE is not post-quantum. They argue that an Anthropic algorithm with cost exp(poly(r)*polylog(n)) may matter little in practice, since NIST standards fix n and vary the rank r.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045367"
+    },
     {
      "summary": "The author relays a secondhand Guardian report that Anthropic found a quantum attack on ML-KEM, supposedly by prompting Claude. No technical details or verification are given, and the author only reacts with surprise.",
      "level": "rumour",
@@ -213,11 +223,6 @@
      "summary": "A commenter on Aaronson's blog discusses a reported AI-assisted result giving quasi-polynomial quantum algorithms for small-rank module lattices. They question the disclosure process and whether the AI was fed the answer, but do not verify or endorse the result.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045356"
-    },
-    {
-     "summary": "A blog pingback quotes Scott Aaronson calling a quantum attack on ModuleLWE-based systems a huge cryptanalysis development, but not an imminent danger because it needs a quantum computer, has huge constants, and these systems are not used in isolation.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045351"
     }
    ],
    "world": "Minicrypt"
@@ -387,10 +392,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 58.0,
-   "day": 15.5,
-   "week": -14.5,
-   "volume": 1109554,
+   "yes": 58.5,
+   "day": 16.0,
+   "week": -14.0,
+   "volume": 1110585,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -401,7 +406,7 @@
    "yes": 1.9,
    "day": -1.2,
    "week": -0.2,
-   "volume": 3116,
+   "volume": 3126,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -420,9 +425,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.8,
-   "day": -0.6,
-   "week": -2.5,
+   "yes": 3.0,
+   "day": -0.3,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -442,10 +447,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.7,
+   "yes": 1.8,
    "day": 0.0,
    "week": 0.0,
-   "volume": 31244,
+   "volume": 32045,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -453,10 +458,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 8.0,
+   "yes": 8.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 56722,
+   "volume": 68951,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
