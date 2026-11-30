@@ -1,5 +1,5 @@
 {
- "updated": 1796030701,
+ "updated": 1796031001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -41,6 +41,23 @@
      "opus_confidence": null
     }
    ],
+   "research": [
+    {
+     "summary": "The author asks a hypothetical question about the impact if RSA-2048 were cracked, linking to unseen content, with no concrete evidence of a break and no clear urging of action.",
+     "level": "rumour",
+     "link": "https://x.com/imjustnewatai/status/2127235107266416832"
+    },
+    {
+     "summary": "A blog commenter says Elon Musk now cosigns an unverified claim that a frontier AI lab has cracked 2048-bit RSA, with no technical details, only a link to a tweet.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045222"
+    },
+    {
+     "summary": "The author relays an unverified rumour, said to have reached Elon Musk, that a frontier AI lab has cracked RSA-2048, and expresses shock at how surreal the news cycle is, without urging action or verifying the claim.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2127124333017645517"
+    }
+   ],
    "world": "Minicrypt"
   },
   "ECC": {
@@ -76,12 +93,20 @@
      "opus_confidence": null
     }
    ],
+   "research": [
+    {
+     "summary": "An eprint paper claims a deterministic subexponential-time (p^{o(1)}) discrete log algorithm for elliptic curves over prime fields and for F_p^*, conditional on an assumed OpenAI tensor-contraction construction, and says its proofs are Lean-verified.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3020"
+    }
+   ],
    "world": ""
   },
   "secp256k1": {
    "level": "green",
    "note": "",
    "latest": [],
+   "research": [],
    "world": ""
   },
   "hash": {
@@ -122,6 +147,13 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3050",
      "opus_confidence": null
+    }
+   ],
+   "research": [
+    {
+     "summary": "An ordinary commenter predicts, without evidence, that frontier AI labs will be confirmed to have methods that break SHA256 and other common cryptography.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045013"
     }
    ],
    "world": ""
@@ -166,6 +198,23 @@
      "opus_confidence": null
     }
    ],
+   "research": [
+    {
+     "summary": "An eprint paper claims improved asymptotic exponents for combinatorial attacks on random subset sum, small-key LWE (Dilithium- and Kyber-style distributions) and information set decoding, though these remain exponential-time and are not practical breaks.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/2997"
+    },
+    {
+     "summary": "The author asks others to elaborate on an implied suggestion that LWE might be broken by AI, expressing skepticism and not endorsing or asserting any break.",
+     "level": "rumour",
+     "link": "https://x.com/hashbreaker/status/2127043309382341010"
+    },
+    {
+     "summary": "An ePrint paper claims a single-trace power side-channel attack on the FALCON-1024 key decoding routine that recovers the full secret key on an ARM Cortex-M4 for all 1000 tested keys, in about 11 seconds on average.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/2908"
+    }
+   ],
    "world": ""
   },
   "PvsNP": {
@@ -208,6 +257,18 @@
      "opus_confidence": null
     }
    ],
+   "research": [
+    {
+     "summary": "A blog commenter speculates about P vs NP outcomes, such as a non-constructive proof of P=NP or a practical quasi-polynomial algorithm if P!=NP, without claiming any actual result or break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045180"
+    },
+    {
+     "summary": "Replying to a commenter worried about an impending break, Aaronson says nothing new has changed what he wrote in the post and that he still puts P\u2260NP at 96%, so he has not revised his odds.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045156"
+    }
+   ],
    "world": ""
   },
   "general": {
@@ -248,6 +309,23 @@
      "source": "x:@Vinod_MIT",
      "link": "https://x.com/Vinod_MIT/status/2127039885064425578",
      "opus_confidence": 80
+    }
+   ],
+   "research": [
+    {
+     "summary": "The author amplifies unverified rumors that Anthropic may have found practical attacks on RSA-2048 and lattice-based cryptography, and lays out hypothetical consequences across the internet, finance, and crypto if the rumors prove true.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2127177130404372845"
+    },
+    {
+     "summary": "A commenter jokingly speculates that ongoing rumours of AI breaking internet encryption could revive paper records, without reporting any specific break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045090"
+    },
+    {
+     "summary": "A commenter asks Scott Aaronson whether circulating, less-confident break rumours concern only RSA or also touch post-quantum protocols, without reporting a specific break themselves.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045027"
     }
    ],
    "world": "unclear"
@@ -307,7 +385,7 @@
    "yes": 61.0,
    "day": 18.5,
    "week": -9.5,
-   "volume": 1082486,
+   "volume": 1082679,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -355,6 +433,28 @@
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-bitcoin-replace-sha-256-before-2027",
+   "flag": "green"
+  },
+  {
+   "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
+   "yes": 5.8,
+   "day": 0.0,
+   "week": 0.0,
+   "volume": 7046,
+   "closed": false,
+   "disputed": false,
+   "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
+   "flag": "green"
+  },
+  {
+   "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
+   "yes": 28.0,
+   "day": 0.0,
+   "week": 0.0,
+   "volume": 5091,
+   "closed": false,
+   "disputed": false,
+   "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
    "flag": "green"
   }
  ]
