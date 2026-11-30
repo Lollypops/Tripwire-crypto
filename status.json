@@ -1,5 +1,5 @@
 {
- "updated": 1796081401,
+ "updated": 1796081702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A retweet of Chris Peikert relays that Anthropic said it made no advance in attacking mainstream unstructured lattice schemes such as FrodoKEM, so this is a reassurance rather than a break claim; the text is truncated.",
+     "level": "none",
+     "source": "x:@kudinov_mikhail",
+     "link": "https://x.com/kudinov_mikhail/status/2127545831402127792",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author dismisses recent rumours of a quantum break of lattice cryptography as unfounded, saying the work is only theoretically interesting with galactic constants and not a real break.",
      "level": "rumour",
      "source": "x:@Zac_Aztec",
@@ -198,13 +205,6 @@
      "level": "rumour",
      "source": "x:@veorq",
      "link": "https://x.com/veorq/status/2127539599698210891",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog notes that ML-KEM uses only small module ranks (2, 3, 4), so an exponential dependence on rank in some discussed lattice algorithm might not protect it. This is speculation, not a claimed break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045391",
      "opus_confidence": null
     }
    ],
