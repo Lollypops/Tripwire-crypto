@@ -1,5 +1,5 @@
 {
- "updated": 1796067302,
+ "updated": 1796067602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -164,9 +164,23 @@
    "world": ""
   },
   "lattice": {
-   "level": "amber",
+   "level": "amber-high",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter on Aaronson's 'Now It Can Be Told' post says an unnamed result opens a harvest-now-decrypt-later weakness in ML-KEM and that deployers must choose between accepting the risk and switching algorithms, but gives no technical details or verification.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045326",
+     "opus_confidence": 70
+    },
+    {
+     "summary": "A commenter explains that standardization inertia and cost, not cryptographic reasons, explain why structured lattice schemes with small keys are used instead of larger-key, less structured ones; no break is claimed.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045327",
+     "opus_confidence": null
+    },
     {
      "summary": "Nic Carter relays Scott Aaronson's summary of a forthcoming Anthropic paper claiming RingLWE and ModuleLWE, which underpin NIST post-quantum standards, are no longer quantumly hard, with Aaronson conditioning this on the claim being correct.",
      "level": "claimed",
@@ -187,20 +201,6 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2127474573008666756",
      "opus_confidence": null
-    },
-    {
-     "summary": "Replying to Zeynep, Nic Carter says abandoning lattice cryptography would be a big deal for the post-quantum migration and that browsers' ML-KEM-768 would have to change, but he cites no evidence of a break and explicitly downplays urgency.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127468445046346103",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Author relays an unconfirmed rumour that Anthropic announced a quantum algorithm giving a material speedup against lattice-based signature schemes, and says post-quantum roadmaps will likely shift to hash-based schemes and crypto-agility.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127460695155343640",
-     "opus_confidence": 25
     }
    ],
    "research": [
@@ -380,10 +380,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 55.0,
-   "day": 11.0,
-   "week": -17.5,
-   "volume": 1105209,
+   "yes": 55.5,
+   "day": 11.5,
+   "week": -17.0,
+   "volume": 1105320,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -413,9 +413,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.4,
-   "day": 0.5,
-   "week": -1.8,
+   "yes": 2.8,
+   "day": -0.1,
+   "week": -2.5,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -435,10 +435,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 3.2,
+   "yes": 3.0,
    "day": 0.0,
    "week": 0.0,
-   "volume": 22589,
+   "volume": 23815,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
