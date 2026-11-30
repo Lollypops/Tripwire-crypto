@@ -1,5 +1,5 @@
 {
- "updated": 1796068501,
+ "updated": 1796068801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter argues in a debate that other people's citing of a quantum break of lattices is no reason for Bitcoin to avoid upgrading to post-quantum cryptography. He says he now favours hash-based systems, and he neither verifies nor endorses the break claim itself.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127491345665409400",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's 'Now It Can Be Told' post says an unnamed result opens a harvest-now-decrypt-later weakness in ML-KEM and that deployers must choose between accepting the risk and switching algorithms, but gives no technical details or verification.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -194,16 +201,14 @@
      "source": "x:@Zac_Aztec",
      "link": "https://x.com/Zac_Aztec/status/2127479727971823811",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author sarcastically asks whether Bitcoin maximalists are claiming a quantum break of lattice cryptography supports quantum skepticism, which alludes to a lattice-break claim but offers no evidence or details.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127474573008666756",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter argues in a debate that other people's citing of a quantum break of lattices is no reason for Bitcoin to avoid upgrading to post-quantum cryptography. He says he now favours hash-based systems, and he neither verifies nor endorses the break claim itself.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2127491345665409400"
+    },
     {
      "summary": "Nic Carter relays Scott Aaronson's summary of a forthcoming Anthropic paper claiming RingLWE and ModuleLWE, which underpin NIST post-quantum standards, are no longer quantumly hard, with Aaronson conditioning this on the claim being correct.",
      "level": "claimed",
@@ -213,11 +218,6 @@
      "summary": "The author dismisses the hype around a reported Anthropic lattice cryptography result as incentive-driven FUD pushed by people selling something, and does not endorse it as a real break.",
      "level": "rumour",
      "link": "https://x.com/Zac_Aztec/status/2127479727971823811"
-    },
-    {
-     "summary": "The author sarcastically asks whether Bitcoin maximalists are claiming a quantum break of lattice cryptography supports quantum skepticism, which alludes to a lattice-break claim but offers no evidence or details.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2127474573008666756"
     }
    ],
    "world": "Minicrypt"
@@ -372,7 +372,7 @@
    "yes": 8.2,
    "day": -0.6,
    "week": 2.5,
-   "volume": 593596,
+   "volume": 593620,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -383,7 +383,7 @@
    "yes": 55.5,
    "day": 11.5,
    "week": -17.0,
-   "volume": 1105320,
+   "volume": 1105343,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -391,9 +391,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 2.2,
-   "day": -0.9,
-   "week": 0.1,
+   "yes": 2.1,
+   "day": -1.1,
+   "week": 0.0,
    "volume": 3116,
    "closed": false,
    "disputed": false,
@@ -402,9 +402,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 13.0,
-   "day": 0.0,
-   "week": 1.0,
+   "yes": 12.0,
+   "day": -1.0,
+   "week": 0.0,
    "volume": 1577,
    "closed": false,
    "disputed": false,
@@ -446,7 +446,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 11.5,
+   "yes": 10.5,
    "day": 0.0,
    "week": 0.0,
    "volume": 56520,
