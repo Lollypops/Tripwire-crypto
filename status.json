@@ -1,5 +1,5 @@
 {
- "updated": 1796069102,
+ "updated": 1796069402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter clarifies that lattices have not been broken, but says Anthropic (probably) showed a quantum algorithm that could break a subset of lattice signatures under unrealistic assumptions, and argues Bitcoin still needs to add post-quantum cryptography.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127493248608538659",
+     "opus_confidence": 60
+    },
+    {
      "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
      "level": "rumour",
      "source": "x:@fortnow",
@@ -193,13 +200,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045327",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter relays Scott Aaronson's summary of a forthcoming Anthropic paper claiming RingLWE and ModuleLWE, which underpin NIST post-quantum standards, are no longer quantumly hard, with Aaronson conditioning this on the claim being correct.",
-     "level": "claimed",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127484097186484545",
      "opus_confidence": null
     }
    ],
@@ -281,6 +281,27 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter tells Scott Aaronson that his vague statements are fuelling hysteria about practical cryptography being broken soon; the commenter makes no break claim and is asking for clearer communication.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045341",
+     "opus_confidence": null
+    },
+    {
+     "summary": "An anonymous commenter speculates, without evidence, that labs may have secretly found an efficient classical discrete-log algorithm, which is a question rather than a claim.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045342",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter on Scott Aaronson's blog says days of media-reported rumours about a possibly world-changing result were stressful, and praises Scott's handling. The comment gives no technical detail and no verification, and it assumes the release probably has nothing practical in it.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045345",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter comments on an unnamed, impractical quantum attack on a subset of post-quantum algorithms, saying it is irrelevant to deployed systems today but suggests the government-recommended algorithm family probably isn't quantum-safe.",
      "level": "claimed",
      "source": "x:@nic_carter",
@@ -293,44 +314,23 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2127472740693074133",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter replies to an unseen post, saying the apparent development is not a classical break and gives more reason to be crypto-agile; the text itself contains no specific break claim or evidence.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127471390630752478",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author alludes to an unspecified recent event that undermines confidence in current post-quantum signature candidates. He urges blockchains to make their signature schemes modular and swappable, and expects hash-based schemes to replace ECDSA, but gives no details of any actual break.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127461220240490628",
-     "opus_confidence": 55
-    },
-    {
-     "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
-     "level": "rumour",
-     "source": "https://www.schneier.com/feed/atom/",
-     "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
-     "summary": "Nic Carter replies to an unseen post, saying the apparent development is not a classical break and gives more reason to be crypto-agile; the text itself contains no specific break claim or evidence.",
+     "summary": "A commenter tells Scott Aaronson that his vague statements are fuelling hysteria about practical cryptography being broken soon; the commenter makes no break claim and is asking for clearer communication.",
      "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2127471390630752478"
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045341"
     },
     {
-     "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
+     "summary": "An anonymous commenter speculates, without evidence, that labs may have secretly found an efficient classical discrete-log algorithm, which is a question rather than a claim.",
      "level": "rumour",
-     "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045342"
     },
     {
-     "summary": "The author says an AI (Claude) apparently broke an obscure, new-ish cryptographic scheme that nobody uses. He plays down the practical impact but notes it raises the question of what else AI might break.",
-     "level": "claimed",
-     "link": "https://x.com/udiWertheimer/status/2127390307759116512"
+     "summary": "A commenter on Scott Aaronson's blog says days of media-reported rumours about a possibly world-changing result were stressful, and praises Scott's handling. The comment gives no technical detail and no verification, and it assumes the release probably has nothing practical in it.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045345"
     }
    ],
    "world": "unclear"
@@ -379,7 +379,7 @@
    "yes": 8.2,
    "day": -0.6,
    "week": 2.5,
-   "volume": 593620,
+   "volume": 594080,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -390,7 +390,7 @@
    "yes": 57.0,
    "day": 13.0,
    "week": -15.5,
-   "volume": 1105343,
+   "volume": 1106257,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
