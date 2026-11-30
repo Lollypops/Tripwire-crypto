@@ -1,5 +1,5 @@
 {
- "updated": 1796047201,
+ "updated": 1796047501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -352,20 +352,6 @@
    "summary": "The author asks others to elaborate on an implied suggestion that LWE might be broken by AI, expressing skepticism and not endorsing or asserting any break.",
    "link": "https://x.com/hashbreaker/status/2127043309382341010",
    "t": 1795961725.5678272
-  },
-  {
-   "expert": "Vinod Vaikuntanathan",
-   "card": "general",
-   "summary": "The author argues that frontier AI models must be used to cryptanalyze existing cryptographic primitives, because human failure to break them has been the main evidence of their security, but reports no actual break.",
-   "link": "https://x.com/Vinod_MIT/status/2127039884624040322",
-   "t": 1795960867.1244586
-  },
-  {
-   "expert": "Vinod Vaikuntanathan",
-   "card": "general",
-   "summary": "The author argues for a large, well-funded effort to attack cryptographic schemes with AI agents now, before adversaries or open-weight models can do so, but claims no actual break.",
-   "link": "https://x.com/Vinod_MIT/status/2127039885064425578",
-   "t": 1795960857.500767
   }
  ],
  "markets": [
