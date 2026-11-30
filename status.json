@@ -1,5 +1,5 @@
 {
- "updated": 1796071201,
+ "updated": 1796071501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author explains that ML-KEM is already deployed for post-quantum key exchange to counter harvest-now-decrypt-later attacks, with no claim of a new cryptographic break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127501891210715185",
+     "opus_confidence": null
+    },
+    {
      "summary": "A blog pingback quotes Scott Aaronson calling a quantum attack on ModuleLWE-based systems a huge cryptanalysis development, but not an imminent danger because it needs a quantum computer, has huge constants, and these systems are not used in isolation.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -194,13 +201,6 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2127491345665409400",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's 'Now It Can Be Told' post says an unnamed result opens a harvest-now-decrypt-later weakness in ML-KEM and that deployers must choose between accepting the risk and switching algorithms, but gives no technical details or verification.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045326",
-     "opus_confidence": 70
     }
    ],
    "research": [
@@ -442,7 +442,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.9,
+   "yes": 1.8,
    "day": 0.0,
    "week": 0.0,
    "volume": 30896,
