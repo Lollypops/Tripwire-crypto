@@ -1,5 +1,5 @@
 {
- "updated": 1796080802,
+ "updated": 1796081101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author dismisses recent rumours of a quantum break of lattice cryptography as unfounded, saying the work is only theoretically interesting with galactic constants and not a real break.",
+     "level": "rumour",
+     "source": "x:@Zac_Aztec",
+     "link": "https://x.com/Zac_Aztec/status/2127542402718007584",
+     "opus_confidence": null
+    },
+    {
      "summary": "Anthropic announces release of theoretical papers on lattice cryptography as part of its model evaluation work, with no claim of a break or weakness.",
      "level": "none",
      "source": "x:anthropicai",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045391",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter asks whether FrodoKEM counts as a generic lattice scheme still expected to be secure, which implies some other lattice schemes may be under threat, but the comment itself gives no evidence of a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045392",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author dismisses recent rumours of a quantum break of lattice cryptography as unfounded, saying the work is only theoretically interesting with galactic constants and not a real break.",
+     "level": "rumour",
+     "link": "https://x.com/Zac_Aztec/status/2127542402718007584"
+    },
     {
      "summary": "The author says Anthropic published four papers, including a novel quasi-polynomial-time quantum algorithm against certain structured lattice problems, with no practical break of NIST post-quantum standards. The post is secondhand and unverified, and the author expresses astonishment but no call to action.",
      "level": "claimed",
@@ -218,11 +223,6 @@
      "summary": "A retweet of bwesterb downplaying an unnamed attack on ML-KEM/ML-DSA, saying its cost is exponential in the security level and so no practical threat; the text is truncated and the attack itself isn't described.",
      "level": "rumour",
      "link": "https://x.com/veorq/status/2127539599698210891"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog notes that ML-KEM uses only small module ranks (2, 3, 4), so an exponential dependence on rank in some discussed lattice algorithm might not protect it. This is speculation, not a claimed break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045391"
     }
    ],
    "world": "Minicrypt"
@@ -403,7 +403,7 @@
    "yes": 8.2,
    "day": -0.5,
    "week": -3.8,
-   "volume": 594320,
+   "volume": 594503,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -414,7 +414,7 @@
    "yes": 60.5,
    "day": 1.0,
    "week": -12.0,
-   "volume": 1120026,
+   "volume": 1120046,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -445,8 +445,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.8,
-   "day": 0.0,
-   "week": -2.5,
+   "day": 0.1,
+   "week": -2.4,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -469,7 +469,7 @@
    "yes": 2.1,
    "day": 0.0,
    "week": 0.0,
-   "volume": 41531,
+   "volume": 44134,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -480,7 +480,7 @@
    "yes": 14.0,
    "day": 0.0,
    "week": 0.0,
-   "volume": 78765,
+   "volume": 94938,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
