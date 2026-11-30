@@ -1,5 +1,5 @@
 {
- "updated": 1796072401,
+ "updated": 1796072701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -281,6 +281,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter asserts, with no specifics or evidence, that frontier AI labs have broken recently standardised cryptography, and asks whether things are now hopeless.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045362",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter tells Scott Aaronson that his vague statements are fuelling hysteria about practical cryptography being broken soon; the commenter makes no break claim and is asking for clearer communication.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -307,16 +314,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2127484955978518664",
      "opus_confidence": 80
-    },
-    {
-     "summary": "Nic Carter defends his preference for hash-based post-quantum schemes and argues that a possible quantum break of lattices would not remove the need to migrate to post-quantum cryptography, without reporting any new break or claim.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127472740693074133",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter asserts, with no specifics or evidence, that frontier AI labs have broken recently standardised cryptography, and asks whether things are now hopeless.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045362"
+    },
     {
      "summary": "A commenter tells Scott Aaronson that his vague statements are fuelling hysteria about practical cryptography being broken soon; the commenter makes no break claim and is asking for clearer communication.",
      "level": "rumour",
@@ -326,11 +331,6 @@
      "summary": "An anonymous commenter speculates, without evidence, that labs may have secretly found an efficient classical discrete-log algorithm, which is a question rather than a claim.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045342"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog says days of media-reported rumours about a possibly world-changing result were stressful, and praises Scott's handling. The comment gives no technical detail and no verification, and it assumes the release probably has nothing practical in it.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045345"
     }
    ],
    "world": "unclear"
@@ -421,7 +421,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.8,
-   "day": -0.1,
+   "day": -0.6,
    "week": -2.5,
    "volume": 4104,
    "closed": false,
@@ -453,7 +453,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 10.5,
+   "yes": 8.0,
    "day": 0.0,
    "week": 0.0,
    "volume": 56722,
