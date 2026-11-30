@@ -1,5 +1,5 @@
 {
- "updated": 1796064001,
+ "updated": 1796064301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -281,6 +281,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter defends his preference for hash-based post-quantum schemes and argues that a possible quantum break of lattices would not remove the need to migrate to post-quantum cryptography, without reporting any new break or claim.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127472740693074133",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter replies to an unseen post, saying the apparent development is not a classical break and gives more reason to be crypto-agile; the text itself contains no specific break claim or evidence.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -307,13 +314,6 @@
      "source": "x:@udiWertheimer",
      "link": "https://x.com/udiWertheimer/status/2127390307759116512",
      "opus_confidence": null
-    },
-    {
-     "summary": "Ari Paul asserts that cryptographic primitives are falling quickly and that RSA, elliptic curve and other popular cryptography face a non-trivial risk of imminent breakage from math advances, without citing a specific break.",
-     "level": "rumour",
-     "source": "x:aridavidpaul",
-     "link": "https://x.com/AriDavidPaul/status/2127380150866133300?a=50yBaLJD_kmG_FxrMPc&s=19",
-     "opus_confidence": 82
     }
    ],
    "research": [
@@ -380,14 +380,14 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 52.0,
-   "day": 10.0,
-   "week": -20.5,
+   "yes": 53.5,
+   "day": 11.5,
+   "week": -19.0,
    "volume": 1102553,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "amber"
+   "flag": "red"
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
@@ -446,7 +446,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 16.5,
+   "yes": 15.5,
    "day": 0.0,
    "week": 0.0,
    "volume": 41104,
