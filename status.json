@@ -1,5 +1,5 @@
 {
- "updated": 1796071501,
+ "updated": 1796071802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Aaronson's blog discusses a reported AI-assisted result giving quasi-polynomial quantum algorithms for small-rank module lattices. They question the disclosure process and whether the AI was fed the answer, but do not verify or endorse the result.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045356",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author explains that ML-KEM is already deployed for post-quantum key exchange to counter harvest-now-decrypt-later attacks, with no claim of a new cryptographic break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -194,16 +201,14 @@
      "source": "x:@fortnow",
      "link": "https://x.com/fortnow/status/2127492223776219312",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter argues in a debate that other people's citing of a quantum break of lattices is no reason for Bitcoin to avoid upgrading to post-quantum cryptography. He says he now favours hash-based systems, and he neither verifies nor endorses the break claim itself.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127491345665409400",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Aaronson's blog discusses a reported AI-assisted result giving quasi-polynomial quantum algorithms for small-rank module lattices. They question the disclosure process and whether the AI was fed the answer, but do not verify or endorse the result.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045356"
+    },
     {
      "summary": "A blog pingback quotes Scott Aaronson calling a quantum attack on ModuleLWE-based systems a huge cryptanalysis development, but not an imminent danger because it needs a quantum computer, has huge constants, and these systems are not used in isolation.",
      "level": "claimed",
@@ -213,11 +218,6 @@
      "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
      "level": "rumour",
      "link": "https://x.com/fortnow/status/2127492223776219312"
-    },
-    {
-     "summary": "Nic Carter argues in a debate that other people's citing of a quantum break of lattices is no reason for Bitcoin to avoid upgrading to post-quantum cryptography. He says he now favours hash-based systems, and he neither verifies nor endorses the break claim itself.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2127491345665409400"
     }
    ],
    "world": "Minicrypt"
