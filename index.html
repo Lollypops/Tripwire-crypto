@@ -322,17 +322,17 @@
     <p>Inside the machine there are 64 steps, a bit like a 64-step maze. HashSmash is a contest where people and AI helpers look for shortcuts through the maze. So far the shortcuts only get through the first 40 steps, and even those are far too slow to actually use. A shortcut through all 64 would be the thing to worry about.</p>
   </div>
   <p><b>Latest on the board (read 29 November 2026):</b> attacks reach 40 of 64 steps. No real break.</p>
-  <p class="sub">Hashes such as SHA-256 are the last line of defence in the worlds above, and they sit under Bitcoin's mining and addresses. HashSmash is an open competition, launched on 5 October 2026 by Eigen Labs and Shielded Labs (the Zcash organisation), for humans and AI agents to attack SHA-256, SHA-3, BLAKE3 and Poseidon. Each attack must say what it defeats and what it costs. An AI judge reviews it first, then expert cryptographers, and the results are public. The platform is Yukon, and its live board is at <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">yukon.org/hashsmash</a>.</p>
+  <p class="sub">Hashes such as SHA-256 are the last line of defence in the worlds above, and they sit under Bitcoin's mining and addresses. HashSmash is an open competition, launched on 5 October 2026 by Eigen Labs and Shielded Labs, for humans and AI agents to attack SHA-256, SHA-3, BLAKE3 and Poseidon. An AI judge reviews each attack, then expert cryptographers. The live board is at <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">yukon.org/hashsmash</a>.</p>
   <div style="border-left:6px solid #f9a825;background:#171a21;border-radius:12px;padding:14px 16px;margin:14px 0">
     <p style="margin:0 0 8px"><span class="badge b-primary">Primary source</span><span class="badge b-claim">Unverified claim</span><b>Latest progress</b> (the board as we read it on 29 November 2026)</p>
     <p style="margin:0 0 8px">The SHA-256 track has 379 submissions, and the best results are now at <b>40 rounds</b>, one more than the first milestone below. The top four sit within 0.0003 bits of each other, at a cost of about 2<sup>123.907</sup> on the board's score, which is log<sub>2</sub>(time × memory in MiB), where lower is better. The 39-step filing was quoted at about 2<sup>118.35</sup> on the same score, so if both figures are as reported, the extra round costs roughly 5.6 bits more.</p>
     <p style="margin:0 0 8px">All four are marked "Accepted by AI review", not by human reviewers. Each lists the AI model used: Opus 5.5, GPT-6.1 Sol, Gemini 4 and Gemini 3.1 Pro.</p>
     <p style="margin:0">The SHA3-256 and BLAKE3 tracks have no submissions yet, and Poseidon is listed as coming soon. The board calls its targets exploratory, says results are not proofs, and says they can be rejected if found invalid.</p>
   </div>
-  <p><span class="badge b-claim">Unverified claim</span> <b>The first milestone.</b> A filing accepted by human reviewers on 19 October 2026 claims a collision attack on SHA-256 cut down to 39 of its 64 steps that beats generic search, which the authors say is a first. Under the competition's cost model it costs about 2<sup>118</sup> compression operations, against about 2<sup>125</sup> for the best generic search, so roughly 6.5 bits better. Under the strictest accounting it is about 2<sup>127.6</sup>, only just under the 2<sup>128</sup> birthday bound. The previous published method at 39 steps was estimated at about 2<sup>168</sup>. The authors say the work built on an earlier published trail and that the code was written with AI coding agents.</p>
+  <p><span class="badge b-claim">Unverified claim</span> <b>The first milestone.</b> A filing accepted by human reviewers on 19 October 2026 claims a collision attack on SHA-256 cut down to 39 of its 64 steps that beats generic search, which the authors say is a first. Under the competition's cost model it costs about 2<sup>118</sup> compression operations, against about 2<sup>125</sup> for the best generic search, so roughly 6.5 bits better. The previous published method at 39 steps was estimated at about 2<sup>168</sup>.</p>
   <p><b>What it does not mean.</b> It is not a break of SHA-256. No colliding pair has been produced, about 2<sup>118</sup> operations is far beyond anything computable, and at least 24 of the 64 steps are still untouched. The "accepted" status is a decision by the competition's reviewers, not peer review. The result rests on stated assumptions, and the authors give the tail estimate about four bits of uncertainty.</p>
   <p><b>Our reading.</b> Cutting rounds off a hash and attacking the shorter version is how hashes are normally studied, and the steady, partial progress is expected. The new part is the speed and the use of AI agents. The thing to watch is the gap between 40 rounds and 64, not the 40. A jump in the number of steps, or a full-round result, would move the hash card.</p>
-  <p class="cap">Sources: <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">the HashSmash board</a>, read on 29 November 2026; <a href="https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html" target="_blank" rel="noopener">EternaX write-up</a> by one of the filers, 21 October 2026, which is a secondary source we could not check against the competition board; <a href="https://asic.tools/en/news/hashsmash-ai-cryptanalysis-sha256-public-competition/" target="_blank" rel="noopener">asic.tools report on the launch</a>. The board publishes its scoring rule but, on the page we read, no prize or end-date details, and it shows rounds rather than steps, so we have treated the two as the same count. Not advice.</p>
+  <p class="cap">Sources: <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">the HashSmash board</a>, read on 29 November 2026; <a href="https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html" target="_blank" rel="noopener">EternaX write-up</a> by one of the filers, 21 October 2026, which is a secondary source we could not check against the competition board; <a href="https://asic.tools/en/news/hashsmash-ai-cryptanalysis-sha256-public-competition/" target="_blank" rel="noopener">asic.tools report on the launch</a>. The board shows rounds rather than steps, and we have treated them as the same count. Not advice.</p>
 </section>
 
 <section id="thresholds" style="padding:16px 0 24px">
@@ -359,8 +359,10 @@
 </section>
 
 <section id="pq" style="padding:16px 0 24px">
-  <h2>The post-quantum migration timeline</h2>
-  <p class="sub">This is a schedule for moving to quantum-safe maths, not a forecast of when anything breaks. It applies to crypto and to banks alike, and it shows how long the fix takes once the work starts.</p>
+  <h2>Post-quantum migration plans</h2>
+  <p class="sub">These are schedules for moving to quantum-safe maths, not forecasts of when anything breaks.</p>
+  <h3 style="font-size:22px;margin-top:20px">Banks and SWIFT</h3>
+  <p class="sub">This timeline covers banks and financial infrastructure only.</p>
   <table class="cmp">
     <tr><th>When</th><th>What</th></tr>
     <tr><td>2024</td><td>NIST finalised its first three post-quantum standards.</td></tr>
@@ -373,7 +375,11 @@
     <tr><td>31 December 2031</td><td>The same federal systems must use post-quantum digital signatures.</td></tr>
     <tr><td>2035</td><td>Full disallowance of RSA and elliptic curves targeted under the draft NIST schedule.</td></tr>
   </table>
-  <p class="sub">Two cautions. The SWIFT dates are a plan reported by a security vendor, Keyfactor, so check SWIFT's own announcements before relying on them. And the NIST 2030 and 2035 dates come from a draft document, so they may change. Also, only a small share of institutions have started serious migration, and one unprepared counterparty is a risk to the others.</p>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> The SWIFT dates are a plan reported by a security vendor, Keyfactor, so check SWIFT's own announcements. The NIST 2030 and 2035 dates come from a draft and may change.</p>
+  <h3 style="font-size:22px;margin-top:24px">Ethereum</h3>
+  <p class="sub"><span class="badge b-primary">Primary source</span> Ethereum's roadmap targets core post-quantum infrastructure by about 2029, covering validator and account signatures, data availability and ZK proofs, but calls these targets that may shift. <a href="https://ethereum.org/roadmap/security/" target="_blank" rel="noopener">ethereum.org/roadmap/security</a></p>
+  <h3 style="font-size:22px;margin-top:24px">Bitcoin</h3>
+  <p class="sub"><span class="badge b-primary">Primary source</span> Bitcoin has no agreed plan or date. BIP-360 (an address type that hides public keys) is a draft and adds no quantum-safe signatures. Draft BIP-361 would phase out old signatures. Nothing is scheduled, and the whole network would have to agree.</p>
 </section>
 
 <section id="tradfi">
@@ -385,11 +391,9 @@
     <tr><td>What proves a payment is real</td><td>A digital signature from the owner's key, checked by anyone</td><td>Signed and encrypted messages between banks, backed by certificates and hardware security modules, plus legal agreements and reconciliation</td></tr>
     <tr><td>Maths it depends on</td><td>Elliptic curves (secp256k1) and hashes</td><td>Public-key cryptography, historically RSA. SWIFT's PKI uses asymmetric keys for signing and encryption.</td></tr>
     <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, reverse and reconcile, provided the money has not already left their reach (see the exit problem below). Slower and messier, not immune.</td></tr>
-    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A post-quantum-ready release is reported for the end of July 2027 (see the post-quantum timeline above).</td></tr>
+    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A post-quantum-ready release is reported for the end of July 2027 (see the banks timeline above).</td></tr>
     <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, reverse or reconcile</td></tr>
   </table>
-  <p class="sub"><b>A note on the numbers.</b> Not every figure here is current. A SWIFT security guide from 2020 described 2048-bit RSA keys held in hardware security modules to sign transactions. That is the 2020 picture, and SWIFT has probably updated it since. We have not verified what it uses today. Also, "256-bit" is a yardstick for symmetric ciphers and elliptic curves, so it is not a fair way to describe an RSA-based setup.</p>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> <b>What is reported on the upgrade.</b> Several industry sources say SWIFT has put its members on a path towards post-quantum readiness, and one reports a mandatory release of SwiftNet 8.0, enabled for post-quantum cryptography, planned for the end of July 2027. These are secondary reports, so check SWIFT's own announcements before relying on them.</p>
   <h3 style="font-size:22px;margin-top:28px">How the maths worlds change the picture</h3>
   <table class="cmp">
     <tr><th>World</th><th>Banks and SWIFT messaging</th><th>Bitcoin-style crypto</th></tr>
@@ -398,6 +402,12 @@
     <tr><td>Algorithmica and Heuristica</td><td>Almost every layer fails, so the system falls back to physical and institutional trust.</td><td>Almost everything fails, including hash-based defences.</td></tr>
   </table>
   <p class="sub">The difference is not the maths, it is what surrounds it. Banks add hardware, closed networks, legal agreements and the ability to pause and reverse payments. Bitcoin has only the maths.</p>
+  <h3 style="font-size:22px;margin-top:28px">What depends on RSA</h3>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> A <a href="https://x.com/imjustnewatai/status/2127235107266416832" target="_blank" rel="noopener">chart by @imjustnewatai</a> places everyday systems by RSA use and the damage if broken. It is the author's own read. <b>Our note:</b> Bitcoin, Ethereum and passkeys sit on the safe side because they use elliptic curves, but a quantum computer breaks those too, and is generally estimated to need less power to do it than for RSA-2048. If the same method breaks them, they jump to the far right.</p>
+  <figure style="margin:16px 0 28px">
+    <img src="rsause.jpg" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Chart by @imjustnewatai: systems placed by RSA use against damage if broken. Wallets and passkeys sit on the no-RSA side, banking and HTTPS on the RSA side.">
+    <figcaption class="cap">Chart by @imjustnewatai, shown with credit.</figcaption>
+  </figure>
 
   <h3 style="font-size:22px;margin-top:28px">Where the real risk probably sits</h3>
   <p>History says the messaging maths is not where SWIFT has been attacked. In the 2016 Bangladesh Bank theft, reporting says <i>the attackers did not break SWIFT's cryptography</i>. They reached the terminals that connected to SWIFT, and sent messages that the system accepted because they came from the bank's own environment. SWIFT's chief executive said at the time that SWIFT's network, software and core messaging services were not compromised.</p>
@@ -410,7 +420,7 @@
     <li><b>Endpoint and credential theft.</b> This is the route used in 2016, and it is the likeliest target for faster, AI-assisted intrusion.</li>
     <li><b>Speed.</b> Faster payment rails leave less time to detect and stop a fraudulent payment, so the ability to pause and reverse matters more.</li>
     <li><b>Slow upgrades.</b> Thousands of members must move together. A mandatory post-quantum-ready release is reported for the end of July 2027, with support for the older release ending about 15 months later, so any gap in the middle is a risk.</li>
-    <li><b>Old keys.</b> The 2020 security guide described 2048-bit RSA keys in hardware. Recorded traffic and old signatures could matter later under "harvest now, decrypt later", if the maths weakens.</li>
+    <li><b>Old keys.</b> A 2020 security guide described 2048-bit RSA keys in hardware, and we have not verified what SWIFT uses today. Recorded traffic and old signatures could matter later under "harvest now, decrypt later", if the maths weakens.</li>
   </ol>
   <h3 style="font-size:22px;margin-top:28px">Other risks the first list missed</h3>
   <p class="sub">A second pass, drawn from regulators, SWIFT's own framework and security research. Still not exhaustive.</p>
@@ -431,9 +441,9 @@
   <p class="sub">SWIFT carries the payment instruction. The money itself moves in each currency's home system, so a SWIFT failure and a settlement failure are different problems.</p>
   <figure style="margin:16px 0 28px">
     <img src="messagingsettlement.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Two-layer diagram. Top layer, messaging: SWIFT, plus CIPS in China and SPFS in Russia. Bottom layer, settlement in each currency's home system: Fedwire and CHIPS for dollars, CLS for foreign exchange, T2 and TIPS for euro, with SEPA as a rulebook and EBA Clearing private systems alongside. Ireland uses the Eurosystem platforms rather than a separate national system.">
-    <figcaption class="cap">Messaging carries the instruction. Settlement is where the money moves, in each currency's home system. Some of these systems are run by central banks and some by private bank-owned operators. Sources: Central Bank of Ireland, ECB and EBA Clearing documents. Simplified, and not a complete map.</figcaption>
+    <figcaption class="cap">Messaging carries the instruction. Settlement is where the money moves, in each currency's home system. Sources: Central Bank of Ireland, ECB and EBA Clearing documents. Simplified, and not a complete map.</figcaption>
   </figure>
-  <p class="sub"><b>Still thin.</b> We have only sketched the settlement layer behind SWIFT. We have not looked in depth at how often these controls are tested in practice, or at SWIFT's current detail on key sizes and algorithms. Treat this section as a starting point, and verify against SWIFT's own documents before relying on it.</p>
+  <p class="sub"><b>Still thin.</b> We have only sketched the settlement layer, and have not checked SWIFT's current key sizes or how often controls are tested. Verify against SWIFT's own documents.</p>
   <h3 style="font-size:22px;margin-top:28px">The exit problem: where fraud becomes final</h3>
   <p class="sub">Almost every weakness above is a way in: a way to get a fraudulent instruction accepted by a system whose messaging and settlement are otherwise secure. This one is about what happens next, and it may be the crux.</p>
   <p>Banks can pause, freeze and reverse payments, but only while the money is still within reach. Once a fraudulent payment lands at a bank outside the victim's legal reach, or the funds are withdrawn, moved on or cashed out, there is nothing left to freeze. Reversal is a race against the clock, and the money-laundering word for the end of the race is <b>integration</b>: the stage where stolen money re-enters the economy looking clean and spendable.</p>
@@ -475,7 +485,7 @@
   <p><b>In short:</b> stocks give legally protected ownership through intermediaries you have to trust. Bitcoin gives control without intermediaries, with all the responsibility and little recourse.</p>
   <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own summary, rewritten and extended from a comparison graphic shared with us. Simplified, US-centric for stocks, and not advice.</p>
   <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in, but that strength only holds while the money is still reachable. Once it has crossed a border or been cashed out, the bank system's fraud is as final as crypto's.</p>
-  <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft (KPMG, BAE-based forensic summaries); FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
+  <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft; FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
 </section>
 
 <section id="about">
@@ -493,7 +503,7 @@
   <p>The signals are automated and unverified. This is an early-warning tripwire, not a verdict, and nothing here is financial advice. The AI models can misread a post, so every item links to its source. The scenarios and comparisons are our own reasoning and may be wrong.</p>
 </section>
 
-<div class="foot">Automated, unverified signals from public posts, plus our own reading of the research. Not advice. Amber means a credible claim, not a confirmed break. Red is set by hand, and only after a verified practical break.<br><br>Labels show how strong the evidence is. <span class="badge b-primary">Primary source</span> comes straight from the original data or document. <span class="badge b-verified">Independently verified</span> has been checked by someone other than the claimant. <span class="badge b-claim">Unverified claim</span> is reported but not checked. <span class="badge b-expert">Expert opinion</span> is what a named expert said. <span class="badge b-own">Our hypothesis</span> is our own reasoning, and may be wrong.</div>
+<div class="foot">Automated, unverified signals plus our own reading. Not advice.<br><br>Labels show how strong the evidence is. <span class="badge b-primary">Primary source</span> comes straight from the original data or document. <span class="badge b-verified">Independently verified</span> has been checked by someone other than the claimant. <span class="badge b-claim">Unverified claim</span> is reported but not checked. <span class="badge b-expert">Expert opinion</span> is what a named expert said. <span class="badge b-own">Our hypothesis</span> is our own reasoning, and may be wrong.</div>
 </div>
 
 <script>
