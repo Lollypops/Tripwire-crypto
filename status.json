@@ -1,10 +1,24 @@
 {
- "updated": 1796082302,
+ "updated": 1796082602,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "An anonymous commenter defends Scott Aaronson against blame for the hysteria over unverified rumours that an AI lab has factoring in P or has broken RSA-2048, citing the Bank of England governor's vague warning about AI threatening encryption.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045400",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A secondhand report says Scott Aaronson commented that he had heard rumors of AI labs achieving 'Factoring in P', then struck that out and said the result he was confident about fell well short of it, so the rumour was walked back.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10362#comment-2045409",
+     "opus_confidence": null
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog says they hoped the rumours of polynomial-time factoring were true, but the rumours appear to have been debunked. They argue the episode supports hybrid PQC designs, and they do not claim a break.",
      "level": "rumour",
@@ -25,37 +39,23 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045277",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author asks a hypothetical question about the impact if RSA-2048 were cracked, linking to unseen content, with no concrete evidence of a break and no clear urging of action.",
-     "level": "rumour",
-     "source": "x:imjustnewatai",
-     "link": "https://x.com/imjustnewatai/status/2127235107266416832",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A blog commenter says Elon Musk now cosigns an unverified claim that a frontier AI lab has cracked 2048-bit RSA, with no technical details, only a link to a tweet.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045222",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "An anonymous commenter defends Scott Aaronson against blame for the hysteria over unverified rumours that an AI lab has factoring in P or has broken RSA-2048, citing the Bank of England governor's vague warning about AI threatening encryption.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045400"
+    },
+    {
+     "summary": "A secondhand report says Scott Aaronson commented that he had heard rumors of AI labs achieving 'Factoring in P', then struck that out and said the result he was confident about fell well short of it, so the rumour was walked back.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10362#comment-2045409"
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog says they hoped the rumours of polynomial-time factoring were true, but the rumours appear to have been debunked. They argue the episode supports hybrid PQC designs, and they do not claim a break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045371"
-    },
-    {
-     "summary": "The author criticizes the handling of a disclosure that let rumors of an RSA break spread, including via Elon Musk, but gives no evidence of an actual break and does not urge action.",
-     "level": "rumour",
-     "link": "https://x.com/udiWertheimer/status/2127419395035086972"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog notes that a rumour about RSA-2048 being broken is still circulating, advises staying calm and practicing crypto-agility, and links to a report on the rumour.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045277"
     }
    ],
    "world": "Minicrypt"
@@ -173,6 +173,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter says Anthropic has released papers on quasi-polynomial quantum algorithms for integral and module lattices, along with reductions between SVP, SIS, LWE and GapSVP. The comment gives no verification or assessment, so the claim is unconfirmed.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045404",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter discusses a paper claiming quasi-polynomial quantum algorithms for integral and module lattices, suggesting the 'Galactic' title was added to reduce panic. They also question whether pairing ML-KEM with elliptic curves helps if quantum computers exist.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045406",
+     "opus_confidence": null
+    },
+    {
      "summary": "A retweet of Chris Peikert relays that Anthropic said it made no advance in attacking mainstream unstructured lattice schemes such as FrodoKEM, so this is a reassurance rather than a break claim; the text is truncated.",
      "level": "none",
      "source": "x:@kudinov_mikhail",
@@ -192,37 +206,23 @@
      "source": "x:anthropicai",
      "link": "https://x.com/AnthropicAI/status/2127538548119339339?a=yDNG5hQEyE7mztRSFTM&s=35",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author says Anthropic published four papers, including a novel quasi-polynomial-time quantum algorithm against certain structured lattice problems, with no practical break of NIST post-quantum standards. The post is secondhand and unverified, and the author expresses astonishment but no call to action.",
-     "level": "claimed",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2127541679406125181",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A retweet of bwesterb downplaying an unnamed attack on ML-KEM/ML-DSA, saying its cost is exponential in the security level and so no practical threat; the text is truncated and the attack itself isn't described.",
-     "level": "rumour",
-     "source": "x:@veorq",
-     "link": "https://x.com/veorq/status/2127539599698210891",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "A commenter says Anthropic has released papers on quasi-polynomial quantum algorithms for integral and module lattices, along with reductions between SVP, SIS, LWE and GapSVP. The comment gives no verification or assessment, so the claim is unconfirmed.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045404"
+    },
+    {
+     "summary": "A commenter discusses a paper claiming quasi-polynomial quantum algorithms for integral and module lattices, suggesting the 'Galactic' title was added to reduce panic. They also question whether pairing ML-KEM with elliptic curves helps if quantum computers exist.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045406"
+    },
+    {
      "summary": "The author dismisses recent rumours of a quantum break of lattice cryptography as unfounded, saying the work is only theoretically interesting with galactic constants and not a real break.",
      "level": "rumour",
      "link": "https://x.com/Zac_Aztec/status/2127542402718007584"
-    },
-    {
-     "summary": "The author says Anthropic published four papers, including a novel quasi-polynomial-time quantum algorithm against certain structured lattice problems, with no practical break of NIST post-quantum standards. The post is secondhand and unverified, and the author expresses astonishment but no call to action.",
-     "level": "claimed",
-     "link": "https://x.com/rynorhn/status/2127541679406125181"
-    },
-    {
-     "summary": "A retweet of bwesterb downplaying an unnamed attack on ML-KEM/ML-DSA, saying its cost is exponential in the security level and so no practical threat; the text is truncated and the attack itself isn't described.",
-     "level": "rumour",
-     "link": "https://x.com/veorq/status/2127539599698210891"
     }
    ],
    "world": "Minicrypt"
@@ -444,9 +444,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.8,
-   "day": 0.0,
-   "week": -2.5,
+   "yes": 3.7,
+   "day": 0.9,
+   "week": -1.5,
    "volume": 4104,
    "closed": false,
    "disputed": false,
