@@ -1,5 +1,5 @@
 {
- "updated": 1796079302,
+ "updated": 1796079601,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author reports that an Anthropic report found no improvement in classical or quantum attacks on mainstream lattice cryptosystems and that its other findings strengthen the foundations of unstructured-lattice cryptography.",
+     "level": "none",
+     "source": "x:@kudinov_mikhail",
+     "link": "https://x.com/kudinov_mikhail/status/2127536099979657344",
+     "opus_confidence": null
+    },
+    {
+     "summary": "The author says an Anthropic-attributed attack algorithm on NIST's structured-lattice standards (ML-KEM, ML-DSA) currently needs far more computation than the best known attacks, so it is no practical threat.",
+     "level": "rumour",
+     "source": "x:@kudinov_mikhail",
+     "link": "https://x.com/kudinov_mikhail/status/2127536375201456268",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter speculates about how someone matched a published hash to a paper title, citing last week's rumors of an LWE-related result, but reports no verified break and urges no action.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -192,23 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045367",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author relays a secondhand Guardian report that Anthropic found a quantum attack on ML-KEM, supposedly by prompting Claude. No technical details or verification are given, and the author only reacts with surprise.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2127506815529467925",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog discusses a reported AI-assisted result giving quasi-polynomial quantum algorithms for small-rank module lattices. They question the disclosure process and whether the AI was fed the answer, but do not verify or endorse the result.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045356",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author says an Anthropic-attributed attack algorithm on NIST's structured-lattice standards (ML-KEM, ML-DSA) currently needs far more computation than the best known attacks, so it is no practical threat.",
+     "level": "rumour",
+     "link": "https://x.com/kudinov_mikhail/status/2127536375201456268"
+    },
     {
      "summary": "A commenter speculates about how someone matched a published hash to a paper title, citing last week's rumors of an LWE-related result, but reports no verified break and urges no action.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "An anonymous commenter claims, without evidence or a source, that an Anthropic algorithm would weaken the lattice problem behind PQC in OpenPGP and GnuPG, while admitting it does not break them yet.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045376"
-    },
-    {
-     "summary": "A commenter disputes Scott Aaronson's view that Module-LWE is not post-quantum. They argue that an Anthropic algorithm with cost exp(poly(r)*polylog(n)) may matter little in practice, since NIST standards fix n and vary the rank r.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045367"
     }
    ],
    "world": "Minicrypt"
