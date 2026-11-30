@@ -1,5 +1,5 @@
 {
- "updated": 1796067001,
+ "updated": 1796067302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter relays Scott Aaronson's summary of a forthcoming Anthropic paper claiming RingLWE and ModuleLWE, which underpin NIST post-quantum standards, are no longer quantumly hard, with Aaronson conditioning this on the claim being correct.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127484097186484545",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author dismisses the hype around a reported Anthropic lattice cryptography result as incentive-driven FUD pushed by people selling something, and does not endorse it as a real break.",
      "level": "rumour",
      "source": "x:@Zac_Aztec",
@@ -194,16 +201,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2127460695155343640",
      "opus_confidence": 25
-    },
-    {
-     "summary": "Replying in a thread, the author asserts without evidence or specifics that lattice schemes were shown not to be quantum resistant (though not classically broken), and says PQ work is shifting to hash-based schemes.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127452589767979429",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter relays Scott Aaronson's summary of a forthcoming Anthropic paper claiming RingLWE and ModuleLWE, which underpin NIST post-quantum standards, are no longer quantumly hard, with Aaronson conditioning this on the claim being correct.",
+     "level": "claimed",
+     "link": "https://x.com/nic_carter/status/2127484097186484545"
+    },
     {
      "summary": "The author dismisses the hype around a reported Anthropic lattice cryptography result as incentive-driven FUD pushed by people selling something, and does not endorse it as a real break.",
      "level": "rumour",
@@ -213,11 +218,6 @@
      "summary": "The author sarcastically asks whether Bitcoin maximalists are claiming a quantum break of lattice cryptography supports quantum skepticism, which alludes to a lattice-break claim but offers no evidence or details.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2127474573008666756"
-    },
-    {
-     "summary": "Replying to Zeynep, Nic Carter says abandoning lattice cryptography would be a big deal for the post-quantum migration and that browsers' ML-KEM-768 would have to change, but he cites no evidence of a break and explicitly downplays urgency.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2127468445046346103"
     }
    ],
    "world": "Minicrypt"
@@ -281,6 +281,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter comments on an unnamed, impractical quantum attack on a subset of post-quantum algorithms, saying it is irrelevant to deployed systems today but suggests the government-recommended algorithm family probably isn't quantum-safe.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127484955978518664",
+     "opus_confidence": 80
+    },
+    {
      "summary": "Nic Carter defends his preference for hash-based post-quantum schemes and argues that a possible quantum break of lattices would not remove the need to migrate to post-quantum cryptography, without reporting any new break or claim.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -306,13 +313,6 @@
      "level": "rumour",
      "source": "https://www.schneier.com/feed/atom/",
      "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author says an AI (Claude) apparently broke an obscure, new-ish cryptographic scheme that nobody uses. He plays down the practical impact but notes it raises the question of what else AI might break.",
-     "level": "claimed",
-     "source": "x:@udiWertheimer",
-     "link": "https://x.com/udiWertheimer/status/2127390307759116512",
      "opus_confidence": null
     }
    ],
@@ -381,7 +381,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 55.0,
-   "day": 12.5,
+   "day": 11.0,
    "week": -17.5,
    "volume": 1105209,
    "closed": false,
@@ -413,9 +413,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.8,
-   "day": -0.4,
-   "week": -2.5,
+   "yes": 3.4,
+   "day": 0.5,
+   "week": -1.8,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -435,7 +435,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 3.3,
+   "yes": 3.2,
    "day": 0.0,
    "week": 0.0,
    "volume": 22589,
