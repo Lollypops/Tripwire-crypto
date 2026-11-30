@@ -1,5 +1,5 @@
 {
- "updated": 1796052302,
+ "updated": 1796052602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author relays an unverified Reuters report, citing anonymous sources, that Anthropic is preparing an announcement about the security of post-quantum cryptography, and expects a paper soon.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2127422574959227009",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author says that if a linked, unspecified claim against lattice cryptography fails under scrutiny, lattice cryptographers will say they dodged another bullet. This implies a claim is under examination but gives no details and no endorsement.",
      "level": "rumour",
      "source": "x:@hashbreaker",
@@ -194,16 +201,14 @@
      "source": "x:@hashbreaker",
      "link": "https://x.com/i/web/status/2126996453956465019",
      "opus_confidence": null
-    },
-    {
-     "summary": "Hashbreaker asks other researchers, as a hypothetical, what odds they would give LWE staying unbroken for 5 years if Ring-LWE were publicly broken, and whether the answer depends on how \"broken\" is defined; he reports no actual break.",
-     "level": "none",
-     "source": "x:58326841",
-     "link": "https://x.com/i/web/status/2126990622737436825",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author relays an unverified Reuters report, citing anonymous sources, that Anthropic is preparing an announcement about the security of post-quantum cryptography, and expects a paper soon.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2127422574959227009"
+    },
     {
      "summary": "The author says that if a linked, unspecified claim against lattice cryptography fails under scrutiny, lattice cryptographers will say they dodged another bullet. This implies a claim is under examination but gives no details and no endorsement.",
      "level": "rumour",
@@ -213,11 +218,6 @@
      "summary": "An eprint paper claims improved asymptotic exponents for combinatorial attacks on random subset sum, small-key LWE (Dilithium- and Kyber-style distributions) and information set decoding, though these remain exponential-time and are not practical breaks.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/2997"
-    },
-    {
-     "summary": "The author asks others to elaborate on an implied suggestion that LWE might be broken by AI, expressing skepticism and not endorsing or asserting any break.",
-     "level": "rumour",
-     "link": "https://x.com/hashbreaker/status/2127043309382341010"
     }
    ],
    "world": ""
@@ -373,9 +373,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 59.5,
-   "day": 16.5,
-   "week": -10.0,
+   "yes": 59.0,
+   "day": 16.0,
+   "week": -10.5,
    "volume": 1091257,
    "closed": false,
    "disputed": true,
