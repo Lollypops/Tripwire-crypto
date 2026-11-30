@@ -1,5 +1,5 @@
 {
- "updated": 1796003401,
+ "updated": 1796003702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -297,9 +297,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 64.0,
-   "day": 21.0,
-   "week": -7.5,
+   "yes": 70.5,
+   "day": 27.5,
+   "week": -1.0,
    "volume": 1010338,
    "closed": false,
    "disputed": true,
@@ -330,9 +330,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.9,
+   "yes": 2.8,
    "day": -0.1,
-   "week": -5.6,
+   "week": -5.7,
    "volume": 4104,
    "closed": false,
    "disputed": false,
