@@ -1,5 +1,5 @@
 {
- "updated": 1796080202,
+ "updated": 1796080501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A retweet of bwesterb downplaying an unnamed attack on ML-KEM/ML-DSA, saying its cost is exponential in the security level and so no practical threat; the text is truncated and the attack itself isn't described.",
+     "level": "rumour",
+     "source": "x:@veorq",
+     "link": "https://x.com/veorq/status/2127539599698210891",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog notes that ML-KEM uses only small module ranks (2, 3, 4), so an exponential dependence on rank in some discussed lattice algorithm might not protect it. This is speculation, not a claimed break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "x:@kudinov_mikhail",
      "link": "https://x.com/kudinov_mikhail/status/2127536375201456268",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates about how someone matched a published hash to a paper title, citing last week's rumors of an LWE-related result, but reports no verified break and urges no action.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045385",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A retweet of bwesterb downplaying an unnamed attack on ML-KEM/ML-DSA, saying its cost is exponential in the security level and so no practical threat; the text is truncated and the attack itself isn't described.",
+     "level": "rumour",
+     "link": "https://x.com/veorq/status/2127539599698210891"
+    },
     {
      "summary": "A commenter on Aaronson's blog notes that ML-KEM uses only small module ranks (2, 3, 4), so an exponential dependence on rank in some discussed lattice algorithm might not protect it. This is speculation, not a claimed break.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "A commenter asks whether FrodoKEM counts as a generic lattice scheme still expected to be secure, which implies some other lattice schemes may be under threat, but the comment itself gives no evidence of a break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045392"
-    },
-    {
-     "summary": "The author says an Anthropic-attributed attack algorithm on NIST's structured-lattice standards (ML-KEM, ML-DSA) currently needs far more computation than the best known attacks, so it is no practical threat.",
-     "level": "rumour",
-     "link": "https://x.com/kudinov_mikhail/status/2127536375201456268"
     }
    ],
    "world": "Minicrypt"
@@ -348,6 +348,13 @@
  },
  "watch": [
   {
+   "expert": "Jean-Philippe Aumasson",
+   "card": "lattice",
+   "summary": "A retweet of bwesterb downplaying an unnamed attack on ML-KEM/ML-DSA, saying its cost is exponential in the security level and so no practical threat; the text is truncated and the attack itself isn't described.",
+   "link": "https://x.com/veorq/status/2127539599698210891",
+   "t": 1796080230.4747891
+  },
+  {
    "expert": "Lance Fortnow",
    "card": "lattice",
    "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
@@ -387,8 +394,8 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 8.2,
-   "day": -0.4,
-   "week": -3.6,
+   "day": -0.5,
+   "week": -3.7,
    "volume": 594320,
    "closed": false,
    "disputed": false,
@@ -400,7 +407,7 @@
    "yes": 60.5,
    "day": 1.0,
    "week": -12.0,
-   "volume": 1119500,
+   "volume": 1120026,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -455,7 +462,7 @@
    "yes": 2.1,
    "day": 0.0,
    "week": 0.0,
-   "volume": 40932,
+   "volume": 41531,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -463,10 +470,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 10.5,
+   "yes": 17.0,
    "day": 0.0,
    "week": 0.0,
-   "volume": 78674,
+   "volume": 78765,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
