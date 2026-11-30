@@ -1,5 +1,5 @@
 {
- "updated": 1796061001,
+ "updated": 1796061301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -281,6 +281,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
+     "level": "rumour",
+     "source": "https://www.schneier.com/feed/atom/",
+     "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author says an AI (Claude) apparently broke an obscure, new-ish cryptographic scheme that nobody uses. He plays down the practical impact but notes it raises the question of what else AI might break.",
      "level": "claimed",
      "source": "x:@udiWertheimer",
@@ -307,16 +314,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045238",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author amplifies unverified rumors that Anthropic may have found practical attacks on RSA-2048 and lattice-based cryptography, and lays out hypothetical consequences across the internet, finance, and crypto if the rumors prove true.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2127177130404372845",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
+     "level": "rumour",
+     "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
+    },
     {
      "summary": "The author says an AI (Claude) apparently broke an obscure, new-ish cryptographic scheme that nobody uses. He plays down the practical impact but notes it raises the question of what else AI might break.",
      "level": "claimed",
@@ -326,17 +331,19 @@
      "summary": "The author amplifies unverified rumors that Anthropic may have found practical attacks on RSA-2048 and lattice-based cryptography, and lays out hypothetical consequences across the internet, finance, and crypto if the rumors prove true.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2127177130404372845"
-    },
-    {
-     "summary": "A commenter jokingly speculates that ongoing rumours of AI breaking internet encryption could revive paper records, without reporting any specific break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045090"
     }
    ],
    "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Bruce Schneier",
+   "card": "general",
+   "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
+   "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "t": 1796061030.767476
+  },
   {
    "expert": "Daniel J. Bernstein",
    "card": "lattice",
@@ -365,7 +372,7 @@
    "yes": 8.3,
    "day": -0.1,
    "week": 3.4,
-   "volume": 586430,
+   "volume": 591780,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -376,7 +383,7 @@
    "yes": 55.5,
    "day": 14.0,
    "week": -14.0,
-   "volume": 1097687,
+   "volume": 1097913,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -431,7 +438,7 @@
    "yes": 2.8,
    "day": 0.0,
    "week": 0.0,
-   "volume": 19172,
+   "volume": 19200,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -439,7 +446,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 17.5,
+   "yes": 18.0,
    "day": 0.0,
    "week": 0.0,
    "volume": 15458,
