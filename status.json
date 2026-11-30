@@ -1,5 +1,5 @@
 {
- "updated": 1796037002,
+ "updated": 1796037302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -359,13 +359,6 @@
    "summary": "The author argues for a large, well-funded effort to attack cryptographic schemes with AI agents now, before adversaries or open-weight models can do so, but claims no actual break.",
    "link": "https://x.com/Vinod_MIT/status/2127039885064425578",
    "t": 1795960857.500767
-  },
-  {
-   "expert": "Daniel J. Bernstein",
-   "card": "lattice",
-   "summary": "The author asks a clarifying question about whether a claim that Ring-LWE structure has been exploited by fast (sometimes quantum) algorithms refers to attacks on related problems sharing some of that structure, without claiming or endorsing any new break.",
-   "link": "https://x.com/i/web/status/2126996453956465019",
-   "t": 1795950626.0665104
   }
  ],
  "markets": [
@@ -374,7 +367,7 @@
    "yes": 8.2,
    "day": -0.5,
    "week": 2.0,
-   "volume": 584010,
+   "volume": 584011,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -385,7 +378,7 @@
    "yes": 60.0,
    "day": 17.5,
    "week": -10.5,
-   "volume": 1085330,
+   "volume": 1085859,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -440,7 +433,7 @@
    "yes": 4.2,
    "day": 0.0,
    "week": 0.0,
-   "volume": 7637,
+   "volume": 8067,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
