@@ -1,5 +1,5 @@
 {
- "updated": 1796063102,
+ "updated": 1796063401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Replying to Zeynep, Nic Carter says abandoning lattice cryptography would be a big deal for the post-quantum migration and that browsers' ML-KEM-768 would have to change, but he cites no evidence of a break and explicitly downplays urgency.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127468445046346103",
+     "opus_confidence": null
+    },
+    {
      "summary": "Author relays an unconfirmed rumour that Anthropic announced a quantum algorithm giving a material speedup against lattice-based signature schemes, and says post-quantum roadmaps will likely shift to hash-based schemes and crypto-agility.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -194,16 +201,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2127422574959227009",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author says that if a linked, unspecified claim against lattice cryptography fails under scrutiny, lattice cryptographers will say they dodged another bullet. This implies a claim is under examination but gives no details and no endorsement.",
-     "level": "rumour",
-     "source": "x:@hashbreaker",
-     "link": "https://x.com/hashbreaker/status/2127420221270946094",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Replying to Zeynep, Nic Carter says abandoning lattice cryptography would be a big deal for the post-quantum migration and that browsers' ML-KEM-768 would have to change, but he cites no evidence of a break and explicitly downplays urgency.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2127468445046346103"
+    },
     {
      "summary": "Replying in a thread, the author asserts without evidence or specifics that lattice schemes were shown not to be quantum resistant (though not classically broken), and says PQ work is shifting to hash-based schemes.",
      "level": "rumour",
@@ -213,11 +218,6 @@
      "summary": "The author vaguely hints that increasingly capable AI mathematical systems are about to test the security of post-quantum cryptography, citing no specific break or evidence beyond a linked item.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2127425840375869829"
-    },
-    {
-     "summary": "The author relays an unverified Reuters report, citing anonymous sources, that Anthropic is preparing an announcement about the security of post-quantum cryptography, and expects a paper soon.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2127422574959227009"
     }
    ],
    "world": "Minicrypt"
@@ -435,7 +435,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.8,
+   "yes": 3.4,
    "day": 0.0,
    "week": 0.0,
    "volume": 19367,
@@ -446,7 +446,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 20.0,
+   "yes": 18.5,
    "day": 0.0,
    "week": 0.0,
    "volume": 39378,
