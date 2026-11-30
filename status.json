@@ -1,5 +1,5 @@
 {
- "updated": 1796068801,
+ "updated": 1796069102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
+     "level": "rumour",
+     "source": "x:@fortnow",
+     "link": "https://x.com/fortnow/status/2127492223776219312",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter argues in a debate that other people's citing of a quantum break of lattices is no reason for Bitcoin to avoid upgrading to post-quantum cryptography. He says he now favours hash-based systems, and he neither verifies nor endorses the break claim itself.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -194,16 +201,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2127484097186484545",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author dismisses the hype around a reported Anthropic lattice cryptography result as incentive-driven FUD pushed by people selling something, and does not endorse it as a real break.",
-     "level": "rumour",
-     "source": "x:@Zac_Aztec",
-     "link": "https://x.com/Zac_Aztec/status/2127479727971823811",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
+     "level": "rumour",
+     "link": "https://x.com/fortnow/status/2127492223776219312"
+    },
     {
      "summary": "Nic Carter argues in a debate that other people's citing of a quantum break of lattices is no reason for Bitcoin to avoid upgrading to post-quantum cryptography. He says he now favours hash-based systems, and he neither verifies nor endorses the break claim itself.",
      "level": "rumour",
@@ -213,11 +218,6 @@
      "summary": "Nic Carter relays Scott Aaronson's summary of a forthcoming Anthropic paper claiming RingLWE and ModuleLWE, which underpin NIST post-quantum standards, are no longer quantumly hard, with Aaronson conditioning this on the claim being correct.",
      "level": "claimed",
      "link": "https://x.com/nic_carter/status/2127484097186484545"
-    },
-    {
-     "summary": "The author dismisses the hype around a reported Anthropic lattice cryptography result as incentive-driven FUD pushed by people selling something, and does not endorse it as a real break.",
-     "level": "rumour",
-     "link": "https://x.com/Zac_Aztec/status/2127479727971823811"
     }
    ],
    "world": "Minicrypt"
@@ -338,6 +338,13 @@
  },
  "watch": [
   {
+   "expert": "Lance Fortnow",
+   "card": "lattice",
+   "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
+   "link": "https://x.com/fortnow/status/2127492223776219312",
+   "t": 1796068827.1308923
+  },
+  {
    "expert": "Bruce Schneier",
    "card": "general",
    "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
@@ -380,9 +387,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 55.5,
-   "day": 11.5,
-   "week": -17.0,
+   "yes": 57.0,
+   "day": 13.0,
+   "week": -15.5,
    "volume": 1105343,
    "closed": false,
    "disputed": true,
@@ -414,7 +421,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.8,
-   "day": -0.1,
+   "day": 0.1,
    "week": -2.5,
    "volume": 4104,
    "closed": false,
