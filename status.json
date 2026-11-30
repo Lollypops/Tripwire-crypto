@@ -1,5 +1,5 @@
 {
- "updated": 1796079601,
+ "updated": 1796079901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Aaronson's blog notes that ML-KEM uses only small module ranks (2, 3, 4), so an exponential dependence on rank in some discussed lattice algorithm might not protect it. This is speculation, not a claimed break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045391",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter asks whether FrodoKEM counts as a generic lattice scheme still expected to be secure, which implies some other lattice schemes may be under threat, but the comment itself gives no evidence of a break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045392",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author reports that an Anthropic report found no improvement in classical or quantum attacks on mainstream lattice cryptosystems and that its other findings strengthen the foundations of unstructured-lattice cryptography.",
      "level": "none",
      "source": "x:@kudinov_mikhail",
@@ -192,37 +206,23 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045385",
      "opus_confidence": null
-    },
-    {
-     "summary": "An anonymous commenter claims, without evidence or a source, that an Anthropic algorithm would weaken the lattice problem behind PQC in OpenPGP and GnuPG, while admitting it does not break them yet.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045376",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter disputes Scott Aaronson's view that Module-LWE is not post-quantum. They argue that an Anthropic algorithm with cost exp(poly(r)*polylog(n)) may matter little in practice, since NIST standards fix n and vary the rank r.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045367",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "A commenter on Aaronson's blog notes that ML-KEM uses only small module ranks (2, 3, 4), so an exponential dependence on rank in some discussed lattice algorithm might not protect it. This is speculation, not a claimed break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045391"
+    },
+    {
+     "summary": "A commenter asks whether FrodoKEM counts as a generic lattice scheme still expected to be secure, which implies some other lattice schemes may be under threat, but the comment itself gives no evidence of a break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045392"
+    },
+    {
      "summary": "The author says an Anthropic-attributed attack algorithm on NIST's structured-lattice standards (ML-KEM, ML-DSA) currently needs far more computation than the best known attacks, so it is no practical threat.",
      "level": "rumour",
      "link": "https://x.com/kudinov_mikhail/status/2127536375201456268"
-    },
-    {
-     "summary": "A commenter speculates about how someone matched a published hash to a paper title, citing last week's rumors of an LWE-related result, but reports no verified break and urges no action.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045385"
-    },
-    {
-     "summary": "An anonymous commenter claims, without evidence or a source, that an Anthropic algorithm would weaken the lattice problem behind PQC in OpenPGP and GnuPG, while admitting it does not break them yet.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045376"
     }
    ],
    "world": "Minicrypt"
@@ -387,7 +387,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 8.2,
-   "day": -0.7,
+   "day": -0.4,
    "week": -3.6,
    "volume": 594320,
    "closed": false,
@@ -398,7 +398,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 60.5,
-   "day": 0.5,
+   "day": 1.0,
    "week": -12.0,
    "volume": 1119500,
    "closed": false,
