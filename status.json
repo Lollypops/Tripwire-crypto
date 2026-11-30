@@ -1,5 +1,5 @@
 {
- "updated": 1796061301,
+ "updated": 1796061602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -164,9 +164,16 @@
    "world": ""
   },
   "lattice": {
-   "level": "green",
+   "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "Author relays an unconfirmed rumour that Anthropic announced a quantum algorithm giving a material speedup against lattice-based signature schemes, and says post-quantum roadmaps will likely shift to hash-based schemes and crypto-agility.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127460695155343640",
+     "opus_confidence": 25
+    },
     {
      "summary": "Replying in a thread, the author asserts without evidence or specifics that lattice schemes were shown not to be quantum resistant (though not classically broken), and says PQ work is shifting to hash-based schemes.",
      "level": "rumour",
@@ -194,13 +201,6 @@
      "source": "x:@hashbreaker",
      "link": "https://x.com/hashbreaker/status/2127420221270946094",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper claims improved asymptotic exponents for combinatorial attacks on random subset sum, small-key LWE (Dilithium- and Kyber-style distributions) and information set decoding, though these remain exponential-time and are not practical breaks.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/2997",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -220,7 +220,7 @@
      "link": "https://x.com/rynorhn/status/2127422574959227009"
     }
    ],
-   "world": ""
+   "world": "Minicrypt"
   },
   "PvsNP": {
    "level": "green",
@@ -281,6 +281,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author alludes to an unspecified recent event that undermines confidence in current post-quantum signature candidates. He urges blockchains to make their signature schemes modular and swappable, and expects hash-based schemes to replace ECDSA, but gives no details of any actual break.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127461220240490628",
+     "opus_confidence": 55
+    },
+    {
      "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
      "level": "rumour",
      "source": "https://www.schneier.com/feed/atom/",
@@ -307,13 +314,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=9718#comment-2045246",
      "opus_confidence": 90
-    },
-    {
-     "summary": "A commenter speculates about which cryptanalytic breakthroughs (lattice, discrete log, factoring, isogenies) are most likely and what impact each would have, without claiming any actual break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045238",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -435,7 +435,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.8,
+   "yes": 2.9,
    "day": 0.0,
    "week": 0.0,
    "volume": 19200,
