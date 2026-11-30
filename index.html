@@ -23,7 +23,6 @@
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:24px}
   .card{background:#171a21;border-radius:12px;padding:16px;border-left:8px solid #2e7d32}
   .card.amber{border-color:#f9a825} .card.amber-high{border-color:#ef6c00} .card.red{border-color:#c62828}
-  .lvl{font-weight:700;font-size:15px}
   .why{color:#9aa0a8;font-size:14px;margin:6px 0 10px}
   .ev{font-size:15px;margin:8px 0;color:#cfd3d9} .ev a{display:inline-block;padding:4px 0}
   #watch h2{margin-top:28px}
@@ -116,6 +115,14 @@
   #about .kv{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:start;margin:8px 0}
   #about .kv .dot{margin-top:6px}
   @media (max-width:560px){.status{gap:14px;padding:16px}.light{width:56px;height:56px}}
+  .fold>summary{display:inline-flex;align-items:center;gap:8px;list-style:none;cursor:pointer;background:#1c2f4d;border:1px solid #3b5c8f;color:#fff;font-weight:700;padding:10px 16px;border-radius:999px;font-size:15px}
+  .fold>summary::-webkit-details-marker{display:none}
+  .fold>summary::after{content:"\25BE"}
+  .fold[open]>summary::after{content:"\25B4"}
+  .fold>summary:hover{background:#25406a}
+  .foldbody{margin-top:14px}
+  .eli5{border-left:6px solid #3b5c8f;background:#171a21;border-radius:12px;padding:14px 16px;margin:14px 0}
+  .eli5 p{margin:0 0 8px}
 </style>
 </head>
 <body>
@@ -155,6 +162,8 @@
     <a class="chip" href="#ai">AI hacking</a>
     <a class="chip" href="#voices">Cryptographers</a>
     <a class="chip" href="#hashsmash">HashSmash</a>
+    <a class="chip" href="#thresholds">What would change this</a>
+    <a class="chip" href="#pq">Post-quantum timeline</a>
     <a class="chip" href="#tradfi">Banks and SWIFT</a>
     <a class="chip" href="#about">How this works</a>
   </div>
@@ -169,7 +178,7 @@
 <main id="worlds">
   <div class="intro">
     <h2>Which crypto world do we live in?</h2>
-    <p class="sub"><span class="badge b-expert">Expert opinion</span><span class="badge b-own">Our hypothesis</span> Five possible worlds, from worst to best for cryptography. Most experts think we live in Cryptomania, but nobody can prove it. The descriptions are our own rough estimates, not established facts. Background: <a href="https://www.quantamagazine.org/which-computational-universe-do-we-live-in-20220418/">Quanta Magazine</a>, <a href="https://blog.computationalcomplexity.org/2004/06/impagliazzos-five-worlds.html">Lance Fortnow</a>.</p>
+    <p class="sub"><span class="badge b-expert">Expert opinion</span><span class="badge b-own">Our hypothesis</span> Five possible worlds, from worst to best for cryptography. Most experts think we live in Cryptomania, but nobody can prove it. The "What it means" lines are standard definitions, simplified. The "Rate of change" and "Risks" lines are our own hypotheses about what living in that world would be like, not established facts. Background: <a href="https://www.quantamagazine.org/which-computational-universe-do-we-live-in-20220418/">Quanta Magazine</a>, <a href="https://blog.computationalcomplexity.org/2004/06/impagliazzos-five-worlds.html">Lance Fortnow</a>.</p>
   </div>
   <img class="hero" src="overview.webp" width="1200" height="675" alt="Overview of the five worlds, from Algorithmica (all crypto broken) to Cryptomania (everything works)">
 
@@ -189,8 +198,8 @@
       <div>
         <div class="n">World 2 of 5</div>
         <h3 style="color:#ffcc80">Heuristica</h3>
-        <p><b>What it means.</b> Hard problems exist in theory, but they are easy on average, so real keys still fall.</p>
-        <p><b>Rate of change.</b> Slower and patchier. Attacks get cheaper over months or years, so there is some warning. The weakest systems fall first.</p>
+        <p><b>What it means.</b> Some problems are hard in the worst case, but none is hard on average. Crypto needs average-case hardness, so it has nothing to rest on.</p>
+        <p><b>Rate of change.</b> Our guess: slower and patchier, though how fast is unknown. Attacks get cheaper over months or years, so there is some warning. The weakest systems fall first.</p>
         <p><b>Risks.</b> The same damage as Algorithmica, plus a long period of not knowing what is still safe.</p>
       </div>
     </section>
@@ -209,8 +218,8 @@
       <div>
         <div class="n">World 4 of 5</div>
         <h3 style="color:#80cbc4">Minicrypt</h3>
-        <p><b>What it means.</b> Hashes and symmetric crypto survive. Public-key crypto (RSA, elliptic curves) does not.</p>
-        <p><b>Rate of change.</b> A sharp break for signatures and web security, but a known toolkit remains. Rebuilding plausibly takes one to several years. A secret break is the biggest danger.</p>
+        <p><b>What it means.</b> One-way functions exist, so hashes, symmetric ciphers and hash-based signatures survive. Public-key encryption and key agreement (RSA, elliptic curves, Diffie-Hellman) do not.</p>
+        <p><b>Rate of change.</b> A sharp break for key exchange and web security, but a known toolkit remains, including hash-based signatures. Rebuilding plausibly takes one to several years. A secret break is the biggest danger.</p>
         <p><b>Risks.</b> Trust on open networks is lost until rebuilt. Key servers become single points of failure. Anything with an exposed public key, including old signed records and coins, is vulnerable straight away.</p>
       </div>
     </section>
@@ -219,7 +228,7 @@
       <div>
         <div class="n">World 5 of 5</div>
         <h3 style="color:#a5d6a7">Cryptomania</h3>
-        <p><b>What it means.</b> Everything works. This is the world we presume we are in.</p>
+        <p><b>What it means.</b> Public-key cryptography is possible in principle. This is the world we presume we are in. It does not mean every scheme is safe: individual schemes such as RSA, elliptic curves or lattices can still fail.</p>
         <p><b>Rate of change.</b> Gradual and manageable. Migration to post-quantum schemes follows planned timelines.</p>
         <p><b>Risks.</b> Mostly migration costs and "harvest now, decrypt later" exposure of old recorded data. The real worries are quantum computers or an attack on one specific scheme.</p>
       </div>
@@ -229,7 +238,7 @@
   <p class="sub">Not a world of its own: a proof that P = NP with no usable algorithm changes the theory, not day-to-day security. It is worth watching for a usable version.</p>
 
   <h2 style="margin-top:48px">What survives, what dies</h2>
-  <p class="sub">A rough guide. Columns run in world order: Algorithmica to Cryptomania.</p>
+  <p class="sub">A rough guide. Columns run in world order: Algorithmica to Cryptomania. "Falls" means no scheme of that type can be safe in that world. "Possible" means the world allows it, not that any particular scheme is secure.</p>
   <table class="m">
     <tr><th>Method</th>
       <th><span class="fl">Algorithmica</span><span class="sh">Alg.</span></th>
@@ -237,13 +246,13 @@
       <th><span class="fl">Pessiland</span><span class="sh">Pes.</span></th>
       <th><span class="fl">Minicrypt</span><span class="sh">Min.</span></th>
       <th><span class="fl">Cryptomania</span><span class="sh">Cry.</span></th></tr>
-    <tr><td>RSA, elliptic curves, Diffie-Hellman</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td></tr>
-    <tr><td>Lattice schemes (ML-KEM, ML-DSA)</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td></tr>
+    <tr><td>RSA, elliptic curves, Diffie-Hellman</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Possible</td></tr>
+    <tr><td>Lattice schemes (ML-KEM, ML-DSA)</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Possible</td></tr>
     <tr><td>Hash-based signatures</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td><td class="s">Holds</td></tr>
     <tr><td>SHA-256 and other hashes</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td><td class="s">Holds</td></tr>
     <tr><td>AES and symmetric ciphers</td><td class="f">Falls</td><td class="f">Falls</td><td class="f">Falls</td><td class="s">Holds</td><td class="s">Holds</td></tr>
   </table>
-  <p>First to go: RSA and elliptic curves. Last line of defence: hashes and AES.</p>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> A plausible ordering, not an established one: RSA and elliptic curves have the thinnest margin, hashes and AES the widest.</p>
 </main>
 
 <section id="ai">
@@ -308,6 +317,13 @@
 
 <section id="hashsmash" style="padding:16px 0 24px">
   <h2>HashSmash: how far AI has pushed attacks on hashes</h2>
+  <div class="eli5">
+    <p><b>The simple version</b></p>
+    <p>A hash is a machine that squashes any file into a tiny fingerprint. Nobody should be able to find two different files with the same fingerprint, because then one could be swapped for the other unnoticed. Bitcoin leans on this fingerprint machine.</p>
+    <p>Inside the machine there are 64 steps, a bit like a 64-step maze. HashSmash is a contest where people and AI helpers look for shortcuts through the maze. So far the shortcuts only get through the first 40 steps, and even those are far too slow to actually use. A shortcut through all 64 would be the thing to worry about.</p>
+    <p>So we watch one number: how many steps of the maze someone has found a shortcut for.</p>
+  </div>
+  <p><b>Latest on the board (read 29 November 2026):</b> attacks reach 40 of 64 steps. No real break.</p>
   <p class="sub">Hashes such as SHA-256 are the last line of defence in the worlds above, and they sit under Bitcoin's mining and addresses. HashSmash is an open competition, launched on 5 October 2026 by Eigen Labs and Shielded Labs (the Zcash organisation), for humans and AI agents to attack SHA-256, SHA-3, BLAKE3 and Poseidon. Each attack must say what it defeats and what it costs. An AI judge reviews it first, then expert cryptographers, and the results are public. The platform is Yukon, and its live board is at <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">yukon.org/hashsmash</a>.</p>
   <div style="border-left:6px solid #f9a825;background:#171a21;border-radius:12px;padding:14px 16px;margin:14px 0">
     <p style="margin:0 0 8px"><span class="badge b-primary">Primary source</span><span class="badge b-claim">Unverified claim</span><b>Latest progress</b> (the board as we read it on 29 November 2026)</p>
@@ -321,30 +337,32 @@
   <p class="cap">Sources: <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">the HashSmash board</a>, read on 29 November 2026; <a href="https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html" target="_blank" rel="noopener">EternaX write-up</a> by one of the filers, 21 October 2026, which is a secondary source we could not check against the competition board; <a href="https://asic.tools/en/news/hashsmash-ai-cryptanalysis-sha256-public-competition/" target="_blank" rel="noopener">asic.tools report on the launch</a>. The board publishes its scoring rule but, on the page we read, no prize or end-date details, and it shows rounds rather than steps, so we have treated the two as the same count. Not advice.</p>
 </section>
 
-<section id="tradfi">
-  <h2>Crypto versus the banking system (SWIFT)</h2>
-  <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
+<section id="thresholds" style="padding:16px 0 24px">
+  <h2>What would change our assessment</h2>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> Thresholds set in advance, so we react to evidence and not to headlines. Each rung needs more proof than the one before. The thresholds differ by primitive, because a break means something different for RSA, a curve, a hash or a lattice scheme.</p>
   <table class="cmp">
-    <tr><th></th><th>Crypto (Bitcoin, Ethereum)</th><th>Banks and SWIFT</th></tr>
-    <tr><td>What moves</td><td>Coins, recorded on a public ledger</td><td>Payment messages. The money itself settles through correspondent banks and central banks.</td></tr>
-    <tr><td>What proves a payment is real</td><td>A digital signature from the owner's key, checked by anyone</td><td>Signed and encrypted messages between banks, backed by certificates and hardware security modules, plus legal agreements and reconciliation</td></tr>
-    <tr><td>Maths it depends on</td><td>Elliptic curves (secp256k1) and hashes</td><td>Public-key cryptography, historically RSA. SWIFT's PKI uses asymmetric keys for signing and encryption.</td></tr>
-    <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, reverse and reconcile, provided the money has not already left their reach (see the exit problem below). Slower and messier, not immune.</td></tr>
-    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A post-quantum-ready release is reported for the end of July 2027 (see the schedule below).</td></tr>
-    <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, reverse or reconcile</td></tr>
+    <tr><th>Rung</th><th>What has happened</th><th>What we do</th><th>Colour</th></tr>
+    <tr><td>1. Investigate</td><td>An unverified claim of a mathematical breakthrough.</td><td>Find the source, read what is actually claimed.</td><td>Amber</td></tr>
+    <tr><td>2. Elevated monitoring</td><td>An independently reproduced improvement against a reduced or restricted version (fewer rounds, smaller sizes).</td><td>Watch the people and boards involved closely.</td><td>Amber</td></tr>
+    <tr><td>3. Material warning</td><td>A verified, substantial cut in the security of the full-strength scheme.</td><td>Start checking our own exposure and migration plans.</td><td>Amber-high</td></tr>
+    <tr><td>4. Critical warning</td><td>An attack that is economically feasible against a deployed scheme.</td><td>Assume exposed keys are at risk.</td><td>Red, set by hand</td></tr>
+    <tr><td>5. Confirmed threat</td><td>Verified exploitation in the wild.</td><td>Act on it.</td><td>Red, set by hand</td></tr>
   </table>
-  <p class="sub"><b>A note on the numbers.</b> Not every figure here is current. A SWIFT security guide from 2020 described 2048-bit RSA keys held in hardware security modules to sign transactions. That is the 2020 picture, and SWIFT has probably updated it since. We have not verified what it uses today. Also, "256-bit" is a yardstick for symmetric ciphers and elliptic curves, so it is not a fair way to describe an RSA-based setup.</p>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> <b>What is reported on the upgrade.</b> Several industry sources say SWIFT has put its members on a path towards post-quantum readiness, and one reports a mandatory release of SwiftNet 8.0, enabled for post-quantum cryptography, planned for the end of July 2027. These are secondary reports, so check SWIFT's own announcements before relying on them.</p>
-  <h3 style="font-size:22px;margin-top:28px">How the maths worlds change the picture</h3>
+  <h3 style="font-size:20px;margin-top:24px">What each rung looks like, by primitive</h3>
   <table class="cmp">
-    <tr><th>World</th><th>Banks and SWIFT messaging</th><th>Bitcoin-style crypto</th></tr>
-    <tr><td>Cryptomania</td><td>Message signing and encryption hold. The usual work is migrating to post-quantum versions on schedule.</td><td>Signatures hold, with the same migration work ahead.</td></tr>
-    <tr><td>Minicrypt</td><td>The signing and key-exchange layers lose their maths. Hashes and symmetric ciphers hold, so the system would need pre-shared keys and hardware-based trust to carry on.</td><td>Signatures fail, so coins with exposed public keys can be stolen. A hash-based fork is the fix.</td></tr>
-    <tr><td>Algorithmica and Heuristica</td><td>Almost every layer fails, so the system falls back to physical and institutional trust.</td><td>Almost everything fails, including hash-based defences.</td></tr>
+    <tr><th>Primitive</th><th>Rung 2</th><th>Rung 3</th><th>Rung 4</th></tr>
+    <tr><td>RSA</td><td>A faster factoring method, reproduced on moduli well below 2048 bits.</td><td>A verified method that cuts the cost of attacking 2048-bit keys below their rated level (about 2<sup>112</sup> operations).</td><td>A 2048-bit key factored, or an attack cost within reach of a funded attacker.</td></tr>
+    <tr><td>Elliptic curves, including secp256k1</td><td>Faster discrete logs on small or special curves, reproduced.</td><td>A verified method that cuts the cost of attacking a 256-bit curve below its rated level (about 2<sup>128</sup>).</td><td>A real private key recovered from a public key.</td></tr>
+    <tr><td>Hashes (SHA-256)</td><td>The HashSmash frontier moves to more rounds than today (40 of 64), reproduced.</td><td>Collisions or preimages on most rounds, or a cost below the rated 2<sup>128</sup> for collisions.</td><td>A practical full-strength collision or preimage.</td></tr>
+    <tr><td>Lattice schemes (ML-KEM, ML-DSA)</td><td>A reproduced improvement against reduced-size or closely related problems.</td><td>The standard parameter sets fall below their stated security category.</td><td>Practical key recovery on a standard parameter set.</td></tr>
+    <tr><td>P vs NP, general</td><td>A proof or algorithm that independent experts judge plausible.</td><td>A usable algorithm for a class of hard problems.</td><td>It breaks a deployed scheme.</td></tr>
   </table>
-  <p class="sub">The difference is not the maths, it is what surrounds it. Banks add hardware, closed networks, legal agreements and the ability to pause and reverse payments. Bitcoin has only the maths.</p>
+  <p class="sub">The rated levels are the standard strength estimates for these key sizes. Quantum computers are tracked separately, through the betting markets and the migration timeline. Amber and amber-high come from the automated reading of public posts, which can misjudge. Red is always set by hand.</p>
+</section>
 
-  <h3 style="font-size:22px;margin-top:28px">The migration schedule</h3>
+<section id="pq" style="padding:16px 0 24px">
+  <h2>The post-quantum migration timeline</h2>
+  <p class="sub">This is a schedule for moving to quantum-safe maths, not a forecast of when anything breaks. It applies to crypto and to banks alike, and it shows how long the fix takes once the work starts.</p>
   <table class="cmp">
     <tr><th>When</th><th>What</th></tr>
     <tr><td>2024</td><td>NIST finalised its first three post-quantum standards.</td></tr>
@@ -358,6 +376,30 @@
     <tr><td>2035</td><td>Full disallowance of RSA and elliptic curves targeted under the draft NIST schedule.</td></tr>
   </table>
   <p class="sub">Two cautions. The SWIFT dates are a plan reported by a security vendor, Keyfactor, so check SWIFT's own announcements before relying on them. And the NIST 2030 and 2035 dates come from a draft document, so they may change. Also, only a small share of institutions have started serious migration, and one unprepared counterparty is a risk to the others.</p>
+</section>
+
+<section id="tradfi">
+  <h2>Crypto versus the banking system (SWIFT)</h2>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
+  <table class="cmp">
+    <tr><th></th><th>Crypto (Bitcoin, Ethereum)</th><th>Banks and SWIFT</th></tr>
+    <tr><td>What moves</td><td>Coins, recorded on a public ledger</td><td>Payment messages. The money itself settles through correspondent banks and central banks.</td></tr>
+    <tr><td>What proves a payment is real</td><td>A digital signature from the owner's key, checked by anyone</td><td>Signed and encrypted messages between banks, backed by certificates and hardware security modules, plus legal agreements and reconciliation</td></tr>
+    <tr><td>Maths it depends on</td><td>Elliptic curves (secp256k1) and hashes</td><td>Public-key cryptography, historically RSA. SWIFT's PKI uses asymmetric keys for signing and encryption.</td></tr>
+    <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, reverse and reconcile, provided the money has not already left their reach (see the exit problem below). Slower and messier, not immune.</td></tr>
+    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A post-quantum-ready release is reported for the end of July 2027 (see the post-quantum timeline above).</td></tr>
+    <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, reverse or reconcile</td></tr>
+  </table>
+  <p class="sub"><b>A note on the numbers.</b> Not every figure here is current. A SWIFT security guide from 2020 described 2048-bit RSA keys held in hardware security modules to sign transactions. That is the 2020 picture, and SWIFT has probably updated it since. We have not verified what it uses today. Also, "256-bit" is a yardstick for symmetric ciphers and elliptic curves, so it is not a fair way to describe an RSA-based setup.</p>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> <b>What is reported on the upgrade.</b> Several industry sources say SWIFT has put its members on a path towards post-quantum readiness, and one reports a mandatory release of SwiftNet 8.0, enabled for post-quantum cryptography, planned for the end of July 2027. These are secondary reports, so check SWIFT's own announcements before relying on them.</p>
+  <h3 style="font-size:22px;margin-top:28px">How the maths worlds change the picture</h3>
+  <table class="cmp">
+    <tr><th>World</th><th>Banks and SWIFT messaging</th><th>Bitcoin-style crypto</th></tr>
+    <tr><td>Cryptomania</td><td>Message signing and encryption hold. The usual work is migrating to post-quantum versions on schedule.</td><td>Signatures hold, with the same migration work ahead.</td></tr>
+    <tr><td>Minicrypt</td><td>The signing and key-exchange layers lose their maths. Hashes and symmetric ciphers hold, so the system would need pre-shared keys and hardware-based trust to carry on.</td><td>Signatures fail, so coins with exposed public keys can be stolen. A hash-based fork is the fix.</td></tr>
+    <tr><td>Algorithmica and Heuristica</td><td>Almost every layer fails, so the system falls back to physical and institutional trust.</td><td>Almost everything fails, including hash-based defences.</td></tr>
+  </table>
+  <p class="sub">The difference is not the maths, it is what surrounds it. Banks add hardware, closed networks, legal agreements and the ability to pause and reverse payments. Bitcoin has only the maths.</p>
 
   <h3 style="font-size:22px;margin-top:28px">Where the real risk probably sits</h3>
   <p>History says the messaging maths is not where SWIFT has been attacked. In the 2016 Bangladesh Bank theft, reporting says <i>the attackers did not break SWIFT's cryptography</i>. They reached the terminals that connected to SWIFT, and sent messages that the system accepted because they came from the bank's own environment. SWIFT's chief executive said at the time that SWIFT's network, software and core messaging services were not compromised.</p>
@@ -443,8 +485,6 @@
   <p>A living record of our thinking on online financial threats and systems. It starts with a live watch on the maths behind online security: if that maths breaks, money can be taken and it cannot be got back.</p>
   <h3>The question</h3>
   <p>As AI advances, which financial systems become vulnerable first, how quickly can they adapt, and where does irreversible loss sit?</p>
-  <h3>What is on the page</h3>
-  <p><b>Is it safe today?</b> A live traffic light, the latest posts from tracked cryptographers, and betting-market odds. <b>What could break?</b> Five possible futures, how AI could speed things up, and the HashSmash progress board. <b>Where is my money exposed?</b> How crypto and the banking system (SWIFT) fail differently.</p>
   <h3>How the live signal works</h3>
   <p>A small computer reads public posts from a list of cryptographers and researchers every few minutes. One AI model screens them, a stronger one judges whether the post claims a real break, and a third double-checks. Watchers also track Google's key setup and the HashSmash board. Alerts go to a phone. The colour comes from the strongest signal across the cards.</p>
   <div class="kv"><span class="dot"></span><span><b>Green, calm.</b> Nobody credible has said anything is breaking.</span>
@@ -516,7 +556,7 @@ async function load(){
 }
 load(); setInterval(load, 60000);
 (function(){
-  const G = {live:"live", markets:"live", worlds:"break", ai:"break", voices:"break", hashsmash:"break", tradfi:"exposed", about:"about"};
+  const G = {live:"live", markets:"live", worlds:"break", ai:"break", voices:"break", hashsmash:"break", thresholds:"break", pq:"break", tradfi:"exposed", about:"about"};
   const ids = Object.keys(G);
   function spy(){
     let cur = "live";
@@ -525,6 +565,19 @@ load(); setInterval(load, 60000);
     document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("on", a.dataset.g === G[cur]));
   }
   addEventListener("scroll", spy, {passive:true}); addEventListener("resize", spy); spy();
+})();
+(function(){
+  const FOLD = {worlds:[2,"Show the five worlds"], voices:[2,"Show what each said"], hashsmash:[3,"Show the full detail"], thresholds:[2,"Show the thresholds"], pq:[2,"Show the timeline"], tradfi:[2,"Show the comparison"], about:[2,"Read more"]};
+  for (const id in FOLD){
+    const el = document.getElementById(id); if (!el) continue;
+    const kids = Array.from(el.children), n = FOLD[id][0], label = FOLD[id][1];
+    if (kids.length <= n) continue;
+    const d = document.createElement("details"); d.className = "fold";
+    const s = document.createElement("summary"); s.textContent = label; d.appendChild(s);
+    const body = document.createElement("div"); body.className = "foldbody";
+    kids.slice(n).forEach(k => body.appendChild(k)); d.appendChild(body); el.appendChild(d);
+    d.addEventListener("toggle", () => { s.textContent = d.open ? "Hide" : label; });
+  }
 })();
 </script>
 </body>
