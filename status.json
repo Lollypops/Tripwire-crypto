@@ -1,5 +1,5 @@
 {
- "updated": 1796072101,
+ "updated": 1796072401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -168,6 +168,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author relays a secondhand Guardian report that Anthropic found a quantum attack on ML-KEM, supposedly by prompting Claude. No technical details or verification are given, and the author only reacts with surprise.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2127506815529467925",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog discusses a reported AI-assisted result giving quasi-polynomial quantum algorithms for small-rank module lattices. They question the disclosure process and whether the AI was fed the answer, but do not verify or endorse the result.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -194,16 +201,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2127493248608538659",
      "opus_confidence": 60
-    },
-    {
-     "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
-     "level": "rumour",
-     "source": "x:@fortnow",
-     "link": "https://x.com/fortnow/status/2127492223776219312",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author relays a secondhand Guardian report that Anthropic found a quantum attack on ML-KEM, supposedly by prompting Claude. No technical details or verification are given, and the author only reacts with surprise.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2127506815529467925"
+    },
     {
      "summary": "A commenter on Aaronson's blog discusses a reported AI-assisted result giving quasi-polynomial quantum algorithms for small-rank module lattices. They question the disclosure process and whether the AI was fed the answer, but do not verify or endorse the result.",
      "level": "claimed",
@@ -213,11 +218,6 @@
      "summary": "A blog pingback quotes Scott Aaronson calling a quantum attack on ModuleLWE-based systems a huge cryptanalysis development, but not an imminent danger because it needs a quantum computer, has huge constants, and these systems are not used in isolation.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045351"
-    },
-    {
-     "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
-     "level": "rumour",
-     "link": "https://x.com/fortnow/status/2127492223776219312"
     }
    ],
    "world": "Minicrypt"
@@ -442,7 +442,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.8,
+   "yes": 1.7,
    "day": 0.0,
    "week": 0.0,
    "volume": 31243,
