@@ -1,5 +1,5 @@
 {
- "updated": 1796047801,
+ "updated": 1796048101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -114,6 +114,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A reply says a hash preimage 'has been found', but it names no hash function, gives no evidence, and the text is truncated, so it could refer to a puzzle or be a joke rather than a real break.",
+     "level": "rumour",
+     "source": "x:@kudinov_mikhail",
+     "link": "https://x.com/kudinov_mikhail/status/2127403976379469932",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ordinary commenter predicts, without evidence, that frontier AI labs will be confirmed to have methods that break SHA256 and other common cryptography.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -140,16 +147,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3056",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper presents MechCrypto, an LLM-agent cryptanalysis tool that reports 23 Critical findings across 119 first-round NGCC candidates, including a zero-search collision in the MEGASCON AVX-512 S-box. These are flaws in new competition submissions, not breaks of deployed standards such as RSA, ECC, or established hashes.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3050",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A reply says a hash preimage 'has been found', but it names no hash function, gives no evidence, and the text is truncated, so it could refer to a puzzle or be a joke rather than a real break.",
+     "level": "rumour",
+     "link": "https://x.com/kudinov_mikhail/status/2127403976379469932"
+    },
     {
      "summary": "An ordinary commenter predicts, without evidence, that frontier AI labs will be confirmed to have methods that break SHA256 and other common cryptography.",
      "level": "rumour",
@@ -371,7 +376,7 @@
    "yes": 59.5,
    "day": 19.5,
    "week": -8.0,
-   "volume": 1089093,
+   "volume": 1089828,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
