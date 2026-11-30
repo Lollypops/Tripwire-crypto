@@ -1,5 +1,5 @@
 {
- "updated": 1796074502,
+ "updated": 1796074801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author claims to have a proof that P=NP, with a paper and LEAN formalization committed via a SHAvite-3 hash, but the hash value is empty and nothing is verifiable, so it reads as a probable joke or troll.",
+     "level": "claimed",
+     "source": "x:@CryptoOrrDun",
+     "link": "https://x.com/CryptoOrrDun/status/2127516519240233272",
+     "opus_confidence": null
+    },
+    {
      "summary": "A blog commenter speculates about P vs NP outcomes, such as a non-constructive proof of P=NP or a practical quasi-polynomial algorithm if P!=NP, without claiming any actual result or break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -258,16 +265,14 @@
      "source": "x:883024018009456640",
      "link": "https://x.com/i/web/status/2126754836674760908",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter gives a general explanation that factoring is in NP and coNP, so it is not believed NP-complete and could be in P even if P\u2260NP; it reports no break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2044960",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author claims to have a proof that P=NP, with a paper and LEAN formalization committed via a SHAvite-3 hash, but the hash value is empty and nothing is verifiable, so it reads as a probable joke or troll.",
+     "level": "claimed",
+     "link": "https://x.com/CryptoOrrDun/status/2127516519240233272"
+    },
     {
      "summary": "A blog commenter speculates about P vs NP outcomes, such as a non-constructive proof of P=NP or a practical quasi-polynomial algorithm if P!=NP, without claiming any actual result or break.",
      "level": "rumour",
@@ -384,7 +389,7 @@
    "yes": 8.3,
    "day": -1.6,
    "week": -3.6,
-   "volume": 594199,
+   "volume": 594209,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -395,7 +400,7 @@
    "yes": 58.0,
    "day": 2.5,
    "week": -14.5,
-   "volume": 1110585,
+   "volume": 1111391,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
