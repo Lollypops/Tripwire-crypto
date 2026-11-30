@@ -1,10 +1,17 @@
 {
- "updated": 1796051401,
+ "updated": 1796051701,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author criticizes the handling of a disclosure that let rumors of an RSA break spread, including via Elon Musk, but gives no evidence of an actual break and does not urge action.",
+     "level": "rumour",
+     "source": "x:@udiWertheimer",
+     "link": "https://x.com/udiWertheimer/status/2127419395035086972",
+     "opus_confidence": null
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog notes that a rumour about RSA-2048 being broken is still circulating, advises staying calm and practicing crypto-agility, and links to a report on the rumour.",
      "level": "rumour",
@@ -32,16 +39,14 @@
      "source": "x:@udiWertheimer",
      "link": "https://x.com/udiWertheimer/status/2127138996148961447",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author relays an unverified rumour, said to have reached Elon Musk, that a frontier AI lab has cracked RSA-2048, and expresses shock at how surreal the news cycle is, without urging action or verifying the claim.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2127124333017645517",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author criticizes the handling of a disclosure that let rumors of an RSA break spread, including via Elon Musk, but gives no evidence of an actual break and does not urge action.",
+     "level": "rumour",
+     "link": "https://x.com/udiWertheimer/status/2127419395035086972"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog notes that a rumour about RSA-2048 being broken is still circulating, advises staying calm and practicing crypto-agility, and links to a report on the rumour.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "The author asks a hypothetical question about the impact if RSA-2048 were cracked, linking to unseen content, with no concrete evidence of a break and no clear urging of action.",
      "level": "rumour",
      "link": "https://x.com/imjustnewatai/status/2127235107266416832"
-    },
-    {
-     "summary": "A blog commenter says Elon Musk now cosigns an unverified claim that a frontier AI lab has cracked 2048-bit RSA, with no technical details, only a link to a tweet.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045222"
     }
    ],
    "world": "Minicrypt"
@@ -358,7 +358,7 @@
    "yes": 8.3,
    "day": -0.1,
    "week": 3.4,
-   "volume": 585432,
+   "volume": 585787,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -369,7 +369,7 @@
    "yes": 59.5,
    "day": 16.5,
    "week": -10.0,
-   "volume": 1091051,
+   "volume": 1091257,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -399,9 +399,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.0,
-   "day": -0.4,
-   "week": -2.2,
+   "yes": 2.8,
+   "day": -0.7,
+   "week": -2.5,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -432,7 +432,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 16.0,
+   "yes": 16.5,
    "day": 0.0,
    "week": 0.0,
    "volume": 14871,
