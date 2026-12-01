@@ -1,5 +1,5 @@
 {
- "updated": 1796106002,
+ "updated": 1796106301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Lindell says an unnamed lattice result that some dismissed as uninteresting is actually very important for understanding the problems post-quantum cryptography relies on, but he does not claim a break or urge any action.",
+     "level": "rumour",
+     "source": "x:@LindellYehuda",
+     "link": "https://x.com/LindellYehuda/status/2127647919620698341",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author quotes CIRG saying its report's findings strengthen the theoretical foundation for unstructured-lattice cryptography and support its post-quantum security, which signals reassurance and no break.",
      "level": "none",
      "source": "x:@LindellYehuda",
@@ -199,16 +206,14 @@
      "source": "x:@fortnow",
      "link": "https://x.com/fortnow/status/2127592823109116282",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter thanks Scott for a clarification and asks for a PQC expert's view on lattice security parameters in light of an unspecified 'Anthropic result', which suggests some development but gives no details or claim of a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045443",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Lindell says an unnamed lattice result that some dismissed as uninteresting is actually very important for understanding the problems post-quantum cryptography relies on, but he does not claim a break or urge any action.",
+     "level": "rumour",
+     "link": "https://x.com/LindellYehuda/status/2127647919620698341"
+    },
     {
      "summary": "Noah Stephens-Davidowitz says a new quantum algorithm result against Module-LWE, which he says Anthropic brought to a workshop, does not break ML-KEM-512 or any low-rank parameters. He calls it galactic even for Ring-LWE and objects to claims that Module-LWE is no longer quantumly hard.",
      "level": "claimed",
@@ -218,11 +223,6 @@
      "summary": "Nic Carter dismisses claims that lattice cryptography has been broken, saying the purported attack needs far more operations than there are atoms in the observable universe and that the claims come from Anthropic marketing.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2127601604190773498"
-    },
-    {
-     "summary": "A commenter thanks Scott for a clarification and asks for a PQC expert's view on lattice security parameters in light of an unspecified 'Anthropic result', which suggests some development but gives no details or claim of a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045443"
     }
    ],
    "world": "Minicrypt"
@@ -348,6 +348,13 @@
  },
  "watch": [
   {
+   "expert": "Yehuda Lindell",
+   "card": "lattice",
+   "summary": "Lindell says an unnamed lattice result that some dismissed as uninteresting is actually very important for understanding the problems post-quantum cryptography relies on, but he does not claim a break or urge any action.",
+   "link": "https://x.com/LindellYehuda/status/2127647919620698341",
+   "t": 1796106030.4711964
+  },
+  {
    "expert": "Vinod Vaikuntanathan",
    "card": "lattice",
    "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
@@ -421,7 +428,7 @@
    "yes": 47.5,
    "day": -10.0,
    "week": -18.5,
-   "volume": 1146170,
+   "volume": 1146790,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
