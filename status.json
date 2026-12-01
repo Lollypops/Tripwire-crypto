@@ -1,5 +1,5 @@
 {
- "updated": 1796110201,
+ "updated": 1796110502,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -415,7 +415,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 6.0,
-   "day": -3.2,
+   "day": -2.3,
    "week": -7.6,
    "volume": 638055,
    "closed": false,
@@ -426,7 +426,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 43.5,
-   "day": -17.5,
+   "day": -16.5,
    "week": -22.5,
    "volume": 1148688,
    "closed": false,
@@ -458,9 +458,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.2,
+   "yes": 3.1,
    "day": 0.4,
-   "week": -2.0,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -481,18 +481,18 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.2,
-   "day": -4.8,
+   "day": -7.1,
    "week": 0.0,
    "volume": 60130,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 18.5,
-   "day": -9.0,
+   "day": -6.5,
    "week": 0.0,
    "volume": 118084,
    "closed": false,
