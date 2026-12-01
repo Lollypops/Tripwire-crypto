@@ -1,5 +1,5 @@
 {
- "updated": 1796138101,
+ "updated": 1796138401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -388,13 +388,6 @@
    "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
    "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
    "t": 1796061030.767476
-  },
-  {
-   "expert": "Daniel J. Bernstein",
-   "card": "lattice",
-   "summary": "The author says that if a linked, unspecified claim against lattice cryptography fails under scrutiny, lattice cryptographers will say they dodged another bullet. This implies a claim is under examination but gives no details and no endorsement.",
-   "link": "https://x.com/hashbreaker/status/2127420221270946094",
-   "t": 1796051730.0091813
   }
  ],
  "markets": [
