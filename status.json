@@ -1,5 +1,5 @@
 {
- "updated": 1796084401,
+ "updated": 1796084701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Tessaro retweets Chris Peikert, who says Anthropic's lattice cryptography papers are now public and he will discuss them. The visible text makes no claim of a break, and the retweet is not an endorsement.",
+     "level": "none",
+     "source": "x:@StefanoMTessaro",
+     "link": "https://x.com/StefanoMTessaro/status/2127557578280608205",
+     "opus_confidence": null
+    },
+    {
      "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
      "level": "claimed",
      "source": "x:@Vinod_MIT",
@@ -198,13 +205,6 @@
      "level": "none",
      "source": "x:@kudinov_mikhail",
      "link": "https://x.com/kudinov_mikhail/status/2127545831402127792",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author dismisses recent rumours of a quantum break of lattice cryptography as unfounded, saying the work is only theoretically interesting with galactic constants and not a real break.",
-     "level": "rumour",
-     "source": "x:@Zac_Aztec",
-     "link": "https://x.com/Zac_Aztec/status/2127542402718007584",
      "opus_confidence": null
     }
    ],
