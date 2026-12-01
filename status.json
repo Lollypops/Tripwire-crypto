@@ -1,5 +1,5 @@
 {
- "updated": 1796144701,
+ "updated": 1796145001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter quotes Scott Aaronson's claim that AI labs hold unverified 'bombshells' and questions whether Anthropic's quasi-polynomial quantum lattice result is the one meant, or whether another result is still to come.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045519",
+     "opus_confidence": null
+    },
+    {
      "summary": "Yehuda Lindell says a result from Anthropic changes understanding of some lattice-based cryptography, but it would need a quantum computer that doesn't exist and isn't practical against current standards.",
      "level": "claimed",
      "source": "x:@LindellYehuda",
@@ -199,16 +206,14 @@
      "source": "x:@kudinov_mikhail",
      "link": "https://x.com/kudinov_mikhail/status/2127673066268307748",
      "opus_confidence": null
-    },
-    {
-     "summary": "Lattice cryptographer Noah Stephens-Davidowitz says a new quantum algorithm against structured lattice problems (relevant to ML-KEM) means less confidence in the standards, but its current form is galactic, with dimensions above 2^{10,000}, and it is not yet fully understood.",
-     "level": "credible",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045466",
-     "opus_confidence": 65
     }
    ],
    "research": [
+    {
+     "summary": "A commenter quotes Scott Aaronson's claim that AI labs hold unverified 'bombshells' and questions whether Anthropic's quasi-polynomial quantum lattice result is the one meant, or whether another result is still to come.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045519"
+    },
     {
      "summary": "Yehuda Lindell says a result from Anthropic changes understanding of some lattice-based cryptography, but it would need a quantum computer that doesn't exist and isn't practical against current standards.",
      "level": "claimed",
@@ -218,11 +223,6 @@
      "summary": "A pingback from a crypto news site says Scott Aaronson was aware of supposed Anthropic quantum lattice algorithm research, but gives no details, verification or sign that he is concerned.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045508"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog argues that ML-KEM and ML-DSA security depends on the work factors at the fixed standardised parameters rather than on asymptotic hardness, and says they might need replacing only if the current news signals continuing attack improvements.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045482"
     }
    ],
    "world": "Minicrypt"
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter argues that Anthropic hyped a theoretical result as a threat to internet security, although it poses no danger to cryptography currently in use, and that this caused unwarranted panic.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045513",
+     "opus_confidence": null
+    },
+    {
      "summary": "Scott Aaronson says, relaying what crypto colleagues told him, that an AI seriously undermined the security case for NIST's post-quantum standards. He stresses it is not a practical break and expects an AI to find an exploitable vulnerability eventually.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -316,13 +323,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/631",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims new polynomial-time and quasi-polynomial attacks on PKP and PEP over extension fields, invalidating PEP over extension fields in most scenarios and affecting post-quantum signature schemes like PERK and SETH.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/1711",
      "opus_confidence": null
     }
    ],
@@ -412,13 +412,13 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 45.5,
-   "day": -11.5,
+   "day": -10.0,
    "week": -24.0,
    "volume": 1162209,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "red"
+   "flag": "amber"
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
@@ -444,8 +444,8 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": -0.7,
+   "yes": 2.0,
+   "day": -0.8,
    "week": -3.5,
    "volume": 4144,
    "closed": false,
