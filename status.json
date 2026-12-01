@@ -1,5 +1,5 @@
 {
- "updated": 1796132401,
+ "updated": 1796132702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author clarifies that his earlier 'HOLY SHIT' reaction was about progress on the matrix multiplication exponent and circuit lower bounds making a P\u2260NP proof look realistic, not about any break of RSA or other cryptography.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045503",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on a post titled 'HOLY SHIT...' asks Scott Aaronson how likely P = NP now is, which hints at a surprising result but gives no claim, evidence or details.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -257,13 +264,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045156",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates whether NP\u2229co-NP = P might be resolved first, as a possible source of unspecified 'bombshells' that could break encryption; it is hypothetical, with no claim of an actual break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2045127",
      "opus_confidence": null
     }
    ],
@@ -403,7 +403,7 @@
    "yes": 5.9,
    "day": -2.3,
    "week": -2.0,
-   "volume": 641011,
+   "volume": 641086,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -414,7 +414,7 @@
    "yes": 44.5,
    "day": -15.0,
    "week": -26.5,
-   "volume": 1157641,
+   "volume": 1158261,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -445,8 +445,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
-   "day": -1.0,
-   "week": -6.6,
+   "day": -0.9,
+   "week": -6.5,
    "volume": 4144,
    "closed": false,
    "disputed": false,
