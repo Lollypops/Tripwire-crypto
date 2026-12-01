@@ -1,5 +1,5 @@
 {
- "updated": 1796129701,
+ "updated": 1796130001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -395,13 +395,6 @@
    "summary": "The author says that if a linked, unspecified claim against lattice cryptography fails under scrutiny, lattice cryptographers will say they dodged another bullet. This implies a claim is under examination but gives no details and no endorsement.",
    "link": "https://x.com/hashbreaker/status/2127420221270946094",
    "t": 1796051730.0091813
-  },
-  {
-   "expert": "Ari Paul",
-   "card": "general",
-   "summary": "Ari Paul asserts that cryptographic primitives are falling quickly and that RSA, elliptic curve and other popular cryptography face a non-trivial risk of imminent breakage from math advances, without citing a specific break.",
-   "link": "https://x.com/AriDavidPaul/status/2127380150866133300?a=50yBaLJD_kmG_FxrMPc&s=19",
-   "t": 1796043335.7372272
   }
  ],
  "markets": [
