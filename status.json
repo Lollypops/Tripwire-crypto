@@ -1,5 +1,5 @@
 {
- "updated": 1796116501,
+ "updated": 1796116802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -402,13 +402,6 @@
    "summary": "Ari Paul asserts that cryptographic primitives are falling quickly and that RSA, elliptic curve and other popular cryptography face a non-trivial risk of imminent breakage from math advances, without citing a specific break.",
    "link": "https://x.com/AriDavidPaul/status/2127380150866133300?a=50yBaLJD_kmG_FxrMPc&s=19",
    "t": 1796043335.7372272
-  },
-  {
-   "expert": "imjustnewatai",
-   "card": "RSA",
-   "summary": "The author asks a hypothetical question about the impact if RSA-2048 were cracked, linking to unseen content, with no concrete evidence of a break and no clear urging of action.",
-   "link": "https://x.com/imjustnewatai/status/2127235107266416832",
-   "t": 1796030133.5340493
   }
  ],
  "markets": [
@@ -437,8 +430,8 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.7,
-   "day": -2.3,
-   "week": -1.5,
+   "day": -2.2,
+   "week": -1.4,
    "volume": 3296,
    "closed": false,
    "disputed": false,
@@ -459,7 +452,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
-   "day": -1.2,
+   "day": -1.1,
    "week": -3.1,
    "volume": 4144,
    "closed": false,
