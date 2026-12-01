@@ -1,5 +1,5 @@
 {
- "updated": 1796127901,
+ "updated": 1796128201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -407,9 +407,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.0,
-   "day": -2.1,
-   "week": -1.9,
+   "yes": 6.2,
+   "day": -1.9,
+   "week": -1.7,
    "volume": 639154,
    "closed": false,
    "disputed": false,
@@ -418,9 +418,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 45.5,
-   "day": -14.0,
-   "week": -25.5,
+   "yes": 44.5,
+   "day": -15.0,
+   "week": -26.5,
    "volume": 1155510,
    "closed": false,
    "disputed": true,
@@ -430,8 +430,8 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.7,
-   "day": -2.2,
-   "week": -1.4,
+   "day": -2.3,
+   "week": -1.5,
    "volume": 3296,
    "closed": false,
    "disputed": false,
@@ -451,8 +451,8 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": -0.7,
+   "yes": 2.0,
+   "day": -0.8,
    "week": -6.6,
    "volume": 4144,
    "closed": false,
@@ -462,9 +462,9 @@
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
-   "yes": 1.2,
-   "day": -0.8,
-   "week": -0.5,
+   "yes": 1.1,
+   "day": -0.9,
+   "week": -0.7,
    "volume": 203544,
    "closed": false,
    "disputed": false,
