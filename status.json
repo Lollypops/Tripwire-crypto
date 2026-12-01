@@ -1,5 +1,5 @@
 {
- "updated": 1796155202,
+ "updated": 1796155501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -381,13 +381,6 @@
    "summary": "A retweet of bwesterb downplaying an unnamed attack on ML-KEM/ML-DSA, saying its cost is exponential in the security level and so no practical threat; the text is truncated and the attack itself isn't described.",
    "link": "https://x.com/veorq/status/2127539599698210891",
    "t": 1796080230.4747891
-  },
-  {
-   "expert": "Lance Fortnow",
-   "card": "lattice",
-   "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
-   "link": "https://x.com/fortnow/status/2127492223776219312",
-   "t": 1796068827.1308923
   }
  ],
  "markets": [
@@ -460,7 +453,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 1.8,
-   "day": -0.5,
+   "day": -0.2,
    "week": 0.0,
    "volume": 145037,
    "closed": false,
