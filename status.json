@@ -1,5 +1,5 @@
 {
- "updated": 1796147402,
+ "updated": 1796147701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -388,22 +388,15 @@
    "summary": "Fortnow notes that a Guardian article plays down rumors of a quantum attack on the ML-KEM post-quantum standard, saying there is no need to panic given the current state of quantum computers.",
    "link": "https://x.com/fortnow/status/2127492223776219312",
    "t": 1796068827.1308923
-  },
-  {
-   "expert": "Bruce Schneier",
-   "card": "general",
-   "summary": "Schneier notes circulating rumours of an AI-derived cryptanalytic breakthrough and the new Cryptography Incident Review Group, says he has no inside knowledge, and cautions that a publishable result is not the same as one that breaks operational traffic.",
-   "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-   "t": 1796061030.767476
   }
  ],
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 5.0,
-   "day": -3.4,
-   "week": -4.6,
-   "volume": 649359,
+   "yes": 7.6,
+   "day": -0.7,
+   "week": -1.9,
+   "volume": 650722,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -414,7 +407,7 @@
    "yes": 45.5,
    "day": -10.0,
    "week": -24.0,
-   "volume": 1162226,
+   "volume": 1163708,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -480,7 +473,7 @@
    "yes": 16.5,
    "day": -1.5,
    "week": 0.0,
-   "volume": 143412,
+   "volume": 143418,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
