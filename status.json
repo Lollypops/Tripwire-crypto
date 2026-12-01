@@ -1,5 +1,5 @@
 {
- "updated": 1796130301,
+ "updated": 1796130601,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Aaronson's blog argues that ML-KEM and ML-DSA security depends on the work factors at the fixed standardised parameters rather than on asymptotic hardness, and says they might need replacing only if the current news signals continuing attack improvements.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045482",
+     "opus_confidence": null
+    },
+    {
      "summary": "A retweet recommends reading material to help interpret unspecified 'Anthropic lattice results', with no stated claim of a break or of its severity, and the text is truncated.",
      "level": "rumour",
      "source": "x:@kudinov_mikhail",
@@ -199,16 +206,14 @@
      "source": "x:@LindellYehuda",
      "link": "https://x.com/LindellYehuda/status/2127639276628177240",
      "opus_confidence": null
-    },
-    {
-     "summary": "Noah Stephens-Davidowitz says a new quantum algorithm result against Module-LWE, which he says Anthropic brought to a workshop, does not break ML-KEM-512 or any low-rank parameters. He calls it galactic even for Ring-LWE and objects to claims that Module-LWE is no longer quantumly hard.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045457",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Aaronson's blog argues that ML-KEM and ML-DSA security depends on the work factors at the fixed standardised parameters rather than on asymptotic hardness, and says they might need replacing only if the current news signals continuing attack improvements.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045482"
+    },
     {
      "summary": "A retweet recommends reading material to help interpret unspecified 'Anthropic lattice results', with no stated claim of a break or of its severity, and the text is truncated.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "Lindell says an unnamed lattice result that some dismissed as uninteresting is actually very important for understanding the problems post-quantum cryptography relies on, but he does not claim a break or urge any action.",
      "level": "rumour",
      "link": "https://x.com/LindellYehuda/status/2127647919620698341"
-    },
-    {
-     "summary": "Noah Stephens-Davidowitz says a new quantum algorithm result against Module-LWE, which he says Anthropic brought to a workshop, does not break ML-KEM-512 or any low-rank parameters. He calls it galactic even for Ring-LWE and objects to claims that Module-LWE is no longer quantumly hard.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045457"
     }
    ],
    "world": "Minicrypt"
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A blog commenter speculates that AI could bring scalable quantum computers much sooner than assumed, which would threaten cryptography, but claims no actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045496",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter argues that basing cryptography on polynomial-time problems with huge constant factors would be practically similar to current parameter-scaled schemes, and questions why Scott is uncomfortable with it; no break is claimed.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -317,13 +324,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045448",
      "opus_confidence": null
-    },
-    {
-     "summary": "A blog commenter asserts that AI systems have proven the Riemann Hypothesis and found some unspecified cryptographic vulnerabilities, and argues the world should adopt much greater cryptographic caution, though no specific break is named.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045439",
-     "opus_confidence": 80
     }
    ],
    "research": [
@@ -400,9 +400,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.3,
-   "day": -1.9,
-   "week": -1.7,
+   "yes": 6.0,
+   "day": -2.2,
+   "week": -1.9,
    "volume": 640592,
    "closed": false,
    "disputed": false,
@@ -414,7 +414,7 @@
    "yes": 44.5,
    "day": -15.0,
    "week": -26.5,
-   "volume": 1156616,
+   "volume": 1156625,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
