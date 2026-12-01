@@ -1,5 +1,5 @@
 {
- "updated": 1796153401,
+ "updated": 1796153701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -287,7 +287,7 @@
    "world": ""
   },
   "general": {
-   "level": "amber-high",
+   "level": "amber",
    "note": "",
    "latest": [
     {
@@ -394,7 +394,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 6.5,
-   "day": -2.0,
+   "day": -1.8,
    "week": 0.0,
    "volume": 701043,
    "closed": false,
@@ -405,13 +405,13 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 45.5,
-   "day": -9.5,
+   "day": -11.5,
    "week": -29.5,
    "volume": 1163771,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "amber"
+   "flag": "red"
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
@@ -460,7 +460,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 1.8,
-   "day": -1.5,
+   "day": -0.5,
    "week": 0.0,
    "volume": 145037,
    "closed": false,
