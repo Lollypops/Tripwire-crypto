@@ -1,5 +1,5 @@
 {
- "updated": 1796149502,
+ "updated": 1796149802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "In a comment defending his earlier post, Scott Aaronson says the AI companies are sitting on a quasipolynomial-time quantum attack on currently deployed lattice cryptography with impractical constants, calling it an open secret, but he gives no paper or verification.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045536",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter quotes Scott Aaronson's claim that AI labs hold unverified 'bombshells' and questions whether Anthropic's quasi-polynomial quantum lattice result is the one meant, or whether another result is still to come.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045482",
      "opus_confidence": null
-    },
-    {
-     "summary": "A retweet recommends reading material to help interpret unspecified 'Anthropic lattice results', with no stated claim of a break or of its severity, and the text is truncated.",
-     "level": "rumour",
-     "source": "x:@kudinov_mikhail",
-     "link": "https://x.com/kudinov_mikhail/status/2127673066268307748",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "In a comment defending his earlier post, Scott Aaronson says the AI companies are sitting on a quasipolynomial-time quantum attack on currently deployed lattice cryptography with impractical constants, calling it an open secret, but he gives no paper or verification.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045536"
+    },
     {
      "summary": "A commenter quotes Scott Aaronson's claim that AI labs hold unverified 'bombshells' and questions whether Anthropic's quasi-polynomial quantum lattice result is the one meant, or whether another result is still to come.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "Yehuda Lindell says a result from Anthropic changes understanding of some lattice-based cryptography, but it would need a quantum computer that doesn't exist and isn't practical against current standards.",
      "level": "claimed",
      "link": "https://x.com/LindellYehuda/status/2127786623748149597"
-    },
-    {
-     "summary": "A pingback from a crypto news site says Scott Aaronson was aware of supposed Anthropic quantum lattice algorithm research, but gives no details, verification or sign that he is concerned.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045508"
     }
    ],
    "world": "Minicrypt"
@@ -393,9 +393,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.7,
-   "day": -1.7,
-   "week": 0.2,
+   "yes": 6.2,
+   "day": -2.1,
+   "week": -0.2,
    "volume": 700559,
    "closed": false,
    "disputed": false,
@@ -437,9 +437,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": -0.7,
-   "week": -7.1,
+   "yes": 2.0,
+   "day": -0.8,
+   "week": -7.2,
    "volume": 4144,
    "closed": false,
    "disputed": false,
