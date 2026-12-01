@@ -1,5 +1,5 @@
 {
- "updated": 1796123102,
+ "updated": 1796123402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper reformulates the relaxed Permuted Kernel Problem (used in the PERK post-quantum signature scheme) as a rank-deficiency problem and proposes an algebraic attack inspired by MinRank and Rank Syndrome Decoding.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/631",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims new polynomial-time and quasi-polynomial attacks on PKP and PEP over extension fields, invalidating PEP over extension fields in most scenarios and affecting post-quantum signature schemes like PERK and SETH.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -317,16 +324,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045419",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter alludes, without specifics, to an unnamed new result that undermines one post-quantum encryption approach and needs a quantum computer, and treats it as an argument for building quantum computers rather than as a security alarm.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045414",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An eprint paper reformulates the relaxed Permuted Kernel Problem (used in the PERK post-quantum signature scheme) as a rank-deficiency problem and proposes an algebraic attack inspired by MinRank and Rank Syndrome Decoding.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/631"
+    },
     {
      "summary": "An ePrint paper claims new polynomial-time and quasi-polynomial attacks on PKP and PEP over extension fields, invalidating PEP over extension fields in most scenarios and affecting post-quantum signature schemes like PERK and SETH.",
      "level": "claimed",
@@ -336,11 +341,6 @@
      "summary": "A commenter says AI-assisted research (credited to Anthropic) found a break in an unspecified post-quantum cipher before it shipped, and downplays its significance compared with bigger possible results. The details are secondhand and unverified.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045419"
-    },
-    {
-     "summary": "A commenter alludes, without specifics, to an unnamed new result that undermines one post-quantum encryption approach and needs a quantum computer, and treats it as an argument for building quantum computers rather than as a security alarm.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045414"
     }
    ],
    "world": "unclear"
@@ -421,7 +421,7 @@
    "yes": 49.5,
    "day": -10.0,
    "week": -24.0,
-   "volume": 1155004,
+   "volume": 1155009,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -473,7 +473,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.8,
+   "yes": 1.9,
    "day": -1.1,
    "week": 0.0,
    "volume": 95179,
