@@ -1,5 +1,5 @@
 {
- "updated": 1796131801,
+ "updated": 1796132101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Scott Aaronson says, relaying what crypto colleagues told him, that an AI seriously undermined the security case for NIST's post-quantum standards. He stresses it is not a practical break and expects an AI to find an exploitable vulnerability eventually.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045501",
+     "opus_confidence": 55
+    },
+    {
      "summary": "A blog commenter speculates that AI could bring scalable quantum computers much sooner than assumed, which would threaten cryptography, but claims no actual break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -316,13 +323,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/1711",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter asks whether AI-assisted proofs strengthen the case for QKD, and the author answers hypothetically that QKD would look more attractive if public-key crypto were broken, while noting practical obstacles; no actual break is claimed.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045448",
      "opus_confidence": null
     }
    ],
@@ -445,7 +445,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
-   "day": -0.7,
+   "day": -1.0,
    "week": -6.6,
    "volume": 4144,
    "closed": false,
