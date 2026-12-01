@@ -1,5 +1,5 @@
 {
- "updated": 1796085901,
+ "updated": 1796086202,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Lattice cryptographer Noah Stephens-Davidowitz says a quasipolynomial-time but galactic quantum attack exists against the NIST standards, and that cryptographers broadly favour hybrid schemes and larger security parameters.",
+     "level": "credible",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045420",
+     "opus_confidence": 55
+    },
+    {
      "summary": "A commenter discussing a newly published quasi-polynomial algorithm for the ring part of Module-LWE argues it does not weaken standard parameters (degree 256, growing rank) and that calling it a quasi-polynomial algorithm for Module-LWE is misleading.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -198,13 +205,6 @@
      "level": "claimed",
      "source": "x:@Vinod_MIT",
      "link": "https://x.com/Vinod_MIT/status/2127556544296341734",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter says Anthropic has released papers on quasi-polynomial quantum algorithms for integral and module lattices, along with reductions between SVP, SIS, LWE and GapSVP. The comment gives no verification or assessment, so the claim is unconfirmed.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045404",
      "opus_confidence": null
     }
    ],
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter says AI-assisted research (credited to Anthropic) found a break in an unspecified post-quantum cipher before it shipped, and downplays its significance compared with bigger possible results. The details are secondhand and unverified.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045419",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter alludes, without specifics, to an unnamed new result that undermines one post-quantum encryption approach and needs a quantum computer, and treats it as an argument for building quantum computers rather than as a security alarm.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -317,16 +324,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045341",
      "opus_confidence": null
-    },
-    {
-     "summary": "An anonymous commenter speculates, without evidence, that labs may have secretly found an efficient classical discrete-log algorithm, which is a question rather than a claim.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045342",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter says AI-assisted research (credited to Anthropic) found a break in an unspecified post-quantum cipher before it shipped, and downplays its significance compared with bigger possible results. The details are secondhand and unverified.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045419"
+    },
     {
      "summary": "A commenter alludes, without specifics, to an unnamed new result that undermines one post-quantum encryption approach and needs a quantum computer, and treats it as an argument for building quantum computers rather than as a security alarm.",
      "level": "rumour",
@@ -336,11 +341,6 @@
      "summary": "A commenter on Aaronson's blog questions whether Charles Hoskinson was really briefed on an Anthropic cryptographic breakthrough, noting that a tweeted hash of a paper title is unverifiable and could be a hunch or rumour.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045372"
-    },
-    {
-     "summary": "A commenter asserts, with no specifics or evidence, that frontier AI labs have broken recently standardised cryptography, and asks whether things are now hopeless.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045362"
     }
    ],
    "world": "unclear"
@@ -451,9 +451,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.9,
-   "day": 0.1,
-   "week": -2.3,
+   "yes": 3.2,
+   "day": 0.4,
+   "week": -2.0,
    "volume": 4104,
    "closed": false,
    "disputed": false,
