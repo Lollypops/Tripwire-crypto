@@ -1,5 +1,5 @@
 {
- "updated": 1796094902,
+ "updated": 1796095201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter dismisses claims that lattice cryptography has been broken, saying the purported attack needs far more operations than there are atoms in the observable universe and that the claims come from Anthropic marketing.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2127601604190773498",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author retweeted an announcement that Anthropic released theoretical papers on lattice cryptography, with no claim of a break and no commentary from the author.",
      "level": "none",
      "source": "x:@fortnow",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045413",
      "opus_confidence": null
-    },
-    {
-     "summary": "A pingback-style snippet on an Aaronson post links Anthropic and ML-KEM and says Aaronson explained why something changes the long-term assessment of structured (likely lattice) schemes, but it names no concrete break and says existing attacks are still far cheaper.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045415",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter dismisses claims that lattice cryptography has been broken, saying the purported attack needs far more operations than there are atoms in the observable universe and that the claims come from Anthropic marketing.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2127601604190773498"
+    },
     {
      "summary": "A commenter thanks Scott for a clarification and asks for a PQC expert's view on lattice security parameters in light of an unspecified 'Anthropic result', which suggests some development but gives no details or claim of a break.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "A commenter discussing a newly published quasi-polynomial algorithm for the ring part of Module-LWE argues it does not weaken standard parameters (degree 256, growing rank) and that calling it a quasi-polynomial algorithm for Module-LWE is misleading.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045413"
-    },
-    {
-     "summary": "A pingback-style snippet on an Aaronson post links Anthropic and ML-KEM and says Aaronson explained why something changes the long-term assessment of structured (likely lattice) schemes, but it names no concrete break and says existing attacks are still far cheaper.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045415"
     }
    ],
    "world": "Minicrypt"
