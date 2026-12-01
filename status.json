@@ -1,5 +1,5 @@
 {
- "updated": 1796092801,
+ "updated": 1796093102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author retweeted an announcement that Anthropic released theoretical papers on lattice cryptography, with no claim of a break and no commentary from the author.",
+     "level": "none",
+     "source": "x:@fortnow",
+     "link": "https://x.com/fortnow/status/2127592823109116282",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter thanks Scott for a clarification and asks for a PQC expert's view on lattice security parameters in light of an unspecified 'Anthropic result', which suggests some development but gives no details or claim of a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -198,13 +205,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045415",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Tessaro retweets Chris Peikert, who says Anthropic's lattice cryptography papers are now public and he will discuss them. The visible text makes no claim of a break, and the retweet is not an endorsement.",
-     "level": "none",
-     "source": "x:@StefanoMTessaro",
-     "link": "https://x.com/StefanoMTessaro/status/2127557578280608205",
      "opus_confidence": null
     }
    ],
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter asks whether AI-assisted proofs strengthen the case for QKD, and the author answers hypothetically that QKD would look more attractive if public-key crypto were broken, while noting practical obstacles; no actual break is claimed.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045448",
+     "opus_confidence": null
+    },
+    {
      "summary": "A blog commenter asserts that AI systems have proven the Riemann Hypothesis and found some unspecified cryptographic vulnerabilities, and argues the world should adopt much greater cryptographic caution, though no specific break is named.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -316,13 +323,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045372",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter asserts, with no specifics or evidence, that frontier AI labs have broken recently standardised cryptography, and asks whether things are now hopeless.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045362",
      "opus_confidence": null
     }
    ],
@@ -407,9 +407,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 7.8,
-   "day": -1.2,
-   "week": -7.2,
+   "yes": 7.4,
+   "day": -1.5,
+   "week": -7.5,
    "volume": 630098,
    "closed": false,
    "disputed": false,
@@ -451,9 +451,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.1,
-   "day": 0.3,
-   "week": -2.1,
+   "yes": 3.2,
+   "day": 0.4,
+   "week": -1.9,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -484,7 +484,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 14.5,
+   "yes": 15.5,
    "day": 0.0,
    "week": 0.0,
    "volume": 95400,
