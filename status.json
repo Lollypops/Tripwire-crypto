@@ -1,10 +1,17 @@
 {
- "updated": 1796087701,
+ "updated": 1796088002,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter claims MemComputing's simulation of self-organizing logic circuits factored smaller RSA keys with linear scaling, so hyperscale servers could break 2048-bit RSA, a claim that is unverified and not credible.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10379#comment-2045428",
+     "opus_confidence": null
+    },
     {
      "summary": "An anonymous commenter defends Scott Aaronson against blame for the hysteria over unverified rumours that an AI lab has factoring in P or has broken RSA-2048, citing the Bank of England governor's vague warning about AI threatening encryption.",
      "level": "rumour",
@@ -32,16 +39,14 @@
      "source": "x:@udiWertheimer",
      "link": "https://x.com/udiWertheimer/status/2127419395035086972",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog notes that a rumour about RSA-2048 being broken is still circulating, advises staying calm and practicing crypto-agility, and links to a report on the rumour.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045277",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter claims MemComputing's simulation of self-organizing logic circuits factored smaller RSA keys with linear scaling, so hyperscale servers could break 2048-bit RSA, a claim that is unverified and not credible.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10379#comment-2045428"
+    },
     {
      "summary": "An anonymous commenter defends Scott Aaronson against blame for the hysteria over unverified rumours that an AI lab has factoring in P or has broken RSA-2048, citing the Bank of England governor's vague warning about AI threatening encryption.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "A secondhand report says Scott Aaronson commented that he had heard rumors of AI labs achieving 'Factoring in P', then struck that out and said the result he was confident about fell well short of it, so the rumour was walked back.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10362#comment-2045409"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog says they hoped the rumours of polynomial-time factoring were true, but the rumours appear to have been debunked. They argue the episode supports hybrid PQC designs, and they do not claim a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045371"
     }
    ],
    "world": "Minicrypt"
@@ -418,9 +418,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 57.5,
-   "day": -6.0,
-   "week": -12.5,
+   "yes": 54.5,
+   "day": -9.0,
+   "week": -15.5,
    "volume": 1125073,
    "closed": false,
    "disputed": true,
