@@ -1,5 +1,5 @@
 {
- "updated": 1796130601,
+ "updated": 1796130901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -400,9 +400,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.0,
-   "day": -2.2,
-   "week": -1.9,
+   "yes": 5.9,
+   "day": -2.3,
+   "week": -2.0,
    "volume": 640592,
    "closed": false,
    "disputed": false,
@@ -444,8 +444,8 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.0,
-   "day": -0.8,
+   "yes": 2.1,
+   "day": -0.7,
    "week": -6.6,
    "volume": 4144,
    "closed": false,
@@ -458,7 +458,7 @@
    "yes": 0.6,
    "day": -1.5,
    "week": -1.2,
-   "volume": 203544,
+   "volume": 203552,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-bitcoin-replace-sha-256-before-2027",
@@ -469,7 +469,7 @@
    "yes": 2.1,
    "day": -0.8,
    "week": 0.0,
-   "volume": 106988,
+   "volume": 128864,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -480,7 +480,7 @@
    "yes": 17.5,
    "day": -4.5,
    "week": 0.0,
-   "volume": 121318,
+   "volume": 135112,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
