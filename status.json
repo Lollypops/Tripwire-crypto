@@ -1,5 +1,5 @@
 {
- "updated": 1796112001,
+ "updated": 1796112301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A retweet recommends reading material to help interpret unspecified 'Anthropic lattice results', with no stated claim of a break or of its severity, and the text is truncated.",
+     "level": "rumour",
+     "source": "x:@kudinov_mikhail",
+     "link": "https://x.com/kudinov_mikhail/status/2127673066268307748",
+     "opus_confidence": null
+    },
+    {
      "summary": "Lattice cryptographer Noah Stephens-Davidowitz says a new quantum algorithm against structured lattice problems (relevant to ML-KEM) means less confidence in the standards, but its current form is galactic, with dimensions above 2^{10,000}, and it is not yet fully understood.",
      "level": "credible",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045457",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter dismisses claims that lattice cryptography has been broken, saying the purported attack needs far more operations than there are atoms in the observable universe and that the claims come from Anthropic marketing.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2127601604190773498",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A retweet recommends reading material to help interpret unspecified 'Anthropic lattice results', with no stated claim of a break or of its severity, and the text is truncated.",
+     "level": "rumour",
+     "link": "https://x.com/kudinov_mikhail/status/2127673066268307748"
+    },
     {
      "summary": "Lindell says an unnamed lattice result that some dismissed as uninteresting is actually very important for understanding the problems post-quantum cryptography relies on, but he does not claim a break or urge any action.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "Noah Stephens-Davidowitz says a new quantum algorithm result against Module-LWE, which he says Anthropic brought to a workshop, does not break ML-KEM-512 or any low-rank parameters. He calls it galactic even for Ring-LWE and objects to claims that Module-LWE is no longer quantumly hard.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045457"
-    },
-    {
-     "summary": "Nic Carter dismisses claims that lattice cryptography has been broken, saying the purported attack needs far more operations than there are atoms in the observable universe and that the claims come from Anthropic marketing.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2127601604190773498"
     }
    ],
    "world": "Minicrypt"
@@ -415,7 +415,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.9,
-   "day": -2.5,
+   "day": -2.2,
    "week": -7.8,
    "volume": 638055,
    "closed": false,
@@ -426,7 +426,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 43.5,
-   "day": -16.5,
+   "day": -17.5,
    "week": -22.5,
    "volume": 1149301,
    "closed": false,
@@ -458,9 +458,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.0,
-   "day": 0.2,
-   "week": -2.1,
+   "yes": 3.2,
+   "day": 0.4,
+   "week": -2.0,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -480,19 +480,19 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.0,
-   "day": -7.4,
+   "yes": 1.8,
+   "day": -3.5,
    "week": 0.0,
    "volume": 60883,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 18.5,
-   "day": -6.5,
+   "day": -6.0,
    "week": 0.0,
    "volume": 118107,
    "closed": false,
