@@ -1,5 +1,5 @@
 {
- "updated": 1796103901,
+ "updated": 1796104202,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author quotes CIRG saying its report's findings strengthen the theoretical foundation for unstructured-lattice cryptography and support its post-quantum security, which signals reassurance and no break.",
+     "level": "none",
+     "source": "x:@LindellYehuda",
+     "link": "https://x.com/LindellYehuda/status/2127639276628177240",
+     "opus_confidence": null
+    },
+    {
      "summary": "Noah Stephens-Davidowitz says a new quantum algorithm result against Module-LWE, which he says Anthropic brought to a workshop, does not break ML-KEM-512 or any low-rank parameters. He calls it galactic even for Ring-LWE and objects to claims that Module-LWE is no longer quantumly hard.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,13 +206,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045443",
      "opus_confidence": null
-    },
-    {
-     "summary": "Lattice cryptographer Noah Stephens-Davidowitz says a quasipolynomial-time but galactic quantum attack exists against the NIST standards, and that cryptographers broadly favour hybrid schemes and larger security parameters.",
-     "level": "credible",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045420",
-     "opus_confidence": 55
     }
    ],
    "research": [
@@ -451,9 +451,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.9,
-   "day": -0.2,
-   "week": -2.2,
+   "yes": 3.1,
+   "day": -0.1,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -473,8 +473,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.1,
-   "day": -12.3,
+   "yes": 2.2,
+   "day": -12.2,
    "week": 0.0,
    "volume": 54293,
    "closed": false,
