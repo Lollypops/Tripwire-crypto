@@ -1,5 +1,5 @@
 {
- "updated": 1796093402,
+ "updated": 1796093702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -407,10 +407,10 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 7.4,
-   "day": -1.5,
-   "week": -7.5,
-   "volume": 630098,
+   "yes": 7.1,
+   "day": -1.8,
+   "week": -7.8,
+   "volume": 634769,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -421,7 +421,7 @@
    "yes": 50.5,
    "day": -15.5,
    "week": -19.5,
-   "volume": 1129243,
+   "volume": 1134261,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -451,9 +451,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.0,
-   "day": 0.2,
-   "week": -2.2,
+   "yes": 3.2,
+   "day": 0.4,
+   "week": -2.0,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -487,7 +487,7 @@
    "yes": 17.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 95400,
+   "volume": 101457,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
