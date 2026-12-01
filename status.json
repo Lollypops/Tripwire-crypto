@@ -1,5 +1,5 @@
 {
- "updated": 1796130001,
+ "updated": 1796130301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter argues that basing cryptography on polynomial-time problems with huge constant factors would be practically similar to current parameter-scaled schemes, and questions why Scott is uncomfortable with it; no break is claimed.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045478",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint paper reformulates the relaxed Permuted Kernel Problem (used in the PERK post-quantum signature scheme) as a rank-deficiency problem and proposes an algebraic attack inspired by MinRank and Rank Syndrome Decoding.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -317,13 +324,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045439",
      "opus_confidence": 80
-    },
-    {
-     "summary": "A commenter says AI-assisted research (credited to Anthropic) found a break in an unspecified post-quantum cipher before it shipped, and downplays its significance compared with bigger possible results. The details are secondhand and unverified.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045419",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -444,8 +444,8 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": -1.2,
+   "yes": 2.0,
+   "day": -0.8,
    "week": -6.6,
    "volume": 4144,
    "closed": false,
@@ -467,7 +467,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.1,
-   "day": -0.9,
+   "day": -0.8,
    "week": 0.0,
    "volume": 106988,
    "closed": false,
