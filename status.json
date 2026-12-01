@@ -1,5 +1,5 @@
 {
- "updated": 1796133902,
+ "updated": 1796134201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A pingback from a crypto news site says Scott Aaronson was aware of supposed Anthropic quantum lattice algorithm research, but gives no details, verification or sign that he is concerned.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045508",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog argues that ML-KEM and ML-DSA security depends on the work factors at the fixed standardised parameters rather than on asymptotic hardness, and says they might need replacing only if the current news signals continuing attack improvements.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "x:@LindellYehuda",
      "link": "https://x.com/LindellYehuda/status/2127647919620698341",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author quotes CIRG saying its report's findings strengthen the theoretical foundation for unstructured-lattice cryptography and support its post-quantum security, which signals reassurance and no break.",
-     "level": "none",
-     "source": "x:@LindellYehuda",
-     "link": "https://x.com/LindellYehuda/status/2127639276628177240",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A pingback from a crypto news site says Scott Aaronson was aware of supposed Anthropic quantum lattice algorithm research, but gives no details, verification or sign that he is concerned.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045508"
+    },
     {
      "summary": "A commenter on Aaronson's blog argues that ML-KEM and ML-DSA security depends on the work factors at the fixed standardised parameters rather than on asymptotic hardness, and says they might need replacing only if the current news signals continuing attack improvements.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "A retweet recommends reading material to help interpret unspecified 'Anthropic lattice results', with no stated claim of a break or of its severity, and the text is truncated.",
      "level": "rumour",
      "link": "https://x.com/kudinov_mikhail/status/2127673066268307748"
-    },
-    {
-     "summary": "Lindell says an unnamed lattice result that some dismissed as uninteresting is actually very important for understanding the problems post-quantum cryptography relies on, but he does not claim a break or urge any action.",
-     "level": "rumour",
-     "link": "https://x.com/LindellYehuda/status/2127647919620698341"
     }
    ],
    "world": "Minicrypt"
@@ -446,7 +446,7 @@
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
    "day": -0.7,
-   "week": -6.5,
+   "week": -6.6,
    "volume": 4144,
    "closed": false,
    "disputed": false,
@@ -466,7 +466,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.9,
+   "yes": 1.8,
    "day": -0.9,
    "week": 0.0,
    "volume": 134104,
