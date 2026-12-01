@@ -1,5 +1,5 @@
 {
- "updated": 1796100601,
+ "updated": 1796100901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Noah Stephens-Davidowitz says a new quantum algorithm result against Module-LWE, which he says Anthropic brought to a workshop, does not break ML-KEM-512 or any low-rank parameters. He calls it galactic even for Ring-LWE and objects to claims that Module-LWE is no longer quantumly hard.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045457",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter dismisses claims that lattice cryptography has been broken, saying the purported attack needs far more operations than there are atoms in the observable universe and that the claims come from Anthropic marketing.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045420",
      "opus_confidence": 55
-    },
-    {
-     "summary": "A commenter discussing a newly published quasi-polynomial algorithm for the ring part of Module-LWE argues it does not weaken standard parameters (degree 256, growing rank) and that calling it a quasi-polynomial algorithm for Module-LWE is misleading.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045413",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Noah Stephens-Davidowitz says a new quantum algorithm result against Module-LWE, which he says Anthropic brought to a workshop, does not break ML-KEM-512 or any low-rank parameters. He calls it galactic even for Ring-LWE and objects to claims that Module-LWE is no longer quantumly hard.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045457"
+    },
     {
      "summary": "Nic Carter dismisses claims that lattice cryptography has been broken, saying the purported attack needs far more operations than there are atoms in the observable universe and that the claims come from Anthropic marketing.",
      "level": "rumour",
@@ -218,11 +223,6 @@
      "summary": "A commenter thanks Scott for a clarification and asks for a PQC expert's view on lattice security parameters in light of an unspecified 'Anthropic result', which suggests some development but gives no details or claim of a break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045443"
-    },
-    {
-     "summary": "A commenter discussing a newly published quasi-polynomial algorithm for the ring part of Module-LWE argues it does not weaken standard parameters (degree 256, growing rank) and that calling it a quasi-polynomial algorithm for Module-LWE is misleading.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045413"
     }
    ],
    "world": "Minicrypt"
@@ -451,9 +451,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.8,
-   "day": -0.4,
-   "week": -2.4,
+   "yes": 3.1,
+   "day": -0.1,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
