@@ -1,5 +1,5 @@
 {
- "updated": 1796101502,
+ "updated": 1796101802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -452,7 +452,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 3.1,
-   "day": 0.3,
+   "day": 0.4,
    "week": -2.1,
    "volume": 4104,
    "closed": false,
@@ -476,7 +476,7 @@
    "yes": 2.2,
    "day": -10.0,
    "week": 0.0,
-   "volume": 52248,
+   "volume": 52249,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
