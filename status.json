@@ -1,5 +1,5 @@
 {
- "updated": 1796105702,
+ "updated": 1796106002,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims new polynomial-time and quasi-polynomial attacks on PKP and PEP over extension fields, invalidating PEP over extension fields in most scenarios and affecting post-quantum signature schemes like PERK and SETH.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/1711",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter asks whether AI-assisted proofs strengthen the case for QKD, and the author answers hypothetically that QKD would look more attractive if public-key crypto were broken, while noting practical obstacles; no actual break is claimed.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -317,16 +324,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045414",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog questions whether Charles Hoskinson was really briefed on an Anthropic cryptographic breakthrough, noting that a tweeted hash of a paper title is unverifiable and could be a hunch or rumour.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045372",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims new polynomial-time and quasi-polynomial attacks on PKP and PEP over extension fields, invalidating PEP over extension fields in most scenarios and affecting post-quantum signature schemes like PERK and SETH.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/1711"
+    },
     {
      "summary": "A commenter says AI-assisted research (credited to Anthropic) found a break in an unspecified post-quantum cipher before it shipped, and downplays its significance compared with bigger possible results. The details are secondhand and unverified.",
      "level": "claimed",
@@ -336,11 +341,6 @@
      "summary": "A commenter alludes, without specifics, to an unnamed new result that undermines one post-quantum encryption approach and needs a quantum computer, and treats it as an argument for building quantum computers rather than as a security alarm.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045414"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog questions whether Charles Hoskinson was really briefed on an Anthropic cryptographic breakthrough, noting that a tweeted hash of a paper title is unverifiable and could be a hunch or rumour.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045372"
     }
    ],
    "world": "unclear"
@@ -451,9 +451,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.2,
-   "day": 0.4,
-   "week": -1.9,
+   "yes": 3.1,
+   "day": 0.2,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
