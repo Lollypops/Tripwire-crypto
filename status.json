@@ -1,5 +1,5 @@
 {
- "updated": 1796113201,
+ "updated": 1796113502,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -439,7 +439,7 @@
    "yes": 1.4,
    "day": -1.6,
    "week": -0.7,
-   "volume": 3126,
+   "volume": 3146,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -458,9 +458,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.2,
-   "day": 0.4,
-   "week": -2.0,
+   "yes": 2.9,
+   "day": 0.1,
+   "week": -2.4,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -483,7 +483,7 @@
    "yes": 1.8,
    "day": -3.5,
    "week": 0.0,
-   "volume": 60908,
+   "volume": 66320,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -494,7 +494,7 @@
    "yes": 18.5,
    "day": -6.0,
    "week": 0.0,
-   "volume": 118114,
+   "volume": 118124,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
