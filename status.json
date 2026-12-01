@@ -1,5 +1,5 @@
 {
- "updated": 1796160302,
+ "updated": 1796160602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A theoretical paper proves a converse to the CJLOSS theorem, showing the planted vector in the improved low-density subset-sum lattice is almost never shortest above density 1/c_0'\u22480.9408, which limits lattice-oracle attacks and weakens nothing in deployed cryptography.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3117",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog disputes describing an attack on ML-KEM as quasi-polynomial, arguing that because ML-KEM fixes n=256 the asymptotics don't apply and the attack's cost is really super-exponential.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -198,13 +205,6 @@
      "level": "claimed",
      "source": "x:@LindellYehuda",
      "link": "https://x.com/LindellYehuda/status/2127786623748149597",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A pingback from a crypto news site says Scott Aaronson was aware of supposed Anthropic quantum lattice algorithm research, but gives no details, verification or sign that he is concerned.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045508",
      "opus_confidence": null
     }
    ],
@@ -430,9 +430,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": -1.1,
-   "week": -3.1,
+   "yes": 2.0,
+   "day": -1.2,
+   "week": -3.2,
    "volume": 4144,
    "closed": false,
    "disputed": false,
