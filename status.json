@@ -1,5 +1,5 @@
 {
- "updated": 1796166602,
+ "updated": 1796166901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -381,13 +381,6 @@
    "summary": "Anthropic announces release of theoretical papers on lattice cryptography as part of its model evaluation work, with no claim of a break or weakness.",
    "link": "https://x.com/AnthropicAI/status/2127538548119339339?a=yDNG5hQEyE7mztRSFTM&s=35",
    "t": 1796080535.9504004
-  },
-  {
-   "expert": "Jean-Philippe Aumasson",
-   "card": "lattice",
-   "summary": "A retweet of bwesterb downplaying an unnamed attack on ML-KEM/ML-DSA, saying its cost is exponential in the security level and so no practical threat; the text is truncated and the attack itself isn't described.",
-   "link": "https://x.com/veorq/status/2127539599698210891",
-   "t": 1796080230.4747891
   }
  ],
  "markets": [
@@ -417,7 +410,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.7,
    "day": -1.2,
-   "week": -1.5,
+   "week": -1.4,
    "volume": 3296,
    "closed": false,
    "disputed": false,
@@ -437,9 +430,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
+   "yes": 2.0,
    "day": -1.1,
-   "week": -3.1,
+   "week": -3.2,
    "volume": 4144,
    "closed": false,
    "disputed": false,
