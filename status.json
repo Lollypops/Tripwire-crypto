@@ -1,5 +1,5 @@
 {
- "updated": 1796092501,
+ "updated": 1796092801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter thanks Scott for a clarification and asks for a PQC expert's view on lattice security parameters in light of an unspecified 'Anthropic result', which suggests some development but gives no details or claim of a break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045443",
+     "opus_confidence": null
+    },
+    {
      "summary": "Lattice cryptographer Noah Stephens-Davidowitz says a quasipolynomial-time but galactic quantum attack exists against the NIST standards, and that cryptographers broadly favour hybrid schemes and larger security parameters.",
      "level": "credible",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "x:@StefanoMTessaro",
      "link": "https://x.com/StefanoMTessaro/status/2127557578280608205",
      "opus_confidence": null
-    },
-    {
-     "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
-     "level": "claimed",
-     "source": "x:@Vinod_MIT",
-     "link": "https://x.com/Vinod_MIT/status/2127556544296341734",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter thanks Scott for a clarification and asks for a PQC expert's view on lattice security parameters in light of an unspecified 'Anthropic result', which suggests some development but gives no details or claim of a break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045443"
+    },
     {
      "summary": "A commenter discussing a newly published quasi-polynomial algorithm for the ring part of Module-LWE argues it does not weaken standard parameters (degree 256, growing rank) and that calling it a quasi-polynomial algorithm for Module-LWE is misleading.",
      "level": "claimed",
@@ -218,11 +223,6 @@
      "summary": "A pingback-style snippet on an Aaronson post links Anthropic and ML-KEM and says Aaronson explained why something changes the long-term assessment of structured (likely lattice) schemes, but it names no concrete break and says existing attacks are still far cheaper.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045415"
-    },
-    {
-     "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
-     "level": "claimed",
-     "link": "https://x.com/Vinod_MIT/status/2127556544296341734"
     }
    ],
    "world": "Minicrypt"
@@ -410,7 +410,7 @@
    "yes": 7.8,
    "day": -1.2,
    "week": -7.2,
-   "volume": 630085,
+   "volume": 630098,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -421,7 +421,7 @@
    "yes": 51.5,
    "day": -14.5,
    "week": -18.5,
-   "volume": 1129241,
+   "volume": 1129243,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -451,9 +451,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.2,
-   "day": 0.4,
-   "week": -1.9,
+   "yes": 3.1,
+   "day": 0.3,
+   "week": -2.1,
    "volume": 4104,
    "closed": false,
    "disputed": false,
@@ -476,7 +476,7 @@
    "yes": 2.1,
    "day": 0.0,
    "week": 0.0,
-   "volume": 50297,
+   "volume": 50298,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
