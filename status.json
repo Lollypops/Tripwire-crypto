@@ -1,5 +1,5 @@
 {
- "updated": 1796084102,
+ "updated": 1796084401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
+     "level": "claimed",
+     "source": "x:@Vinod_MIT",
+     "link": "https://x.com/Vinod_MIT/status/2127556544296341734",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter says Anthropic has released papers on quasi-polynomial quantum algorithms for integral and module lattices, along with reductions between SVP, SIS, LWE and GapSVP. The comment gives no verification or assessment, so the claim is unconfirmed.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "x:@Zac_Aztec",
      "link": "https://x.com/Zac_Aztec/status/2127542402718007584",
      "opus_confidence": null
-    },
-    {
-     "summary": "Anthropic announces release of theoretical papers on lattice cryptography as part of its model evaluation work, with no claim of a break or weakness.",
-     "level": "none",
-     "source": "x:anthropicai",
-     "link": "https://x.com/AnthropicAI/status/2127538548119339339?a=yDNG5hQEyE7mztRSFTM&s=35",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
+     "level": "claimed",
+     "link": "https://x.com/Vinod_MIT/status/2127556544296341734"
+    },
     {
      "summary": "A commenter says Anthropic has released papers on quasi-polynomial quantum algorithms for integral and module lattices, along with reductions between SVP, SIS, LWE and GapSVP. The comment gives no verification or assessment, so the claim is unconfirmed.",
      "level": "claimed",
@@ -218,11 +223,6 @@
      "summary": "A commenter discusses a paper claiming quasi-polynomial quantum algorithms for integral and module lattices, suggesting the 'Galactic' title was added to reduce panic. They also question whether pairing ML-KEM with elliptic curves helps if quantum computers exist.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045406"
-    },
-    {
-     "summary": "The author dismisses recent rumours of a quantum break of lattice cryptography as unfounded, saying the work is only theoretically interesting with galactic constants and not a real break.",
-     "level": "rumour",
-     "link": "https://x.com/Zac_Aztec/status/2127542402718007584"
     }
    ],
    "world": "Minicrypt"
@@ -347,6 +347,13 @@
   }
  },
  "watch": [
+  {
+   "expert": "Vinod Vaikuntanathan",
+   "card": "lattice",
+   "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
+   "link": "https://x.com/Vinod_MIT/status/2127556544296341734",
+   "t": 1796084129.5044863
+  },
   {
    "expert": "Anthropic",
    "card": "lattice",
