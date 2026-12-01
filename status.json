@@ -1,5 +1,5 @@
 {
- "updated": 1796158202,
+ "updated": 1796158501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Aaronson's blog disputes describing an attack on ML-KEM as quasi-polynomial, arguing that because ML-KEM fixes n=256 the asymptotics don't apply and the attack's cost is really super-exponential.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045546",
+     "opus_confidence": null
+    },
+    {
      "summary": "In a comment defending his earlier post, Scott Aaronson says the AI companies are sitting on a quasipolynomial-time quantum attack on currently deployed lattice cryptography with impractical constants, calling it an open secret, but he gives no paper or verification.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045508",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog argues that ML-KEM and ML-DSA security depends on the work factors at the fixed standardised parameters rather than on asymptotic hardness, and says they might need replacing only if the current news signals continuing attack improvements.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045482",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Aaronson's blog disputes describing an attack on ML-KEM as quasi-polynomial, arguing that because ML-KEM fixes n=256 the asymptotics don't apply and the attack's cost is really super-exponential.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045546"
+    },
     {
      "summary": "In a comment defending his earlier post, Scott Aaronson says the AI companies are sitting on a quasipolynomial-time quantum attack on currently deployed lattice cryptography with impractical constants, calling it an open secret, but he gives no paper or verification.",
      "level": "claimed",
@@ -218,11 +223,6 @@
      "summary": "A commenter quotes Scott Aaronson's claim that AI labs hold unverified 'bombshells' and questions whether Anthropic's quasi-polynomial quantum lattice result is the one meant, or whether another result is still to come.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045519"
-    },
-    {
-     "summary": "Yehuda Lindell says a result from Anthropic changes understanding of some lattice-based cryptography, but it would need a quantum computer that doesn't exist and isn't practical against current standards.",
-     "level": "claimed",
-     "link": "https://x.com/LindellYehuda/status/2127786623748149597"
     }
    ],
    "world": "Minicrypt"
@@ -389,7 +389,7 @@
    "yes": 6.3,
    "day": -1.9,
    "week": -0.1,
-   "volume": 701379,
+   "volume": 701699,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
