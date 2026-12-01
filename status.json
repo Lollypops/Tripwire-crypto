@@ -1,5 +1,5 @@
 {
- "updated": 1796085601,
+ "updated": 1796085901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter discussing a newly published quasi-polynomial algorithm for the ring part of Module-LWE argues it does not weaken standard parameters (degree 256, growing rank) and that calling it a quasi-polynomial algorithm for Module-LWE is misleading.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045413",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A pingback-style snippet on an Aaronson post links Anthropic and ML-KEM and says Aaronson explained why something changes the long-term assessment of structured (likely lattice) schemes, but it names no concrete break and says existing attacks are still far cheaper.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045415",
+     "opus_confidence": null
+    },
+    {
      "summary": "Tessaro retweets Chris Peikert, who says Anthropic's lattice cryptography papers are now public and he will discuss them. The visible text makes no claim of a break, and the retweet is not an endorsement.",
      "level": "none",
      "source": "x:@StefanoMTessaro",
@@ -192,37 +206,23 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045404",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter discusses a paper claiming quasi-polynomial quantum algorithms for integral and module lattices, suggesting the 'Galactic' title was added to reduce panic. They also question whether pairing ML-KEM with elliptic curves helps if quantum computers exist.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045406",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A retweet of Chris Peikert relays that Anthropic said it made no advance in attacking mainstream unstructured lattice schemes such as FrodoKEM, so this is a reassurance rather than a break claim; the text is truncated.",
-     "level": "none",
-     "source": "x:@kudinov_mikhail",
-     "link": "https://x.com/kudinov_mikhail/status/2127545831402127792",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "A commenter discussing a newly published quasi-polynomial algorithm for the ring part of Module-LWE argues it does not weaken standard parameters (degree 256, growing rank) and that calling it a quasi-polynomial algorithm for Module-LWE is misleading.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045413"
+    },
+    {
+     "summary": "A pingback-style snippet on an Aaronson post links Anthropic and ML-KEM and says Aaronson explained why something changes the long-term assessment of structured (likely lattice) schemes, but it names no concrete break and says existing attacks are still far cheaper.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045415"
+    },
+    {
      "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
      "level": "claimed",
      "link": "https://x.com/Vinod_MIT/status/2127556544296341734"
-    },
-    {
-     "summary": "A commenter says Anthropic has released papers on quasi-polynomial quantum algorithms for integral and module lattices, along with reductions between SVP, SIS, LWE and GapSVP. The comment gives no verification or assessment, so the claim is unconfirmed.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045404"
-    },
-    {
-     "summary": "A commenter discusses a paper claiming quasi-polynomial quantum algorithms for integral and module lattices, suggesting the 'Galactic' title was added to reduce panic. They also question whether pairing ML-KEM with elliptic curves helps if quantum computers exist.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045406"
     }
    ],
    "world": "Minicrypt"
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter alludes, without specifics, to an unnamed new result that undermines one post-quantum encryption approach and needs a quantum computer, and treats it as an argument for building quantum computers rather than as a security alarm.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045414",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog questions whether Charles Hoskinson was really briefed on an Anthropic cryptographic breakthrough, noting that a tweeted hash of a paper title is unverifiable and could be a hunch or rumour.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -317,16 +324,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045342",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog says days of media-reported rumours about a possibly world-changing result were stressful, and praises Scott's handling. The comment gives no technical detail and no verification, and it assumes the release probably has nothing practical in it.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045345",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter alludes, without specifics, to an unnamed new result that undermines one post-quantum encryption approach and needs a quantum computer, and treats it as an argument for building quantum computers rather than as a security alarm.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045414"
+    },
     {
      "summary": "A commenter on Aaronson's blog questions whether Charles Hoskinson was really briefed on an Anthropic cryptographic breakthrough, noting that a tweeted hash of a paper title is unverifiable and could be a hunch or rumour.",
      "level": "rumour",
@@ -336,11 +341,6 @@
      "summary": "A commenter asserts, with no specifics or evidence, that frontier AI labs have broken recently standardised cryptography, and asks whether things are now hopeless.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045362"
-    },
-    {
-     "summary": "A commenter tells Scott Aaronson that his vague statements are fuelling hysteria about practical cryptography being broken soon; the commenter makes no break claim and is asking for clearer communication.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045341"
     }
    ],
    "world": "unclear"
