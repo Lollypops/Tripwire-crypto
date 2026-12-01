@@ -1,5 +1,5 @@
 {
- "updated": 1796091601,
+ "updated": 1796091901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A blog commenter asserts that AI systems have proven the Riemann Hypothesis and found some unspecified cryptographic vulnerabilities, and argues the world should adopt much greater cryptographic caution, though no specific break is named.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045439",
+     "opus_confidence": 80
+    },
+    {
      "summary": "A commenter says AI-assisted research (credited to Anthropic) found a break in an unspecified post-quantum cipher before it shipped, and downplays its significance compared with bigger possible results. The details are secondhand and unverified.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -316,13 +323,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045362",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter tells Scott Aaronson that his vague statements are fuelling hysteria about practical cryptography being broken soon; the commenter makes no break claim and is asking for clearer communication.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045341",
      "opus_confidence": null
     }
    ],
@@ -421,7 +421,7 @@
    "yes": 54.5,
    "day": -10.0,
    "week": -15.5,
-   "volume": 1128473,
+   "volume": 1129241,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -476,7 +476,7 @@
    "yes": 2.1,
    "day": 0.0,
    "week": 0.0,
-   "volume": 47197,
+   "volume": 50297,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -487,7 +487,7 @@
    "yes": 14.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 95380,
+   "volume": 95400,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
