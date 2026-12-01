@@ -1,5 +1,5 @@
 {
- "updated": 1796164801,
+ "updated": 1796165102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -417,7 +417,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.7,
    "day": -1.2,
-   "week": -1.5,
+   "week": -1.4,
    "volume": 3296,
    "closed": false,
    "disputed": false,
@@ -437,7 +437,7 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.0,
+   "yes": 1.9,
    "day": -0.8,
    "week": -3.2,
    "volume": 4144,
