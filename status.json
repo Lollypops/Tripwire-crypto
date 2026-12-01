@@ -1,5 +1,5 @@
 {
- "updated": 1796161502,
+ "updated": 1796161802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "@veorq retweeted @eastdakota's comment on the order of AI lab announcements, which says post-quantum strategies are still needed. The text is truncated and contains no specific claim of a cryptographic break.",
+     "level": "rumour",
+     "source": "x:@veorq",
+     "link": "https://x.com/veorq/status/2127880661516312905",
+     "opus_confidence": null
+    },
+    {
      "summary": "A pingback from a news aggregator reports that Anthropic says an unreleased Claude model found a theoretical attack on post-quantum cryptography, following an earlier Musk RSA rumor, with no technical details or verification.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -317,16 +324,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045496",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter argues that basing cryptography on polynomial-time problems with huge constant factors would be practically similar to current parameter-scaled schemes, and questions why Scott is uncomfortable with it; no break is claimed.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045478",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "@veorq retweeted @eastdakota's comment on the order of AI lab announcements, which says post-quantum strategies are still needed. The text is truncated and contains no specific claim of a cryptographic break.",
+     "level": "rumour",
+     "link": "https://x.com/veorq/status/2127880661516312905"
+    },
     {
      "summary": "A pingback from a news aggregator reports that Anthropic says an unreleased Claude model found a theoretical attack on post-quantum cryptography, following an earlier Musk RSA rumor, with no technical details or verification.",
      "level": "claimed",
@@ -336,17 +341,19 @@
      "summary": "An eprint paper reformulates the relaxed Permuted Kernel Problem (used in the PERK post-quantum signature scheme) as a rank-deficiency problem and proposes an algebraic attack inspired by MinRank and Rank Syndrome Decoding.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/631"
-    },
-    {
-     "summary": "An ePrint paper claims new polynomial-time and quasi-polynomial attacks on PKP and PEP over extension fields, invalidating PEP over extension fields in most scenarios and affecting post-quantum signature schemes like PERK and SETH.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/1711"
     }
    ],
    "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Jean-Philippe Aumasson",
+   "card": "general",
+   "summary": "@veorq retweeted @eastdakota's comment on the order of AI lab announcements, which says post-quantum strategies are still needed. The text is truncated and contains no specific claim of a cryptographic break.",
+   "link": "https://x.com/veorq/status/2127880661516312905",
+   "t": 1796161524.8452933
+  },
   {
    "expert": "Yehuda Lindell",
    "card": "lattice",
@@ -430,9 +437,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": -0.7,
-   "week": -3.1,
+   "yes": 2.0,
+   "day": -0.8,
+   "week": -3.2,
    "volume": 4144,
    "closed": false,
    "disputed": false,
