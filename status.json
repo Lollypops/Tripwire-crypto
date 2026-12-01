@@ -1,5 +1,5 @@
 {
- "updated": 1796127002,
+ "updated": 1796127301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -410,7 +410,7 @@
    "yes": 6.0,
    "day": -2.1,
    "week": -1.9,
-   "volume": 638787,
+   "volume": 639145,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -462,9 +462,9 @@
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
-   "yes": 1.6,
-   "day": -0.4,
-   "week": -0.2,
+   "yes": 1.4,
+   "day": -0.7,
+   "week": -0.4,
    "volume": 199860,
    "closed": false,
    "disputed": false,
