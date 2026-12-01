@@ -1,5 +1,5 @@
 {
- "updated": 1796115602,
+ "updated": 1796115902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -415,8 +415,8 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.9,
-   "day": -2.3,
-   "week": -7.8,
+   "day": -2.5,
+   "week": -7.0,
    "volume": 638471,
    "closed": false,
    "disputed": false,
@@ -427,7 +427,7 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 45.5,
    "day": -15.5,
-   "week": -20.5,
+   "week": -28.0,
    "volume": 1151338,
    "closed": false,
    "disputed": true,
@@ -437,8 +437,8 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.7,
-   "day": -2.2,
-   "week": -1.4,
+   "day": -2.3,
+   "week": -1.5,
    "volume": 3296,
    "closed": false,
    "disputed": false,
@@ -459,7 +459,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
-   "day": -0.9,
+   "day": -1.2,
    "week": -3.1,
    "volume": 4104,
    "closed": false,
@@ -481,7 +481,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 1.9,
-   "day": -2.1,
+   "day": -4.0,
    "week": 0.0,
    "volume": 93294,
    "closed": false,
@@ -492,7 +492,7 @@
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 18.5,
-   "day": -7.0,
+   "day": -9.5,
    "week": 0.0,
    "volume": 118153,
    "closed": false,
