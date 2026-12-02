@@ -1,5 +1,5 @@
 {
- "updated": 1796244902,
+ "updated": 1796245201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter considers a hypothetical worst case in which AI labs hold a classical break of 256-bit ECC (including secp256k1) and sketches a rapid post-quantum soft fork response, but says this is not his base case and may be a nothing burger.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128231146945401303",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter says he still expects nothing to happen regarding a possible ECC break, though he is watching; he notes a real break would be unanswerable and crash value to zero.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -91,16 +98,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2044978",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates that an AI-found classical elliptic-curve discrete log break (ECDSA, with Bitcoin as a casualty) is plausible and hopes for responsible disclosure, but cites no evidence and claims no actual break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2044922",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter considers a hypothetical worst case in which AI labs hold a classical break of 256-bit ECC (including secp256k1) and sketches a rapid post-quantum soft fork response, but says this is not his base case and may be a nothing burger.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128231146945401303"
+    },
     {
      "summary": "Nic Carter says he still expects nothing to happen regarding a possible ECC break, though he is watching; he notes a real break would be unanswerable and crash value to zero.",
      "level": "rumour",
@@ -413,8 +418,8 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.5,
-   "day": -0.9,
-   "week": -5.8,
+   "day": -0.8,
+   "week": -5.7,
    "volume": 746082,
    "closed": false,
    "disputed": false,
@@ -426,7 +431,7 @@
    "yes": 52.5,
    "day": 7.0,
    "week": -13.5,
-   "volume": 1206524,
+   "volume": 1206544,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
