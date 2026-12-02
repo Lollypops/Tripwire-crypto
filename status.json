@@ -1,5 +1,5 @@
 {
- "updated": 1796170502,
+ "updated": 1796170801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -367,13 +367,6 @@
    "summary": "Lindell says an unnamed lattice result that some dismissed as uninteresting is actually very important for understanding the problems post-quantum cryptography relies on, but he does not claim a break or urge any action.",
    "link": "https://x.com/LindellYehuda/status/2127647919620698341",
    "t": 1796106030.4711964
-  },
-  {
-   "expert": "Vinod Vaikuntanathan",
-   "card": "lattice",
-   "summary": "A retweet of OpenFHE says Anthropic shared findings on a quantum quasi-polynomial-time algorithm against certain structured lattices; the text is truncated, no verification or endorsement is shown, and the retweet adds no commentary or urging.",
-   "link": "https://x.com/Vinod_MIT/status/2127556544296341734",
-   "t": 1796084129.5044863
   }
  ],
  "markets": [
