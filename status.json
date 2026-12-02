@@ -1,5 +1,5 @@
 {
- "updated": 1796225402,
+ "updated": 1796225701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -360,13 +360,6 @@
    "summary": "@veorq retweeted @eastdakota's comment on the order of AI lab announcements, which says post-quantum strategies are still needed. The text is truncated and contains no specific claim of a cryptographic break.",
    "link": "https://x.com/veorq/status/2127880661516312905",
    "t": 1796161524.8452933
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "lattice",
-   "summary": "Yehuda Lindell says a result from Anthropic changes understanding of some lattice-based cryptography, but it would need a quantum computer that doesn't exist and isn't practical against current standards.",
-   "link": "https://x.com/LindellYehuda/status/2127786623748149597",
-   "t": 1796139026.052101
   }
  ],
  "markets": [
@@ -416,9 +409,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": 0.1,
-   "week": -3.1,
+   "yes": 1.9,
+   "day": -0.1,
+   "week": -3.2,
    "volume": 4179,
    "closed": false,
    "disputed": false,
