@@ -1,5 +1,5 @@
 {
- "updated": 1796235901,
+ "updated": 1796236202,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author remarks that recent AI progress has seemingly forced an immediate speed-up of post-quantum cryptography migration, but names no specific break or evidence.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128192750420176925",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author relays unverified rumours of AI-generated mathematical breakthroughs, alongside a reported NSA push to speed up post-quantum migration, and says multiple frontier labs are 'apparently' involved. They give no specifics and do not say they checked any of it.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -317,16 +324,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128187881961517391",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author sarcastically mocks bitcoiners who claimed PQC was broken, noting that the government is now urging a rapid upgrade, including to the algorithm wrongly thought to be broken; this suggests the break claim was mistaken and no new break evidence is given.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128186323584344218",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author remarks that recent AI progress has seemingly forced an immediate speed-up of post-quantum cryptography migration, but names no specific break or evidence.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128192750420176925"
+    },
     {
      "summary": "The author relays unverified rumours of AI-generated mathematical breakthroughs, alongside a reported NSA push to speed up post-quantum migration, and says multiple frontier labs are 'apparently' involved. They give no specifics and do not say they checked any of it.",
      "level": "rumour",
@@ -336,11 +341,6 @@
      "summary": "The author relays an unverified claim that the NSA is urging an immediate move to post-quantum cryptography after disclosures from frontier AI companies, and predicts a dramatic 2027, but names no specific break and shows no checking.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128189822846075180"
-    },
-    {
-     "summary": "A retweet of a post saying the NSA told critical government agencies to move to post-quantum cryptography immediately, framed as a signal of quantum risk. It claims no actual break, and the retweet is not an endorsement by the author.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128188826879230391"
     }
    ],
    "world": "unclear"
@@ -383,9 +383,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 51.0,
-   "day": 5.5,
-   "week": -15.0,
+   "yes": 51.5,
+   "day": 6.0,
+   "week": -14.5,
    "volume": 1198114,
    "closed": false,
    "disputed": true,
@@ -416,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": 0.0,
-   "week": -3.1,
+   "yes": 2.0,
+   "day": -0.1,
+   "week": -3.2,
    "volume": 4179,
    "closed": false,
    "disputed": false,
