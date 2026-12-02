@@ -1,5 +1,5 @@
 {
- "updated": 1796241302,
+ "updated": 1796241602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=rss2",
+     "link": "https://scottaaronson.blog/?p=10430",
+     "opus_confidence": null
+    },
+    {
      "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
      "level": "rumour",
      "source": "x:@LindellYehuda",
@@ -317,16 +324,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128189822846075180",
      "opus_confidence": null
-    },
-    {
-     "summary": "A retweet of a post saying the NSA told critical government agencies to move to post-quantum cryptography immediately, framed as a signal of quantum risk. It claims no actual break, and the retweet is not an endorsement by the author.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128188826879230391",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10430"
+    },
     {
      "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
      "level": "rumour",
@@ -336,17 +341,19 @@
      "summary": "The author remarks that recent AI progress has seemingly forced an immediate speed-up of post-quantum cryptography migration, but names no specific break or evidence.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128192750420176925"
-    },
-    {
-     "summary": "The author relays unverified rumours of AI-generated mathematical breakthroughs, alongside a reported NSA push to speed up post-quantum migration, and says multiple frontier labs are 'apparently' involved. They give no specifics and do not say they checked any of it.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128191896887476529"
     }
    ],
    "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Scott Aaronson",
+   "card": "general",
+   "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
+   "link": "https://scottaaronson.blog/?p=10430",
+   "t": 1796241330.3687472
+  },
   {
    "expert": "Yehuda Lindell",
    "card": "general",
@@ -423,9 +430,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": 0.0,
-   "week": -3.1,
+   "yes": 1.8,
+   "day": -0.2,
+   "week": -3.4,
    "volume": 4179,
    "closed": false,
    "disputed": false,
