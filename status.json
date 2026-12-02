@@ -1,5 +1,5 @@
 {
- "updated": 1796248201,
+ "updated": 1796248501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -204,6 +204,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An anonymous commenter speculates that the NSA may be able to break current PQC implementations while pushing others to adopt them, and says they will keep wrapping PQC-encrypted data in classical encryption.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045667",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author asks why the NSA left SLH-DSA out of CNSA 2.0 and mentions recent AI cryptanalytic advances against structured lattices that do not currently threaten ML-DSA-87. This is speculation and a question, with no verified break.",
      "level": "rumour",
      "source": "x:@kostascrypto",
@@ -230,16 +237,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045624",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter links a Trail of Bits FAQ on Anthropic's lattice cryptography results. They say structured lattice crypto is not practically broken today, but the odds of a future break should be revised upward.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045604",
-     "opus_confidence": 60
     }
    ],
    "research": [
+    {
+     "summary": "An anonymous commenter speculates that the NSA may be able to break current PQC implementations while pushing others to adopt them, and says they will keep wrapping PQC-encrypted data in classical encryption.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045667"
+    },
     {
      "summary": "The author asks why the NSA left SLH-DSA out of CNSA 2.0 and mentions recent AI cryptanalytic advances against structured lattices that do not currently threaten ML-DSA-87. This is speculation and a question, with no verified break.",
      "level": "rumour",
@@ -249,11 +254,6 @@
      "summary": "Aaronson's post about two podcasts refers to a 'quasi-cryptocalypse', saying a new Anthropic quantum algorithm for low-rank module LWE runs in quasipolynomial time but is not immediately exploitable because of huge constants and the need for a quantum computer.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10425"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog argues that an Anthropic-produced lattice algorithm is a significant result, not a 'nothingburger', citing a statement from a cryptographer group (CIRG), while conceding it is not immediately practical.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045616"
     }
    ],
    "world": "Minicrypt"
@@ -413,7 +413,7 @@
    "yes": 5.5,
    "day": -0.8,
    "week": -9.1,
-   "volume": 746486,
+   "volume": 746523,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -490,7 +490,7 @@
    "yes": 14.5,
    "day": -2.0,
    "week": 0.0,
-   "volume": 215593,
+   "volume": 215604,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
