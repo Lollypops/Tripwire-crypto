@@ -1,5 +1,5 @@
 {
- "updated": 1796242501,
+ "updated": 1796242801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An anonymous commenter posts a link whose URL slug says the NSA advises an immediate transition to post-quantum cryptography and reacts with mild surprise, but claims no actual break and the link is unverified.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10387#comment-2045655",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter, openly labelling it amateur speculation, suggests the NSA had quantum lattice-attack papers released to mask a possible secret classical attack on widely deployed encryption, with no evidence offered.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -316,13 +323,6 @@
      "level": "rumour",
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128192750420176925",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author relays unverified rumours of AI-generated mathematical breakthroughs, alongside a reported NSA push to speed up post-quantum migration, and says multiple frontier labs are 'apparently' involved. They give no specifics and do not say they checked any of it.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128191896887476529",
      "opus_confidence": null
     }
    ],
