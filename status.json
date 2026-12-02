@@ -1,5 +1,5 @@
 {
- "updated": 1796247902,
+ "updated": 1796248201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -405,13 +405,6 @@
    "summary": "A journalist reports that OpenAI's chief research officer told staff to stop using its models on cryptography problems because breakthroughs could be dangerous, but no actual break is claimed.",
    "link": "https://x.com/steph_palazzolo/status/2127539440759210149?a=0LYb0Nbl2ptEF3Fs4T4&s=35",
    "t": 1796201432.9767559
-  },
-  {
-   "expert": "Jean-Philippe Aumasson",
-   "card": "general",
-   "summary": "@veorq retweeted @eastdakota's comment on the order of AI lab announcements, which says post-quantum strategies are still needed. The text is truncated and contains no specific claim of a cryptographic break.",
-   "link": "https://x.com/veorq/status/2127880661516312905",
-   "t": 1796161524.8452933
   }
  ],
  "markets": [
