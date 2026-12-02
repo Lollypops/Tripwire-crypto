@@ -1,5 +1,5 @@
 {
- "updated": 1796232902,
+ "updated": 1796233201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Replying to another user, Nic Carter speculates that an unspecified claimed crypto issue concerns legacy RSA/ECC rather than lattice schemes, and says the source is frustratingly light on details.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128179970925355413",
+     "opus_confidence": null
+    },
+    {
      "summary": "A routine academic eprint presents improved quantum attacks on 4 to 6 round iterated Even-Mansour block cipher constructions, which are theoretical results with no practical break of deployed cryptography.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -317,16 +324,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045531",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter argues that Anthropic hyped a theoretical result as a threat to internet security, although it poses no danger to cryptography currently in use, and that this caused unwarranted panic.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045513",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Replying to another user, Nic Carter speculates that an unspecified claimed crypto issue concerns legacy RSA/ECC rather than lattice schemes, and says the source is frustratingly light on details.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128179970925355413"
+    },
     {
      "summary": "A journalist reports that OpenAI's chief research officer told staff to stop using its models on cryptography problems because breakthroughs could be dangerous, but no actual break is claimed.",
      "level": "rumour",
@@ -336,11 +341,6 @@
      "summary": "@veorq retweeted @eastdakota's comment on the order of AI lab announcements, which says post-quantum strategies are still needed. The text is truncated and contains no specific claim of a cryptographic break.",
      "level": "rumour",
      "link": "https://x.com/veorq/status/2127880661516312905"
-    },
-    {
-     "summary": "A pingback from a news aggregator reports that Anthropic says an unreleased Claude model found a theoretical attack on post-quantum cryptography, following an earlier Musk RSA rumor, with no technical details or verification.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045531"
     }
    ],
    "world": "unclear"
