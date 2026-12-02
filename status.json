@@ -1,5 +1,5 @@
 {
- "updated": 1796234102,
+ "updated": 1796234401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter reads an NSA statement about frontier AI labs disclosing discoveries affecting cryptographic systems as likely signalling a classical (not quantum) break of ECC or RSA, and says he leans toward a classical speedup for factoring or discrete logs.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128185222915060062",
+     "opus_confidence": 72
+    },
+    {
+     "summary": "The author asserts, without evidence or a named source, that unnamed labs found a classical speedup against RSA or ECC and shared it with the NSA, separate from a lattice attack.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128185349717602322",
+     "opus_confidence": null
+    },
+    {
      "summary": "Replying to another user, Nic Carter speculates that an unspecified claimed crypto issue concerns legacy RSA/ECC rather than lattice schemes, and says the source is frustratingly light on details.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -310,23 +324,14 @@
      "source": "x:steph_palazzolo",
      "link": "https://x.com/steph_palazzolo/status/2127539440759210149?a=0LYb0Nbl2ptEF3Fs4T4&s=35",
      "opus_confidence": null
-    },
-    {
-     "summary": "@veorq retweeted @eastdakota's comment on the order of AI lab announcements, which says post-quantum strategies are still needed. The text is truncated and contains no specific claim of a cryptographic break.",
-     "level": "rumour",
-     "source": "x:@veorq",
-     "link": "https://x.com/veorq/status/2127880661516312905",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A pingback from a news aggregator reports that Anthropic says an unreleased Claude model found a theoretical attack on post-quantum cryptography, following an earlier Musk RSA rumor, with no technical details or verification.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045531",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author asserts, without evidence or a named source, that unnamed labs found a classical speedup against RSA or ECC and shared it with the NSA, separate from a lattice attack.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128185349717602322"
+    },
     {
      "summary": "Replying to another user, Nic Carter speculates that an unspecified claimed crypto issue concerns legacy RSA/ECC rather than lattice schemes, and says the source is frustratingly light on details.",
      "level": "rumour",
@@ -336,11 +341,6 @@
      "summary": "A journalist reports that OpenAI's chief research officer told staff to stop using its models on cryptography problems because breakthroughs could be dangerous, but no actual break is claimed.",
      "level": "rumour",
      "link": "https://x.com/steph_palazzolo/status/2127539440759210149?a=0LYb0Nbl2ptEF3Fs4T4&s=35"
-    },
-    {
-     "summary": "@veorq retweeted @eastdakota's comment on the order of AI lab announcements, which says post-quantum strategies are still needed. The text is truncated and contains no specific claim of a cryptographic break.",
-     "level": "rumour",
-     "link": "https://x.com/veorq/status/2127880661516312905"
     }
    ],
    "world": "unclear"
@@ -416,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": 0.1,
-   "week": -3.1,
+   "yes": 2.0,
+   "day": 0.0,
+   "week": -3.2,
    "volume": 4179,
    "closed": false,
    "disputed": false,
