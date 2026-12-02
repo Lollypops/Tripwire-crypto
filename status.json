@@ -1,5 +1,5 @@
 {
- "updated": 1796218501,
+ "updated": 1796218801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A routine academic eprint presents improved quantum attacks on 4 to 6 round iterated Even-Mansour block cipher constructions, which are theoretical results with no practical break of deployed cryptography.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/930",
+     "opus_confidence": null
+    },
+    {
      "summary": "A journalist reports that OpenAI's chief research officer told staff to stop using its models on cryptography problems because breakthroughs could be dangerous, but no actual break is claimed.",
      "level": "rumour",
      "source": "x:steph_palazzolo",
@@ -317,13 +324,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045513",
      "opus_confidence": null
-    },
-    {
-     "summary": "Scott Aaronson says, relaying what crypto colleagues told him, that an AI seriously undermined the security case for NIST's post-quantum standards. He stresses it is not a practical break and expects an AI to find an exploitable vulnerability eventually.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045501",
-     "opus_confidence": 55
     }
    ],
    "research": [
@@ -375,7 +375,7 @@
    "yes": 6.0,
    "day": 0.1,
    "week": -0.7,
-   "volume": 739817,
+   "volume": 739857,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
