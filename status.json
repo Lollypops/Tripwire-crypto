@@ -1,5 +1,5 @@
 {
- "updated": 1796253902,
+ "updated": 1796254201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -204,6 +204,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A satirical fictional skit in a comment, not a real claim, which implies that recently released lattice-attack papers describe a galactic quantum algorithm that the community mostly dismisses as a nothingburger.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045688",
+     "opus_confidence": null
+    },
+    {
      "summary": "An anonymous commenter speculates that the NSA may be able to break current PQC implementations while pushing others to adopt them, and says they will keep wrapping PQC-encrypted data in classical encryption.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -230,16 +237,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045616",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter says the reported Anthropic Module-LWE algorithm is a new rank/degree trade-off rather than a straight asymptotic improvement, and that it does not threaten ML-KEM or ML-DSA parameters.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045624",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A satirical fictional skit in a comment, not a real claim, which implies that recently released lattice-attack papers describe a galactic quantum algorithm that the community mostly dismisses as a nothingburger.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045688"
+    },
     {
      "summary": "An anonymous commenter speculates that the NSA may be able to break current PQC implementations while pushing others to adopt them, and says they will keep wrapping PQC-encrypted data in classical encryption.",
      "level": "rumour",
@@ -249,11 +254,6 @@
      "summary": "The author asks why the NSA left SLH-DSA out of CNSA 2.0 and mentions recent AI cryptanalytic advances against structured lattices that do not currently threaten ML-DSA-87. This is speculation and a question, with no verified break.",
      "level": "rumour",
      "link": "https://x.com/kostascrypto/status/2128211499235922250"
-    },
-    {
-     "summary": "Aaronson's post about two podcasts refers to a 'quasi-cryptocalypse', saying a new Anthropic quantum algorithm for low-rank module LWE runs in quasipolynomial time but is not immediately exploitable because of huge constants and the need for a quantum computer.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10425"
     }
    ],
    "world": "Minicrypt"
