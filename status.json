@@ -1,5 +1,5 @@
 {
- "updated": 1796237401,
+ "updated": 1796237701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
+     "level": "rumour",
+     "source": "x:@LindellYehuda",
+     "link": "https://x.com/LindellYehuda/status/2128198983344607502",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author remarks that recent AI progress has seemingly forced an immediate speed-up of post-quantum cryptography migration, but names no specific break or evidence.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -317,16 +324,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128188826879230391",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author says he is not assuming a clean break of ECC or RSA has occurred, which signals no claim of a cryptographic break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128187881961517391",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
+     "level": "rumour",
+     "link": "https://x.com/LindellYehuda/status/2128198983344607502"
+    },
     {
      "summary": "The author remarks that recent AI progress has seemingly forced an immediate speed-up of post-quantum cryptography migration, but names no specific break or evidence.",
      "level": "rumour",
@@ -336,17 +341,19 @@
      "summary": "The author relays unverified rumours of AI-generated mathematical breakthroughs, alongside a reported NSA push to speed up post-quantum migration, and says multiple frontier labs are 'apparently' involved. They give no specifics and do not say they checked any of it.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128191896887476529"
-    },
-    {
-     "summary": "The author relays an unverified claim that the NSA is urging an immediate move to post-quantum cryptography after disclosures from frontier AI companies, and predicts a dramatic 2027, but names no specific break and shows no checking.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128189822846075180"
     }
    ],
    "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Yehuda Lindell",
+   "card": "general",
+   "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
+   "link": "https://x.com/LindellYehuda/status/2128198983344607502",
+   "t": 1796237427.5291667
+  },
   {
    "expert": "Scott Aaronson",
    "card": "lattice",
@@ -416,7 +423,7 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.0,
+   "yes": 1.9,
    "day": -0.1,
    "week": -3.2,
    "volume": 4179,
@@ -441,7 +448,7 @@
    "yes": 1.4,
    "day": -0.4,
    "week": 0.0,
-   "volume": 157500,
+   "volume": 157857,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
