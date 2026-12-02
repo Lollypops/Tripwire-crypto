@@ -1,5 +1,5 @@
 {
- "updated": 1796207402,
+ "updated": 1796207702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -373,7 +373,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 6.2,
-   "day": 0.4,
+   "day": 0.5,
    "week": -1.1,
    "volume": 730194,
    "closed": false,
@@ -417,7 +417,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
-   "day": 0.0,
+   "day": 0.1,
    "week": -3.1,
    "volume": 4179,
    "closed": false,
