@@ -1,5 +1,5 @@
 {
- "updated": 1796242202,
+ "updated": 1796242501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter, openly labelling it amateur speculation, suggests the NSA had quantum lattice-attack papers released to mask a possible secret classical attack on widely deployed encryption, with no evidence offered.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045656",
+     "opus_confidence": null
+    },
+    {
      "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=rss2",
@@ -317,16 +324,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128191896887476529",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author relays an unverified claim that the NSA is urging an immediate move to post-quantum cryptography after disclosures from frontier AI companies, and predicts a dramatic 2027, but names no specific break and shows no checking.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128189822846075180",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter, openly labelling it amateur speculation, suggests the NSA had quantum lattice-attack papers released to mask a possible secret classical attack on widely deployed encryption, with no evidence offered.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045656"
+    },
     {
      "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
      "level": "claimed",
@@ -336,11 +341,6 @@
      "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
      "level": "rumour",
      "link": "https://x.com/LindellYehuda/status/2128198983344607502"
-    },
-    {
-     "summary": "The author remarks that recent AI progress has seemingly forced an immediate speed-up of post-quantum cryptography migration, but names no specific break or evidence.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128192750420176925"
     }
    ],
    "world": "unclear"
