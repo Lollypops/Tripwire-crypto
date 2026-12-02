@@ -1,5 +1,5 @@
 {
- "updated": 1796179801,
+ "updated": 1796180101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -372,8 +372,8 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.4,
-   "day": -0.5,
+   "yes": 6.3,
+   "day": -0.6,
    "week": 0.1,
    "volume": 718726,
    "closed": false,
@@ -416,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
+   "yes": 2.0,
    "day": -0.8,
-   "week": -3.1,
+   "week": -3.2,
    "volume": 4144,
    "closed": false,
    "disputed": false,
@@ -452,7 +452,7 @@
    "yes": 16.5,
    "day": -1.0,
    "week": 0.0,
-   "volume": 147460,
+   "volume": 147508,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
