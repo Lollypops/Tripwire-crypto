@@ -1,5 +1,5 @@
 {
- "updated": 1796235001,
+ "updated": 1796235301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author relays an unverified claim that the NSA is urging an immediate move to post-quantum cryptography after disclosures from frontier AI companies, and predicts a dramatic 2027, but names no specific break and shows no checking.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128189822846075180",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A retweet of a post saying the NSA told critical government agencies to move to post-quantum cryptography immediately, framed as a signal of quantum risk. It claims no actual break, and the retweet is not an endorsement by the author.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128188826879230391",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author says he is not assuming a clean break of ECC or RSA has occurred, which signals no claim of a cryptographic break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -310,37 +324,23 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128185222915060062",
      "opus_confidence": 72
-    },
-    {
-     "summary": "The author asserts, without evidence or a named source, that unnamed labs found a classical speedup against RSA or ECC and shared it with the NSA, separate from a lattice attack.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128185349717602322",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Replying to another user, Nic Carter speculates that an unspecified claimed crypto issue concerns legacy RSA/ECC rather than lattice schemes, and says the source is frustratingly light on details.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128179970925355413",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "The author relays an unverified claim that the NSA is urging an immediate move to post-quantum cryptography after disclosures from frontier AI companies, and predicts a dramatic 2027, but names no specific break and shows no checking.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128189822846075180"
+    },
+    {
+     "summary": "A retweet of a post saying the NSA told critical government agencies to move to post-quantum cryptography immediately, framed as a signal of quantum risk. It claims no actual break, and the retweet is not an endorsement by the author.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128188826879230391"
+    },
+    {
      "summary": "The author sarcastically mocks bitcoiners who claimed PQC was broken, noting that the government is now urging a rapid upgrade, including to the algorithm wrongly thought to be broken; this suggests the break claim was mistaken and no new break evidence is given.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128186323584344218"
-    },
-    {
-     "summary": "The author asserts, without evidence or a named source, that unnamed labs found a classical speedup against RSA or ECC and shared it with the NSA, separate from a lattice attack.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128185349717602322"
-    },
-    {
-     "summary": "Replying to another user, Nic Carter speculates that an unspecified claimed crypto issue concerns legacy RSA/ECC rather than lattice schemes, and says the source is frustratingly light on details.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128179970925355413"
     }
    ],
    "world": "unclear"
