@@ -1,5 +1,5 @@
 {
- "updated": 1796234702,
+ "updated": 1796235001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author says he is not assuming a clean break of ECC or RSA has occurred, which signals no claim of a cryptographic break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128187881961517391",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author sarcastically mocks bitcoiners who claimed PQC was broken, noting that the government is now urging a rapid upgrade, including to the algorithm wrongly thought to be broken; this suggests the break claim was mistaken and no new break evidence is given.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -316,13 +323,6 @@
      "level": "rumour",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128179970925355413",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A routine academic eprint presents improved quantum attacks on 4 to 6 round iterated Even-Mansour block cipher constructions, which are theoretical results with no practical break of deployed cryptography.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/930",
      "opus_confidence": null
     }
    ],
@@ -374,7 +374,7 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.1,
    "day": -1.1,
-   "week": -3.8,
+   "week": -6.1,
    "volume": 745711,
    "closed": false,
    "disputed": false,
@@ -385,8 +385,8 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 47.5,
    "day": 2.0,
-   "week": -12.0,
-   "volume": 1198112,
+   "week": -18.5,
+   "volume": 1198114,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -416,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 1.9,
-   "day": -0.1,
-   "week": -3.2,
+   "yes": 2.1,
+   "day": 0.0,
+   "week": -3.1,
    "volume": 4179,
    "closed": false,
    "disputed": false,
@@ -441,7 +441,7 @@
    "yes": 1.4,
    "day": -0.4,
    "week": 0.0,
-   "volume": 156786,
+   "volume": 157500,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
