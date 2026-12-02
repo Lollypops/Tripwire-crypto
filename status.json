@@ -1,5 +1,5 @@
 {
- "updated": 1796249402,
+ "updated": 1796249702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author argues the evidence that 256-bit elliptic curves are broken is very thin, citing NSA's statement of no immediate threat and its P-384 fallback recommendation, while noting NSA's new urgency to move off classical crypto.",
+     "level": "rumour",
+     "source": "x:@n1ckler",
+     "link": "https://x.com/n1ckler/status/2128249624117055943",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims fully costed special tower NFS attacks on pairing-friendly curves BLS12-381 (~2^120.4 instructions) and BN254 (~2^95.4), below generic rho, but explicitly conditional on hypotheses, unexecuted at full scale, and with impractical RAM, so no practical break.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -91,16 +98,14 @@
      "source": "x:@LindellYehuda",
      "link": "https://x.com/LindellYehuda/status/2127008315020554402",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper claims a deterministic subexponential-time (p^{o(1)}) discrete log algorithm for elliptic curves over prime fields and for F_p^*, conditional on an assumed OpenAI tensor-contraction construction, and says its proofs are Lean-verified.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3020",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author argues the evidence that 256-bit elliptic curves are broken is very thin, citing NSA's statement of no immediate threat and its P-384 fallback recommendation, while noting NSA's new urgency to move off classical crypto.",
+     "level": "rumour",
+     "link": "https://x.com/n1ckler/status/2128249624117055943"
+    },
     {
      "summary": "An ePrint paper claims fully costed special tower NFS attacks on pairing-friendly curves BLS12-381 (~2^120.4 instructions) and BN254 (~2^95.4), below generic rho, but explicitly conditional on hypotheses, unexecuted at full scale, and with impractical RAM, so no practical break.",
      "level": "claimed",
@@ -110,11 +115,6 @@
      "summary": "Nic Carter considers a hypothetical worst case in which AI labs hold a classical break of 256-bit ECC (including secp256k1) and sketches a rapid post-quantum soft fork response, but says this is not his base case and may be a nothing burger.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128231146945401303"
-    },
-    {
-     "summary": "Nic Carter says he still expects nothing to happen regarding a possible ECC break, though he is watching; he notes a real break would be unanswerable and crash value to zero.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128229368510271772"
     }
    ],
    "world": ""
@@ -421,10 +421,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 54.0,
-   "day": 9.5,
-   "week": -17.5,
-   "volume": 1207379,
+   "yes": 53.5,
+   "day": 9.0,
+   "week": -18.0,
+   "volume": 1209196,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -479,7 +479,7 @@
    "yes": 1.4,
    "day": -0.3,
    "week": 0.0,
-   "volume": 159758,
+   "volume": 159808,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
