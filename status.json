@@ -1,5 +1,5 @@
 {
- "updated": 1796244601,
+ "updated": 1796244902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter says he still expects nothing to happen regarding a possible ECC break, though he is watching; he notes a real break would be unanswerable and crash value to zero.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128229368510271772",
+     "opus_confidence": null
+    },
+    {
      "summary": "Yehuda Lindell notes that discussion of AI breaking cryptography focuses too narrowly on cryptocurrencies, since a break of elliptic curves would affect all digital infrastructure, while stressing there is currently no evidence or reason to assume such a break.",
      "level": "none",
      "source": "x:@LindellYehuda",
@@ -94,6 +101,11 @@
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter says he still expects nothing to happen regarding a possible ECC break, though he is watching; he notes a real break would be unanswerable and crash value to zero.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128229368510271772"
+    },
     {
      "summary": "An eprint paper claims a deterministic subexponential-time (p^{o(1)}) discrete log algorithm for elliptic curves over prime fields and for F_p^*, conditional on an assumed OpenAI tensor-contraction construction, and says its proofs are Lean-verified.",
      "level": "claimed",
