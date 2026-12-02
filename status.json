@@ -1,5 +1,5 @@
 {
- "updated": 1796234401,
+ "updated": 1796234702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author sarcastically mocks bitcoiners who claimed PQC was broken, noting that the government is now urging a rapid upgrade, including to the algorithm wrongly thought to be broken; this suggests the break claim was mistaken and no new break evidence is given.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128186323584344218",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter reads an NSA statement about frontier AI labs disclosing discoveries affecting cryptographic systems as likely signalling a classical (not quantum) break of ECC or RSA, and says he leans toward a classical speedup for factoring or discrete logs.",
      "level": "claimed",
      "source": "x:@nic_carter",
@@ -317,16 +324,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/930",
      "opus_confidence": null
-    },
-    {
-     "summary": "A journalist reports that OpenAI's chief research officer told staff to stop using its models on cryptography problems because breakthroughs could be dangerous, but no actual break is claimed.",
-     "level": "rumour",
-     "source": "x:steph_palazzolo",
-     "link": "https://x.com/steph_palazzolo/status/2127539440759210149?a=0LYb0Nbl2ptEF3Fs4T4&s=35",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author sarcastically mocks bitcoiners who claimed PQC was broken, noting that the government is now urging a rapid upgrade, including to the algorithm wrongly thought to be broken; this suggests the break claim was mistaken and no new break evidence is given.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128186323584344218"
+    },
     {
      "summary": "The author asserts, without evidence or a named source, that unnamed labs found a classical speedup against RSA or ECC and shared it with the NSA, separate from a lattice attack.",
      "level": "rumour",
@@ -336,11 +341,6 @@
      "summary": "Replying to another user, Nic Carter speculates that an unspecified claimed crypto issue concerns legacy RSA/ECC rather than lattice schemes, and says the source is frustratingly light on details.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128179970925355413"
-    },
-    {
-     "summary": "A journalist reports that OpenAI's chief research officer told staff to stop using its models on cryptography problems because breakthroughs could be dangerous, but no actual break is claimed.",
-     "level": "rumour",
-     "link": "https://x.com/steph_palazzolo/status/2127539440759210149?a=0LYb0Nbl2ptEF3Fs4T4&s=35"
     }
    ],
    "world": "unclear"
@@ -373,7 +373,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.1,
-   "day": -1.7,
+   "day": -1.1,
    "week": -3.8,
    "volume": 745711,
    "closed": false,
@@ -416,8 +416,8 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.0,
-   "day": 0.0,
+   "yes": 1.9,
+   "day": -0.1,
    "week": -3.2,
    "volume": 4179,
    "closed": false,
