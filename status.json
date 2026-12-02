@@ -1,5 +1,5 @@
 {
- "updated": 1796217001,
+ "updated": 1796217301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -383,10 +383,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 47.0,
-   "day": 2.5,
-   "week": -16.5,
-   "volume": 1191000,
+   "yes": 46.5,
+   "day": 2.0,
+   "week": -17.0,
+   "volume": 1191235,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -416,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": 0.0,
-   "week": -3.1,
+   "yes": 2.0,
+   "day": -0.1,
+   "week": -3.2,
    "volume": 4179,
    "closed": false,
    "disputed": false,
