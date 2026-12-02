@@ -1,5 +1,5 @@
 {
- "updated": 1796228102,
+ "updated": 1796228401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Aaronson's post about two podcasts refers to a 'quasi-cryptocalypse', saying a new Anthropic quantum algorithm for low-rank module LWE runs in quasipolynomial time but is not immediately exploitable because of huge constants and the need for a quantum computer.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=rss2",
+     "link": "https://scottaaronson.blog/?p=10425",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog argues that an Anthropic-produced lattice algorithm is a significant result, not a 'nothingburger', citing a statement from a cryptographer group (CIRG), while conceding it is not immediately practical.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045583",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog argues that an unspecified announced result gives no reason to deploy PQ/T hybrids, since a quantum attack on ML-KEM/ML-DSA would already imply broken RSA/ECDSA, and says it is too early to declare vindication.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045572",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Aaronson's post about two podcasts refers to a 'quasi-cryptocalypse', saying a new Anthropic quantum algorithm for low-rank module LWE runs in quasipolynomial time but is not immediately exploitable because of huge constants and the need for a quantum computer.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10425"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog argues that an Anthropic-produced lattice algorithm is a significant result, not a 'nothingburger', citing a statement from a cryptographer group (CIRG), while conceding it is not immediately practical.",
      "level": "claimed",
@@ -218,11 +223,6 @@
      "summary": "A commenter says the reported Anthropic Module-LWE algorithm is a new rank/degree trade-off rather than a straight asymptotic improvement, and that it does not threaten ML-KEM or ML-DSA parameters.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045624"
-    },
-    {
-     "summary": "A commenter suggests, without evidence, that some group is withholding a quasipolynomial-time quantum attack on deployed lattice cryptography with impractical constants, and speculates about other hidden breaks, such as factoring in P.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045583"
     }
    ],
    "world": "Minicrypt"
@@ -348,6 +348,13 @@
  },
  "watch": [
   {
+   "expert": "Scott Aaronson",
+   "card": "lattice",
+   "summary": "Aaronson's post about two podcasts refers to a 'quasi-cryptocalypse', saying a new Anthropic quantum algorithm for low-rank module LWE runs in quasipolynomial time but is not immediately exploitable because of huge constants and the need for a quantum computer.",
+   "link": "https://scottaaronson.blog/?p=10425",
+   "t": 1796228131.0479622
+  },
+  {
    "expert": "Stephanie Palazzolo",
    "card": "general",
    "summary": "A journalist reports that OpenAI's chief research officer told staff to stop using its models on cryptography problems because breakthroughs could be dangerous, but no actual break is claimed.",
@@ -409,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": 0.1,
-   "week": -3.1,
+   "yes": 2.0,
+   "day": -0.1,
+   "week": -3.2,
    "volume": 4179,
    "closed": false,
    "disputed": false,
