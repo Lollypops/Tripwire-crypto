@@ -1,5 +1,5 @@
 {
- "updated": 1796215801,
+ "updated": 1796216102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog argues that an Anthropic-produced lattice algorithm is a significant result, not a 'nothingburger', citing a statement from a cryptographer group (CIRG), while conceding it is not immediately practical.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045616",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter says the reported Anthropic Module-LWE algorithm is a new rank/degree trade-off rather than a straight asymptotic improvement, and that it does not threaten ML-KEM or ML-DSA parameters.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045624",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter links a Trail of Bits FAQ on Anthropic's lattice cryptography results. They say structured lattice crypto is not practically broken today, but the odds of a future break should be revised upward.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -192,37 +206,23 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045572",
      "opus_confidence": null
-    },
-    {
-     "summary": "A theoretical paper proves a converse to the CJLOSS theorem, showing the planted vector in the improved low-density subset-sum lattice is almost never shortest above density 1/c_0'\u22480.9408, which limits lattice-oracle attacks and weakens nothing in deployed cryptography.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3117",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog disputes describing an attack on ML-KEM as quasi-polynomial, arguing that because ML-KEM fixes n=256 the asymptotics don't apply and the attack's cost is really super-exponential.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045546",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "A commenter on Scott Aaronson's blog argues that an Anthropic-produced lattice algorithm is a significant result, not a 'nothingburger', citing a statement from a cryptographer group (CIRG), while conceding it is not immediately practical.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045616"
+    },
+    {
+     "summary": "A commenter says the reported Anthropic Module-LWE algorithm is a new rank/degree trade-off rather than a straight asymptotic improvement, and that it does not threaten ML-KEM or ML-DSA parameters.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045624"
+    },
+    {
      "summary": "A commenter suggests, without evidence, that some group is withholding a quasipolynomial-time quantum attack on deployed lattice cryptography with impractical constants, and speculates about other hidden breaks, such as factoring in P.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045583"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog argues that an unspecified announced result gives no reason to deploy PQ/T hybrids, since a quantum attack on ML-KEM/ML-DSA would already imply broken RSA/ECDSA, and says it is too early to declare vindication.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045572"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog disputes describing an attack on ML-KEM as quasi-polynomial, arguing that because ML-KEM fixes n=256 the asymptotics don't apply and the attack's cost is really super-exponential.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045546"
     }
    ],
    "world": "Minicrypt"
@@ -383,10 +383,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 50.5,
-   "day": 6.0,
-   "week": -13.0,
-   "volume": 1190979,
+   "yes": 49.5,
+   "day": 5.0,
+   "week": -14.0,
+   "volume": 1191000,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
