@@ -1,10 +1,17 @@
 {
- "updated": 1796245802,
+ "updated": 1796246101,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter speculates that a rumored factoring algorithm may be galactic (impractical due to huge constants), so public-key cryptography could stay practically secure, but offers no evidence of the algorithm itself.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045664",
+     "opus_confidence": null
+    },
     {
      "summary": "The author criticizes the recent 'AI broke RSA' rumors as irresponsible and costly, treating them as an unfounded scare, while still calling AI a strong cryptanalysis tool.",
      "level": "rumour",
@@ -32,16 +39,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10362#comment-2045409",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog says they hoped the rumours of polynomial-time factoring were true, but the rumours appear to have been debunked. They argue the episode supports hybrid PQC designs, and they do not claim a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045371",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter speculates that a rumored factoring algorithm may be galactic (impractical due to huge constants), so public-key cryptography could stay practically secure, but offers no evidence of the algorithm itself.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045664"
+    },
     {
      "summary": "The author criticizes the recent 'AI broke RSA' rumors as irresponsible and costly, treating them as an unfounded scare, while still calling AI a strong cryptanalysis tool.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "A commenter claims MemComputing's simulation of self-organizing logic circuits factored smaller RSA keys with linear scaling, so hyperscale servers could break 2048-bit RSA, a claim that is unverified and not credible.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10379#comment-2045428"
-    },
-    {
-     "summary": "An anonymous commenter defends Scott Aaronson against blame for the hysteria over unverified rumours that an AI lab has factoring in P or has broken RSA-2048, citing the Bank of England governor's vague warning about AI threatening encryption.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045400"
     }
    ],
    "world": "Minicrypt"
@@ -419,8 +419,8 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.5,
    "day": -0.8,
-   "week": -5.7,
-   "volume": 746082,
+   "week": -9.1,
+   "volume": 746486,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -430,8 +430,8 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 52.5,
    "day": 7.0,
-   "week": -13.5,
-   "volume": 1206544,
+   "week": -19.0,
+   "volume": 1206626,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
