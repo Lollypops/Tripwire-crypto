@@ -1,5 +1,5 @@
 {
- "updated": 1796235602,
+ "updated": 1796235901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author relays unverified rumours of AI-generated mathematical breakthroughs, alongside a reported NSA push to speed up post-quantum migration, and says multiple frontier labs are 'apparently' involved. They give no specifics and do not say they checked any of it.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128191896887476529",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author relays an unverified claim that the NSA is urging an immediate move to post-quantum cryptography after disclosures from frontier AI companies, and predicts a dramatic 2027, but names no specific break and shows no checking.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -317,16 +324,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128186323584344218",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter reads an NSA statement about frontier AI labs disclosing discoveries affecting cryptographic systems as likely signalling a classical (not quantum) break of ECC or RSA, and says he leans toward a classical speedup for factoring or discrete logs.",
-     "level": "claimed",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128185222915060062",
-     "opus_confidence": 72
     }
    ],
    "research": [
+    {
+     "summary": "The author relays unverified rumours of AI-generated mathematical breakthroughs, alongside a reported NSA push to speed up post-quantum migration, and says multiple frontier labs are 'apparently' involved. They give no specifics and do not say they checked any of it.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128191896887476529"
+    },
     {
      "summary": "The author relays an unverified claim that the NSA is urging an immediate move to post-quantum cryptography after disclosures from frontier AI companies, and predicts a dramatic 2027, but names no specific break and shows no checking.",
      "level": "rumour",
@@ -336,11 +341,6 @@
      "summary": "A retweet of a post saying the NSA told critical government agencies to move to post-quantum cryptography immediately, framed as a signal of quantum risk. It claims no actual break, and the retweet is not an endorsement by the author.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128188826879230391"
-    },
-    {
-     "summary": "The author sarcastically mocks bitcoiners who claimed PQC was broken, noting that the government is now urging a rapid upgrade, including to the algorithm wrongly thought to be broken; this suggests the break claim was mistaken and no new break evidence is given.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128186323584344218"
     }
    ],
    "world": "unclear"
@@ -383,14 +383,14 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 47.5,
-   "day": 2.0,
-   "week": -18.5,
+   "yes": 51.0,
+   "day": 5.5,
+   "week": -15.0,
    "volume": 1198114,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
