@@ -1,5 +1,5 @@
 {
- "updated": 1796188801,
+ "updated": 1796189102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -416,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.0,
-   "day": -1.0,
-   "week": -3.2,
+   "yes": 2.1,
+   "day": -0.9,
+   "week": -3.1,
    "volume": 4144,
    "closed": false,
    "disputed": false,
@@ -430,7 +430,7 @@
    "yes": 0.5,
    "day": -1.6,
    "week": -1.4,
-   "volume": 203552,
+   "volume": 203553,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-bitcoin-replace-sha-256-before-2027",
@@ -441,7 +441,7 @@
    "yes": 1.6,
    "day": -0.5,
    "week": 0.0,
-   "volume": 147700,
+   "volume": 147893,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -452,7 +452,7 @@
    "yes": 15.5,
    "day": -2.0,
    "week": 0.0,
-   "volume": 149126,
+   "volume": 151173,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
