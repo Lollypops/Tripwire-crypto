@@ -1,5 +1,5 @@
 {
- "updated": 1796243402,
+ "updated": 1796243702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -105,8 +105,22 @@
   "secp256k1": {
    "level": "green",
    "note": "",
-   "latest": [],
-   "research": [],
+   "latest": [
+    {
+     "summary": "The author argues that secp256k1 would likely not be spared by a general cryptanalytic breakthrough against other 256-bit elliptic curves, in reply to an unnamed claim that does not mention Bitcoin's curve.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128224334141411521",
+     "opus_confidence": null
+    }
+   ],
+   "research": [
+    {
+     "summary": "The author argues that secp256k1 would likely not be spared by a general cryptanalytic breakthrough against other 256-bit elliptic curves, in reply to an unnamed claim that does not mention Bitcoin's curve.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128224334141411521"
+    }
+   ],
    "world": ""
   },
   "hash": {
@@ -432,7 +446,7 @@
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 1.8,
    "day": -0.2,
-   "week": -3.5,
+   "week": -3.4,
    "volume": 4179,
    "closed": false,
    "disputed": false,
