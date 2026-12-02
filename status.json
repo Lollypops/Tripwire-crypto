@@ -1,5 +1,5 @@
 {
- "updated": 1796172301,
+ "updated": 1796172602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Aaronson's blog argues that an unspecified announced result gives no reason to deploy PQ/T hybrids, since a quantum attack on ML-KEM/ML-DSA would already imply broken RSA/ECDSA, and says it is too early to declare vindication.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045572",
+     "opus_confidence": null
+    },
+    {
      "summary": "A theoretical paper proves a converse to the CJLOSS theorem, showing the planted vector in the improved low-density subset-sum lattice is almost never shortest above density 1/c_0'\u22480.9408, which limits lattice-oracle attacks and weakens nothing in deployed cryptography.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -199,16 +206,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045519",
      "opus_confidence": null
-    },
-    {
-     "summary": "Yehuda Lindell says a result from Anthropic changes understanding of some lattice-based cryptography, but it would need a quantum computer that doesn't exist and isn't practical against current standards.",
-     "level": "claimed",
-     "source": "x:@LindellYehuda",
-     "link": "https://x.com/LindellYehuda/status/2127786623748149597",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Aaronson's blog argues that an unspecified announced result gives no reason to deploy PQ/T hybrids, since a quantum attack on ML-KEM/ML-DSA would already imply broken RSA/ECDSA, and says it is too early to declare vindication.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045572"
+    },
     {
      "summary": "A commenter on Aaronson's blog disputes describing an attack on ML-KEM as quasi-polynomial, arguing that because ML-KEM fixes n=256 the asymptotics don't apply and the attack's cost is really super-exponential.",
      "level": "claimed",
@@ -218,11 +223,6 @@
      "summary": "In a comment defending his earlier post, Scott Aaronson says the AI companies are sitting on a quasipolynomial-time quantum attack on currently deployed lattice cryptography with impractical constants, calling it an open secret, but he gives no paper or verification.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045536"
-    },
-    {
-     "summary": "A commenter quotes Scott Aaronson's claim that AI labs hold unverified 'bombshells' and questions whether Anthropic's quasi-polynomial quantum lattice result is the one meant, or whether another result is still to come.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045519"
     }
    ],
    "world": "Minicrypt"
@@ -416,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.1,
-   "day": -1.2,
-   "week": -3.1,
+   "yes": 1.9,
+   "day": -1.3,
+   "week": -3.2,
    "volume": 4144,
    "closed": false,
    "disputed": false,
