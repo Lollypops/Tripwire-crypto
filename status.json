@@ -1,5 +1,5 @@
 {
- "updated": 1796201701,
+ "updated": 1796202001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -173,6 +173,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter links a Trail of Bits FAQ on Anthropic's lattice cryptography results. They say structured lattice crypto is not practically broken today, but the odds of a future break should be revised upward.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045604",
+     "opus_confidence": 60
+    },
+    {
      "summary": "A commenter suggests, without evidence, that some group is withholding a quasipolynomial-time quantum attack on deployed lattice cryptography with impractical constants, and speculates about other hidden breaks, such as factoring in P.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -198,13 +205,6 @@
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045546",
-     "opus_confidence": null
-    },
-    {
-     "summary": "In a comment defending his earlier post, Scott Aaronson says the AI companies are sitting on a quasipolynomial-time quantum attack on currently deployed lattice cryptography with impractical constants, calling it an open secret, but he gives no paper or verification.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045536",
      "opus_confidence": null
     }
    ],
@@ -395,8 +395,8 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.7,
-   "day": 0.0,
-   "week": -1.4,
+   "day": -0.1,
+   "week": -1.5,
    "volume": 3296,
    "closed": false,
    "disputed": false,
@@ -416,9 +416,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.0,
-   "day": -0.1,
-   "week": -3.2,
+   "yes": 2.1,
+   "day": 0.0,
+   "week": -3.1,
    "volume": 4179,
    "closed": false,
    "disputed": false,
