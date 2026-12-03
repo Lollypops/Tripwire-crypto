@@ -1,5 +1,5 @@
 {
- "updated": 1796257802,
+ "updated": 1796258101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -204,6 +204,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter doubts that ML-KEM's cryptanalysis trajectory is stable enough and hopes the PQC migration target is changed soon, but cites no concrete break and only vaguely alludes to a recent NSA statement.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2045692",
+     "opus_confidence": 80
+    },
+    {
      "summary": "A satirical fictional skit in a comment, not a real claim, which implies that recently released lattice-attack papers describe a galactic quantum algorithm that the community mostly dismisses as a nothingburger.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -229,13 +236,6 @@
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=rss2",
      "link": "https://scottaaronson.blog/?p=10425",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog argues that an Anthropic-produced lattice algorithm is a significant result, not a 'nothingburger', citing a statement from a cryptographer group (CIRG), while conceding it is not immediately practical.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045616",
      "opus_confidence": null
     }
    ],
