@@ -1,5 +1,5 @@
 {
- "updated": 1796309101,
+ "updated": 1796309402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -204,6 +204,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A theoretical paper generalizes the LLL algorithm to module lattices by reducing rank-n short-vector finding to rank-2 oracles, with a heuristic quantum step. It claims no practical break of lattice-based cryptography.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2019/1035",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
      "level": "rumour",
      "source": "x:binji_x",
@@ -230,13 +237,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045692",
      "opus_confidence": 80
-    },
-    {
-     "summary": "A satirical fictional skit in a comment, not a real claim, which implies that recently released lattice-attack papers describe a galactic quantum algorithm that the community mostly dismisses as a nothingburger.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045688",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -449,9 +449,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 49.5,
-   "day": 1.0,
-   "week": -22.5,
+   "yes": 50.5,
+   "day": 2.0,
+   "week": -21.5,
    "volume": 1239917,
    "closed": false,
    "disputed": true,
@@ -515,14 +515,14 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 19.5,
-   "day": 5.0,
+   "yes": 18.5,
+   "day": 4.0,
    "week": 0.0,
    "volume": 255976,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-   "flag": "amber"
+   "flag": "green"
   }
  ]
 }
