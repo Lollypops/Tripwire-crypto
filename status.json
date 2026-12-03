@@ -1,5 +1,5 @@
 {
- "updated": 1796273402,
+ "updated": 1796273702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author reacts vaguely to the Cloudflare CEO suggesting a scenario worse than an RSA-2048 break, but gives no specifics, evidence, or claim of an actual break.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128350924880203893",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author amplifies a Cloudflare CEO quote implying that anything using RSA or elliptic curve cryptography may be affected, reacting with shock but giving no verifiable details of a break.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -348,16 +355,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045714",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author reads a joint statement from eight major tech companies urging post-quantum cryptography migration as a sign that something big is happening privately, but offers no concrete evidence of a cryptographic break.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128332563748184164",
-     "opus_confidence": 85
     }
    ],
    "research": [
+    {
+     "summary": "The author reacts vaguely to the Cloudflare CEO suggesting a scenario worse than an RSA-2048 break, but gives no specifics, evidence, or claim of an actual break.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128350924880203893"
+    },
     {
      "summary": "The author amplifies a Cloudflare CEO quote implying that anything using RSA or elliptic curve cryptography may be affected, reacting with shock but giving no verifiable details of a break.",
      "level": "rumour",
@@ -367,11 +372,6 @@
      "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
      "level": "rumour",
      "link": "https://x.com/LindellYehuda/status/2128345656083546117"
-    },
-    {
-     "summary": "The author reports a joint statement from major tech companies urging faster migration to post-quantum cryptography and speculates, without evidence, that the labs have found something internally.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128330598175342992"
     }
    ],
    "world": "unclear"
@@ -464,7 +464,7 @@
    "yes": 4.2,
    "day": 2.2,
    "week": -1.1,
-   "volume": 4179,
+   "volume": 4609,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -497,7 +497,7 @@
    "yes": 14.5,
    "day": -1.0,
    "week": 0.0,
-   "volume": 216769,
+   "volume": 225724,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
