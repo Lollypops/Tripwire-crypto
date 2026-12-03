@@ -1,5 +1,5 @@
 {
- "updated": 1796325002,
+ "updated": 1796325302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -336,6 +336,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A retweet noting that post-quantum signature schemes designed for Ethereum may not directly suit Bitcoin; this is general migration discussion, not a claim of a cryptographic break.",
+     "level": "none",
+     "source": "x:@n1ckler",
+     "link": "https://x.com/n1ckler/status/2128566286418399436",
+     "opus_confidence": null
+    },
+    {
      "summary": "Aztec's account says it is speeding up its post-quantum roadmap, aiming for a fully post-quantum network secure against AI attacks by end of 2027, but it reports no cryptographic break or specific claim of one.",
      "level": "none",
      "source": "x:@Zac_Aztec",
@@ -361,13 +368,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/1823",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Yehuda Lindell answers a question by recommending that organizations already migrating cryptography move to post-quantum schemes, noting PQC is also secure against classical attackers, without claiming any break.",
-     "level": "none",
-     "source": "x:@LindellYehuda",
-     "link": "https://x.com/LindellYehuda/status/2128519712820666485",
      "opus_confidence": null
     }
    ],
@@ -466,7 +466,7 @@
    "yes": 48.0,
    "day": -3.5,
    "week": -23.0,
-   "volume": 1241074,
+   "volume": 1243772,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
