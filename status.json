@@ -1,5 +1,5 @@
 {
- "updated": 1796284501,
+ "updated": 1796284801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog asks whether hybrid post-quantum plus classical key schemes would reduce concerns about NSA-influenced post-quantum standards, with no claim of any break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045738",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog complains that vague government/NSA messaging about some cryptographic systems supposedly being compromised by an AI company lacks specifics, and suspects it may be a bluff, with no evidence of an actual break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -347,13 +354,6 @@
      "level": "none",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128361970130628689",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author vaguely says the math underpinning internet security might be broken or might be fine, without citing any specific break, evidence, or recommended action.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128360686036140422",
      "opus_confidence": null
     }
    ],
@@ -461,14 +461,14 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 10.7,
-   "day": 8.7,
-   "week": 5.5,
+   "yes": 13.2,
+   "day": 11.2,
+   "week": 8.1,
    "volume": 4659,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "amber"
+   "flag": "red"
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
@@ -494,8 +494,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 16.0,
-   "day": 0.5,
+   "yes": 16.5,
+   "day": 1.0,
    "week": 0.0,
    "volume": 245493,
    "closed": false,
