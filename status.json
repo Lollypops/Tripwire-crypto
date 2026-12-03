@@ -1,5 +1,5 @@
 {
- "updated": 1796271902,
+ "updated": 1796272201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates that the NSA's post-quantum migration advice may just be opportunistic messaging around a significant but non-crisis quantum result, rather than evidence that the NSA knows of a cryptographic break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045712",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter links a joint statement from major tech companies on NSA post-quantum cryptography guidance; it makes no claim of a cryptographic break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045714",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author reads a joint statement from eight major tech companies urging post-quantum cryptography migration as a sign that something big is happening privately, but offers no concrete evidence of a cryptographic break.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -340,20 +354,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045702",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter says it is unknown whether a rumoured cryptographic break exists or whether it would be practical, and argues that labs holding a practical break would disclose it rather than exploit it.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128258510454657486",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An anonymous commenter posts a link whose URL slug says the NSA advises an immediate transition to post-quantum cryptography and reacts with mild surprise, but claims no actual break and the link is unverified.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045655",
      "opus_confidence": null
     }
    ],
