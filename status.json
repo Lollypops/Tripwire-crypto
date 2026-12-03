@@ -1,5 +1,5 @@
 {
- "updated": 1796323802,
+ "updated": 1796324102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -61,9 +61,23 @@
    "world": "Minicrypt"
   },
   "ECC": {
-   "level": "green",
+   "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "Nic Carter says Bitcoin has roughly 12 months (plus or minus 6) to migrate off elliptic curves and deprecate ECC-spendable coins, and agrees with Justin Drake's warning.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128561534091641223",
+     "opus_confidence": 80
+    },
+    {
+     "summary": "Nic Carter defends his earlier advocacy for Bitcoin moving to crypto-agile, post-quantum-ready cryptography because of quantum threats to ECC, but he presents no new break claim or evidence.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128562198762942917",
+     "opus_confidence": 80
+    },
     {
      "summary": "Nic Carter, replying in a thread without context, says that whatever is being discussed is a direct attack on ECDLP and not what Haseeb is describing, but he gives no details or evidence of an actual break.",
      "level": "rumour",
@@ -84,20 +98,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045724",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter relays that Filippo Valsorda (ex-lead of Google's Go Security team) reads an NSA advisory as a fairly certain sign that a widely-used elliptic curve has been broken, with RSA unaffected; this is a secondhand inference with no demonstrated break.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045689",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author argues that the claim the NSA advisory shows 256-bit elliptic curves are broken rests on very thin evidence, and sees only a notable new urgency to move away from classical crypto.",
-     "level": "rumour",
-     "source": "x:@n1ckler",
-     "link": "https://x.com/n1ckler/status/2128251420768166204",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -117,7 +117,7 @@
      "link": "https://scottaaronson.blog/?p=10430#comment-2045689"
     }
    ],
-   "world": ""
+   "world": "Minicrypt"
   },
   "secp256k1": {
    "level": "amber",
@@ -447,13 +447,6 @@
    "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
    "link": "https://scottaaronson.blog/?p=10430",
    "t": 1796241330.3687472
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "general",
-   "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
-   "link": "https://x.com/LindellYehuda/status/2128198983344607502",
-   "t": 1796237427.5291667
   }
  ],
  "markets": [
@@ -473,7 +466,7 @@
    "yes": 49.0,
    "day": -2.5,
    "week": -22.0,
-   "volume": 1241048,
+   "volume": 1241074,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
