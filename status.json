@@ -1,5 +1,5 @@
 {
- "updated": 1796320802,
+ "updated": 1796321101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -123,6 +123,13 @@
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author invites discussion of possible post-quantum signature designs for Bitcoin, with no claim of a cryptographic break and no urgency expressed beyond exploring options.",
+     "level": "none",
+     "source": "x:@kudinov_mikhail",
+     "link": "https://x.com/kudinov_mikhail/status/2128549268872933689",
+     "opus_confidence": null
+    },
     {
      "summary": "Scott Aaronson says a quantum computer with about 30,000 physical qubits could break Bitcoin signatures, and that experts he trusts are now confidently citing 2029-2030 timelines, though this is secondhand and no break is claimed.",
      "level": "rumour",
@@ -453,7 +460,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.7,
-   "day": 0.5,
+   "day": 0.2,
    "week": -6.7,
    "volume": 752870,
    "closed": false,
@@ -464,7 +471,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 50.5,
-   "day": 3.0,
+   "day": -1.0,
    "week": -24.0,
    "volume": 1240938,
    "closed": false,
