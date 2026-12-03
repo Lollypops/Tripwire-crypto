@@ -1,5 +1,5 @@
 {
- "updated": 1796268602,
+ "updated": 1796268902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author reports a joint statement from major tech companies urging faster migration to post-quantum cryptography and speculates, without evidence, that the labs have found something internally.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128330598175342992",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter says, without sourcing, that attacks on Classic McEliece have advanced, speculates that ECC and ML-KEM could also fall, and says we may be living in minicrypt.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -348,16 +355,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045656",
      "opus_confidence": null
-    },
-    {
-     "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=rss2",
-     "link": "https://scottaaronson.blog/?p=10430",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author reports a joint statement from major tech companies urging faster migration to post-quantum cryptography and speculates, without evidence, that the labs have found something internally.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128330598175342992"
+    },
     {
      "summary": "A commenter says, without sourcing, that attacks on Classic McEliece have advanced, speculates that ECC and ML-KEM could also fall, and says we may be living in minicrypt.",
      "level": "rumour",
@@ -367,11 +372,6 @@
      "summary": "Nic Carter says it is unknown whether a rumoured cryptographic break exists or whether it would be practical, and argues that labs holding a practical break would disclose it rather than exploit it.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128258510454657486"
-    },
-    {
-     "summary": "A commenter, openly labelling it amateur speculation, suggests the NSA had quantum lattice-attack papers released to mask a possible secret classical attack on widely deployed encryption, with no evidence offered.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045656"
     }
    ],
    "world": "unclear"
@@ -422,7 +422,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 53.5,
-   "day": 9.0,
+   "day": 8.0,
    "week": -22.0,
    "volume": 1212469,
    "closed": false,
@@ -488,7 +488,7 @@
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 14.5,
-   "day": -2.0,
+   "day": -1.0,
    "week": 0.0,
    "volume": 216545,
    "closed": false,
