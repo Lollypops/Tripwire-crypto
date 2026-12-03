@@ -1,5 +1,5 @@
 {
- "updated": 1796304601,
+ "updated": 1796304902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -204,6 +204,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
+     "level": "rumour",
+     "source": "x:binji_x",
+     "link": "https://x.com/binji_x/status/2128367021201240171",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog says they do not believe Kyber/ML-KEM has a backdoor, because it was designed by an international team of academic and industrial cryptographers rather than by the NSA or NIST; this is an opinion, not a claim of a break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -230,16 +237,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045688",
      "opus_confidence": null
-    },
-    {
-     "summary": "An anonymous commenter speculates that the NSA may be able to break current PQC implementations while pushing others to adopt them, and says they will keep wrapping PQC-encrypted data in classical encryption.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045667",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
+     "level": "rumour",
+     "link": "https://x.com/binji_x/status/2128367021201240171"
+    },
     {
      "summary": "An anonymous commenter asserts, in a sarcastic and conspiratorial tone, that Anthropic has effectively broken RingLWE/ModuleLWE, the structured-lattice basis of the NIST PQC standards. They also speculate that the NSA is using the attack paper as a pretext to push backdoored standards.",
      "level": "claimed",
@@ -249,11 +254,6 @@
      "summary": "A satirical fictional skit in a comment, not a real claim, which implies that recently released lattice-attack papers describe a galactic quantum algorithm that the community mostly dismisses as a nothingburger.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045688"
-    },
-    {
-     "summary": "An anonymous commenter speculates that the NSA may be able to break current PQC implementations while pushing others to adopt them, and says they will keep wrapping PQC-encrypted data in classical encryption.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045667"
     }
    ],
    "world": "Minicrypt"
@@ -379,6 +379,13 @@
  },
  "watch": [
   {
+   "expert": "binji",
+   "card": "lattice",
+   "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
+   "link": "https://x.com/binji_x/status/2128367021201240171",
+   "t": 1796304633.1760936
+  },
+  {
    "expert": "Yehuda Lindell",
    "card": "general",
    "summary": "Lindell says that, going by NSA, CISA and corporate announcements, newly discovered classical weaknesses are not exploitable today, so assets are not at risk now, but he urges immediate, urgent migration to post-quantum cryptography while admitting he lacks details.",
@@ -476,7 +483,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 3.6,
-   "day": 1.6,
+   "day": 1.7,
    "week": -1.6,
    "volume": 8360,
    "closed": false,
@@ -497,8 +504,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 3.2,
-   "day": 1.8,
+   "yes": 2.8,
+   "day": 1.5,
    "week": 0.0,
    "volume": 305665,
    "closed": false,
