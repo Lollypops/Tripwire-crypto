@@ -1,5 +1,5 @@
 {
- "updated": 1796297401,
+ "updated": 1796297701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -472,9 +472,9 @@
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
-   "yes": 0.8,
-   "day": 0.2,
-   "week": -1.1,
+   "yes": 1.0,
+   "day": 0.4,
+   "week": -0.9,
    "volume": 204757,
    "closed": false,
    "disputed": false,
@@ -494,8 +494,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 20.0,
-   "day": 5.5,
+   "yes": 20.5,
+   "day": 6.0,
    "week": 0.0,
    "volume": 254450,
    "closed": false,
