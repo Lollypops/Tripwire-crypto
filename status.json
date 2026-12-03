@@ -1,5 +1,5 @@
 {
- "updated": 1796271002,
+ "updated": 1796271301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -424,7 +424,7 @@
    "yes": 52.5,
    "day": 7.0,
    "week": -23.0,
-   "volume": 1214089,
+   "volume": 1214172,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -476,10 +476,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.7,
-   "day": 0.1,
+   "yes": 1.5,
+   "day": -0.1,
    "week": 0.0,
-   "volume": 160838,
+   "volume": 160843,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
