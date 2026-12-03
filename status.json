@@ -1,5 +1,5 @@
 {
- "updated": 1796285101,
+ "updated": 1796285401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author reports a whispered narrative of a second wave of AI-driven cryptography breaks, unrelated to the earlier lattice one, with no public information and complaints about the timing and communication.",
+     "level": "rumour",
+     "source": "x:@kostascrypto",
+     "link": "https://x.com/kostascrypto/status/2128399312430256416",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog asks whether hybrid post-quantum plus classical key schemes would reduce concerns about NSA-influenced post-quantum standards, with no claim of any break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -348,16 +355,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045726",
      "opus_confidence": 70
-    },
-    {
-     "summary": "Nic Carter asks Thomas Ptacek (@tqbf) whether he means timelines for CRQCs to exist or timelines for replacing ECC and RSA, which is a clarifying question rather than a claim of a break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128361970130628689",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author reports a whispered narrative of a second wave of AI-driven cryptography breaks, unrelated to the earlier lattice one, with no public information and complaints about the timing and communication.",
+     "level": "rumour",
+     "link": "https://x.com/kostascrypto/status/2128399312430256416"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog complains that vague government/NSA messaging about some cryptographic systems supposedly being compromised by an AI company lacks specifics, and suspects it may be a bluff, with no evidence of an actual break.",
      "level": "rumour",
@@ -367,11 +372,6 @@
      "summary": "Nic Carter vaguely hints that something significant is on the timeline, separate from a lattice claim he dismisses as a 'nothingburger', but he names no specific cryptographic break.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128369934891667621"
-    },
-    {
-     "summary": "The author vaguely says the math underpinning internet security might be broken or might be fine, without citing any specific break, evidence, or recommended action.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128360686036140422"
     }
    ],
    "world": "unclear"
@@ -418,7 +418,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.7,
-   "day": -0.8,
+   "day": -0.7,
    "week": -7.8,
    "volume": 747844,
    "closed": false,
@@ -461,9 +461,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 13.7,
-   "day": 11.7,
-   "week": 8.5,
+   "yes": 13.5,
+   "day": 11.4,
+   "week": 8.2,
    "volume": 4659,
    "closed": false,
    "disputed": false,
