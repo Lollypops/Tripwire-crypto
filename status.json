@@ -1,10 +1,17 @@
 {
- "updated": 1796300401,
+ "updated": 1796300701,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "A retweet of a truncated exchange in which someone says we 'should be able' to factor large numbers efficiently; this is an opinion or aspiration, with no claim or evidence of an actual factoring break.",
+     "level": "none",
+     "source": "x:@kudinov_mikhail",
+     "link": "https://x.com/kudinov_mikhail/status/2128463167869063383",
+     "opus_confidence": null
+    },
     {
      "summary": "The author reacts with shock to a cryptic reply, quoted in response to a question about cracking RSA-2048, that 'there are things worse than that'; no concrete claim, evidence or call to action is given.",
      "level": "rumour",
@@ -31,13 +38,6 @@
      "level": "rumour",
      "source": "x:@kostascrypto",
      "link": "https://x.com/kostascrypto/status/2127660903864697257",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter claims MemComputing's simulation of self-organizing logic circuits factored smaller RSA keys with linear scaling, so hyperscale servers could break 2048-bit RSA, a claim that is unverified and not credible.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2045428",
      "opus_confidence": null
     }
    ],
@@ -486,7 +486,7 @@
    "yes": 3.4,
    "day": 2.0,
    "week": 0.0,
-   "volume": 302743,
+   "volume": 303243,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
