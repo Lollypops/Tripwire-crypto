@@ -1,5 +1,5 @@
 {
- "updated": 1796328001,
+ "updated": 1796328302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -123,6 +123,13 @@
    "level": "amber-high",
    "note": "",
    "latest": [
+    {
+     "summary": "Nic Carter criticizes Michael Saylor and Bitcoin leadership for lacking a concrete plan to migrate to post-quantum signatures, and urges action, but reports no new quantum break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128579972734267617",
+     "opus_confidence": 80
+    },
     {
      "summary": "Nic Carter argues that Bitcoin's migration to hash-based signatures to counter the quantum threat is possible but will be very hard because of poor governance, and he says motivated people must push it through; he claims no actual break.",
      "level": "none",
@@ -471,7 +478,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 42.5,
-   "day": -9.0,
+   "day": -10.0,
    "week": -28.5,
    "volume": 1246594,
    "closed": false,
