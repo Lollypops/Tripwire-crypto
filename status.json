@@ -1,5 +1,5 @@
 {
- "updated": 1796280601,
+ "updated": 1796280901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -204,6 +204,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog says they do not believe Kyber/ML-KEM has a backdoor, because it was designed by an international team of academic and industrial cryptographers rather than by the NSA or NIST; this is an opinion, not a claim of a break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045731",
+     "opus_confidence": null
+    },
+    {
      "summary": "An anonymous commenter asserts, in a sarcastic and conspiratorial tone, that Anthropic has effectively broken RingLWE/ModuleLWE, the structured-lattice basis of the NIST PQC standards. They also speculate that the NSA is using the attack paper as a pretext to push backdoored standards.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -229,13 +236,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045667",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author asks why the NSA left SLH-DSA out of CNSA 2.0 and mentions recent AI cryptanalytic advances against structured lattices that do not currently threaten ML-DSA-87. This is speculation and a question, with no verified break.",
-     "level": "rumour",
-     "source": "x:@kostascrypto",
-     "link": "https://x.com/kostascrypto/status/2128211499235922250",
      "opus_confidence": null
     }
    ],
@@ -486,7 +486,7 @@
    "yes": 2.5,
    "day": 1.2,
    "week": 0.0,
-   "volume": 258641,
+   "volume": 260846,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -497,7 +497,7 @@
    "yes": 15.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 228416,
+   "volume": 241481,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
