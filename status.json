@@ -1,5 +1,5 @@
 {
- "updated": 1796267402,
+ "updated": 1796267701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -412,7 +412,7 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.7,
    "day": -0.7,
-   "week": -5.9,
+   "week": -10.4,
    "volume": 747618,
    "closed": false,
    "disputed": false,
@@ -423,8 +423,8 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 53.5,
    "day": 9.0,
-   "week": -23.5,
-   "volume": 1211715,
+   "week": -22.0,
+   "volume": 1212414,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -490,7 +490,7 @@
    "yes": 14.5,
    "day": -2.0,
    "week": 0.0,
-   "volume": 216093,
+   "volume": 216522,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
