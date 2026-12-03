@@ -1,10 +1,17 @@
 {
- "updated": 1796326502,
+ "updated": 1796326801,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
+     "level": "rumour",
+     "source": "x:@rrwilliams",
+     "link": "https://x.com/rrwilliams/status/2128572917168418863",
+     "opus_confidence": null
+    },
     {
      "summary": "A retweet of a truncated exchange in which someone says we 'should be able' to factor large numbers efficiently; this is an opinion or aspiration, with no claim or evidence of an actual factoring break.",
      "level": "none",
@@ -32,16 +39,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045664",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author criticizes the recent 'AI broke RSA' rumors as irresponsible and costly, treating them as an unfounded scare, while still calling AI a strong cryptanalysis tool.",
-     "level": "rumour",
-     "source": "x:@kostascrypto",
-     "link": "https://x.com/kostascrypto/status/2127660903864697257",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
+     "level": "rumour",
+     "link": "https://x.com/rrwilliams/status/2128572917168418863"
+    },
     {
      "summary": "The author reacts with shock to a cryptic reply, quoted in response to a question about cracking RSA-2048, that 'there are things worse than that'; no concrete claim, evidence or call to action is given.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "The author makes a vague, unsourced claim that RSA is finished, with no specifics visible beyond two unexpanded links, so it is an unverified sentiment rather than a concrete break claim.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128339653921235094"
-    },
-    {
-     "summary": "A commenter speculates that a rumored factoring algorithm may be galactic (impractical due to huge constants), so public-key cryptography could stay practically secure, but offers no evidence of the algorithm itself.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045664"
     }
    ],
    "world": "Minicrypt"
@@ -400,6 +400,13 @@
  },
  "watch": [
   {
+   "expert": "Ryan Williams",
+   "card": "RSA",
+   "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
+   "link": "https://x.com/rrwilliams/status/2128572917168418863",
+   "t": 1796326529.6245332
+  },
+  {
    "expert": "Yehuda Lindell",
    "card": "lattice",
    "summary": "Lindell speculates that large AI models were used against ML-KEM and ML-DSA, describes a significant theoretical result on module lattice security with no practical threat, and recommends crypto-agility and migrating.",
@@ -473,7 +480,7 @@
    "yes": 43.0,
    "day": -8.5,
    "week": -28.0,
-   "volume": 1243927,
+   "volume": 1246594,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -492,9 +499,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 17.0,
-   "day": 5.5,
-   "week": 5.0,
+   "yes": 17.5,
+   "day": 6.0,
+   "week": 5.5,
    "volume": 11586,
    "closed": false,
    "disputed": false,
@@ -525,7 +532,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.5,
+   "yes": 2.6,
    "day": 1.2,
    "week": 0.0,
    "volume": 320721,
