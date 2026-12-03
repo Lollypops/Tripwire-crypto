@@ -1,5 +1,5 @@
 {
- "updated": 1796303701,
+ "updated": 1796304002,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author reports that Cloudflare moved its full post-quantum migration deadline from 2029 to 2027, citing AI-accelerated research, and is mobilizing teams across the company. This is a defensive timeline change and not a claimed cryptographic break.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128478084324114824",
+     "opus_confidence": 65
+    },
+    {
      "summary": "Lindell says that, going by NSA, CISA and corporate announcements, newly discovered classical weaknesses are not exploitable today, so assets are not at risk now, but he urges immediate, urgent migration to post-quantum cryptography while admitting he lacks details.",
      "level": "claimed",
      "source": "x:@LindellYehuda",
@@ -347,13 +354,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045749",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates, as a self-described conspiracy theory with no evidence, that AI may have made progress against P=NP, factoring or other widely used cryptosystems and that events may be moving toward a useful break, while allowing that nothing has happened yet.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045750",
      "opus_confidence": null
     }
    ],
@@ -497,7 +497,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 3.3,
+   "yes": 3.2,
    "day": 1.9,
    "week": 0.0,
    "volume": 304665,
