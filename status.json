@@ -1,5 +1,5 @@
 {
- "updated": 1796318701,
+ "updated": 1796319002,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -474,10 +474,10 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 2.9,
-   "day": 2.3,
+   "yes": 3.0,
+   "day": 2.4,
    "week": 0.9,
-   "volume": 26428,
+   "volume": 26432,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -485,9 +485,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 13.5,
-   "day": 2.0,
-   "week": 1.5,
+   "yes": 9.5,
+   "day": -2.0,
+   "week": -2.5,
    "volume": 7990,
    "closed": false,
    "disputed": false,
@@ -532,7 +532,7 @@
    "yes": 17.5,
    "day": 3.0,
    "week": 0.0,
-   "volume": 257953,
+   "volume": 258386,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
