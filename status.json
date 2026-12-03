@@ -1,5 +1,5 @@
 {
- "updated": 1796317802,
+ "updated": 1796318101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates that recent Anthropic results point to a weakness in post-quantum cryptography standards, and that a non-quantum weakness may explain the NSA announcement, but gives no evidence.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045786",
+     "opus_confidence": 70
+    },
+    {
      "summary": "An eprint paper presents HyperSolver, a faster Delfs\u2013Galbraith variant for the supersingular endomorphism-ring problem, with modest asymptotic and concrete gains that lower bit-security estimates for isogeny-based schemes such as SQIsign, and reports a 100-bit-prime instance solved in under 100 GPU hours.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -348,13 +355,6 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128478084324114824",
      "opus_confidence": 65
-    },
-    {
-     "summary": "Lindell says that, going by NSA, CISA and corporate announcements, newly discovered classical weaknesses are not exploitable today, so assets are not at risk now, but he urges immediate, urgent migration to post-quantum cryptography while admitting he lacks details.",
-     "level": "claimed",
-     "source": "x:@LindellYehuda",
-     "link": "https://x.com/LindellYehuda/status/2128466105882624504",
-     "opus_confidence": 45
     }
    ],
    "research": [
