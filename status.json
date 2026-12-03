@@ -1,5 +1,5 @@
 {
- "updated": 1796287501,
+ "updated": 1796287801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -379,6 +379,13 @@
  },
  "watch": [
   {
+   "expert": "Ian",
+   "card": "secp256k1",
+   "summary": "Cross-posted onchain note that two 50 BTC block rewards from December 2009 moved after nearly 17 years dormant; it makes no claim of a cryptographic break or key compromise.",
+   "link": "https://x.com/Ian_Unsworth/status/2128356556244767137?a=zWHQY6J_ZoPvn9fAfug&s=35",
+   "t": 1796287542.1298242
+  },
+  {
    "expert": "Yehuda Lindell",
    "card": "general",
    "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
@@ -461,14 +468,14 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 16.4,
-   "day": 14.5,
-   "week": 11.2,
+   "yes": 9.2,
+   "day": 7.2,
+   "week": 4.0,
    "volume": 5179,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "red"
+   "flag": "amber"
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
@@ -483,7 +490,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.4,
+   "yes": 2.3,
    "day": 0.9,
    "week": 0.0,
    "volume": 264041,
