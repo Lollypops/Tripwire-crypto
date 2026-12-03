@@ -1,5 +1,5 @@
 {
- "updated": 1796326202,
+ "updated": 1796326502,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -120,9 +120,16 @@
    "world": "Minicrypt"
   },
   "secp256k1": {
-   "level": "amber",
+   "level": "amber-high",
    "note": "",
    "latest": [
+    {
+     "summary": "Nic Carter argues that Bitcoin's migration to hash-based signatures to counter the quantum threat is possible but will be very hard because of poor governance, and he says motivated people must push it through; he claims no actual break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128571513150349489",
+     "opus_confidence": 85
+    },
     {
      "summary": "The author invites discussion of possible post-quantum signature designs for Bitcoin, with no claim of a cryptographic break and no urgency expressed beyond exploring options.",
      "level": "none",
@@ -463,18 +470,18 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 47.5,
-   "day": -4.0,
-   "week": -23.5,
+   "yes": 43.0,
+   "day": -8.5,
+   "week": -28.0,
    "volume": 1243927,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 1.8,
+   "yes": 1.9,
    "day": 1.2,
    "week": -0.2,
    "volume": 26855,
@@ -497,7 +504,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
-   "day": 0.0,
+   "day": 0.3,
    "week": -3.1,
    "volume": 10556,
    "closed": false,
