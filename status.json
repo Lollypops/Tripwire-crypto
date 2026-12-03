@@ -1,5 +1,5 @@
 {
- "updated": 1796326801,
+ "updated": 1796327102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author relays an unsubstantiated suspicion, with no concrete details, that elliptic curve discrete log is somewhat easier than previously believed, though still quite hard.",
+     "level": "rumour",
+     "source": "x:@Zac_Aztec",
+     "link": "https://x.com/Zac_Aztec/status/2128574342401605822",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author speculates that a possible meaningful speedup in attacks on ECDLP could explain a move to larger parameters, while describing the RSA recommendation as likely precautionary because no factorisation attack has been reported.",
      "level": "rumour",
      "source": "x:@conordeegan",
@@ -91,16 +98,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128562198762942917",
      "opus_confidence": 80
-    },
-    {
-     "summary": "Nic Carter, replying in a thread without context, says that whatever is being discussed is a direct attack on ECDLP and not what Haseeb is describing, but he gives no details or evidence of an actual break.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128549898266071336",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author relays an unsubstantiated suspicion, with no concrete details, that elliptic curve discrete log is somewhat easier than previously believed, though still quite hard.",
+     "level": "rumour",
+     "link": "https://x.com/Zac_Aztec/status/2128574342401605822"
+    },
     {
      "summary": "The author speculates that a possible meaningful speedup in attacks on ECDLP could explain a move to larger parameters, while describing the RSA recommendation as likely precautionary because no factorisation attack has been reported.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "Nic Carter, replying in a thread without context, says that whatever is being discussed is a direct attack on ECDLP and not what Haseeb is describing, but he gives no details or evidence of an actual break.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128549898266071336"
-    },
-    {
-     "summary": "A blog commenter speculates that NSA advice omitting P-256 may mean 256-bit elliptic curves are expected to fall to quantum computers before RSA, possibly because practical QCs are expected sooner or AI-assisted quantum attacks have improved.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045724"
     }
    ],
    "world": "Minicrypt"
