@@ -1,5 +1,5 @@
 {
- "updated": 1796282102,
+ "updated": 1796282401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog complains that vague government/NSA messaging about some cryptographic systems supposedly being compromised by an AI company lacks specifics, and suspects it may be a bluff, with no evidence of an actual break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045734",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter vaguely hints that something significant is on the timeline, separate from a lattice claim he dismisses as a 'nothingburger', but he names no specific cryptographic break.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -348,16 +355,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128360686036140422",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author reacts vaguely to the Cloudflare CEO suggesting a scenario worse than an RSA-2048 break, but gives no specifics, evidence, or claim of an actual break.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128350924880203893",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog complains that vague government/NSA messaging about some cryptographic systems supposedly being compromised by an AI company lacks specifics, and suspects it may be a bluff, with no evidence of an actual break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045734"
+    },
     {
      "summary": "Nic Carter vaguely hints that something significant is on the timeline, separate from a lattice claim he dismisses as a 'nothingburger', but he names no specific cryptographic break.",
      "level": "rumour",
@@ -367,11 +372,6 @@
      "summary": "The author vaguely says the math underpinning internet security might be broken or might be fine, without citing any specific break, evidence, or recommended action.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128360686036140422"
-    },
-    {
-     "summary": "The author reacts vaguely to the Cloudflare CEO suggesting a scenario worse than an RSA-2048 break, but gives no specifics, evidence, or claim of an actual break.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128350924880203893"
     }
    ],
    "world": "unclear"
@@ -483,8 +483,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.4,
-   "day": 1.0,
+   "yes": 2.5,
+   "day": 1.1,
    "week": 0.0,
    "volume": 261083,
    "closed": false,
@@ -494,8 +494,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 15.5,
-   "day": 0.0,
+   "yes": 16.0,
+   "day": 0.5,
    "week": 0.0,
    "volume": 241481,
    "closed": false,
