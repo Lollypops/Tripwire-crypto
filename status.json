@@ -1,5 +1,5 @@
 {
- "updated": 1796299802,
+ "updated": 1796300101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "The commenter relays a Cloudflare CEO post saying he was briefed on an undisclosed 'big deal' and urging a move to post-quantum cryptography, but mocks the alarm and questions whether it is warranted.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045749",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter speculates, as a self-described conspiracy theory with no evidence, that AI may have made progress against P=NP, factoring or other widely used cryptosystems and that events may be moving toward a useful break, while allowing that nothing has happened yet.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045750",
+     "opus_confidence": null
+    },
+    {
      "summary": "A Sesame Disk pingback says RSA-2048 is not broken, and recounts Aaronson's Nov. 25 claim that AI labs hold unspecified cryptography 'bombshells', which he admitted he could not verify and which may have been garbled in transmission.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -341,37 +355,23 @@
      "source": "x:@kostascrypto",
      "link": "https://x.com/kostascrypto/status/2128399312430256416",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog asks whether hybrid post-quantum plus classical key schemes would reduce concerns about NSA-influenced post-quantum standards, with no claim of any break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045738",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog complains that vague government/NSA messaging about some cryptographic systems supposedly being compromised by an AI company lacks specifics, and suspects it may be a bluff, with no evidence of an actual break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045734",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "The commenter relays a Cloudflare CEO post saying he was briefed on an undisclosed 'big deal' and urging a move to post-quantum cryptography, but mocks the alarm and questions whether it is warranted.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045749"
+    },
+    {
+     "summary": "A commenter speculates, as a self-described conspiracy theory with no evidence, that AI may have made progress against P=NP, factoring or other widely used cryptosystems and that events may be moving toward a useful break, while allowing that nothing has happened yet.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045750"
+    },
+    {
      "summary": "A Sesame Disk pingback says RSA-2048 is not broken, and recounts Aaronson's Nov. 25 claim that AI labs hold unspecified cryptography 'bombshells', which he admitted he could not verify and which may have been garbled in transmission.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10379#comment-2045740"
-    },
-    {
-     "summary": "The author reports a whispered narrative of a second wave of AI-driven cryptography breaks, unrelated to the earlier lattice one, with no public information and complaints about the timing and communication.",
-     "level": "rumour",
-     "link": "https://x.com/kostascrypto/status/2128399312430256416"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog complains that vague government/NSA messaging about some cryptographic systems supposedly being compromised by an AI company lacks specifics, and suspects it may be a bluff, with no evidence of an actual break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045734"
     }
    ],
    "world": "unclear"
@@ -483,8 +483,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 3.2,
-   "day": 1.8,
+   "yes": 3.3,
+   "day": 1.9,
    "week": 0.0,
    "volume": 302743,
    "closed": false,
