@@ -1,10 +1,17 @@
 {
- "updated": 1796272201,
+ "updated": 1796272501,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author reacts with shock to a cryptic reply, quoted in response to a question about cracking RSA-2048, that 'there are things worse than that'; no concrete claim, evidence or call to action is given.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128345124044214630",
+     "opus_confidence": null
+    },
     {
      "summary": "The author makes a vague, unsourced claim that RSA is finished, with no specifics visible beyond two unexpanded links, so it is an unverified sentiment rather than a concrete break claim.",
      "level": "rumour",
@@ -32,16 +39,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10379#comment-2045428",
      "opus_confidence": null
-    },
-    {
-     "summary": "An anonymous commenter defends Scott Aaronson against blame for the hysteria over unverified rumours that an AI lab has factoring in P or has broken RSA-2048, citing the Bank of England governor's vague warning about AI threatening encryption.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045400",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author reacts with shock to a cryptic reply, quoted in response to a question about cracking RSA-2048, that 'there are things worse than that'; no concrete claim, evidence or call to action is given.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128345124044214630"
+    },
     {
      "summary": "The author makes a vague, unsourced claim that RSA is finished, with no specifics visible beyond two unexpanded links, so it is an unverified sentiment rather than a concrete break claim.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "A commenter speculates that a rumored factoring algorithm may be galactic (impractical due to huge constants), so public-key cryptography could stay practically secure, but offers no evidence of the algorithm itself.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045664"
-    },
-    {
-     "summary": "The author criticizes the recent 'AI broke RSA' rumors as irresponsible and costly, treating them as an unfounded scare, while still calling AI a strong cryptanalysis tool.",
-     "level": "rumour",
-     "link": "https://x.com/kostascrypto/status/2127660903864697257"
     }
    ],
    "world": "Minicrypt"
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
+     "level": "rumour",
+     "source": "x:@LindellYehuda",
+     "link": "https://x.com/LindellYehuda/status/2128345656083546117",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter speculates that the NSA's post-quantum migration advice may just be opportunistic messaging around a significant but non-crisis quantum result, rather than evidence that the NSA knows of a cryptographic break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -348,16 +355,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128330598175342992",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter says, without sourcing, that attacks on Classic McEliece have advanced, speculates that ECC and ML-KEM could also fall, and says we may be living in minicrypt.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045702",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
+     "level": "rumour",
+     "link": "https://x.com/LindellYehuda/status/2128345656083546117"
+    },
     {
      "summary": "The author reports a joint statement from major tech companies urging faster migration to post-quantum cryptography and speculates, without evidence, that the labs have found something internally.",
      "level": "rumour",
@@ -367,17 +372,19 @@
      "summary": "A commenter says, without sourcing, that attacks on Classic McEliece have advanced, speculates that ECC and ML-KEM could also fall, and says we may be living in minicrypt.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045702"
-    },
-    {
-     "summary": "Nic Carter says it is unknown whether a rumoured cryptographic break exists or whether it would be practical, and argues that labs holding a practical break would disclose it rather than exploit it.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128258510454657486"
     }
    ],
    "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Yehuda Lindell",
+   "card": "general",
+   "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
+   "link": "https://x.com/LindellYehuda/status/2128345656083546117",
+   "t": 1796272226.4029188
+  },
   {
    "expert": "Scott Aaronson",
    "card": "general",
@@ -455,7 +462,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
-   "day": 0.0,
+   "day": 0.1,
    "week": -3.1,
    "volume": 4179,
    "closed": false,
