@@ -1,5 +1,5 @@
 {
- "updated": 1796275802,
+ "updated": 1796276101,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author vaguely says the math underpinning internet security might be broken or might be fine, without citing any specific break, evidence, or recommended action.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128360686036140422",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author reacts vaguely to the Cloudflare CEO suggesting a scenario worse than an RSA-2048 break, but gives no specifics, evidence, or claim of an actual break.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -348,16 +355,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045712",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter links a joint statement from major tech companies on NSA post-quantum cryptography guidance; it makes no claim of a cryptographic break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045714",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author vaguely says the math underpinning internet security might be broken or might be fine, without citing any specific break, evidence, or recommended action.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128360686036140422"
+    },
     {
      "summary": "The author reacts vaguely to the Cloudflare CEO suggesting a scenario worse than an RSA-2048 break, but gives no specifics, evidence, or claim of an actual break.",
      "level": "rumour",
@@ -367,11 +372,6 @@
      "summary": "The author amplifies a Cloudflare CEO quote implying that anything using RSA or elliptic curve cryptography may be affected, reacting with shock but giving no verifiable details of a break.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128346563927830791"
-    },
-    {
-     "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
-     "level": "rumour",
-     "link": "https://x.com/LindellYehuda/status/2128345656083546117"
     }
    ],
    "world": "unclear"
