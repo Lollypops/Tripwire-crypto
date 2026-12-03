@@ -1,5 +1,5 @@
 {
- "updated": 1796276101,
+ "updated": 1796276402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter asks Thomas Ptacek (@tqbf) whether he means timelines for CRQCs to exist or timelines for replacing ECC and RSA, which is a clarifying question rather than a claim of a break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128361970130628689",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author vaguely says the math underpinning internet security might be broken or might be fine, without citing any specific break, evidence, or recommended action.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -347,13 +354,6 @@
      "level": "rumour",
      "source": "x:@LindellYehuda",
      "link": "https://x.com/LindellYehuda/status/2128345656083546117",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates that the NSA's post-quantum migration advice may just be opportunistic messaging around a significant but non-crisis quantum result, rather than evidence that the NSA knows of a cryptographic break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045712",
      "opus_confidence": null
     }
    ],
@@ -431,7 +431,7 @@
    "yes": 52.5,
    "day": 7.0,
    "week": -23.0,
-   "volume": 1214172,
+   "volume": 1214583,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -440,7 +440,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.7,
-   "day": -0.1,
+   "day": 0.0,
    "week": -1.5,
    "volume": 3296,
    "closed": false,
@@ -483,8 +483,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.8,
-   "day": 0.3,
+   "yes": 1.9,
+   "day": 0.6,
    "week": 0.0,
    "volume": 248700,
    "closed": false,
