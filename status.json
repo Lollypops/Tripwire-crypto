@@ -1,10 +1,17 @@
 {
- "updated": 1796270701,
+ "updated": 1796271002,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author makes a vague, unsourced claim that RSA is finished, with no specifics visible beyond two unexpanded links, so it is an unverified sentiment rather than a concrete break claim.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128339653921235094",
+     "opus_confidence": null
+    },
     {
      "summary": "A commenter speculates that a rumored factoring algorithm may be galactic (impractical due to huge constants), so public-key cryptography could stay practically secure, but offers no evidence of the algorithm itself.",
      "level": "rumour",
@@ -32,16 +39,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045400",
      "opus_confidence": null
-    },
-    {
-     "summary": "A secondhand report says Scott Aaronson commented that he had heard rumors of AI labs achieving 'Factoring in P', then struck that out and said the result he was confident about fell well short of it, so the rumour was walked back.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10362#comment-2045409",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author makes a vague, unsourced claim that RSA is finished, with no specifics visible beyond two unexpanded links, so it is an unverified sentiment rather than a concrete break claim.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128339653921235094"
+    },
     {
      "summary": "A commenter speculates that a rumored factoring algorithm may be galactic (impractical due to huge constants), so public-key cryptography could stay practically secure, but offers no evidence of the algorithm itself.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "The author criticizes the recent 'AI broke RSA' rumors as irresponsible and costly, treating them as an unfounded scare, while still calling AI a strong cryptanalysis tool.",
      "level": "rumour",
      "link": "https://x.com/kostascrypto/status/2127660903864697257"
-    },
-    {
-     "summary": "A commenter claims MemComputing's simulation of self-organizing logic circuits factored smaller RSA keys with linear scaling, so hyperscale servers could break 2048-bit RSA, a claim that is unverified and not credible.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2045428"
     }
    ],
    "world": "Minicrypt"
@@ -455,7 +455,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.1,
-   "day": 0.1,
+   "day": 0.0,
    "week": -3.1,
    "volume": 4179,
    "closed": false,
@@ -476,8 +476,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.4,
-   "day": -0.2,
+   "yes": 1.7,
+   "day": 0.1,
    "week": 0.0,
    "volume": 160838,
    "closed": false,
