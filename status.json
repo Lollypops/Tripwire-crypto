@@ -1,5 +1,5 @@
 {
- "updated": 1796262602,
+ "updated": 1796262901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter says, without sourcing, that attacks on Classic McEliece have advanced, speculates that ECC and ML-KEM could also fall, and says we may be living in minicrypt.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045702",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter says it is unknown whether a rumoured cryptographic break exists or whether it would be practical, and argues that labs holding a practical break would disclose it rather than exploit it.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -348,16 +355,14 @@
      "source": "https://scottaaronson.blog/?feed=rss2",
      "link": "https://scottaaronson.blog/?p=10430",
      "opus_confidence": null
-    },
-    {
-     "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
-     "level": "rumour",
-     "source": "x:@LindellYehuda",
-     "link": "https://x.com/LindellYehuda/status/2128198983344607502",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter says, without sourcing, that attacks on Classic McEliece have advanced, speculates that ECC and ML-KEM could also fall, and says we may be living in minicrypt.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045702"
+    },
     {
      "summary": "Nic Carter says it is unknown whether a rumoured cryptographic break exists or whether it would be practical, and argues that labs holding a practical break would disclose it rather than exploit it.",
      "level": "rumour",
@@ -367,11 +372,6 @@
      "summary": "A commenter, openly labelling it amateur speculation, suggests the NSA had quantum lattice-attack papers released to mask a possible secret classical attack on widely deployed encryption, with no evidence offered.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045656"
-    },
-    {
-     "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10430"
     }
    ],
    "world": "unclear"
