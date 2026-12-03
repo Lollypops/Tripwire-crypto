@@ -1,5 +1,5 @@
 {
- "updated": 1796313901,
+ "updated": 1796314201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -200,9 +200,16 @@
    "world": ""
   },
   "lattice": {
-   "level": "amber",
+   "level": "amber-high",
    "note": "",
    "latest": [
+    {
+     "summary": "Lindell speculates that large AI models were used against ML-KEM and ML-DSA, describes a significant theoretical result on module lattice security with no practical threat, and recommends crypto-agility and migrating.",
+     "level": "claimed",
+     "source": "x:@LindellYehuda",
+     "link": "https://x.com/LindellYehuda/status/2128520260005351827",
+     "opus_confidence": 60
+    },
     {
      "summary": "A blog commenter argues that PQC (error-based linear-equation schemes such as lattice/LWE) has no proven security advantage over RSA or ECC and could collapse if a method to remove the 'errors' were found, but claims no actual break.",
      "level": "rumour",
@@ -229,13 +236,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045731",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An anonymous commenter asserts, in a sarcastic and conspiratorial tone, that Anthropic has effectively broken RingLWE/ModuleLWE, the structured-lattice basis of the NIST PQC standards. They also speculate that the NSA is using the attack paper as a pretext to push backdoored standards.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045727",
      "opus_confidence": null
     }
    ],
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Yehuda Lindell answers a question by recommending that organizations already migrating cryptography move to post-quantum schemes, noting PQC is also secure against classical attackers, without claiming any break.",
+     "level": "none",
+     "source": "x:@LindellYehuda",
+     "link": "https://x.com/LindellYehuda/status/2128519712820666485",
+     "opus_confidence": null
+    },
+    {
      "summary": "Fortnow speculates, without evidence, that the NSA's push for post-quantum crypto is driven by AI advances rather than quantum progress, and muses that the extended Church-Turing thesis may hold; he claims no actual break and urges no action.",
      "level": "rumour",
      "source": "x:@fortnow",
@@ -348,13 +355,6 @@
      "source": "https://www.schneier.com/feed/atom/",
      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
      "opus_confidence": null
-    },
-    {
-     "summary": "A retweet of Cloudflare's post-quantum cryptography migration message, cut off mid-sentence, with no break claim visible and a retweet that does not show endorsement or alarm from the author.",
-     "level": "none",
-     "source": "x:@veorq",
-     "link": "https://x.com/veorq/status/2128465267881861127",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -378,6 +378,13 @@
   }
  },
  "watch": [
+  {
+   "expert": "Yehuda Lindell",
+   "card": "lattice",
+   "summary": "Lindell speculates that large AI models were used against ML-KEM and ML-DSA, describes a significant theoretical result on module lattice security with no practical threat, and recommends crypto-agility and migrating.",
+   "link": "https://x.com/LindellYehuda/status/2128520260005351827",
+   "t": 1796313934.9065058
+  },
   {
    "expert": "Lance Fortnow",
    "card": "general",
@@ -446,7 +453,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.7,
-   "day": 0.1,
+   "day": 0.2,
    "week": -6.7,
    "volume": 752751,
    "closed": false,
@@ -457,13 +464,13 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 52.5,
-   "day": 4.5,
+   "day": 5.0,
    "week": -22.0,
-   "volume": 1240690,
+   "volume": 1240890,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
@@ -478,14 +485,14 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 16.0,
-   "day": 4.5,
-   "week": 4.0,
-   "volume": 1887,
+   "yes": 16.5,
+   "day": 5.0,
+   "week": 4.5,
+   "volume": 5356,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
