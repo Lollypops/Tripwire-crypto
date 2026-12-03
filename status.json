@@ -1,5 +1,5 @@
 {
- "updated": 1796337002,
+ "updated": 1796337301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author says Bitcoin should adopt Ethereum's approach to hash-based post-quantum signatures (lean SPHINCS) but suggests pride will prevent it, without reporting any cryptographic break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128617507091370349",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author says he signed a statement committing to an accelerated post-quantum Bitcoin timeline and calls it Blockstream Research's top priority, without describing a specific cryptographic break.",
      "level": "rumour",
      "source": "x:@n1ckler",
@@ -375,13 +382,6 @@
      "level": "none",
      "source": "x:@n1ckler",
      "link": "https://x.com/n1ckler/status/2128566286418399436",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Aztec's account says it is speeding up its post-quantum roadmap, aiming for a fully post-quantum network secure against AI attacks by end of 2027, but it reports no cryptographic break or specific claim of one.",
-     "level": "none",
-     "source": "x:@Zac_Aztec",
-     "link": "https://x.com/Zac_Aztec/status/2128564440526094374",
      "opus_confidence": null
     }
    ],
@@ -467,7 +467,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.6,
-   "day": 0.1,
+   "day": -0.2,
    "week": -9.4,
    "volume": 753165,
    "closed": false,
@@ -510,9 +510,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 1.9,
-   "day": 0.1,
-   "week": -3.3,
+   "yes": 1.8,
+   "day": 0.0,
+   "week": -3.5,
    "volume": 10576,
    "closed": false,
    "disputed": false,
