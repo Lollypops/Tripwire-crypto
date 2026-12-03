@@ -1,5 +1,5 @@
 {
- "updated": 1796278201,
+ "updated": 1796278501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A blog commenter speculates that NSA advice omitting P-256 may mean 256-bit elliptic curves are expected to fall to quantum computers before RSA, possibly because practical QCs are expected sooner or AI-assisted quantum attacks have improved.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045724",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter relays that Filippo Valsorda (ex-lead of Google's Go Security team) reads an NSA advisory as a fairly certain sign that a widely-used elliptic curve has been broken, with RSA unaffected; this is a secondhand inference with no demonstrated break.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -91,16 +98,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/2831",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter considers a hypothetical worst case in which AI labs hold a classical break of 256-bit ECC (including secp256k1) and sketches a rapid post-quantum soft fork response, but says this is not his base case and may be a nothing burger.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128231146945401303",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A blog commenter speculates that NSA advice omitting P-256 may mean 256-bit elliptic curves are expected to fall to quantum computers before RSA, possibly because practical QCs are expected sooner or AI-assisted quantum attacks have improved.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045724"
+    },
     {
      "summary": "A commenter relays that Filippo Valsorda (ex-lead of Google's Go Security team) reads an NSA advisory as a fairly certain sign that a widely-used elliptic curve has been broken, with RSA unaffected; this is a secondhand inference with no demonstrated break.",
      "level": "claimed",
@@ -110,11 +115,6 @@
      "summary": "The author argues that the claim the NSA advisory shows 256-bit elliptic curves are broken rests on very thin evidence, and sees only a notable new urgency to move away from classical crypto.",
      "level": "rumour",
      "link": "https://x.com/n1ckler/status/2128251420768166204"
-    },
-    {
-     "summary": "The author argues the evidence that 256-bit elliptic curves are broken is very thin, citing NSA's statement of no immediate threat and its P-384 fallback recommendation, while noting NSA's new urgency to move off classical crypto.",
-     "level": "rumour",
-     "link": "https://x.com/n1ckler/status/2128249624117055943"
     }
    ],
    "world": ""
@@ -204,6 +204,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An anonymous commenter asserts, in a sarcastic and conspiratorial tone, that Anthropic has effectively broken RingLWE/ModuleLWE, the structured-lattice basis of the NIST PQC standards. They also speculate that the NSA is using the attack paper as a pretext to push backdoored standards.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045727",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter doubts that ML-KEM's cryptanalysis trajectory is stable enough and hopes the PQC migration target is changed soon, but cites no concrete break and only vaguely alludes to a recent NSA statement.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -230,16 +237,14 @@
      "source": "x:@kostascrypto",
      "link": "https://x.com/kostascrypto/status/2128211499235922250",
      "opus_confidence": null
-    },
-    {
-     "summary": "Aaronson's post about two podcasts refers to a 'quasi-cryptocalypse', saying a new Anthropic quantum algorithm for low-rank module LWE runs in quasipolynomial time but is not immediately exploitable because of huge constants and the need for a quantum computer.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=rss2",
-     "link": "https://scottaaronson.blog/?p=10425",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An anonymous commenter asserts, in a sarcastic and conspiratorial tone, that Anthropic has effectively broken RingLWE/ModuleLWE, the structured-lattice basis of the NIST PQC standards. They also speculate that the NSA is using the attack paper as a pretext to push backdoored standards.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045727"
+    },
     {
      "summary": "A satirical fictional skit in a comment, not a real claim, which implies that recently released lattice-attack papers describe a galactic quantum algorithm that the community mostly dismisses as a nothingburger.",
      "level": "rumour",
@@ -249,11 +254,6 @@
      "summary": "An anonymous commenter speculates that the NSA may be able to break current PQC implementations while pushing others to adopt them, and says they will keep wrapping PQC-encrypted data in classical encryption.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045667"
-    },
-    {
-     "summary": "The author asks why the NSA left SLH-DSA out of CNSA 2.0 and mentions recent AI cryptanalytic advances against structured lattices that do not currently threaten ML-DSA-87. This is speculation and a question, with no verified break.",
-     "level": "rumour",
-     "link": "https://x.com/kostascrypto/status/2128211499235922250"
     }
    ],
    "world": "Minicrypt"
@@ -322,6 +322,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter vaguely hints that something significant is on the timeline, separate from a lattice claim he dismisses as a 'nothingburger', but he names no specific cryptographic break.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128369934891667621",
+     "opus_confidence": null
+    },
+    {
+     "summary": "An anonymous commenter urgently asks Scott Aaronson for a public comment on an OpenAI joint statement on post-quantum cryptography and a related tweet, but claims no specific break and gives no details.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045726",
+     "opus_confidence": 70
+    },
+    {
      "summary": "Nic Carter asks Thomas Ptacek (@tqbf) whether he means timelines for CRQCs to exist or timelines for replacing ECC and RSA, which is a clarifying question rather than a claim of a break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -341,23 +355,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128350924880203893",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author amplifies a Cloudflare CEO quote implying that anything using RSA or elliptic curve cryptography may be affected, reacting with shock but giving no verifiable details of a break.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128346563927830791",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
-     "level": "rumour",
-     "source": "x:@LindellYehuda",
-     "link": "https://x.com/LindellYehuda/status/2128345656083546117",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter vaguely hints that something significant is on the timeline, separate from a lattice claim he dismisses as a 'nothingburger', but he names no specific cryptographic break.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128369934891667621"
+    },
     {
      "summary": "The author vaguely says the math underpinning internet security might be broken or might be fine, without citing any specific break, evidence, or recommended action.",
      "level": "rumour",
@@ -367,11 +372,6 @@
      "summary": "The author reacts vaguely to the Cloudflare CEO suggesting a scenario worse than an RSA-2048 break, but gives no specifics, evidence, or claim of an actual break.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128350924880203893"
-    },
-    {
-     "summary": "The author amplifies a Cloudflare CEO quote implying that anything using RSA or elliptic curve cryptography may be affected, reacting with shock but giving no verifiable details of a break.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128346563927830791"
     }
    ],
    "world": "unclear"
@@ -419,7 +419,7 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.7,
    "day": -0.7,
-   "week": -10.4,
+   "week": -7.8,
    "volume": 747844,
    "closed": false,
    "disputed": false,
@@ -430,7 +430,7 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 52.5,
    "day": 7.0,
-   "week": -23.0,
+   "week": -20.0,
    "volume": 1214583,
    "closed": false,
    "disputed": true,
@@ -483,10 +483,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.5,
-   "day": 1.2,
+   "yes": 2.9,
+   "day": 1.6,
    "week": 0.0,
-   "volume": 250339,
+   "volume": 250604,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -497,7 +497,7 @@
    "yes": 14.5,
    "day": -1.0,
    "week": 0.0,
-   "volume": 226750,
+   "volume": 227593,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
