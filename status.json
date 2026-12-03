@@ -1,5 +1,5 @@
 {
- "updated": 1796313601,
+ "updated": 1796313901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -204,6 +204,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A blog commenter argues that PQC (error-based linear-equation schemes such as lattice/LWE) has no proven security advantage over RSA or ECC and could collapse if a method to remove the 'errors' were found, but claims no actual break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045767",
+     "opus_confidence": null
+    },
+    {
      "summary": "A theoretical paper generalizes the LLL algorithm to module lattices by reducing rank-n short-vector finding to rank-2 oracles, with a heuristic quantum step. It claims no practical break of lattice-based cryptography.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -230,16 +237,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045727",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter doubts that ML-KEM's cryptanalysis trajectory is stable enough and hopes the PQC migration target is changed soon, but cites no concrete break and only vaguely alludes to a recent NSA statement.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045692",
-     "opus_confidence": 80
     }
    ],
    "research": [
+    {
+     "summary": "A blog commenter argues that PQC (error-based linear-equation schemes such as lattice/LWE) has no proven security advantage over RSA or ECC and could collapse if a method to remove the 'errors' were found, but claims no actual break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045767"
+    },
     {
      "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
      "level": "rumour",
@@ -249,11 +254,6 @@
      "summary": "An anonymous commenter asserts, in a sarcastic and conspiratorial tone, that Anthropic has effectively broken RingLWE/ModuleLWE, the structured-lattice basis of the NIST PQC standards. They also speculate that the NSA is using the attack paper as a pretext to push backdoored standards.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045727"
-    },
-    {
-     "summary": "A satirical fictional skit in a comment, not a real claim, which implies that recently released lattice-attack papers describe a galactic quantum algorithm that the community mostly dismisses as a nothingburger.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045688"
     }
    ],
    "world": "Minicrypt"
@@ -478,14 +478,14 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 18.0,
-   "day": 6.5,
-   "week": 6.0,
+   "yes": 16.0,
+   "day": 4.5,
+   "week": 4.0,
    "volume": 1887,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
@@ -511,7 +511,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.5,
+   "yes": 2.4,
    "day": 1.1,
    "week": 0.0,
    "volume": 315901,
