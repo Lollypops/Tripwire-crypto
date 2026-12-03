@@ -1,5 +1,5 @@
 {
- "updated": 1796325901,
+ "updated": 1796326202,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author speculates that a possible meaningful speedup in attacks on ECDLP could explain a move to larger parameters, while describing the RSA recommendation as likely precautionary because no factorisation attack has been reported.",
+     "level": "rumour",
+     "source": "x:@conordeegan",
+     "link": "https://x.com/conordeegan/status/2128570918796464251",
+     "opus_confidence": null
+    },
+    {
      "summary": "Author replies in a thread that the subject is the elliptic-curve discrete log problem at reduced (toy) bit sizes, which implies no break of real-world ECC.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -91,16 +98,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128549898266071336",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter, in a reply thread, asserts that elliptic curves have a real problem while lattices do not, without citing any new break or evidence beyond an unseen link.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128532932067520527",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author speculates that a possible meaningful speedup in attacks on ECDLP could explain a move to larger parameters, while describing the RSA recommendation as likely precautionary because no factorisation attack has been reported.",
+     "level": "rumour",
+     "link": "https://x.com/conordeegan/status/2128570918796464251"
+    },
     {
      "summary": "Nic Carter, replying in a thread without context, says that whatever is being discussed is a direct attack on ECDLP and not what Haseeb is describing, but he gives no details or evidence of an actual break.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "A blog commenter speculates that NSA advice omitting P-256 may mean 256-bit elliptic curves are expected to fall to quantum computers before RSA, possibly because practical QCs are expected sooner or AI-assisted quantum attacks have improved.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045724"
-    },
-    {
-     "summary": "A commenter relays that Filippo Valsorda (ex-lead of Google's Go Security team) reads an NSA advisory as a fairly certain sign that a widely-used elliptic curve has been broken, with RSA unaffected; this is a secondhand inference with no demonstrated break.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045689"
     }
    ],
    "world": "Minicrypt"
@@ -463,10 +463,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 48.0,
-   "day": -3.5,
-   "week": -23.0,
-   "volume": 1243772,
+   "yes": 47.5,
+   "day": -4.0,
+   "week": -23.5,
+   "volume": 1243927,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -474,9 +474,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 2.1,
-   "day": 1.4,
-   "week": -0.1,
+   "yes": 1.8,
+   "day": 1.2,
+   "week": -0.2,
    "volume": 26855,
    "closed": false,
    "disputed": false,
@@ -518,10 +518,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.6,
-   "day": 1.3,
+   "yes": 2.5,
+   "day": 1.2,
    "week": 0.0,
-   "volume": 320648,
+   "volume": 320721,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -532,7 +532,7 @@
    "yes": 18.0,
    "day": 3.5,
    "week": 0.0,
-   "volume": 262185,
+   "volume": 262196,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
