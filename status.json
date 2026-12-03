@@ -1,5 +1,5 @@
 {
- "updated": 1796300701,
+ "updated": 1796301001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A retweet of Cloudflare's post-quantum cryptography migration message, cut off mid-sentence, with no break claim visible and a retweet that does not show endorsement or alarm from the author.",
+     "level": "none",
+     "source": "x:@veorq",
+     "link": "https://x.com/veorq/status/2128465267881861127",
+     "opus_confidence": null
+    },
+    {
      "summary": "The commenter relays a Cloudflare CEO post saying he was briefed on an undisclosed 'big deal' and urging a move to post-quantum cryptography, but mocks the alarm and questions whether it is warranted.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -347,13 +354,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045744",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author reports a whispered narrative of a second wave of AI-driven cryptography breaks, unrelated to the earlier lattice one, with no public information and complaints about the timing and communication.",
-     "level": "rumour",
-     "source": "x:@kostascrypto",
-     "link": "https://x.com/kostascrypto/status/2128399312430256416",
      "opus_confidence": null
     }
    ],
@@ -420,7 +420,7 @@
    "yes": 5.6,
    "day": -0.7,
    "week": -5.7,
-   "volume": 751254,
+   "volume": 751372,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -461,9 +461,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.5,
-   "day": 1.6,
-   "week": -1.7,
+   "yes": 3.6,
+   "day": 1.7,
+   "week": -1.6,
    "volume": 8360,
    "closed": false,
    "disputed": false,
