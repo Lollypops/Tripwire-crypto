@@ -1,5 +1,5 @@
 {
- "updated": 1796318401,
+ "updated": 1796318701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -120,9 +120,16 @@
    "world": ""
   },
   "secp256k1": {
-   "level": "green",
+   "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "Scott Aaronson says a quantum computer with about 30,000 physical qubits could break Bitcoin signatures, and that experts he trusts are now confidently citing 2029-2030 timelines, though this is secondhand and no break is claimed.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045790",
+     "opus_confidence": 60
+    },
     {
      "summary": "The author argues that secp256k1 would likely not be spared by a general cryptanalytic breakthrough against other 256-bit elliptic curves, in reply to an unnamed claim that does not mention Bitcoin's curve.",
      "level": "rumour",
@@ -138,7 +145,7 @@
      "link": "https://x.com/nic_carter/status/2128224334141411521"
     }
    ],
-   "world": ""
+   "world": "Minicrypt"
   },
   "hash": {
    "level": "green",
@@ -448,7 +455,7 @@
    "yes": 5.7,
    "day": 0.5,
    "week": -6.7,
-   "volume": 752850,
+   "volume": 752870,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -467,9 +474,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 3.1,
-   "day": 2.5,
-   "week": 1.0,
+   "yes": 2.9,
+   "day": 2.3,
+   "week": 0.9,
    "volume": 26428,
    "closed": false,
    "disputed": false,
