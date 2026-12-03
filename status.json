@@ -1,5 +1,5 @@
 {
- "updated": 1796315101,
+ "updated": 1796315401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -459,7 +459,7 @@
    "yes": 52.5,
    "day": 5.0,
    "week": -22.0,
-   "volume": 1240890,
+   "volume": 1240901,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -467,9 +467,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 1.4,
-   "day": 0.7,
-   "week": -0.8,
+   "yes": 1.6,
+   "day": 0.9,
+   "week": -0.5,
    "volume": 4251,
    "closed": false,
    "disputed": false,
@@ -478,9 +478,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 14.5,
-   "day": 3.0,
-   "week": 2.5,
+   "yes": 14.0,
+   "day": 2.5,
+   "week": 2.0,
    "volume": 7815,
    "closed": false,
    "disputed": false,
@@ -511,10 +511,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.4,
+   "yes": 2.5,
    "day": 1.1,
    "week": 0.0,
-   "volume": 315901,
+   "volume": 316450,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
