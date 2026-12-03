@@ -1,5 +1,5 @@
 {
- "updated": 1796301001,
+ "updated": 1796301302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "Lindell says that, going by NSA, CISA and corporate announcements, newly discovered classical weaknesses are not exploitable today, so assets are not at risk now, but he urges immediate, urgent migration to post-quantum cryptography while admitting he lacks details.",
+     "level": "claimed",
+     "source": "x:@LindellYehuda",
+     "link": "https://x.com/LindellYehuda/status/2128466105882624504",
+     "opus_confidence": 45
+    },
+    {
+     "summary": "Schneier relays an NSA press release urging immediate post-quantum transition, which cites unspecified recent discoveries, disclosed by frontier AI companies, that affect some cryptographic systems in use; Schneier adds no endorsement or comment of his own.",
+     "level": "claimed",
+     "source": "https://www.schneier.com/feed/atom/",
+     "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+     "opus_confidence": null
+    },
+    {
      "summary": "A retweet of Cloudflare's post-quantum cryptography migration message, cut off mid-sentence, with no break claim visible and a retweet that does not show endorsement or alarm from the author.",
      "level": "none",
      "source": "x:@veorq",
@@ -341,23 +355,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045750",
      "opus_confidence": null
-    },
-    {
-     "summary": "A Sesame Disk pingback says RSA-2048 is not broken, and recounts Aaronson's Nov. 25 claim that AI labs hold unspecified cryptography 'bombshells', which he admitted he could not verify and which may have been garbled in transmission.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2045740",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter notes that the German BSI and partners from other European states issued a joint statement in November 2024 urging a transition to post-quantum cryptography, which is policy guidance and not a claimed cryptographic break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045744",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Schneier relays an NSA press release urging immediate post-quantum transition, which cites unspecified recent discoveries, disclosed by frontier AI companies, that affect some cryptographic systems in use; Schneier adds no endorsement or comment of his own.",
+     "level": "claimed",
+     "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+    },
     {
      "summary": "The commenter relays a Cloudflare CEO post saying he was briefed on an undisclosed 'big deal' and urging a move to post-quantum cryptography, but mocks the alarm and questions whether it is warranted.",
      "level": "rumour",
@@ -367,17 +372,26 @@
      "summary": "A commenter speculates, as a self-described conspiracy theory with no evidence, that AI may have made progress against P=NP, factoring or other widely used cryptosystems and that events may be moving toward a useful break, while allowing that nothing has happened yet.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045750"
-    },
-    {
-     "summary": "A Sesame Disk pingback says RSA-2048 is not broken, and recounts Aaronson's Nov. 25 claim that AI labs hold unspecified cryptography 'bombshells', which he admitted he could not verify and which may have been garbled in transmission.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2045740"
     }
    ],
    "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Yehuda Lindell",
+   "card": "general",
+   "summary": "Lindell says that, going by NSA, CISA and corporate announcements, newly discovered classical weaknesses are not exploitable today, so assets are not at risk now, but he urges immediate, urgent migration to post-quantum cryptography while admitting he lacks details.",
+   "link": "https://x.com/LindellYehuda/status/2128466105882624504",
+   "t": 1796301047.5176487
+  },
+  {
+   "expert": "Bruce Schneier",
+   "card": "general",
+   "summary": "Schneier relays an NSA press release urging immediate post-quantum transition, which cites unspecified recent discoveries, disclosed by frontier AI companies, that affect some cryptographic systems in use; Schneier adds no endorsement or comment of his own.",
+   "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "t": 1796301035.7582269
+  },
   {
    "expert": "Ian",
    "card": "secp256k1",
