@@ -1,5 +1,5 @@
 {
- "updated": 1796305502,
+ "updated": 1796305802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -504,8 +504,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 3.2,
-   "day": 1.9,
+   "yes": 3.5,
+   "day": 2.1,
    "week": 0.0,
    "volume": 306261,
    "closed": false,
@@ -515,8 +515,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 21.5,
-   "day": 7.0,
+   "yes": 21.0,
+   "day": 6.5,
    "week": 0.0,
    "volume": 255887,
    "closed": false,
