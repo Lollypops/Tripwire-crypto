@@ -1,5 +1,5 @@
 {
- "updated": 1796336402,
+ "updated": 1796336702,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates that an NSA move implies either a more advanced quantum computer or a non-quantum weakness in elliptic curves such as ed25519, with no evidence offered.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045806",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author relays an unsubstantiated suspicion, with no concrete details, that elliptic curve discrete log is somewhat easier than previously believed, though still quite hard.",
      "level": "rumour",
      "source": "x:@Zac_Aztec",
@@ -91,16 +98,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128561534091641223",
      "opus_confidence": 80
-    },
-    {
-     "summary": "Nic Carter defends his earlier advocacy for Bitcoin moving to crypto-agile, post-quantum-ready cryptography because of quantum threats to ECC, but he presents no new break claim or evidence.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128562198762942917",
-     "opus_confidence": 80
     }
    ],
    "research": [
+    {
+     "summary": "A commenter speculates that an NSA move implies either a more advanced quantum computer or a non-quantum weakness in elliptic curves such as ed25519, with no evidence offered.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045806"
+    },
     {
      "summary": "The author relays an unsubstantiated suspicion, with no concrete details, that elliptic curve discrete log is somewhat easier than previously believed, though still quite hard.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "The author speculates that a possible meaningful speedup in attacks on ECDLP could explain a move to larger parameters, while describing the RSA recommendation as likely precautionary because no factorisation attack has been reported.",
      "level": "rumour",
      "link": "https://x.com/conordeegan/status/2128570918796464251"
-    },
-    {
-     "summary": "Nic Carter, replying in a thread without context, says that whatever is being discussed is a direct attack on ECDLP and not what Haseeb is describing, but he gives no details or evidence of an actual break.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128549898266071336"
     }
    ],
    "world": "Minicrypt"
@@ -291,6 +291,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An anonymous commenter calling themselves 'John NSA' claims without evidence to be leaking that P = NP and that P includes PSPACE, which reads as a joke or troll comment with no technical substance.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045808",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author clarifies that his earlier 'HOLY SHIT' reaction was about progress on the matrix multiplication exponent and circuit lower bounds making a P\u2260NP proof look realistic, not about any break of RSA or other cryptography.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -317,16 +324,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045180",
      "opus_confidence": null
-    },
-    {
-     "summary": "Replying to a commenter worried about an impending break, Aaronson says nothing new has changed what he wrote in the post and that he still puts P\u2260NP at 96%, so he has not revised his odds.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045156",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An anonymous commenter calling themselves 'John NSA' claims without evidence to be leaking that P = NP and that P includes PSPACE, which reads as a joke or troll comment with no technical substance.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045808"
+    },
     {
      "summary": "A commenter on a post titled 'HOLY SHIT...' asks Scott Aaronson how likely P = NP now is, which hints at a surprising result but gives no claim, evidence or details.",
      "level": "rumour",
@@ -336,11 +341,6 @@
      "summary": "The author claims to have a proof that P=NP, with a paper and LEAN formalization committed via a SHAvite-3 hash, but the hash value is empty and nothing is verifiable, so it reads as a probable joke or troll.",
      "level": "claimed",
      "link": "https://x.com/CryptoOrrDun/status/2127516519240233272"
-    },
-    {
-     "summary": "A blog commenter speculates about P vs NP outcomes, such as a non-constructive proof of P=NP or a practical quasi-polynomial algorithm if P!=NP, without claiming any actual result or break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045180"
     }
    ],
    "world": ""
