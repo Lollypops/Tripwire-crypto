@@ -1,5 +1,5 @@
 {
- "updated": 1796330702,
+ "updated": 1796331001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author relays an unverified Financial Times report that AI cryptographic breakthroughs from OpenAI and Anthropic prompted an urgent NSA advisory. RSA-2048 is reportedly still intact, but AI may threaten current standards sooner than expected.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128590859369054666",
+     "opus_confidence": null
+    },
+    {
      "summary": "A retweet says the Aztec network is moving its full post-quantum readiness target up to 2027, which is a project roadmap change and not a claimed cryptographic break.",
      "level": "rumour",
      "source": "x:@Zac_Aztec",
@@ -376,16 +383,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045797",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates that recent Anthropic results point to a weakness in post-quantum cryptography standards, and that a non-quantum weakness may explain the NSA announcement, but gives no evidence.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045786",
-     "opus_confidence": 70
     }
    ],
    "research": [
+    {
+     "summary": "The author relays an unverified Financial Times report that AI cryptographic breakthroughs from OpenAI and Anthropic prompted an urgent NSA advisory. RSA-2048 is reportedly still intact, but AI may threaten current standards sooner than expected.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128590859369054666"
+    },
     {
      "summary": "A retweet says the Aztec network is moving its full post-quantum readiness target up to 2027, which is a project roadmap change and not a claimed cryptographic break.",
      "level": "rumour",
@@ -395,11 +400,6 @@
      "summary": "Responding to a commenter's speculation about AI labs holding a BPP=BQP proof, Aaronson restates his earlier 30% credence that BPP=BQP. He separates that from any claim that such a proof exists, and he says nothing about a cryptographic break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045797"
-    },
-    {
-     "summary": "An eprint paper presents HyperSolver, a faster Delfs\u2013Galbraith variant for the supersingular endomorphism-ring problem, with modest asymptotic and concrete gains that lower bit-security estimates for isogeny-based schemes such as SQIsign, and reports a 100-bit-prime instance solved in under 100 GPU hours.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/1823"
     }
    ],
    "world": "unclear"
@@ -477,9 +477,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 46.0,
-   "day": -6.5,
-   "week": -25.0,
+   "yes": 45.5,
+   "day": -7.0,
+   "week": -25.5,
    "volume": 1247593,
    "closed": false,
    "disputed": true,
@@ -499,9 +499,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 14.5,
-   "day": 3.0,
-   "week": 2.5,
+   "yes": 15.5,
+   "day": 4.0,
+   "week": 3.5,
    "volume": 11586,
    "closed": false,
    "disputed": false,
