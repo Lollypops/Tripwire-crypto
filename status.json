@@ -1,5 +1,5 @@
 {
- "updated": 1796287801,
+ "updated": 1796288102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -412,13 +412,6 @@
    "summary": "Aaronson's post about two podcasts refers to a 'quasi-cryptocalypse', saying a new Anthropic quantum algorithm for low-rank module LWE runs in quasipolynomial time but is not immediately exploitable because of huge constants and the need for a quantum computer.",
    "link": "https://scottaaronson.blog/?p=10425",
    "t": 1796228131.0479622
-  },
-  {
-   "expert": "Stephanie Palazzolo",
-   "card": "general",
-   "summary": "A journalist reports that OpenAI's chief research officer told staff to stop using its models on cryptography problems because breakthroughs could be dangerous, but no actual break is claimed.",
-   "link": "https://x.com/steph_palazzolo/status/2127539440759210149?a=0LYb0Nbl2ptEF3Fs4T4&s=35",
-   "t": 1796201432.9767559
   }
  ],
  "markets": [
@@ -438,7 +431,7 @@
    "yes": 57.0,
    "day": 9.5,
    "week": -15.5,
-   "volume": 1226194,
+   "volume": 1226214,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -468,14 +461,14 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 9.2,
-   "day": 7.2,
-   "week": 4.0,
+   "yes": 5.9,
+   "day": 4.0,
+   "week": 0.7,
    "volume": 5179,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
@@ -493,7 +486,7 @@
    "yes": 2.3,
    "day": 0.9,
    "week": 0.0,
-   "volume": 264041,
+   "volume": 264101,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -504,7 +497,7 @@
    "yes": 16.5,
    "day": 1.0,
    "week": 0.0,
-   "volume": 245540,
+   "volume": 246682,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
