@@ -1,5 +1,5 @@
 {
- "updated": 1796295601,
+ "updated": 1796295902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -417,9 +417,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 5.7,
-   "day": -0.6,
-   "week": -6.9,
+   "yes": 5.6,
+   "day": -0.7,
+   "week": -7.0,
    "volume": 748054,
    "closed": false,
    "disputed": false,
@@ -462,7 +462,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 3.9,
-   "day": 1.9,
+   "day": 1.8,
    "week": -1.3,
    "volume": 7634,
    "closed": false,
@@ -484,7 +484,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.4,
-   "day": 1.1,
+   "day": 1.0,
    "week": 0.0,
    "volume": 273662,
    "closed": false,
@@ -494,8 +494,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 20.5,
-   "day": 6.0,
+   "yes": 21.0,
+   "day": 6.5,
    "week": 0.0,
    "volume": 252845,
    "closed": false,
