@@ -1,5 +1,5 @@
 {
- "updated": 1796310001,
+ "updated": 1796310301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -322,6 +322,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Fortnow speculates, without evidence, that the NSA's push for post-quantum crypto is driven by AI advances rather than quantum progress, and muses that the extended Church-Turing thesis may hold; he claims no actual break and urges no action.",
+     "level": "rumour",
+     "source": "x:@fortnow",
+     "link": "https://x.com/fortnow/status/2128504466961777139",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author reports that Cloudflare moved its full post-quantum migration deadline from 2029 to 2027, citing AI-accelerated research, and is mobilizing teams across the company. This is a defensive timeline change and not a claimed cryptographic break.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -348,16 +355,14 @@
      "source": "x:@veorq",
      "link": "https://x.com/veorq/status/2128465267881861127",
      "opus_confidence": null
-    },
-    {
-     "summary": "The commenter relays a Cloudflare CEO post saying he was briefed on an undisclosed 'big deal' and urging a move to post-quantum cryptography, but mocks the alarm and questions whether it is warranted.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045749",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Fortnow speculates, without evidence, that the NSA's push for post-quantum crypto is driven by AI advances rather than quantum progress, and muses that the extended Church-Turing thesis may hold; he claims no actual break and urges no action.",
+     "level": "rumour",
+     "link": "https://x.com/fortnow/status/2128504466961777139"
+    },
     {
      "summary": "Schneier relays an NSA press release urging immediate post-quantum transition, which cites unspecified recent discoveries, disclosed by frontier AI companies, that affect some cryptographic systems in use; Schneier adds no endorsement or comment of his own.",
      "level": "claimed",
@@ -367,17 +372,19 @@
      "summary": "The commenter relays a Cloudflare CEO post saying he was briefed on an undisclosed 'big deal' and urging a move to post-quantum cryptography, but mocks the alarm and questions whether it is warranted.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045749"
-    },
-    {
-     "summary": "A commenter speculates, as a self-described conspiracy theory with no evidence, that AI may have made progress against P=NP, factoring or other widely used cryptosystems and that events may be moving toward a useful break, while allowing that nothing has happened yet.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045750"
     }
    ],
    "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Lance Fortnow",
+   "card": "general",
+   "summary": "Fortnow speculates, without evidence, that the NSA's push for post-quantum crypto is driven by AI advances rather than quantum progress, and muses that the extended Church-Turing thesis may hold; he claims no actual break and urges no action.",
+   "link": "https://x.com/fortnow/status/2128504466961777139",
+   "t": 1796310030.6766367
+  },
   {
    "expert": "binji",
    "card": "lattice",
@@ -439,7 +446,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.6,
-   "day": -0.5,
+   "day": -0.1,
    "week": -5.7,
    "volume": 752731,
    "closed": false,
