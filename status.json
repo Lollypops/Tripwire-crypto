@@ -1,5 +1,5 @@
 {
- "updated": 1796327701,
+ "updated": 1796328001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -454,13 +454,6 @@
    "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
    "link": "https://x.com/LindellYehuda/status/2128345656083546117",
    "t": 1796272226.4029188
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "general",
-   "summary": "Aaronson relays an NSA press release urging immediate transition to post-quantum cryptography, citing undisclosed discoveries from frontier AI companies that affect some cryptographic systems; he adds no endorsement or commentary of his own.",
-   "link": "https://scottaaronson.blog/?p=10430",
-   "t": 1796241330.3687472
   }
  ],
  "markets": [
@@ -533,7 +526,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.5,
-   "day": 1.2,
+   "day": 1.1,
    "week": 0.0,
    "volume": 320721,
    "closed": false,
@@ -546,7 +539,7 @@
    "yes": 18.0,
    "day": 3.5,
    "week": 0.0,
-   "volume": 262196,
+   "volume": 262322,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
