@@ -1,5 +1,5 @@
 {
- "updated": 1796256602,
+ "updated": 1796256902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -412,7 +412,7 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.8,
    "day": -0.7,
-   "week": -8.9,
+   "week": -5.8,
    "volume": 747237,
    "closed": false,
    "disputed": false,
@@ -423,7 +423,7 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 52.5,
    "day": 9.0,
-   "week": -19.0,
+   "week": -24.5,
    "volume": 1210551,
    "closed": false,
    "disputed": true,
