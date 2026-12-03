@@ -1,5 +1,5 @@
 {
- "updated": 1796314502,
+ "updated": 1796314801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -440,13 +440,6 @@
    "summary": "Lindell retweets a post saying an unnamed work, despite its title, is not about quantum computers but argues we should move off RSA and elliptic curves soon; the text is truncated, and no break is described and no endorsement is shown.",
    "link": "https://x.com/LindellYehuda/status/2128198983344607502",
    "t": 1796237427.5291667
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "lattice",
-   "summary": "Aaronson's post about two podcasts refers to a 'quasi-cryptocalypse', saying a new Anthropic quantum algorithm for low-rank module LWE runs in quasipolynomial time but is not immediately exploitable because of huge constants and the need for a quantum computer.",
-   "link": "https://scottaaronson.blog/?p=10425",
-   "t": 1796228131.0479622
   }
  ],
  "markets": [
