@@ -1,5 +1,5 @@
 {
- "updated": 1796402702,
+ "updated": 1796403001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter replies that laypeople and cryptographers mean different things by 'broken', which he says explains the mixed reactions to unspecified recent news. He also mentions his own estimate and some much lower ones, but names no specific break or algorithm.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128893064756527210",
+     "opus_confidence": null
+    },
+    {
      "summary": "The paper proves refined F4 complexity bounds for MQ systems and claims its model puts the matrix cost of the 44-variable UOV-Ip core below the 2^143-gate security bound. This is a model-based estimate, not a demonstrated attack.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -376,16 +383,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045843",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter discusses general cryptographic security, noting that proofs depend on primitives and run into P vs NP, and speculates that public-key schemes may be more vulnerable to AI attacks than symmetric ones, without reporting any actual break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045840",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter replies that laypeople and cryptographers mean different things by 'broken', which he says explains the mixed reactions to unspecified recent news. He also mentions his own estimate and some much lower ones, but names no specific break or algorithm.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128893064756527210"
+    },
     {
      "summary": "The paper proves refined F4 complexity bounds for MQ systems and claims its model puts the matrix cost of the 44-variable UOV-Ip core below the 2^143-gate security bound. This is a model-based estimate, not a demonstrated attack.",
      "level": "claimed",
@@ -395,11 +400,6 @@
      "summary": "A paper claims differential fault attacks on implementations of the NIST PQ signature candidate MQOM that recover the full secret key with one or two injected faults, without breaking the underlying MQ problem.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2025/1895"
-    },
-    {
-     "summary": "A commenter speculates about possible explanations for rumored cryptographic breakage, including a classical ECC attack, a faster quantum algorithm, or AI-driven crypto capability, without presenting any evidence of an actual break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045855"
     }
    ],
    "world": "unclear"
