@@ -1,5 +1,5 @@
 {
- "updated": 1796412601,
+ "updated": 1796412901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -465,7 +465,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 15.5,
-   "day": -1.5,
+   "day": -2.0,
    "week": 3.5,
    "volume": 13531,
    "closed": false,
