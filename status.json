@@ -1,5 +1,5 @@
 {
- "updated": 1796403602,
+ "updated": 1796403902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A casual commenter on Scott Aaronson's blog relays a second-hand, unverified report on integral module lattices, guesses it might threaten ML-KEM-768 (small rank), and asks about key sizes and performance of module-LWE versus generic LWE.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045857",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint claims an attack on the 'double LIP' problem that recovers the secret unimodular matrix from two generic instances, and shows the Abe\u2013Okamoto framework gives no secure LIP instantiation, while proposing a new LIP/CVP/SIS-based blind signature.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -258,16 +265,14 @@
      "source": "x:@LindellYehuda",
      "link": "https://x.com/LindellYehuda/status/2128520260005351827",
      "opus_confidence": 60
-    },
-    {
-     "summary": "A blog commenter argues that PQC (error-based linear-equation schemes such as lattice/LWE) has no proven security advantage over RSA or ECC and could collapse if a method to remove the 'errors' were found, but claims no actual break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045767",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A casual commenter on Scott Aaronson's blog relays a second-hand, unverified report on integral module lattices, guesses it might threaten ML-KEM-768 (small rank), and asks about key sizes and performance of module-LWE versus generic LWE.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045857"
+    },
     {
      "summary": "An eprint claims an attack on the 'double LIP' problem that recovers the secret unimodular matrix from two generic instances, and shows the Abe\u2013Okamoto framework gives no secure LIP instantiation, while proposing a new LIP/CVP/SIS-based blind signature.",
      "level": "claimed",
@@ -277,11 +282,6 @@
      "summary": "An ePrint paper claims a side-channel key-recovery attack on ML-DSA (Dilithium) that needs 37\u201368\u00d7 fewer leaky signatures than prior work and tolerates noisy leakage, though it requires partial leakage of the masking randomness and does not break the scheme mathematically.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/472"
-    },
-    {
-     "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
-     "level": "claimed",
-     "link": "https://x.com/hashbreaker/status/2128664030894334395"
     }
    ],
    "world": "Minicrypt"
@@ -454,7 +454,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.9,
-   "day": -3.4,
+   "day": -2.1,
    "week": -1.1,
    "volume": 58159,
    "closed": false,
@@ -465,13 +465,13 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 15.5,
-   "day": 1.5,
+   "day": 6.0,
    "week": 3.5,
    "volume": 13089,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
