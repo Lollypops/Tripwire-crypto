@@ -1,5 +1,5 @@
 {
- "updated": 1796403302,
+ "updated": 1796403602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -124,6 +124,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint presents a post-quantum zero-knowledge proof construction (ZKPoSP) that lets existing BIP32 HD wallet keys stay secure against quantum adversaries; it is a defensive migration paper with no new attack or break claim.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/1508",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter criticizes Michael Saylor and Bitcoin leadership for lacking a concrete plan to migrate to post-quantum signatures, and urges action, but reports no new quantum break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -150,13 +157,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045790",
      "opus_confidence": 60
-    },
-    {
-     "summary": "The author argues that secp256k1 would likely not be spared by a general cryptanalytic breakthrough against other 256-bit elliptic curves, in reply to an unnamed claim that does not mention Bitcoin's curve.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128224334141411521",
-     "opus_confidence": null
     }
    ],
    "research": [
