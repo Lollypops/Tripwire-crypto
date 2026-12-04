@@ -1,5 +1,5 @@
 {
- "updated": 1796415001,
+ "updated": 1796415301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author praises a colleague's elliptic curve cryptanalysis and points readers to an expert analysis of recent bn254 results, without claiming a break or urging action.",
+     "level": "rumour",
+     "source": "x:@Zac_Aztec",
+     "link": "https://x.com/Zac_Aztec/status/2128944756528935224",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author clarifies that he means mathematical elliptic-curve discrete-log breaks that recover secret keys, and separately notes that NIST curves have implementation pitfalls, without claiming any actual break.",
      "level": "none",
      "source": "x:@hashbreaker",
@@ -91,16 +98,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128921915037294766",
      "opus_confidence": null
-    },
-    {
-     "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
-     "level": "rumour",
-     "source": "x:@matthew_d_green",
-     "link": "https://x.com/matthew_d_green/status/2128873196657287605",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author praises a colleague's elliptic curve cryptanalysis and points readers to an expert analysis of recent bn254 results, without claiming a break or urging action.",
+     "level": "rumour",
+     "link": "https://x.com/Zac_Aztec/status/2128944756528935224"
+    },
     {
      "summary": "Nic Carter, replying to another user, says that if a suspected elliptic-curve break is as currently understood, cracking a single key on a curve similar to Bitcoin's would still be economically infeasible, needing hundreds of years on a 100 MW GPU cluster.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "Nic Carter estimates the cost of brute-forcing P256 under a hypothetical cube-root speedup (about 2^85 operations) at $124B to $5.6T and 200 to 9000 years. He concludes 'broken' would be a theoretical break, not a practical one, and says it is unconfirmed whether the rumoured attack also applies to secp256k1.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128921915037294766"
-    },
-    {
-     "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
-     "level": "rumour",
-     "link": "https://x.com/matthew_d_green/status/2128873196657287605"
     }
    ],
    "world": "Minicrypt"
@@ -435,9 +435,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 39.0,
-   "day": -7.0,
-   "week": -26.5,
+   "yes": 39.5,
+   "day": -6.5,
+   "week": -26.0,
    "volume": 1280499,
    "closed": false,
    "disputed": true,
@@ -468,9 +468,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 1.2,
-   "day": -0.9,
-   "week": -7.7,
+   "yes": 2.9,
+   "day": 0.9,
+   "week": -5.9,
    "volume": 12077,
    "closed": false,
    "disputed": false,
@@ -490,8 +490,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.8,
-   "day": -0.7,
+   "yes": 2.0,
+   "day": -0.5,
    "week": 0.0,
    "volume": 354567,
    "closed": false,
