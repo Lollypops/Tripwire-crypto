@@ -1,5 +1,5 @@
 {
- "updated": 1796369701,
+ "updated": 1796370001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -477,14 +477,14 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 44.5,
-   "day": -8.0,
-   "week": -17.0,
-   "volume": 1259488,
+   "yes": 41.0,
+   "day": -11.5,
+   "week": -20.5,
+   "volume": 1259906,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-   "flag": "amber"
+   "flag": "red"
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
@@ -535,7 +535,7 @@
    "yes": 2.4,
    "day": 0.1,
    "week": 0.0,
-   "volume": 350913,
+   "volume": 351692,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -544,7 +544,7 @@
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 16.5,
-   "day": 0.5,
+   "day": 0.0,
    "week": 0.0,
    "volume": 283019,
    "closed": false,
