@@ -1,5 +1,5 @@
 {
- "updated": 1796404201,
+ "updated": 1796404502,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -346,7 +346,7 @@
    "world": ""
   },
   "general": {
-   "level": "amber-high",
+   "level": "amber",
    "note": "",
    "latest": [
     {
