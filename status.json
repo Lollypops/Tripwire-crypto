@@ -1,10 +1,17 @@
 {
- "updated": 1796385902,
+ "updated": 1796386201,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter speculates, from a secondhand claim that the Cloudflare CEO said RSA is 'currently' impacted, that AI has found a classical break of RSA (factoring in P, BPP=BQP or P=NP) that a nation state may be exploiting, but offers no evidence.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045825",
+     "opus_confidence": null
+    },
     {
      "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
      "level": "rumour",
@@ -32,16 +39,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128339653921235094",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates that a rumored factoring algorithm may be galactic (impractical due to huge constants), so public-key cryptography could stay practically secure, but offers no evidence of the algorithm itself.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045664",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter speculates, from a secondhand claim that the Cloudflare CEO said RSA is 'currently' impacted, that AI has found a classical break of RSA (factoring in P, BPP=BQP or P=NP) that a nation state may be exploiting, but offers no evidence.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045825"
+    },
     {
      "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "The author reacts with shock to a cryptic reply, quoted in response to a question about cracking RSA-2048, that 'there are things worse than that'; no concrete claim, evidence or call to action is given.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128345124044214630"
-    },
-    {
-     "summary": "The author makes a vague, unsourced claim that RSA is finished, with no specifics visible beyond two unexpanded links, so it is an unverified sentiment rather than a concrete break claim.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128339653921235094"
     }
    ],
    "world": "Minicrypt"
@@ -473,7 +473,7 @@
    "yes": 46.5,
    "day": -4.0,
    "week": -17.0,
-   "volume": 1262414,
+   "volume": 1262429,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
