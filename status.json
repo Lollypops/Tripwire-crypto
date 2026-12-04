@@ -1,5 +1,5 @@
 {
- "updated": 1796348101,
+ "updated": 1796348402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
+     "level": "claimed",
+     "source": "x:@hashbreaker",
+     "link": "https://x.com/hashbreaker/status/2128664030894334395",
+     "opus_confidence": null
+    },
+    {
      "summary": "Lindell speculates that large AI models were used against ML-KEM and ML-DSA, describes a significant theoretical result on module lattice security with no practical threat, and recommends crypto-agility and migrating.",
      "level": "claimed",
      "source": "x:@LindellYehuda",
@@ -258,16 +265,14 @@
      "source": "x:binji_x",
      "link": "https://x.com/binji_x/status/2128367021201240171",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog says they do not believe Kyber/ML-KEM has a backdoor, because it was designed by an international team of academic and industrial cryptographers rather than by the NSA or NIST; this is an opinion, not a claim of a break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045731",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
+     "level": "claimed",
+     "link": "https://x.com/hashbreaker/status/2128664030894334395"
+    },
     {
      "summary": "A blog commenter argues that PQC (error-based linear-equation schemes such as lattice/LWE) has no proven security advantage over RSA or ECC and could collapse if a method to remove the 'errors' were found, but claims no actual break.",
      "level": "rumour",
@@ -277,11 +282,6 @@
      "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
      "level": "rumour",
      "link": "https://x.com/binji_x/status/2128367021201240171"
-    },
-    {
-     "summary": "An anonymous commenter asserts, in a sarcastic and conspiratorial tone, that Anthropic has effectively broken RingLWE/ModuleLWE, the structured-lattice basis of the NIST PQC standards. They also speculate that the NSA is using the attack paper as a pretext to push backdoored standards.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045727"
     }
    ],
    "world": "Minicrypt"
@@ -407,6 +407,13 @@
  },
  "watch": [
   {
+   "expert": "Daniel J. Bernstein",
+   "card": "lattice",
+   "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
+   "link": "https://x.com/hashbreaker/status/2128664030894334395",
+   "t": 1796348136.8006182
+  },
+  {
    "expert": "Ryan Williams",
    "card": "RSA",
    "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
@@ -469,7 +476,7 @@
    "yes": 5.5,
    "day": -0.1,
    "week": -10.0,
-   "volume": 753165,
+   "volume": 753169,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -480,7 +487,7 @@
    "yes": 41.5,
    "day": -12.0,
    "week": -24.5,
-   "volume": 1255560,
+   "volume": 1255715,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -491,7 +498,7 @@
    "yes": 2.0,
    "day": 1.4,
    "week": -0.1,
-   "volume": 26931,
+   "volume": 27049,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
