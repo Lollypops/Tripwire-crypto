@@ -1,5 +1,5 @@
 {
- "updated": 1796389502,
+ "updated": 1796389802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter jokingly suggests the NSA is upset that AI has identified its supposed backdoor in elliptic curve cryptography, with no evidence or technical detail offered.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045850",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author discusses how a post-quantum migration trick for EdDSA and mnemonic-derived wallets could apply to Bitcoin, noting that early addresses (including Satoshi's) likely can't use it, with no claim of a cryptographic break.",
      "level": "none",
      "source": "x:@kostascrypto",
@@ -91,16 +98,14 @@
      "source": "x:@conordeegan",
      "link": "https://x.com/conordeegan/status/2128570918796464251",
      "opus_confidence": null
-    },
-    {
-     "summary": "Author replies in a thread that the subject is the elliptic-curve discrete log problem at reduced (toy) bit sizes, which implies no break of real-world ECC.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128568771723808897",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter jokingly suggests the NSA is upset that AI has identified its supposed backdoor in elliptic curve cryptography, with no evidence or technical detail offered.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045850"
+    },
     {
      "summary": "A commenter speculates that an NSA move implies either a more advanced quantum computer or a non-quantum weakness in elliptic curves such as ed25519, with no evidence offered.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "The author relays an unsubstantiated suspicion, with no concrete details, that elliptic curve discrete log is somewhat easier than previously believed, though still quite hard.",
      "level": "rumour",
      "link": "https://x.com/Zac_Aztec/status/2128574342401605822"
-    },
-    {
-     "summary": "The author speculates that a possible meaningful speedup in attacks on ECDLP could explain a move to larger parameters, while describing the RSA recommendation as likely precautionary because no factorisation attack has been reported.",
-     "level": "rumour",
-     "link": "https://x.com/conordeegan/status/2128570918796464251"
     }
    ],
    "world": "Minicrypt"
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates that AI-driven mathematical progress could reveal that some 'hard' cryptographic problems are easier than assumed, and that AI could aid side-channel attacks, without citing any specific break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045843",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter discusses general cryptographic security, noting that proofs depend on primitives and run into P vs NP, and speculates that public-key schemes may be more vulnerable to AI attacks than symmetric ones, without reporting any actual break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -376,16 +383,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128590859369054666",
      "opus_confidence": null
-    },
-    {
-     "summary": "A retweet says the Aztec network is moving its full post-quantum readiness target up to 2027, which is a project roadmap change and not a claimed cryptographic break.",
-     "level": "rumour",
-     "source": "x:@Zac_Aztec",
-     "link": "https://x.com/Zac_Aztec/status/2128567652721242286",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter speculates that AI-driven mathematical progress could reveal that some 'hard' cryptographic problems are easier than assumed, and that AI could aid side-channel attacks, without citing any specific break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045843"
+    },
     {
      "summary": "The author relays an unverified Financial Times report that AI cryptographic breakthroughs from OpenAI and Anthropic prompted an urgent NSA advisory. RSA-2048 is reportedly still intact, but AI may threaten current standards sooner than expected.",
      "level": "rumour",
@@ -395,11 +400,6 @@
      "summary": "A retweet says the Aztec network is moving its full post-quantum readiness target up to 2027, which is a project roadmap change and not a claimed cryptographic break.",
      "level": "rumour",
      "link": "https://x.com/Zac_Aztec/status/2128567652721242286"
-    },
-    {
-     "summary": "Responding to a commenter's speculation about AI labs holding a BPP=BQP proof, Aaronson restates his earlier 30% credence that BPP=BQP. He separates that from any claim that such a proof exists, and he says nothing about a cryptographic break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045797"
     }
    ],
    "world": "unclear"
@@ -459,7 +459,7 @@
    "yes": 46.5,
    "day": -4.0,
    "week": -17.0,
-   "volume": 1263207,
+   "volume": 1263264,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -481,7 +481,7 @@
    "yes": 15.5,
    "day": 1.0,
    "week": 3.5,
-   "volume": 13037,
+   "volume": 13058,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
