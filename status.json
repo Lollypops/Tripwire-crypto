@@ -1,5 +1,5 @@
 {
- "updated": 1796415601,
+ "updated": 1796415901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author reacts with shock to Martin Shkreli's unverified claims of a practical break of P-256 (and a P=BQP result), without checking or endorsing them.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128947104961962169",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author praises a colleague's elliptic curve cryptanalysis and points readers to an expert analysis of recent bn254 results, without claiming a break or urging action.",
      "level": "rumour",
      "source": "x:@Zac_Aztec",
@@ -91,16 +98,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128923588992410028",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter estimates the cost of brute-forcing P256 under a hypothetical cube-root speedup (about 2^85 operations) at $124B to $5.6T and 200 to 9000 years. He concludes 'broken' would be a theoretical break, not a practical one, and says it is unconfirmed whether the rumoured attack also applies to secp256k1.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128921915037294766",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author reacts with shock to Martin Shkreli's unverified claims of a practical break of P-256 (and a P=BQP result), without checking or endorsing them.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128947104961962169"
+    },
     {
      "summary": "The author praises a colleague's elliptic curve cryptanalysis and points readers to an expert analysis of recent bn254 results, without claiming a break or urging action.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "Nic Carter, replying to another user, says that if a suspected elliptic-curve break is as currently understood, cracking a single key on a curve similar to Bitcoin's would still be economically infeasible, needing hundreds of years on a 100 MW GPU cluster.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128923588992410028"
-    },
-    {
-     "summary": "Nic Carter estimates the cost of brute-forcing P256 under a hypothetical cube-root speedup (about 2^85 operations) at $124B to $5.6T and 200 to 9000 years. He concludes 'broken' would be a theoretical break, not a practical one, and says it is unconfirmed whether the rumoured attack also applies to secp256k1.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128921915037294766"
     }
    ],
    "world": "Minicrypt"
@@ -443,7 +443,7 @@
    "yes": 39.5,
    "day": -6.5,
    "week": -26.0,
-   "volume": 1280499,
+   "volume": 1280554,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -496,9 +496,9 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.2,
-   "day": -0.4,
+   "day": -0.3,
    "week": 0.0,
-   "volume": 354567,
+   "volume": 355387,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
