@@ -1,5 +1,5 @@
 {
- "updated": 1796399702,
+ "updated": 1796400002,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A paper claims differential fault attacks on implementations of the NIST PQ signature candidate MQOM that recover the full secret key with one or two injected faults, without breaking the underlying MQ problem.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2025/1895",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter speculates about possible explanations for rumored cryptographic breakage, including a classical ECC attack, a faster quantum algorithm, or AI-driven crypto capability, without presenting any evidence of an actual break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -376,16 +383,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128617507091370349",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author says he signed a statement committing to an accelerated post-quantum Bitcoin timeline and calls it Blockstream Research's top priority, without describing a specific cryptographic break.",
-     "level": "rumour",
-     "source": "x:@n1ckler",
-     "link": "https://x.com/n1ckler/status/2128606883988525380",
-     "opus_confidence": 85
     }
    ],
    "research": [
+    {
+     "summary": "A paper claims differential fault attacks on implementations of the NIST PQ signature candidate MQOM that recover the full secret key with one or two injected faults, without breaking the underlying MQ problem.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2025/1895"
+    },
     {
      "summary": "A commenter speculates about possible explanations for rumored cryptographic breakage, including a classical ECC attack, a faster quantum algorithm, or AI-driven crypto capability, without presenting any evidence of an actual break.",
      "level": "rumour",
@@ -395,11 +400,6 @@
      "summary": "A commenter speculates that AI-driven mathematical progress could reveal that some 'hard' cryptographic problems are easier than assumed, and that AI could aid side-channel attacks, without citing any specific break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045843"
-    },
-    {
-     "summary": "The author relays an unverified Financial Times report that AI cryptographic breakthroughs from OpenAI and Anthropic prompted an urgent NSA advisory. RSA-2048 is reportedly still intact, but AI may threaten current standards sooner than expected.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128590859369054666"
     }
    ],
    "world": "unclear"
