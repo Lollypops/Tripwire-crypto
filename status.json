@@ -1,5 +1,5 @@
 {
- "updated": 1796417702,
+ "updated": 1796418002,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author asks a clarifying question about a hypothetical scenario in which text claiming 'P-256 was broken' would or wouldn't motivate an adversary to fund an attack search on P-256 and secp256k1, without asserting any actual break.",
+     "level": "none",
+     "source": "x:@hashbreaker",
+     "link": "https://x.com/hashbreaker/status/2128955102014615661",
+     "opus_confidence": null
+    },
+    {
      "summary": "A retweet of @hanoverr56 claims a practical, non-quantum break of NIST P-256, but the visible text gives no evidence or verification, and the retweeter adds no endorsement or commentary.",
      "level": "claimed",
      "source": "x:@rynorhn",
@@ -90,13 +97,6 @@
      "level": "rumour",
      "source": "x:@Zac_Aztec",
      "link": "https://x.com/Zac_Aztec/status/2128944756528935224",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author clarifies that he means mathematical elliptic-curve discrete-log breaks that recover secret keys, and separately notes that NIST curves have implementation pitfalls, without claiming any actual break.",
-     "level": "none",
-     "source": "x:@hashbreaker",
-     "link": "https://x.com/hashbreaker/status/2128940321753145736",
      "opus_confidence": null
     }
    ],
@@ -443,7 +443,7 @@
    "yes": 39.5,
    "day": -5.5,
    "week": -26.0,
-   "volume": 1280557,
+   "volume": 1281554,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -473,7 +473,7 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.5,
+   "yes": 2.6,
    "day": 0.5,
    "week": -6.3,
    "volume": 71824,
@@ -509,7 +509,7 @@
    "yes": 16.5,
    "day": -1.0,
    "week": 0.0,
-   "volume": 283581,
+   "volume": 283836,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
