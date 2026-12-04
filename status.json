@@ -1,5 +1,5 @@
 {
- "updated": 1796400002,
+ "updated": 1796400301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The paper proves refined F4 complexity bounds for MQ systems and claims its model puts the matrix cost of the 44-variable UOV-Ip core below the 2^143-gate security bound. This is a model-based estimate, not a demonstrated attack.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3150",
+     "opus_confidence": null
+    },
+    {
      "summary": "A paper claims differential fault attacks on implementations of the NIST PQ signature candidate MQOM that recover the full secret key with one or two injected faults, without breaking the underlying MQ problem.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -376,16 +383,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045840",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author says Bitcoin should adopt Ethereum's approach to hash-based post-quantum signatures (lean SPHINCS) but suggests pride will prevent it, without reporting any cryptographic break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128617507091370349",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The paper proves refined F4 complexity bounds for MQ systems and claims its model puts the matrix cost of the 44-variable UOV-Ip core below the 2^143-gate security bound. This is a model-based estimate, not a demonstrated attack.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3150"
+    },
     {
      "summary": "A paper claims differential fault attacks on implementations of the NIST PQ signature candidate MQOM that recover the full secret key with one or two injected faults, without breaking the underlying MQ problem.",
      "level": "claimed",
@@ -395,11 +400,6 @@
      "summary": "A commenter speculates about possible explanations for rumored cryptographic breakage, including a classical ECC attack, a faster quantum algorithm, or AI-driven crypto capability, without presenting any evidence of an actual break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045855"
-    },
-    {
-     "summary": "A commenter speculates that AI-driven mathematical progress could reveal that some 'hard' cryptographic problems are easier than assumed, and that AI could aid side-channel attacks, without citing any specific break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045843"
     }
    ],
    "world": "unclear"
@@ -461,7 +461,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.9,
-   "day": -0.4,
+   "day": -1.7,
    "week": -1.2,
    "volume": 58159,
    "closed": false,
@@ -472,7 +472,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 15.5,
-   "day": -2.5,
+   "day": 1.5,
    "week": 3.5,
    "volume": 13089,
    "closed": false,
