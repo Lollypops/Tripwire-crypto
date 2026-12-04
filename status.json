@@ -1,5 +1,5 @@
 {
- "updated": 1796425802,
+ "updated": 1796426102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -223,11 +223,6 @@
      "summary": "A reply says a hash preimage 'has been found', but it names no hash function, gives no evidence, and the text is truncated, so it could refer to a puzzle or be a joke rather than a real break.",
      "level": "rumour",
      "link": "https://x.com/kudinov_mikhail/status/2127403976379469932"
-    },
-    {
-     "summary": "An ordinary commenter predicts, without evidence, that frontier AI labs will be confirmed to have methods that break SHA256 and other common cryptography.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045013"
     }
    ],
    "world": ""
@@ -432,7 +427,7 @@
    "yes": 5.5,
    "day": 0.0,
    "week": -7.1,
-   "volume": 762902,
+   "volume": 763040,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -440,9 +435,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 38.5,
-   "day": -4.0,
-   "week": -25.5,
+   "yes": 39.0,
+   "day": -3.5,
+   "week": -25.0,
    "volume": 1281597,
    "closed": false,
    "disputed": true,
@@ -495,7 +490,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.1,
+   "yes": 2.0,
    "day": 0.1,
    "week": 0.0,
    "volume": 365092,
