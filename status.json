@@ -1,5 +1,5 @@
 {
- "updated": 1796374201,
+ "updated": 1796374501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -470,9 +470,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 43.5,
-   "day": -13.5,
-   "week": -18.0,
+   "yes": 42.5,
+   "day": -14.5,
+   "week": -19.0,
    "volume": 1259975,
    "closed": false,
    "disputed": true,
@@ -495,7 +495,7 @@
    "yes": 15.5,
    "day": 4.0,
    "week": 3.5,
-   "volume": 12993,
+   "volume": 12999,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
