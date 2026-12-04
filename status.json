@@ -1,5 +1,5 @@
 {
- "updated": 1796389201,
+ "updated": 1796389502,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter discusses general cryptographic security, noting that proofs depend on primitives and run into P vs NP, and speculates that public-key schemes may be more vulnerable to AI attacks than symmetric ones, without reporting any actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045840",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author says Bitcoin should adopt Ethereum's approach to hash-based post-quantum signatures (lean SPHINCS) but suggests pride will prevent it, without reporting any cryptographic break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -375,13 +382,6 @@
      "level": "rumour",
      "source": "x:@Zac_Aztec",
      "link": "https://x.com/Zac_Aztec/status/2128567652721242286",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A retweet noting that post-quantum signature schemes designed for Ethereum may not directly suit Bitcoin; this is general migration discussion, not a claim of a cryptographic break.",
-     "level": "none",
-     "source": "x:@n1ckler",
-     "link": "https://x.com/n1ckler/status/2128566286418399436",
      "opus_confidence": null
     }
    ],
@@ -512,7 +512,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.1,
-   "day": -1.2,
+   "day": -0.7,
    "week": 0.0,
    "volume": 353547,
    "closed": false,
@@ -523,13 +523,13 @@
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 16.5,
-   "day": -5.0,
+   "day": -4.5,
    "week": 0.0,
    "volume": 283019,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-   "flag": "amber"
+   "flag": "green"
   }
  ]
 }
