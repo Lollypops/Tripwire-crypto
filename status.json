@@ -1,5 +1,5 @@
 {
- "updated": 1796427301,
+ "updated": 1796427601,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -460,7 +460,7 @@
    "yes": 13.5,
    "day": -2.0,
    "week": 1.5,
-   "volume": 15288,
+   "volume": 15292,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -490,10 +490,10 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.9,
-   "day": -0.4,
+   "yes": 1.8,
+   "day": -0.5,
    "week": 0.0,
-   "volume": 369536,
+   "volume": 369763,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
