@@ -1,5 +1,5 @@
 {
- "updated": 1796418902,
+ "updated": 1796419202,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -355,6 +355,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter rejects a claim that cryptography is broken, arguing that a P = BQP result would break RSA and ECC, which contradicts current NSA/NIST guidance, so he sees no real break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128960270617784445",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author reacts emphatically to the hypothetical implications of P=BQP, which would put quantum-efficient problems like factoring within classical reach. They cite no proof, paper, or concrete break claim, and don't mention cryptography.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -380,13 +387,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3150",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A paper claims differential fault attacks on implementations of the NIST PQ signature candidate MQOM that recover the full secret key with one or two injected faults, without breaking the underlying MQ problem.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2025/1895",
      "opus_confidence": null
     }
    ],
