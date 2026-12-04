@@ -1,5 +1,5 @@
 {
- "updated": 1796411102,
+ "updated": 1796411402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author replies that confidence varies, citing NIST's statement this week that it is confident in its post-quantum standards, but he claims no break and gives no new technical evidence.",
+     "level": "none",
+     "source": "x:@hashbreaker",
+     "link": "https://x.com/hashbreaker/status/2128928568864616480",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter replies that laypeople and cryptographers mean different things by 'broken', which he says explains the mixed reactions to unspecified recent news. He also mentions his own estimate and some much lower ones, but names no specific break or algorithm.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -375,13 +382,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045855",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates that AI-driven mathematical progress could reveal that some 'hard' cryptographic problems are easier than assumed, and that AI could aid side-channel attacks, without citing any specific break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045843",
      "opus_confidence": null
     }
    ],
@@ -443,7 +443,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 46.0,
-   "day": -3.0,
+   "day": 3.0,
    "week": -19.5,
    "volume": 1278009,
    "closed": false,
