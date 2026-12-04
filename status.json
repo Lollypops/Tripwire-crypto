@@ -1,5 +1,5 @@
 {
- "updated": 1796409602,
+ "updated": 1796409902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter estimates the cost of brute-forcing P256 under a hypothetical cube-root speedup (about 2^85 operations) at $124B to $5.6T and 200 to 9000 years. He concludes 'broken' would be a theoretical break, not a practical one, and says it is unconfirmed whether the rumoured attack also applies to secp256k1.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128921915037294766",
+     "opus_confidence": null
+    },
+    {
      "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
      "level": "rumour",
      "source": "x:@matthew_d_green",
@@ -91,16 +98,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045806",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author relays an unsubstantiated suspicion, with no concrete details, that elliptic curve discrete log is somewhat easier than previously believed, though still quite hard.",
-     "level": "rumour",
-     "source": "x:@Zac_Aztec",
-     "link": "https://x.com/Zac_Aztec/status/2128574342401605822",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter estimates the cost of brute-forcing P256 under a hypothetical cube-root speedup (about 2^85 operations) at $124B to $5.6T and 200 to 9000 years. He concludes 'broken' would be a theoretical break, not a practical one, and says it is unconfirmed whether the rumoured attack also applies to secp256k1.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128921915037294766"
+    },
     {
      "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "A commenter jokingly suggests the NSA is upset that AI has identified its supposed backdoor in elliptic curve cryptography, with no evidence or technical detail offered.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045850"
-    },
-    {
-     "summary": "A commenter speculates that an NSA move implies either a more advanced quantum computer or a non-quantum weakness in elliptic curves such as ed25519, with no evidence offered.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045806"
     }
    ],
    "world": "Minicrypt"
