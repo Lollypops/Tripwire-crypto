@@ -1,5 +1,5 @@
 {
- "updated": 1796414102,
+ "updated": 1796414402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author clarifies that he means mathematical elliptic-curve discrete-log breaks that recover secret keys, and separately notes that NIST curves have implementation pitfalls, without claiming any actual break.",
+     "level": "none",
+     "source": "x:@hashbreaker",
+     "link": "https://x.com/hashbreaker/status/2128940321753145736",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author makes a general observation that someone who had broken a NIST elliptic curve could prove it in a tweet without disclosing the attack, and does not claim any break has happened.",
      "level": "none",
      "source": "x:@hashbreaker",
@@ -90,13 +97,6 @@
      "level": "rumour",
      "source": "x:@matthew_d_green",
      "link": "https://x.com/matthew_d_green/status/2128873196657287605",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter jokingly suggests the NSA is upset that AI has identified its supposed backdoor in elliptic curve cryptography, with no evidence or technical detail offered.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045850",
      "opus_confidence": null
     }
    ],
@@ -435,9 +435,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 46.0,
-   "day": 3.5,
-   "week": -19.5,
+   "yes": 40.0,
+   "day": -2.5,
+   "week": -25.5,
    "volume": 1278009,
    "closed": false,
    "disputed": true,
