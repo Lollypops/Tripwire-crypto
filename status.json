@@ -1,5 +1,5 @@
 {
- "updated": 1796415301,
+ "updated": 1796415601,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -124,6 +124,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Replying to a user, Nic Carter says the 1feex address is safe from the discussed attack because it is a P2PKH address whose public key has never been exposed, and the attack does not break hashes.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128945475562750065",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint presents a post-quantum zero-knowledge proof construction (ZKPoSP) that lets existing BIP32 HD wallet keys stay secure against quantum adversaries; it is a defensive migration paper with no new attack or break claim.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -150,16 +157,14 @@
      "source": "x:@kudinov_mikhail",
      "link": "https://x.com/kudinov_mikhail/status/2128549268872933689",
      "opus_confidence": null
-    },
-    {
-     "summary": "Scott Aaronson says a quantum computer with about 30,000 physical qubits could break Bitcoin signatures, and that experts he trusts are now confidently citing 2029-2030 timelines, though this is secondhand and no break is claimed.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045790",
-     "opus_confidence": 60
     }
    ],
    "research": [
+    {
+     "summary": "Replying to a user, Nic Carter says the 1feex address is safe from the discussed attack because it is a P2PKH address whose public key has never been exposed, and the attack does not break hashes.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128945475562750065"
+    },
     {
      "summary": "The author argues that secp256k1 would likely not be spared by a general cryptanalytic breakthrough against other 256-bit elliptic curves, in reply to an unnamed claim that does not mention Bitcoin's curve.",
      "level": "rumour",
@@ -350,6 +355,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author reacts emphatically to the hypothetical implications of P=BQP, which would put quantum-efficient problems like factoring within classical reach. They cite no proof, paper, or concrete break claim, and don't mention cryptography.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128945151150035050",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author replies that confidence varies, citing NIST's statement this week that it is confident in its post-quantum standards, but he claims no break and gives no new technical evidence.",
      "level": "none",
      "source": "x:@hashbreaker",
@@ -376,16 +388,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2025/1895",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates about possible explanations for rumored cryptographic breakage, including a classical ECC attack, a faster quantum algorithm, or AI-driven crypto capability, without presenting any evidence of an actual break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045855",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author reacts emphatically to the hypothetical implications of P=BQP, which would put quantum-efficient problems like factoring within classical reach. They cite no proof, paper, or concrete break claim, and don't mention cryptography.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128945151150035050"
+    },
     {
      "summary": "Nic Carter replies that laypeople and cryptographers mean different things by 'broken', which he says explains the mixed reactions to unspecified recent news. He also mentions his own estimate and some much lower ones, but names no specific break or algorithm.",
      "level": "rumour",
@@ -395,11 +405,6 @@
      "summary": "The paper proves refined F4 complexity bounds for MQ systems and claims its model puts the matrix cost of the 44-variable UOV-Ip core below the 2^143-gate security bound. This is a model-based estimate, not a demonstrated attack.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3150"
-    },
-    {
-     "summary": "A paper claims differential fault attacks on implementations of the NIST PQ signature candidate MQOM that recover the full secret key with one or two injected faults, without breaking the underlying MQ problem.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2025/1895"
     }
    ],
    "world": "unclear"
@@ -468,9 +473,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.9,
-   "day": 0.9,
-   "week": -5.9,
+   "yes": 4.2,
+   "day": 2.1,
+   "week": -4.7,
    "volume": 12077,
    "closed": false,
    "disputed": false,
@@ -490,8 +495,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.0,
-   "day": -0.5,
+   "yes": 2.2,
+   "day": -0.4,
    "week": 0.0,
    "volume": 354567,
    "closed": false,
