@@ -1,5 +1,5 @@
 {
- "updated": 1796387401,
+ "updated": 1796387701,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -440,20 +440,6 @@
    "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
    "link": "https://x.com/binji_x/status/2128367021201240171",
    "t": 1796304633.1760936
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "general",
-   "summary": "Lindell says that, going by NSA, CISA and corporate announcements, newly discovered classical weaknesses are not exploitable today, so assets are not at risk now, but he urges immediate, urgent migration to post-quantum cryptography while admitting he lacks details.",
-   "link": "https://x.com/LindellYehuda/status/2128466105882624504",
-   "t": 1796301047.5176487
-  },
-  {
-   "expert": "Bruce Schneier",
-   "card": "general",
-   "summary": "Schneier relays an NSA press release urging immediate post-quantum transition, which cites unspecified recent discoveries, disclosed by frontier AI companies, that affect some cryptographic systems in use; Schneier adds no endorsement or comment of his own.",
-   "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "t": 1796301035.7582269
   }
  ],
  "markets": [
@@ -537,13 +523,13 @@
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 16.5,
-   "day": -4.0,
+   "day": -5.0,
    "week": 0.0,
    "volume": 283019,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-   "flag": "green"
+   "flag": "amber"
   }
  ]
 }
