@@ -1,5 +1,5 @@
 {
- "updated": 1796383201,
+ "updated": 1796383501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims a side-channel key-recovery attack on ML-DSA (Dilithium) that needs 37\u201368\u00d7 fewer leaky signatures than prior work and tolerates noisy leakage, though it requires partial leakage of the masking randomness and does not break the scheme mathematically.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/472",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
      "level": "claimed",
      "source": "x:@hashbreaker",
@@ -258,16 +265,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2019/1035",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
-     "level": "rumour",
-     "source": "x:binji_x",
-     "link": "https://x.com/binji_x/status/2128367021201240171",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims a side-channel key-recovery attack on ML-DSA (Dilithium) that needs 37\u201368\u00d7 fewer leaky signatures than prior work and tolerates noisy leakage, though it requires partial leakage of the masking randomness and does not break the scheme mathematically.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/472"
+    },
     {
      "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
      "level": "claimed",
@@ -277,11 +282,6 @@
      "summary": "A blog commenter argues that PQC (error-based linear-equation schemes such as lattice/LWE) has no proven security advantage over RSA or ECC and could collapse if a method to remove the 'errors' were found, but claims no actual break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045767"
-    },
-    {
-     "summary": "The author says Anthropic published a math result on the new post-quantum encryption standards, and a news account falsely claimed Anthropic had 'cracked' encryption, a claim the author dismisses as false despite 1.69 million views.",
-     "level": "rumour",
-     "link": "https://x.com/binji_x/status/2128367021201240171"
     }
    ],
    "world": "Minicrypt"
