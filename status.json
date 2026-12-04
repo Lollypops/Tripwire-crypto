@@ -1,5 +1,5 @@
 {
- "updated": 1796358602,
+ "updated": 1796358901,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -461,13 +461,6 @@
    "summary": "Cross-posted onchain note that two 50 BTC block rewards from December 2009 moved after nearly 17 years dormant; it makes no claim of a cryptographic break or key compromise.",
    "link": "https://x.com/Ian_Unsworth/status/2128356556244767137?a=zWHQY6J_ZoPvn9fAfug&s=35",
    "t": 1796287542.1298242
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "general",
-   "summary": "Yehuda Lindell retweeted Brian Armstrong saying Coinbase has spent years preparing for a possible upgrade to post-quantum cryptography, which is general preparedness and not a claimed cryptographic break.",
-   "link": "https://x.com/LindellYehuda/status/2128345656083546117",
-   "t": 1796272226.4029188
   }
  ],
  "markets": [
@@ -518,7 +511,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 1.8,
-   "day": -0.2,
+   "day": -2.4,
    "week": -3.4,
    "volume": 10776,
    "closed": false,
@@ -530,7 +523,7 @@
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.7,
    "day": 1.1,
-   "week": -0.3,
+   "week": -0.2,
    "volume": 204828,
    "closed": false,
    "disputed": false,
