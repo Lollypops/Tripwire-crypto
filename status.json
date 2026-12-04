@@ -1,5 +1,5 @@
 {
- "updated": 1796373001,
+ "updated": 1796373301,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -511,13 +511,13 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 1.7,
-   "day": -14.8,
+   "day": -3.5,
    "week": -3.5,
    "volume": 11297,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "red"
+   "flag": "green"
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
@@ -533,7 +533,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.4,
-   "day": 0.1,
+   "day": 0.2,
    "week": 0.0,
    "volume": 351692,
    "closed": false,
