@@ -1,5 +1,5 @@
 {
- "updated": 1796400301,
+ "updated": 1796400601,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -426,13 +426,6 @@
    "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
    "link": "https://x.com/rrwilliams/status/2128572917168418863",
    "t": 1796326529.6245332
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "lattice",
-   "summary": "Lindell speculates that large AI models were used against ML-KEM and ML-DSA, describes a significant theoretical result on module lattice security with no practical threat, and recommends crypto-agility and migrating.",
-   "link": "https://x.com/LindellYehuda/status/2128520260005351827",
-   "t": 1796313934.9065058
   }
  ],
  "markets": [
@@ -452,7 +445,7 @@
    "yes": 48.0,
    "day": -4.5,
    "week": -17.5,
-   "volume": 1268969,
+   "volume": 1268979,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -505,7 +498,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.1,
-   "day": -0.4,
+   "day": -0.3,
    "week": 0.0,
    "volume": 353547,
    "closed": false,
