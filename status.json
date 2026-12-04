@@ -1,5 +1,5 @@
 {
- "updated": 1796419202,
+ "updated": 1796419501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -355,6 +355,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter reasons that a P = BQP scenario, which could explain a P-256 break, is inconsistent with the NSA, Mozilla and Google still recommending larger ECC and RSA sizes, so he is skeptical of a broad break.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2128962063250686359",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter rejects a claim that cryptography is broken, arguing that a P = BQP result would break RSA and ECC, which contradicts current NSA/NIST guidance, so he sees no real break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -381,16 +388,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128893064756527210",
      "opus_confidence": null
-    },
-    {
-     "summary": "The paper proves refined F4 complexity bounds for MQ systems and claims its model puts the matrix cost of the 44-variable UOV-Ip core below the 2^143-gate security bound. This is a model-based estimate, not a demonstrated attack.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3150",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter reasons that a P = BQP scenario, which could explain a P-256 break, is inconsistent with the NSA, Mozilla and Google still recommending larger ECC and RSA sizes, so he is skeptical of a broad break.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2128962063250686359"
+    },
     {
      "summary": "The author reacts emphatically to the hypothetical implications of P=BQP, which would put quantum-efficient problems like factoring within classical reach. They cite no proof, paper, or concrete break claim, and don't mention cryptography.",
      "level": "rumour",
@@ -400,11 +405,6 @@
      "summary": "Nic Carter replies that laypeople and cryptographers mean different things by 'broken', which he says explains the mixed reactions to unspecified recent news. He also mentions his own estimate and some much lower ones, but names no specific break or algorithm.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128893064756527210"
-    },
-    {
-     "summary": "The paper proves refined F4 complexity bounds for MQ systems and claims its model puts the matrix cost of the 44-variable UOV-Ip core below the 2^143-gate security bound. This is a model-based estimate, not a demonstrated attack.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3150"
     }
    ],
    "world": "unclear"
@@ -473,9 +473,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.8,
-   "day": 0.9,
-   "week": -2.5,
+   "yes": 2.5,
+   "day": 0.6,
+   "week": -2.7,
    "volume": 72542,
    "closed": false,
    "disputed": false,
