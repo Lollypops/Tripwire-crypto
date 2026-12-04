@@ -1,5 +1,5 @@
 {
- "updated": 1796373902,
+ "updated": 1796374201,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -454,21 +454,14 @@
    "summary": "Schneier relays an NSA press release urging immediate post-quantum transition, which cites unspecified recent discoveries, disclosed by frontier AI companies, that affect some cryptographic systems in use; Schneier adds no endorsement or comment of his own.",
    "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
    "t": 1796301035.7582269
-  },
-  {
-   "expert": "Ian",
-   "card": "secp256k1",
-   "summary": "Cross-posted onchain note that two 50 BTC block rewards from December 2009 moved after nearly 17 years dormant; it makes no claim of a cryptographic break or key compromise.",
-   "link": "https://x.com/Ian_Unsworth/status/2128356556244767137?a=zWHQY6J_ZoPvn9fAfug&s=35",
-   "t": 1796287542.1298242
   }
  ],
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 5.7,
-   "day": 0.0,
-   "week": -9.4,
+   "yes": 5.5,
+   "day": -0.1,
+   "week": -9.5,
    "volume": 754966,
    "closed": false,
    "disputed": false,
@@ -488,9 +481,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 0.9,
-   "day": -0.6,
-   "week": -1.2,
+   "yes": 0.8,
+   "day": -0.8,
+   "week": -1.4,
    "volume": 57905,
    "closed": false,
    "disputed": false,
