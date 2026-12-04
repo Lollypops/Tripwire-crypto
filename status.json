@@ -1,5 +1,5 @@
 {
- "updated": 1796398202,
+ "updated": 1796398501,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -494,7 +494,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.2,
-   "day": 0.2,
+   "day": -0.5,
    "week": -0.7,
    "volume": 204837,
    "closed": false,
