@@ -1,10 +1,17 @@
 {
- "updated": 1796416202,
+ "updated": 1796416502,
  "cards": {
   "RSA": {
    "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "The author quotes Martin Shkreli saying P=BQP would break RSA, with no verifiable evidence of an actual proof or break, and the 'it's so over' reaction reads as meme-style hyperbole.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128949058609774710",
+     "opus_confidence": null
+    },
     {
      "summary": "A commenter speculates, from a secondhand claim that the Cloudflare CEO said RSA is 'currently' impacted, that AI has found a classical break of RSA (factoring in P, BPP=BQP or P=NP) that a nation state may be exploiting, but offers no evidence.",
      "level": "rumour",
@@ -32,16 +39,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128345124044214630",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author makes a vague, unsourced claim that RSA is finished, with no specifics visible beyond two unexpanded links, so it is an unverified sentiment rather than a concrete break claim.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128339653921235094",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author quotes Martin Shkreli saying P=BQP would break RSA, with no verifiable evidence of an actual proof or break, and the 'it's so over' reaction reads as meme-style hyperbole.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128949058609774710"
+    },
     {
      "summary": "A commenter speculates, from a secondhand claim that the Cloudflare CEO said RSA is 'currently' impacted, that AI has found a classical break of RSA (factoring in P, BPP=BQP or P=NP) that a nation state may be exploiting, but offers no evidence.",
      "level": "rumour",
@@ -51,11 +56,6 @@
      "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
      "level": "rumour",
      "link": "https://x.com/rrwilliams/status/2128572917168418863"
-    },
-    {
-     "summary": "The author reacts with shock to a cryptic reply, quoted in response to a question about cracking RSA-2048, that 'there are things worse than that'; no concrete claim, evidence or call to action is given.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128345124044214630"
     }
    ],
    "world": "Minicrypt"
@@ -485,7 +485,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.1,
-   "day": -0.6,
+   "day": -0.7,
    "week": -0.8,
    "volume": 204846,
    "closed": false,
