@@ -1,5 +1,5 @@
 {
- "updated": 1796397902,
+ "updated": 1796398202,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
+     "level": "rumour",
+     "source": "x:@matthew_d_green",
+     "link": "https://x.com/matthew_d_green/status/2128873196657287605",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter jokingly suggests the NSA is upset that AI has identified its supposed backdoor in elliptic curve cryptography, with no evidence or technical detail offered.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -91,16 +98,14 @@
      "source": "x:@Zac_Aztec",
      "link": "https://x.com/Zac_Aztec/status/2128574342401605822",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author speculates that a possible meaningful speedup in attacks on ECDLP could explain a move to larger parameters, while describing the RSA recommendation as likely precautionary because no factorisation attack has been reported.",
-     "level": "rumour",
-     "source": "x:@conordeegan",
-     "link": "https://x.com/conordeegan/status/2128570918796464251",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
+     "level": "rumour",
+     "link": "https://x.com/matthew_d_green/status/2128873196657287605"
+    },
     {
      "summary": "A commenter jokingly suggests the NSA is upset that AI has identified its supposed backdoor in elliptic curve cryptography, with no evidence or technical detail offered.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "A commenter speculates that an NSA move implies either a more advanced quantum computer or a non-quantum weakness in elliptic curves such as ed25519, with no evidence offered.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045806"
-    },
-    {
-     "summary": "The author relays an unsubstantiated suspicion, with no concrete details, that elliptic curve discrete log is somewhat easier than previously believed, though still quite hard.",
-     "level": "rumour",
-     "link": "https://x.com/Zac_Aztec/status/2128574342401605822"
     }
    ],
    "world": "Minicrypt"
@@ -406,6 +406,13 @@
   }
  },
  "watch": [
+  {
+   "expert": "Matthew Green",
+   "card": "ECC",
+   "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
+   "link": "https://x.com/matthew_d_green/status/2128873196657287605",
+   "t": 1796397928.6018624
+  },
   {
    "expert": "Daniel J. Bernstein",
    "card": "lattice",
