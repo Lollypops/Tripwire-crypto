@@ -1,5 +1,5 @@
 {
- "updated": 1796412901,
+ "updated": 1796413202,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author makes a general observation that someone who had broken a NIST elliptic curve could prove it in a tweet without disclosing the attack, and does not claim any break has happened.",
+     "level": "none",
+     "source": "x:@hashbreaker",
+     "link": "https://x.com/hashbreaker/status/2128935781896970639",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter, replying to another user, says that if a suspected elliptic-curve break is as currently understood, cracking a single key on a curve similar to Bitcoin's would still be economically infeasible, needing hundreds of years on a 100 MW GPU cluster.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -90,13 +97,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045850",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author discusses how a post-quantum migration trick for EdDSA and mnemonic-derived wallets could apply to Bitcoin, noting that early addresses (including Satoshi's) likely can't use it, with no claim of a cryptographic break.",
-     "level": "none",
-     "source": "x:@kostascrypto",
-     "link": "https://x.com/kostascrypto/status/2128751172882141353",
      "opus_confidence": null
     }
    ],
@@ -419,13 +419,6 @@
    "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
    "link": "https://x.com/hashbreaker/status/2128664030894334395",
    "t": 1796348136.8006182
-  },
-  {
-   "expert": "Ryan Williams",
-   "card": "RSA",
-   "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
-   "link": "https://x.com/rrwilliams/status/2128572917168418863",
-   "t": 1796326529.6245332
   }
  ],
  "markets": [
@@ -443,7 +436,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 46.0,
-   "day": 3.0,
+   "day": 3.5,
    "week": -19.5,
    "volume": 1278009,
    "closed": false,
