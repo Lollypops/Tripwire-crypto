@@ -1,5 +1,5 @@
 {
- "updated": 1796409002,
+ "updated": 1796409302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -443,7 +443,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 46.0,
-   "day": -3.5,
+   "day": -3.0,
    "week": -19.5,
    "volume": 1278008,
    "closed": false,
@@ -454,7 +454,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.9,
-   "day": -0.9,
+   "day": -1.1,
    "week": -1.1,
    "volume": 58159,
    "closed": false,
@@ -465,13 +465,13 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 15.5,
-   "day": 6.0,
+   "day": -1.5,
    "week": 3.5,
    "volume": 13531,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
