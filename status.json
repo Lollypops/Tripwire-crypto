@@ -1,5 +1,5 @@
 {
- "updated": 1796417102,
+ "updated": 1796417402,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author gives context on unverified claims, reportedly from Martin Shkreli, that P = BQP and that P-256 can be broken in practice, and calls the claims insane rather than endorsing them.",
+     "level": "rumour",
+     "source": "x:@rynorhn",
+     "link": "https://x.com/rynorhn/status/2128953423747830158",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author reacts with shock to Martin Shkreli's unverified claims of a practical break of P-256 (and a P=BQP result), without checking or endorsing them.",
      "level": "rumour",
      "source": "x:@rynorhn",
@@ -91,16 +98,14 @@
      "source": "x:@hashbreaker",
      "link": "https://x.com/hashbreaker/status/2128935781896970639",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter, replying to another user, says that if a suspected elliptic-curve break is as currently understood, cracking a single key on a curve similar to Bitcoin's would still be economically infeasible, needing hundreds of years on a 100 MW GPU cluster.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128923588992410028",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author gives context on unverified claims, reportedly from Martin Shkreli, that P = BQP and that P-256 can be broken in practice, and calls the claims insane rather than endorsing them.",
+     "level": "rumour",
+     "link": "https://x.com/rynorhn/status/2128953423747830158"
+    },
     {
      "summary": "The author reacts with shock to Martin Shkreli's unverified claims of a practical break of P-256 (and a P=BQP result), without checking or endorsing them.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "The author praises a colleague's elliptic curve cryptanalysis and points readers to an expert analysis of recent bn254 results, without claiming a break or urging action.",
      "level": "rumour",
      "link": "https://x.com/Zac_Aztec/status/2128944756528935224"
-    },
-    {
-     "summary": "Nic Carter, replying to another user, says that if a suspected elliptic-curve break is as currently understood, cracking a single key on a curve similar to Bitcoin's would still be economically infeasible, needing hundreds of years on a 100 MW GPU cluster.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128923588992410028"
     }
    ],
    "world": "Minicrypt"
@@ -440,9 +440,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 39.0,
-   "day": -6.0,
-   "week": -26.5,
+   "yes": 39.5,
+   "day": -5.5,
+   "week": -26.0,
    "volume": 1280557,
    "closed": false,
    "disputed": true,
@@ -473,8 +473,8 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.5,
-   "day": 1.5,
+   "yes": 3.6,
+   "day": 1.6,
    "week": -5.3,
    "volume": 69096,
    "closed": false,
