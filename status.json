@@ -1,5 +1,5 @@
 {
- "updated": 1796439302,
+ "updated": 1796439601,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -428,9 +428,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 37.5,
-   "day": -6.0,
-   "week": -41.5,
+   "yes": 37.0,
+   "day": -6.5,
+   "week": -42.0,
    "volume": 1285928,
    "closed": false,
    "disputed": true,
@@ -464,7 +464,7 @@
    "yes": 3.5,
    "day": 1.7,
    "week": -5.9,
-   "volume": 76737,
+   "volume": 76789,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -483,8 +483,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.4,
-   "day": -0.1,
+   "yes": 2.2,
+   "day": -0.2,
    "week": 0.0,
    "volume": 375058,
    "closed": false,
