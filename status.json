@@ -1,5 +1,5 @@
 {
- "updated": 1796490301,
+ "updated": 1796490602,
  "cards": {
   "RSA": {
    "level": "green",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
+     "level": "rumour",
+     "source": "x:paulmillr",
+     "link": "https://x.com/paulmillr/status/2128904662678208592",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author argues that migrating away from SHA-256 differs from a full ECDSA migration, which would require holders to act by a deadline, and notes Satoshi never publicly addressed that approach; no break is claimed.",
      "level": "none",
      "source": "x:@udiWertheimer",
@@ -91,16 +98,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128954347866210349",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author gives context on unverified claims, reportedly from Martin Shkreli, that P = BQP and that P-256 can be broken in practice, and calls the claims insane rather than endorsing them.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128953423747830158",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
+     "level": "rumour",
+     "link": "https://x.com/paulmillr/status/2128904662678208592"
+    },
     {
      "summary": "A retweet of @hanoverr56 claims a practical, non-quantum break of NIST P-256, but the visible text gives no evidence or verification, and the retweeter adds no endorsement or commentary.",
      "level": "claimed",
@@ -110,11 +115,6 @@
      "summary": "The author gives context on unverified claims, reportedly from Martin Shkreli, that P = BQP and that P-256 can be broken in practice, and calls the claims insane rather than endorsing them.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128953423747830158"
-    },
-    {
-     "summary": "The author reacts with shock to Martin Shkreli's unverified claims of a practical break of P-256 (and a P=BQP result), without checking or endorsing them.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128947104961962169"
     }
    ],
    "world": "Minicrypt"
@@ -405,14 +405,22 @@
    "world": "unclear"
   }
  },
- "watch": [],
+ "watch": [
+  {
+   "expert": "Paul Miller",
+   "card": "ECC",
+   "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
+   "link": "https://x.com/paulmillr/status/2128904662678208592",
+   "t": 1796490331.043258
+  }
+ ],
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.8,
    "day": 0.2,
    "week": -3.0,
-   "volume": 783151,
+   "volume": 783171,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -423,7 +431,7 @@
    "yes": 37.5,
    "day": -9.0,
    "week": -36.0,
-   "volume": 1299118,
+   "volume": 1299123,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -476,9 +484,9 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.4,
-   "day": 0.3,
+   "day": 0.4,
    "week": 0.0,
-   "volume": 377163,
+   "volume": 377219,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
