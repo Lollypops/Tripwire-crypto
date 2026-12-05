@@ -1,5 +1,5 @@
 {
- "updated": 1796502001,
+ "updated": 1796502301,
  "cards": {
   "RSA": {
    "level": "green",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A retweet welcoming the crypto industry's growing focus on post-quantum migration, with no claim or evidence of an actual cryptographic break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129309074496057566",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author speculates that quantum cryptography would ultimately protect us even if P=NP or AI undermines public-key asymmetries, though quantum first breaks some existing crypto; this is opinion, not a claimed break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -375,13 +382,6 @@
      "level": "rumour",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128962063250686359",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter rejects a claim that cryptography is broken, arguing that a P = BQP result would break RSA and ECC, which contradicts current NSA/NIST guidance, so he sees no real break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128960270617784445",
      "opus_confidence": null
     }
    ],
@@ -435,9 +435,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 42.0,
-   "day": 2.5,
-   "week": -29.5,
+   "yes": 41.5,
+   "day": 2.0,
+   "week": -30.0,
    "volume": 1302766,
    "closed": false,
    "disputed": true,
@@ -460,7 +460,7 @@
    "yes": 7.5,
    "day": -6.0,
    "week": -5.5,
-   "volume": 17433,
+   "volume": 17810,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -470,7 +470,7 @@
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 4.0,
    "day": -0.1,
-   "week": 0.6,
+   "week": 0.7,
    "volume": 101032,
    "closed": false,
    "disputed": false,
