@@ -1,5 +1,5 @@
 {
- "updated": 1796456701,
+ "updated": 1796457001,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -450,14 +450,14 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 11.0,
-   "day": -4.5,
-   "week": -1.0,
+   "yes": 10.5,
+   "day": -5.0,
+   "week": -1.5,
    "volume": 15304,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
