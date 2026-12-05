@@ -1,5 +1,5 @@
 {
- "updated": 1796434501,
+ "updated": 1796434801,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -412,13 +412,6 @@
    "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
    "link": "https://x.com/matthew_d_green/status/2128873196657287605",
    "t": 1796397928.6018624
-  },
-  {
-   "expert": "Daniel J. Bernstein",
-   "card": "lattice",
-   "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
-   "link": "https://x.com/hashbreaker/status/2128664030894334395",
-   "t": 1796348136.8006182
   }
  ],
  "markets": [
@@ -438,7 +431,7 @@
    "yes": 40.5,
    "day": -2.0,
    "week": -38.5,
-   "volume": 1282357,
+   "volume": 1282563,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -468,9 +461,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.5,
+   "yes": 3.6,
    "day": 1.8,
-   "week": -5.9,
+   "week": -5.8,
    "volume": 76737,
    "closed": false,
    "disputed": false,
