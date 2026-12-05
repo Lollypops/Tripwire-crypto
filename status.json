@@ -1,5 +1,5 @@
 {
- "updated": 1796495401,
+ "updated": 1796495702,
  "cards": {
   "RSA": {
    "level": "green",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter, replying to Lopp, sarcastically mentions 'laser eyes' who wrongly think lattices are broken, which is a dismissal of a lattice-break claim rather than evidence of one.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129280950932570295",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author argues that custody should use hash-based signatures such as SPHINCS-like schemes instead of ML-DSA, citing 'the direction of cryptanalysis' on lattices, but reports no specific break.",
      "level": "rumour",
      "source": "x:@conordeegan",
@@ -257,13 +264,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/722",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims a side-channel key-recovery attack on ML-DSA (Dilithium) that needs 37\u201368\u00d7 fewer leaky signatures than prior work and tolerates noisy leakage, though it requires partial leakage of the masking randomness and does not break the scheme mathematically.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/472",
      "opus_confidence": null
     }
    ],
@@ -462,8 +462,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 4.0,
-   "day": 2.9,
-   "week": 0.7,
+   "day": 2.8,
+   "week": 0.6,
    "volume": 101032,
    "closed": false,
    "disputed": false,
@@ -473,7 +473,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.0,
-   "day": -0.2,
+   "day": -0.1,
    "week": -0.9,
    "volume": 204846,
    "closed": false,
