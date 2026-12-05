@@ -1,5 +1,5 @@
 {
- "updated": 1796437802,
+ "updated": 1796438102,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog asks how credible unspecified rumors of P=BQP are, says they are skeptical, and then speculates casually about classical simulation of quantum computers, with no evidence or claimed result.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045906",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter argues that the NSA's advice and Google's reaction to a quantum threat are inconsistent with P = BQP, since nobody is treating all ECC bit sizes or RSA as vulnerable.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -376,16 +383,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128945151150035050",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author replies that confidence varies, citing NIST's statement this week that it is confident in its post-quantum standards, but he claims no break and gives no new technical evidence.",
-     "level": "none",
-     "source": "x:@hashbreaker",
-     "link": "https://x.com/hashbreaker/status/2128928568864616480",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog asks how credible unspecified rumors of P=BQP are, says they are skeptical, and then speculates casually about classical simulation of quantum computers, with no evidence or claimed result.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10430#comment-2045906"
+    },
     {
      "summary": "Nic Carter argues that the NSA's advice and Google's reaction to a quantum threat are inconsistent with P = BQP, since nobody is treating all ECC bit sizes or RSA as vulnerable.",
      "level": "rumour",
@@ -395,11 +400,6 @@
      "summary": "Nic Carter reasons that a P = BQP scenario, which could explain a P-256 break, is inconsistent with the NSA, Mozilla and Google still recommending larger ECC and RSA sizes, so he is skeptical of a broad break.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128962063250686359"
-    },
-    {
-     "summary": "The author reacts emphatically to the hypothetical implications of P=BQP, which would put quantum-efficient problems like factoring within classical reach. They cite no proof, paper, or concrete break claim, and don't mention cryptography.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128945151150035050"
     }
    ],
    "world": "unclear"
@@ -473,7 +473,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.1,
-   "day": -0.8,
+   "day": -0.9,
    "week": -0.9,
    "volume": 204846,
    "closed": false,
