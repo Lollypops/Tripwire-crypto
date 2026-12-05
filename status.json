@@ -1,5 +1,5 @@
 {
- "updated": 1796487302,
+ "updated": 1796487601,
  "cards": {
   "RSA": {
    "level": "green",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author argues that custody should use hash-based signatures such as SPHINCS-like schemes instead of ML-DSA, citing 'the direction of cryptanalysis' on lattices, but reports no specific break.",
+     "level": "rumour",
+     "source": "x:@conordeegan",
+     "link": "https://x.com/conordeegan/status/2129247820494393800",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author rhetorically asks whether others wrongly believe lattice cryptography is broken, implying it is not, and offers no evidence of any break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -258,16 +265,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/472",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author notes that a new preprint, whose third author is a top cryptanalyst, appears to match the quantum part of Anthropic's recent lattice paper, and asks about upload-time priority, without endorsing or evaluating the result.",
-     "level": "claimed",
-     "source": "x:@hashbreaker",
-     "link": "https://x.com/hashbreaker/status/2128664030894334395",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author argues that custody should use hash-based signatures such as SPHINCS-like schemes instead of ML-DSA, citing 'the direction of cryptanalysis' on lattices, but reports no specific break.",
+     "level": "rumour",
+     "link": "https://x.com/conordeegan/status/2129247820494393800"
+    },
     {
      "summary": "A casual commenter on Scott Aaronson's blog relays a second-hand, unverified report on integral module lattices, guesses it might threaten ML-KEM-768 (small rank), and asks about key sizes and performance of module-LWE versus generic LWE.",
      "level": "rumour",
@@ -277,11 +282,6 @@
      "summary": "An eprint claims an attack on the 'double LIP' problem that recovers the secret unimodular matrix from two generic instances, and shows the Abe\u2013Okamoto framework gives no secure LIP instantiation, while proposing a new LIP/CVP/SIS-based blind signature.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/722"
-    },
-    {
-     "summary": "An ePrint paper claims a side-channel key-recovery attack on ML-DSA (Dilithium) that needs 37\u201368\u00d7 fewer leaky signatures than prior work and tolerates noisy leakage, though it requires partial leakage of the masking randomness and does not break the scheme mathematically.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/472"
     }
    ],
    "world": "Minicrypt"
