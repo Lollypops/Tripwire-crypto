@@ -1,5 +1,5 @@
 {
- "updated": 1796489102,
+ "updated": 1796489402,
  "cards": {
   "RSA": {
    "level": "green",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author argues that migrating away from SHA-256 differs from a full ECDSA migration, which would require holders to act by a deadline, and notes Satoshi never publicly addressed that approach; no break is claimed.",
+     "level": "none",
+     "source": "x:@udiWertheimer",
+     "link": "https://x.com/udiWertheimer/status/2129255057627521192",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author gives a hypothetical in which BQP equals BPP would let Shor's algorithm run classically and break ECC-256 quickly, but he stresses this is purely theoretical because P \u2260 BQP is believed.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -90,13 +97,6 @@
      "level": "rumour",
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128953423747830158",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author reacts with shock to Martin Shkreli's unverified claims of a practical break of P-256 (and a P=BQP result), without checking or endorsing them.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128947104961962169",
      "opus_confidence": null
     }
    ],
@@ -453,7 +453,7 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.8,
+   "yes": 3.9,
    "day": 2.6,
    "week": 0.4,
    "volume": 96711,
