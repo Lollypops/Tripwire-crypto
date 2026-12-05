@@ -1,5 +1,5 @@
 {
- "updated": 1796484002,
+ "updated": 1796484301,
  "cards": {
   "RSA": {
    "level": "green",
@@ -419,8 +419,8 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 5.8,
    "day": 0.2,
-   "week": -2.9,
-   "volume": 782888,
+   "week": -3.0,
+   "volume": 782900,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -472,7 +472,7 @@
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
-   "yes": 1.1,
+   "yes": 1.0,
    "day": -0.2,
    "week": -0.9,
    "volume": 204846,
