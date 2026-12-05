@@ -1,5 +1,5 @@
 {
- "updated": 1796506802,
+ "updated": 1796507101,
  "cards": {
   "RSA": {
    "level": "green",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter, citing unspecified results from AI labs and government, says elliptic curves have lost about 40 bits of security from classical AI attacks, and he urges a fast Bitcoin transition to hash-based signatures while saying real-world exploitation is not feasible in the next few quarters.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129329430958948710",
+     "opus_confidence": 70
+    },
+    {
      "summary": "Nic Carter says his best guess is that ECC lost about 43 bits of security, falling below the 128-bit threshold, and urges Bitcoin to move off ECC quickly. He stresses the attack is impractical (~$800b), Bitcoin is not broken, and lattices are unaffected. The full result has not been published.",
      "level": "claimed",
      "source": "x:@nic_carter",
@@ -90,13 +97,6 @@
      "level": "none",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128964228467892522",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author asks a clarifying question about a hypothetical scenario in which text claiming 'P-256 was broken' would or wouldn't motivate an adversary to fund an attack search on P-256 and secp256k1, without asserting any actual break.",
-     "level": "none",
-     "source": "x:@hashbreaker",
-     "link": "https://x.com/hashbreaker/status/2128955102014615661",
      "opus_confidence": null
     }
    ],
