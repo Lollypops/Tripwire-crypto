@@ -1,5 +1,5 @@
 {
- "updated": 1796503501,
+ "updated": 1796503802,
  "cards": {
   "RSA": {
    "level": "green",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter says his best guess is that ECC lost about 43 bits of security, falling below the 128-bit threshold, and urges Bitcoin to move off ECC quickly. He stresses the attack is impractical (~$800b), Bitcoin is not broken, and lattices are unaffected. The full result has not been published.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129315362152096213",
+     "opus_confidence": 85
+    },
+    {
      "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
      "level": "rumour",
      "source": "x:paulmillr",
@@ -90,13 +97,6 @@
      "level": "none",
      "source": "x:@hashbreaker",
      "link": "https://x.com/hashbreaker/status/2128955102014615661",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A retweet of @hanoverr56 claims a practical, non-quantum break of NIST P-256, but the visible text gives no evidence or verification, and the retweeter adds no endorsement or commentary.",
-     "level": "claimed",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128954347866210349",
      "opus_confidence": null
     }
    ],
