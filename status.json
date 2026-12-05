@@ -1,5 +1,5 @@
 {
- "updated": 1796503802,
+ "updated": 1796504101,
  "cards": {
   "RSA": {
    "level": "green",
@@ -471,7 +471,7 @@
    "yes": 4.0,
    "day": 1.4,
    "week": 0.6,
-   "volume": 101032,
+   "volume": 101034,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
