@@ -1,5 +1,5 @@
 {
- "updated": 1796501402,
+ "updated": 1796501702,
  "cards": {
   "RSA": {
    "level": "green",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter defends himself over past lattice comments and says the panic over an Anthropic paper on a quantum attack on lattices is unwarranted, because the attack needs impractically many qubits and lattices remain recommended by NSA/NIST.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129306263616115021",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter, replying to Lopp, sarcastically mentions 'laser eyes' who wrongly think lattices are broken, which is a dismissal of a lattice-break claim rather than evidence of one.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -258,16 +265,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045857",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint claims an attack on the 'double LIP' problem that recovers the secret unimodular matrix from two generic instances, and shows the Abe\u2013Okamoto framework gives no secure LIP instantiation, while proposing a new LIP/CVP/SIS-based blind signature.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/722",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter defends himself over past lattice comments and says the panic over an Anthropic paper on a quantum attack on lattices is unwarranted, because the attack needs impractically many qubits and lattices remain recommended by NSA/NIST.",
+     "level": "claimed",
+     "link": "https://x.com/nic_carter/status/2129306263616115021"
+    },
     {
      "summary": "The author argues that custody should use hash-based signatures such as SPHINCS-like schemes instead of ML-DSA, citing 'the direction of cryptanalysis' on lattices, but reports no specific break.",
      "level": "rumour",
@@ -277,11 +282,6 @@
      "summary": "A casual commenter on Scott Aaronson's blog relays a second-hand, unverified report on integral module lattices, guesses it might threaten ML-KEM-768 (small rank), and asks about key sizes and performance of module-LWE versus generic LWE.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045857"
-    },
-    {
-     "summary": "An eprint claims an attack on the 'double LIP' problem that recovers the secret unimodular matrix from two generic instances, and shows the Abe\u2013Okamoto framework gives no secure LIP instantiation, while proposing a new LIP/CVP/SIS-based blind signature.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/722"
     }
    ],
    "world": "Minicrypt"
@@ -407,6 +407,13 @@
  },
  "watch": [
   {
+   "expert": "clanicular",
+   "card": "general",
+   "summary": "The post is a follow list of accounts to learn about the post-quantum transition, with no claim or report of a cryptographic break.",
+   "link": "https://x.com/nic_carter/status/2129302953802530846?a=3EdueXaHna29R1dTiN0&s=35",
+   "t": 1796501436.5772064
+  },
+  {
    "expert": "Paul Miller",
    "card": "ECC",
    "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
@@ -463,7 +470,7 @@
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 4.0,
    "day": -0.1,
-   "week": 0.6,
+   "week": 0.7,
    "volume": 101032,
    "closed": false,
    "disputed": false,
