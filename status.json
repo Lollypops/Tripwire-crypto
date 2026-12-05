@@ -1,5 +1,5 @@
 {
- "updated": 1796478002,
+ "updated": 1796478302,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -417,9 +417,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 5.5,
-   "day": 0.0,
-   "week": -3.3,
+   "yes": 5.7,
+   "day": 0.1,
+   "week": -3.1,
    "volume": 782823,
    "closed": false,
    "disputed": false,
@@ -464,7 +464,7 @@
    "yes": 4.3,
    "day": 3.1,
    "week": -3.9,
-   "volume": 95006,
+   "volume": 95673,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
