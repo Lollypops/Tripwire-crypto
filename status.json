@@ -1,5 +1,5 @@
 {
- "updated": 1796445602,
+ "updated": 1796445902,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author speculates that quantum cryptography would ultimately protect us even if P=NP or AI undermines public-key asymmetries, though quantum first breaks some existing crypto; this is opinion, not a claimed break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129072992063807504",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog asks how credible unspecified rumors of P=BQP are, says they are skeptical, and then speculates casually about classical simulation of quantum computers, with no evidence or claimed result.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -375,13 +382,6 @@
      "level": "none",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128960270617784445",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author reacts emphatically to the hypothetical implications of P=BQP, which would put quantum-efficient problems like factoring within classical reach. They cite no proof, paper, or concrete break claim, and don't mention cryptography.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128945151150035050",
      "opus_confidence": null
     }
    ],
@@ -483,7 +483,7 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.2,
+   "yes": 2.3,
    "day": -0.1,
    "week": 0.0,
    "volume": 375058,
