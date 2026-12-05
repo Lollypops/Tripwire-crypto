@@ -1,5 +1,5 @@
 {
- "updated": 1796484301,
+ "updated": 1796484601,
  "cards": {
   "RSA": {
    "level": "green",
@@ -405,15 +405,7 @@
    "world": "unclear"
   }
  },
- "watch": [
-  {
-   "expert": "Matthew Green",
-   "card": "ECC",
-   "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
-   "link": "https://x.com/matthew_d_green/status/2128873196657287605",
-   "t": 1796397928.6018624
-  }
- ],
+ "watch": [],
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
@@ -472,7 +464,7 @@
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
-   "yes": 1.0,
+   "yes": 1.1,
    "day": -0.2,
    "week": -0.9,
    "volume": 204846,
