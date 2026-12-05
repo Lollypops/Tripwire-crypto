@@ -1,5 +1,5 @@
 {
- "updated": 1796477102,
+ "updated": 1796477401,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -428,9 +428,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 36.0,
-   "day": -12.0,
-   "week": -37.5,
+   "yes": 37.0,
+   "day": -11.0,
+   "week": -36.5,
    "volume": 1298148,
    "closed": false,
    "disputed": true,
@@ -442,7 +442,7 @@
    "yes": 1.8,
    "day": 0.9,
    "week": -1.4,
-   "volume": 76053,
+   "volume": 76081,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -464,7 +464,7 @@
    "yes": 4.3,
    "day": 3.1,
    "week": -3.9,
-   "volume": 94748,
+   "volume": 95006,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -486,7 +486,7 @@
    "yes": 2.4,
    "day": 0.2,
    "week": 0.0,
-   "volume": 376744,
+   "volume": 376773,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
