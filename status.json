@@ -1,5 +1,5 @@
 {
- "updated": 1796497502,
+ "updated": 1796497802,
  "cards": {
   "RSA": {
    "level": "green",
@@ -431,7 +431,7 @@
    "yes": 41.5,
    "day": -4.5,
    "week": -30.0,
-   "volume": 1301122,
+   "volume": 1301135,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -486,7 +486,7 @@
    "yes": 2.5,
    "day": 0.7,
    "week": 0.0,
-   "volume": 382011,
+   "volume": 382131,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
