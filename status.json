@@ -1,5 +1,5 @@
 {
- "updated": 1796470501,
+ "updated": 1796470802,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -442,7 +442,7 @@
    "yes": 1.7,
    "day": 0.8,
    "week": -1.5,
-   "volume": 63070,
+   "volume": 73879,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -464,7 +464,7 @@
    "yes": 4.9,
    "day": 3.6,
    "week": -4.3,
-   "volume": 77811,
+   "volume": 87925,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
