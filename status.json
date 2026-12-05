@@ -1,5 +1,5 @@
 {
- "updated": 1796478302,
+ "updated": 1796478602,
  "cards": {
   "RSA": {
    "level": "amber",
@@ -417,8 +417,8 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 5.7,
-   "day": 0.1,
+   "yes": 5.8,
+   "day": 0.2,
    "week": -3.1,
    "volume": 782823,
    "closed": false,
@@ -441,7 +441,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 1.8,
    "day": 0.9,
-   "week": -1.4,
+   "week": -1.3,
    "volume": 76081,
    "closed": false,
    "disputed": false,
@@ -472,8 +472,8 @@
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
-   "yes": 1.1,
-   "day": -0.2,
+   "yes": 1.0,
+   "day": -0.3,
    "week": -0.9,
    "volume": 204846,
    "closed": false,
