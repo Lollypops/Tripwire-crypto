@@ -1,5 +1,5 @@
 {
- "updated": 1796575201,
+ "updated": 1796575501,
  "cards": {
   "RSA": {
    "level": "green",
@@ -467,7 +467,7 @@
    "yes": 9.5,
    "day": 3.0,
    "week": -3.5,
-   "volume": 18885,
+   "volume": 18887,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
