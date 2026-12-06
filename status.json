@@ -1,5 +1,5 @@
 {
- "updated": 1796572502,
+ "updated": 1796572801,
  "cards": {
   "RSA": {
    "level": "green",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Deegan says Anthropic and OpenAI confirmed independent, undisclosed weaknesses in the mathematics behind current internet cryptography, with NSA and major tech firms urging faster post-quantum migration, and he urges immediate action, while noting no immediate public threat and a separate Anthropic lattice quantum algorithm that is not a practical attack.",
+     "level": "credible",
+     "source": "x:@conordeegan",
+     "link": "https://x.com/conordeegan/status/2129605404673839155",
+     "opus_confidence": 55
+    },
+    {
      "summary": "A commenter doubts reports that two rival AI companies jointly said their undisclosed models found cryptographic weaknesses, and questions why post-quantum schemes would be safer than RSA/ECC against AI-driven cryptanalysis.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -375,13 +382,6 @@
      "level": "none",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129309074496057566",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author speculates that quantum cryptography would ultimately protect us even if P=NP or AI undermines public-key asymmetries, though quantum first breaks some existing crypto; this is opinion, not a claimed break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129072992063807504",
      "opus_confidence": null
     }
    ],
