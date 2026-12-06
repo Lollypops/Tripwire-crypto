@@ -1,5 +1,5 @@
 {
- "updated": 1796541601,
+ "updated": 1796541901,
  "cards": {
   "RSA": {
    "level": "green",
@@ -471,7 +471,7 @@
    "yes": 2.9,
    "day": -0.8,
    "week": -0.2,
-   "volume": 105789,
+   "volume": 109510,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -493,7 +493,7 @@
    "yes": 2.2,
    "day": -0.1,
    "week": 0.0,
-   "volume": 383816,
+   "volume": 390104,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
