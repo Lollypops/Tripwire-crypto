@@ -1,5 +1,5 @@
 {
- "updated": 1796577901,
+ "updated": 1796578202,
  "cards": {
   "RSA": {
    "level": "green",
@@ -124,6 +124,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter says an 'actual break' has now happened and that Bitcoin developers only now accept the need for a post-quantum transition, but he gives no technical details of the break.",
+     "level": "claimed",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129628135503372726",
+     "opus_confidence": 85
+    },
+    {
      "summary": "A retweet of a report that Bitcoin Core developers are prioritizing post-quantum signature availability. This is migration planning, not a claim or evidence of a break, and the retweeting author adds no comment or endorsement.",
      "level": "none",
      "source": "x:@LindellYehuda",
@@ -150,13 +157,6 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128579972734267617",
      "opus_confidence": 80
-    },
-    {
-     "summary": "Nic Carter argues that Bitcoin's migration to hash-based signatures to counter the quantum threat is possible but will be very hard because of poor governance, and he says motivated people must push it through; he claims no actual break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128571513150349489",
-     "opus_confidence": 85
     }
    ],
    "research": [
