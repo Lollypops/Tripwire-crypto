@@ -1,5 +1,5 @@
 {
- "updated": 1796525701,
+ "updated": 1796526001,
  "cards": {
   "RSA": {
    "level": "green",
@@ -449,7 +449,7 @@
    "yes": 1.5,
    "day": 0.4,
    "week": -1.7,
-   "volume": 78377,
+   "volume": 78387,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -479,9 +479,9 @@
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
-   "yes": 1.6,
-   "day": 0.5,
-   "week": -0.3,
+   "yes": 1.8,
+   "day": 0.7,
+   "week": -0.1,
    "volume": 206815,
    "closed": false,
    "disputed": false,
