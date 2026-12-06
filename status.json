@@ -1,5 +1,5 @@
 {
- "updated": 1796524502,
+ "updated": 1796524802,
  "cards": {
   "RSA": {
    "level": "green",
@@ -468,9 +468,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 4.8,
-   "day": 1.3,
-   "week": 1.8,
+   "yes": 5.1,
+   "day": 1.6,
+   "week": 2.1,
    "volume": 101363,
    "closed": false,
    "disputed": false,
@@ -482,7 +482,7 @@
    "yes": 1.6,
    "day": 0.5,
    "week": -0.3,
-   "volume": 204846,
+   "volume": 206815,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-bitcoin-replace-sha-256-before-2027",
