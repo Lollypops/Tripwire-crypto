@@ -1,5 +1,5 @@
 {
- "updated": 1796559602,
+ "updated": 1796559901,
  "cards": {
   "RSA": {
    "level": "green",
@@ -435,9 +435,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 32.0,
-   "day": -4.0,
-   "week": -11.0,
+   "yes": 32.5,
+   "day": -3.5,
+   "week": -10.5,
    "volume": 1316158,
    "closed": false,
    "disputed": true,
@@ -471,7 +471,7 @@
    "yes": 2.9,
    "day": -2.2,
    "week": -0.9,
-   "volume": 114876,
+   "volume": 115024,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
