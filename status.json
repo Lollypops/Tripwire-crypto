@@ -1,5 +1,5 @@
 {
- "updated": 1796514902,
+ "updated": 1796515201,
  "cards": {
   "RSA": {
    "level": "green",
@@ -493,7 +493,7 @@
    "yes": 2.2,
    "day": 0.4,
    "week": 0.0,
-   "volume": 382422,
+   "volume": 383599,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -501,8 +501,8 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
-   "yes": 17.5,
-   "day": 1.0,
+   "yes": 15.5,
+   "day": -1.0,
    "week": 0.0,
    "volume": 314717,
    "closed": false,
