@@ -1,5 +1,5 @@
 {
- "updated": 1796586002,
+ "updated": 1796586301,
  "cards": {
   "RSA": {
    "level": "green",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter relays unconfirmed but 'increasingly likely' rumours that AI labs found a classical cube-root speedup against ECC256, and urges Bitcoin to start migrating to post-quantum signatures without delay, while saying there is no immediate threat.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129661978360619049",
+     "opus_confidence": 80
+    },
+    {
      "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
      "level": "claimed",
      "source": "x:@matthew_d_green",
@@ -90,13 +97,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046013",
-     "opus_confidence": 70
-    },
-    {
-     "summary": "Nic Carter, citing unspecified results from AI labs and government, says elliptic curves have lost about 40 bits of security from classical AI attacks, and he urges a fast Bitcoin transition to hash-based signatures while saying real-world exploitation is not feasible in the next few quarters.",
-     "level": "claimed",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129329430958948710",
      "opus_confidence": 70
     }
    ],
