@@ -1,5 +1,5 @@
 {
- "updated": 1796533802,
+ "updated": 1796534102,
  "cards": {
   "RSA": {
    "level": "green",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author proposes \"Post-Human Cryptography\" as a better label than post-quantum or post-AI, arguing that AI and quantum computing undermine the assumptions behind cryptographic design, but he reports no break or specific attack.",
+     "level": "none",
+     "source": "x:@kostascrypto",
+     "link": "https://x.com/kostascrypto/status/2129443080667373752",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter is skeptical of recent AI-company and NSA cryptographic announcements, saying the threats aren't imminent and RSA-2048 will likely stay unbroken through 2036 unless quantum computers reach thousands of qubits.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -375,13 +382,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045906",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter argues that the NSA's advice and Google's reaction to a quantum threat are inconsistent with P = BQP, since nobody is treating all ECC bit sizes or RSA as vulnerable.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128965105991786925",
      "opus_confidence": null
     }
    ],
@@ -504,7 +504,7 @@
    "yes": 15.5,
    "day": -1.0,
    "week": 0.0,
-   "volume": 317922,
+   "volume": 317967,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
