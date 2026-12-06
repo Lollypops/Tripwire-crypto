@@ -1,5 +1,5 @@
 {
- "updated": 1796523902,
+ "updated": 1796524201,
  "cards": {
   "RSA": {
    "level": "green",
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter is skeptical of recent AI-company and NSA cryptographic announcements, saying the threats aren't imminent and RSA-2048 will likely stay unbroken through 2036 unless quantum computers reach thousands of qubits.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046011",
+     "opus_confidence": null
+    },
+    {
      "summary": "A retweet welcoming the crypto industry's growing focus on post-quantum migration, with no claim or evidence of an actual cryptographic break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -376,16 +383,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128965105991786925",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter reasons that a P = BQP scenario, which could explain a P-256 break, is inconsistent with the NSA, Mozilla and Google still recommending larger ECC and RSA sizes, so he is skeptical of a broad break.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128962063250686359",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter is skeptical of recent AI-company and NSA cryptographic announcements, saying the threats aren't imminent and RSA-2048 will likely stay unbroken through 2036 unless quantum computers reach thousands of qubits.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046011"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog asks how credible unspecified rumors of P=BQP are, says they are skeptical, and then speculates casually about classical simulation of quantum computers, with no evidence or claimed result.",
      "level": "rumour",
@@ -395,11 +400,6 @@
      "summary": "Nic Carter argues that the NSA's advice and Google's reaction to a quantum threat are inconsistent with P = BQP, since nobody is treating all ECC bit sizes or RSA as vulnerable.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128965105991786925"
-    },
-    {
-     "summary": "Nic Carter reasons that a P = BQP scenario, which could explain a P-256 break, is inconsistent with the NSA, Mozilla and Google still recommending larger ECC and RSA sizes, so he is skeptical of a broad break.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128962063250686359"
     }
    ],
    "world": "unclear"
