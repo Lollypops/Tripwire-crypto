@@ -1,5 +1,5 @@
 {
- "updated": 1796568601,
+ "updated": 1796568901,
  "cards": {
   "RSA": {
    "level": "green",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter points to a Goldwasser article, linked via a Fortune piece on AI, quantum computing and lattice cryptography, and argues against slowing research, but gives no concrete break claim or details.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046060",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter defends himself over past lattice comments and says the panic over an Anthropic paper on a quantum attack on lattices is unwarranted, because the attack needs impractically many qubits and lattices remain recommended by NSA/NIST.",
      "level": "claimed",
      "source": "x:@nic_carter",
@@ -258,16 +265,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129041276142071878",
      "opus_confidence": null
-    },
-    {
-     "summary": "A casual commenter on Scott Aaronson's blog relays a second-hand, unverified report on integral module lattices, guesses it might threaten ML-KEM-768 (small rank), and asks about key sizes and performance of module-LWE versus generic LWE.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045857",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter points to a Goldwasser article, linked via a Fortune piece on AI, quantum computing and lattice cryptography, and argues against slowing research, but gives no concrete break claim or details.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046060"
+    },
     {
      "summary": "Nic Carter defends himself over past lattice comments and says the panic over an Anthropic paper on a quantum attack on lattices is unwarranted, because the attack needs impractically many qubits and lattices remain recommended by NSA/NIST.",
      "level": "claimed",
@@ -277,11 +282,6 @@
      "summary": "The author argues that custody should use hash-based signatures such as SPHINCS-like schemes instead of ML-DSA, citing 'the direction of cryptanalysis' on lattices, but reports no specific break.",
      "level": "rumour",
      "link": "https://x.com/conordeegan/status/2129247820494393800"
-    },
-    {
-     "summary": "A casual commenter on Scott Aaronson's blog relays a second-hand, unverified report on integral module lattices, guesses it might threaten ML-KEM-768 (small rank), and asks about key sizes and performance of module-LWE versus generic LWE.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045857"
     }
    ],
    "world": "Minicrypt"
