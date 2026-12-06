@@ -1,5 +1,5 @@
 {
- "updated": 1796566202,
+ "updated": 1796566501,
  "cards": {
   "RSA": {
    "level": "green",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A blog commenter speculates, without evidence or a named source, that unspecified parties hold an undisclosed result related to elliptic curves, and separately asks for surveys on the theoretical grounding of RSA, ECC and lattice schemes.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046044",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper presents new quantum point-addition circuits for Shor's algorithm with lower Toffoli depth and estimates that NIST P-curves and Ed25519 could be broken with large fault-tolerant quantum computers, such as P-224 in 5.2 minutes using about 8.3 million physical qubits.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -91,16 +98,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129315362152096213",
      "opus_confidence": 85
-    },
-    {
-     "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
-     "level": "rumour",
-     "source": "x:paulmillr",
-     "link": "https://x.com/paulmillr/status/2128904662678208592",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A blog commenter speculates, without evidence or a named source, that unspecified parties hold an undisclosed result related to elliptic curves, and separately asks for surveys on the theoretical grounding of RSA, ECC and lattice schemes.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046044"
+    },
     {
      "summary": "An ePrint paper presents new quantum point-addition circuits for Shor's algorithm with lower Toffoli depth and estimates that NIST P-curves and Ed25519 could be broken with large fault-tolerant quantum computers, such as P-224 in 5.2 minutes using about 8.3 million physical qubits.",
      "level": "claimed",
@@ -110,11 +115,6 @@
      "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
      "level": "rumour",
      "link": "https://x.com/paulmillr/status/2128904662678208592"
-    },
-    {
-     "summary": "A retweet of @hanoverr56 claims a practical, non-quantum break of NIST P-256, but the visible text gives no evidence or verification, and the retweeter adds no endorsement or commentary.",
-     "level": "claimed",
-     "link": "https://x.com/rynorhn/status/2128954347866210349"
     }
    ],
    "world": "Minicrypt"
@@ -350,6 +350,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter doubts reports that two rival AI companies jointly said their undisclosed models found cryptographic weaknesses, and questions why post-quantum schemes would be safer than RSA/ECC against AI-driven cryptanalysis.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046042",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author proposes \"Post-Human Cryptography\" as a better label than post-quantum or post-AI, arguing that AI and quantum computing undermine the assumptions behind cryptographic design, but he reports no break or specific attack.",
      "level": "none",
      "source": "x:@kostascrypto",
@@ -376,16 +383,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129072992063807504",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog asks how credible unspecified rumors of P=BQP are, says they are skeptical, and then speculates casually about classical simulation of quantum computers, with no evidence or claimed result.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045906",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter doubts reports that two rival AI companies jointly said their undisclosed models found cryptographic weaknesses, and questions why post-quantum schemes would be safer than RSA/ECC against AI-driven cryptanalysis.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046042"
+    },
     {
      "summary": "A commenter is skeptical of recent AI-company and NSA cryptographic announcements, saying the threats aren't imminent and RSA-2048 will likely stay unbroken through 2036 unless quantum computers reach thousands of qubits.",
      "level": "rumour",
@@ -395,11 +400,6 @@
      "summary": "A commenter on Scott Aaronson's blog asks how credible unspecified rumors of P=BQP are, says they are skeptical, and then speculates casually about classical simulation of quantum computers, with no evidence or claimed result.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045906"
-    },
-    {
-     "summary": "Nic Carter argues that the NSA's advice and Google's reaction to a quantum threat are inconsistent with P = BQP, since nobody is treating all ECC bit sizes or RSA as vulnerable.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128965105991786925"
     }
    ],
    "world": "unclear"
