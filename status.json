@@ -1,5 +1,5 @@
 {
- "updated": 1796525101,
+ "updated": 1796525402,
  "cards": {
   "RSA": {
    "level": "green",
@@ -61,9 +61,16 @@
    "world": ""
   },
   "ECC": {
-   "level": "amber",
+   "level": "amber-high",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter, speculating about an unverified OpenAI/Anthropic result such as a subexponential-style speedup for elliptic curve discrete logs, urges ECC256/RSA2048 users to stay alert and be ready to migrate.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046013",
+     "opus_confidence": 70
+    },
     {
      "summary": "Nic Carter, citing unspecified results from AI labs and government, says elliptic curves have lost about 40 bits of security from classical AI attacks, and he urges a fast Bitcoin transition to hash-based signatures while saying real-world exploitation is not feasible in the next few quarters.",
      "level": "claimed",
@@ -90,13 +97,6 @@
      "level": "none",
      "source": "x:@udiWertheimer",
      "link": "https://x.com/udiWertheimer/status/2129255057627521192",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author gives a hypothetical in which BQP equals BPP would let Shor's algorithm run classically and break ECC-256 quickly, but he stresses this is purely theoretical because P \u2260 BQP is believed.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128964228467892522",
      "opus_confidence": null
     }
    ],
@@ -469,8 +469,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 5.5,
-   "day": 2.0,
-   "week": 2.5,
+   "day": 2.1,
+   "week": 2.6,
    "volume": 101363,
    "closed": false,
    "disputed": false,
