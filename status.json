@@ -1,5 +1,5 @@
 {
- "updated": 1796576701,
+ "updated": 1796577002,
  "cards": {
   "RSA": {
    "level": "green",
@@ -419,13 +419,6 @@
    "summary": "The post is a follow list of accounts to learn about the post-quantum transition, with no claim or report of a cryptographic break.",
    "link": "https://x.com/nic_carter/status/2129302953802530846?a=3EdueXaHna29R1dTiN0&s=35",
    "t": 1796501436.5772064
-  },
-  {
-   "expert": "Paul Miller",
-   "card": "ECC",
-   "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
-   "link": "https://x.com/paulmillr/status/2128904662678208592",
-   "t": 1796490331.043258
   }
  ],
  "markets": [
