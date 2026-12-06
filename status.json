@@ -1,5 +1,5 @@
 {
- "updated": 1796595902,
+ "updated": 1796596202,
  "cards": {
   "RSA": {
    "level": "green",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
+     "level": "rumour",
+     "source": "x:@hashbreaker",
+     "link": "https://x.com/hashbreaker/status/2129703236634316853",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter relays unconfirmed but 'increasingly likely' rumours that AI labs found a classical cube-root speedup against ECC256, and urges Bitcoin to start migrating to post-quantum signatures without delay, while saying there is no immediate threat.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -91,16 +98,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/106",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter, speculating about an unverified OpenAI/Anthropic result such as a subexponential-style speedup for elliptic curve discrete logs, urges ECC256/RSA2048 users to stay alert and be ready to migrate.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046013",
-     "opus_confidence": 70
     }
    ],
    "research": [
+    {
+     "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
+     "level": "rumour",
+     "link": "https://x.com/hashbreaker/status/2129703236634316853"
+    },
     {
      "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
      "level": "claimed",
@@ -110,11 +115,6 @@
      "summary": "A blog commenter speculates, without evidence or a named source, that unspecified parties hold an undisclosed result related to elliptic curves, and separately asks for surveys on the theoretical grounding of RSA, ECC and lattice schemes.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046044"
-    },
-    {
-     "summary": "An ePrint paper presents new quantum point-addition circuits for Shor's algorithm with lower Toffoli depth and estimates that NIST P-curves and Ed25519 could be broken with large fault-tolerant quantum computers, such as P-224 in 5.2 minutes using about 8.3 million physical qubits.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/106"
     }
    ],
    "world": "Minicrypt"
@@ -406,6 +406,13 @@
   }
  },
  "watch": [
+  {
+   "expert": "Daniel J. Bernstein",
+   "card": "ECC",
+   "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
+   "link": "https://x.com/hashbreaker/status/2129703236634316853",
+   "t": 1796595933.9954793
+  },
   {
    "expert": "Matthew Green",
    "card": "ECC",
