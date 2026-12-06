@@ -1,5 +1,5 @@
 {
- "updated": 1796542501,
+ "updated": 1796542802,
  "cards": {
   "RSA": {
    "level": "green",
@@ -427,7 +427,7 @@
    "yes": 5.9,
    "day": 0.2,
    "week": -3.0,
-   "volume": 784649,
+   "volume": 784728,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -458,20 +458,20 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 7.5,
-   "day": -6.0,
+   "day": -3.0,
    "week": -5.5,
    "volume": 17915,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 2.5,
    "day": -1.2,
    "week": -0.7,
-   "volume": 109510,
+   "volume": 112625,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
