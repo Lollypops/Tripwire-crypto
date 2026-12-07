@@ -1,5 +1,5 @@
 {
- "updated": 1796665802,
+ "updated": 1796666102,
  "levels": [
   "green",
   "watch",
@@ -506,7 +506,7 @@
    "yes": 30.5,
    "day": -1.0,
    "week": -25.0,
-   "volume": 1327900,
+   "volume": 1327927,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -514,10 +514,10 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 0.8,
-   "day": -0.9,
-   "week": -1.5,
-   "volume": 84061,
+   "yes": 0.7,
+   "day": -1.1,
+   "week": -1.6,
+   "volume": 104318,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
