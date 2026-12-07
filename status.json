@@ -1,5 +1,5 @@
 {
- "updated": 1796667002,
+ "updated": 1796667301,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter clarifies that he is offering a heavily caveated thought exercise on how discrete-log security has historically declined after an initial break (about 15 bits per year), explicitly not a projection or claim that ECC is breaking.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2130001692074926466",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter discusses hypothetical quantum attack targets on Bitcoin, arguing abandoned wallets with exposed pubkeys would be attacked first, without reporting any actual break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -98,13 +105,6 @@
      "source": "Yehuda Lindell",
      "link": "https://x.com/LindellYehuda/status/2129920748768711155",
      "opus_confidence": 62
-    },
-    {
-     "summary": "The author is skeptical of a rumoured 85-bit attack on elliptic curves, arguing that a bare bit count without memory, parallelism and precomputation costs does not show real-world attack cost.",
-     "level": "rumour",
-     "source": "x:@kostascrypto",
-     "link": "https://x.com/kostascrypto/status/2129789247389335846",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -506,7 +506,7 @@
    "yes": 30.5,
    "day": -0.5,
    "week": -27.0,
-   "volume": 1327927,
+   "volume": 1328204,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -539,7 +539,7 @@
    "yes": 3.5,
    "day": 0.6,
    "week": 0.8,
-   "volume": 121214,
+   "volume": 121283,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
