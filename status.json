@@ -1,5 +1,5 @@
 {
- "updated": 1796662802,
+ "updated": 1796663102,
  "levels": [
   "green",
   "watch",
@@ -537,7 +537,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 3.5,
-   "day": 0.7,
+   "day": 0.6,
    "week": 0.8,
    "volume": 121214,
    "closed": false,
@@ -548,7 +548,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.7,
-   "day": 0.0,
+   "day": 0.7,
    "week": -0.4,
    "volume": 206815,
    "closed": false,
