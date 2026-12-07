@@ -1,5 +1,5 @@
 {
- "updated": 1796673601,
+ "updated": 1796673902,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter hints that modeling the history of elliptic curve breaks yields worrying inferences he declines to share, but he reports no specific break or evidence.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2130028524001984650",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter clarifies that he is offering a heavily caveated thought exercise on how discrete-log security has historically declined after an initial break (about 15 bits per year), explicitly not a projection or claim that ECC is breaking.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -98,16 +105,14 @@
      "source": "Yehuda Lindell",
      "link": "https://x.com/LindellYehuda/status/2129931740697305572",
      "opus_confidence": 55
-    },
-    {
-     "summary": "Lindell dismisses speculation about the Anthropic/OpenAI attacks as uninformed, points to an NSA advisory naming 256-bit elliptic curves and pairing-based crypto, and urges migrating as quickly and safely as possible.",
-     "level": "claimed",
-     "source": "Yehuda Lindell",
-     "link": "https://x.com/LindellYehuda/status/2129920748768711155",
-     "opus_confidence": 62
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter hints that modeling the history of elliptic curve breaks yields worrying inferences he declines to share, but he reports no specific break or evidence.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2130028524001984650"
+    },
     {
      "summary": "The author is skeptical of a rumoured 85-bit attack on elliptic curves, arguing that a bare bit count without memory, parallelism and precomputation costs does not show real-world attack cost.",
      "level": "rumour",
@@ -117,11 +122,6 @@
      "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
      "level": "rumour",
      "link": "https://x.com/hashbreaker/status/2129703236634316853"
-    },
-    {
-     "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
-     "level": "claimed",
-     "link": "https://x.com/matthew_d_green/status/2129587455640973766"
     }
    ],
    "world": "Minicrypt"
@@ -504,7 +504,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 29.5,
-   "day": -2.0,
+   "day": -1.0,
    "week": -28.0,
    "volume": 1328393,
    "closed": false,
@@ -559,7 +559,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.1,
-   "day": -0.1,
+   "day": 0.0,
    "week": 0.4,
    "volume": 400005,
    "closed": false,
