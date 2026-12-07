@@ -1,5 +1,12 @@
 {
- "updated": 1796643602,
+ "updated": 1796643902,
+ "levels": [
+  "green",
+  "watch",
+  "amber",
+  "amber-high",
+  "red"
+ ],
  "cards": {
   "RSA": {
    "level": "green",
@@ -22,7 +29,7 @@
     {
      "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
      "level": "rumour",
-     "source": "x:@rrwilliams",
+     "source": "Ryan Williams",
      "link": "https://x.com/rrwilliams/status/2128572917168418863",
      "opus_confidence": null
     },
@@ -81,7 +88,7 @@
     {
      "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
      "level": "rumour",
-     "source": "x:@hashbreaker",
+     "source": "Daniel J. Bernstein",
      "link": "https://x.com/hashbreaker/status/2129703236634316853",
      "opus_confidence": null
     },
@@ -95,7 +102,7 @@
     {
      "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
      "level": "claimed",
-     "source": "x:@matthew_d_green",
+     "source": "Matthew Green",
      "link": "https://x.com/matthew_d_green/status/2129587455640973766",
      "opus_confidence": null
     }
@@ -133,7 +140,7 @@
     {
      "summary": "A retweet of a report that Bitcoin Core developers are prioritizing post-quantum signature availability. This is migration planning, not a claim or evidence of a break, and the retweeting author adds no comment or endorsement.",
      "level": "none",
-     "source": "x:@LindellYehuda",
+     "source": "Yehuda Lindell",
      "link": "https://x.com/LindellYehuda/status/2129258266177749430",
      "opus_confidence": null
     },
@@ -233,7 +240,7 @@
    "world": ""
   },
   "lattice": {
-   "level": "amber",
+   "level": "green",
    "note": "",
    "latest": [
     {
@@ -289,7 +296,7 @@
      "link": "https://x.com/nic_carter/status/2129722615430606904"
     }
    ],
-   "world": "Minicrypt"
+   "world": ""
   },
   "PvsNP": {
    "level": "green",
@@ -424,6 +431,27 @@
    "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
    "link": "https://x.com/matthew_d_green/status/2129587455640973766",
    "t": 1796568408.692405
+  },
+  {
+   "expert": "clanicular",
+   "card": "general",
+   "summary": "The post is a follow list of accounts to learn about the post-quantum transition, with no claim or report of a cryptographic break.",
+   "link": "https://x.com/nic_carter/status/2129302953802530846?a=3EdueXaHna29R1dTiN0&s=35",
+   "t": 1796501436.5772064
+  },
+  {
+   "expert": "Paul Miller",
+   "card": "ECC",
+   "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
+   "link": "https://x.com/paulmillr/status/2128904662678208592",
+   "t": 1796490331.043258
+  },
+  {
+   "expert": "Matthew Green",
+   "card": "ECC",
+   "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
+   "link": "https://x.com/matthew_d_green/status/2128873196657287605",
+   "t": 1796397928.6018624
   }
  ],
  "markets": [
