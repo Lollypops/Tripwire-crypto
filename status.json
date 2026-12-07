@@ -1,5 +1,5 @@
 {
- "updated": 1796652901,
+ "updated": 1796653201,
  "levels": [
   "green",
   "watch",
@@ -131,6 +131,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog quotes a friend explaining how Bitcoin could migrate to quantum-resistant signatures (BIP 361) and what happens to unmigrated coins, as a hypothetical with no report of an actual break.",
+     "level": "none",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046143",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter says an 'actual break' has now happened and that Bitcoin developers only now accept the need for a post-quantum transition, but he gives no technical details of the break.",
      "level": "claimed",
      "source": "x:@nic_carter",
@@ -157,13 +164,6 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/1508",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter criticizes Michael Saylor and Bitcoin leadership for lacking a concrete plan to migrate to post-quantum signatures, and urges action, but reports no new quantum break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2128579972734267617",
-     "opus_confidence": 80
     }
    ],
    "research": [
@@ -466,9 +466,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.1,
-   "day": 1.1,
-   "week": -2.2,
+   "yes": 6.2,
+   "day": 1.3,
+   "week": -2.1,
    "volume": 915941,
    "closed": false,
    "disputed": false,
