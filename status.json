@@ -1,5 +1,5 @@
 {
- "updated": 1796687402,
+ "updated": 1796687702,
  "levels": [
   "green",
   "watch",
@@ -488,10 +488,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 30.5,
-   "day": -1.0,
-   "week": -28.5,
-   "volume": 1328937,
+   "yes": 29.5,
+   "day": -2.0,
+   "week": -29.5,
+   "volume": 1329197,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -557,7 +557,7 @@
    "yes": 15.5,
    "day": 0.0,
    "week": 1.5,
-   "volume": 333477,
+   "volume": 336477,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
