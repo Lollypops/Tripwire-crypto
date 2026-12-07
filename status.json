@@ -1,5 +1,5 @@
 {
- "updated": 1796611201,
+ "updated": 1796611502,
  "cards": {
   "RSA": {
    "level": "green",
@@ -232,6 +232,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter rebuts a claim that lattice cryptography is weak, saying the cited Anthropic result would need an impossible 2^1000 quantum operations and that there is no meaningful acknowledged lattice risk, while noting Bitcoin's hash-based signature migration is challenging.",
+     "level": "rumour",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129767714688238040",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author says another tweet overstates the risk to lattice cryptography, calling the lattice paper an interesting theoretical finding that would need an implausibly large quantum computer.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -258,16 +265,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129280950932570295",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author argues that custody should use hash-based signatures such as SPHINCS-like schemes instead of ML-DSA, citing 'the direction of cryptanalysis' on lattices, but reports no specific break.",
-     "level": "rumour",
-     "source": "x:@conordeegan",
-     "link": "https://x.com/conordeegan/status/2129247820494393800",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Nic Carter rebuts a claim that lattice cryptography is weak, saying the cited Anthropic result would need an impossible 2^1000 quantum operations and that there is no meaningful acknowledged lattice risk, while noting Bitcoin's hash-based signature migration is challenging.",
+     "level": "rumour",
+     "link": "https://x.com/nic_carter/status/2129767714688238040"
+    },
     {
      "summary": "The author says another tweet overstates the risk to lattice cryptography, calling the lattice paper an interesting theoretical finding that would need an implausibly large quantum computer.",
      "level": "rumour",
@@ -277,11 +282,6 @@
      "summary": "A commenter points to a Goldwasser article, linked via a Fortune piece on AI, quantum computing and lattice cryptography, and argues against slowing research, but gives no concrete break claim or details.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046060"
-    },
-    {
-     "summary": "Nic Carter defends himself over past lattice comments and says the panic over an Anthropic paper on a quantum attack on lattices is unwarranted, because the attack needs impractically many qubits and lattices remain recommended by NSA/NIST.",
-     "level": "claimed",
-     "link": "https://x.com/nic_carter/status/2129306263616115021"
     }
    ],
    "world": "Minicrypt"
