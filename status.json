@@ -1,5 +1,5 @@
 {
- "updated": 1796658302,
+ "updated": 1796658601,
  "levels": [
   "green",
   "watch",
@@ -357,6 +357,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter argues cryptographic security rests on Lindy-style long-term cryptanalysis rather than proven lower bounds, so new constructions aren't inherently better and AI will mainly be destructive to cryptography for now.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129964919369892105",
+     "opus_confidence": null
+    },
+    {
      "summary": "Orlandi says a new attack is far slower than known attacks at real-world parameters because of galactic constants, then speculates the NSA might hold an undisclosed total break.",
      "level": "rumour",
      "source": "Claudio Orlandi",
@@ -383,13 +390,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046129",
      "opus_confidence": null
-    },
-    {
-     "summary": "Deegan says Anthropic and OpenAI confirmed independent, undisclosed weaknesses in the mathematics behind current internet cryptography, with NSA and major tech firms urging faster post-quantum migration, and he urges immediate action, while noting no immediate public threat and a separate Anthropic lattice quantum algorithm that is not a practical attack.",
-     "level": "credible",
-     "source": "x:@conordeegan",
-     "link": "https://x.com/conordeegan/status/2129605404673839155",
-     "opus_confidence": 55
     }
    ],
    "research": [
