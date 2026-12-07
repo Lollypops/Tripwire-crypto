@@ -1,5 +1,5 @@
 {
- "updated": 1796624402,
+ "updated": 1796624702,
  "cards": {
   "RSA": {
    "level": "green",
@@ -237,6 +237,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper gives asymptotically faster polynomial-memory combinatorial attacks on small max-norm LWE (including Kyber/Dilithium secret distributions) and a slight improvement for subset-sum, but these are theoretical exponent improvements with no claimed break of practical parameters.",
+     "level": "rumour",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/1720",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter rebuts a claim that lattice cryptography is weak, saying the cited Anthropic result would need an impossible 2^1000 quantum operations and that there is no meaningful acknowledged lattice risk, while noting Bitcoin's hash-based signature migration is challenging.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -263,16 +270,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129306263616115021",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter, replying to Lopp, sarcastically mentions 'laser eyes' who wrongly think lattices are broken, which is a dismissal of a lattice-break claim rather than evidence of one.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129280950932570295",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper gives asymptotically faster polynomial-memory combinatorial attacks on small max-norm LWE (including Kyber/Dilithium secret distributions) and a slight improvement for subset-sum, but these are theoretical exponent improvements with no claimed break of practical parameters.",
+     "level": "rumour",
+     "link": "https://eprint.iacr.org/2026/1720"
+    },
     {
      "summary": "Nic Carter rebuts a claim that lattice cryptography is weak, saying the cited Anthropic result would need an impossible 2^1000 quantum operations and that there is no meaningful acknowledged lattice risk, while noting Bitcoin's hash-based signature migration is challenging.",
      "level": "rumour",
@@ -282,11 +287,6 @@
      "summary": "The author says another tweet overstates the risk to lattice cryptography, calling the lattice paper an interesting theoretical finding that would need an implausibly large quantum computer.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2129722615430606904"
-    },
-    {
-     "summary": "A commenter points to a Goldwasser article, linked via a Fortune piece on AI, quantum computing and lattice cryptography, and argues against slowing research, but gives no concrete break claim or details.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046060"
     }
    ],
    "world": "Minicrypt"
