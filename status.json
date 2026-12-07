@@ -1,5 +1,5 @@
 {
- "updated": 1796670602,
+ "updated": 1796670901,
  "levels": [
   "green",
   "watch",
@@ -362,6 +362,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A retweet of Project Eleven commenting that the post-quantum migration will be harder than engineers expect, which is general commentary and not a report of a break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2130016497300844595",
+     "opus_confidence": null
+    },
+    {
      "summary": "Aztec's founder says an internal post-quantum testnet has been reached and expects a fully post-quantum network in 2027; this is a roadmap update, not a report of a cryptographic break.",
      "level": "none",
      "source": "x:@Zac_Aztec",
@@ -387,13 +394,6 @@
      "level": "rumour",
      "source": "Claudio Orlandi",
      "link": "https://x.com/claudiorlandi/status/2129947943914684552",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Claudio Orlandi relays that OpenAI and Anthropic each said they used unreleased models to find weaknesses in the maths behind internet cryptography, separate from the lattice papers, and ties this to the NSA and big tech urging faster PQC migration.",
-     "level": "claimed",
-     "source": "Claudio Orlandi",
-     "link": "https://x.com/claudiorlandi/status/2129947946208928146",
      "opus_confidence": null
     }
    ],
@@ -493,8 +493,8 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 3.5,
-   "day": -1.4,
-   "week": -4.8,
+   "day": -1.5,
+   "week": -4.9,
    "volume": 931713,
    "closed": false,
    "disputed": false,
@@ -536,9 +536,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.4,
-   "day": 0.1,
-   "week": 0.6,
+   "yes": 3.0,
+   "day": -0.2,
+   "week": 0.3,
    "volume": 121283,
    "closed": false,
    "disputed": false,
