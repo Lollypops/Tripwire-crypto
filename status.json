@@ -1,5 +1,5 @@
 {
- "updated": 1796654402,
+ "updated": 1796654702,
  "levels": [
   "green",
   "watch",
@@ -235,9 +235,16 @@
    "world": ""
   },
   "lattice": {
-   "level": "green",
+   "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "Tracked expert Claudio Orlandi says that, after reading Anthropic's papers, they describe a quasipolynomial-time quantum algorithm for some structured lattice problems underlying PQC standards, which he calls a big deal.",
+     "level": "credible",
+     "source": "Claudio Orlandi",
+     "link": "https://x.com/claudiorlandi/status/2129947941448348146",
+     "opus_confidence": 60
+    },
     {
      "summary": "An ePrint paper gives asymptotically faster polynomial-memory combinatorial attacks on small max-norm LWE (including Kyber/Dilithium secret distributions) and a slight improvement for subset-sum, but these are theoretical exponent improvements with no claimed break of practical parameters.",
      "level": "rumour",
@@ -265,13 +272,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046060",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter defends himself over past lattice comments and says the panic over an Anthropic paper on a quantum attack on lattices is unwarranted, because the attack needs impractically many qubits and lattices remain recommended by NSA/NIST.",
-     "level": "claimed",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129306263616115021",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -291,7 +291,7 @@
      "link": "https://x.com/nic_carter/status/2129722615430606904"
     }
    ],
-   "world": ""
+   "world": "Minicrypt"
   },
   "PvsNP": {
    "level": "green",
@@ -357,6 +357,27 @@
    "note": "",
    "latest": [
     {
+     "summary": "Orlandi says a new attack is far slower than known attacks at real-world parameters because of galactic constants, then speculates the NSA might hold an undisclosed total break.",
+     "level": "rumour",
+     "source": "Claudio Orlandi",
+     "link": "https://x.com/claudiorlandi/status/2129947943914684552",
+     "opus_confidence": null
+    },
+    {
+     "summary": "Claudio Orlandi relays that OpenAI and Anthropic each said they used unreleased models to find weaknesses in the maths behind internet cryptography, separate from the lattice papers, and ties this to the NSA and big tech urging faster PQC migration.",
+     "level": "claimed",
+     "source": "Claudio Orlandi",
+     "link": "https://x.com/claudiorlandi/status/2129947946208928146",
+     "opus_confidence": null
+    },
+    {
+     "summary": "Orlandi says nothing fundamental has changed but AI is pushing the migration from RSA/ECC to post-quantum cryptography to happen faster, citing AI lab timelines moving up to the first half of 2027.",
+     "level": "rumour",
+     "source": "Claudio Orlandi",
+     "link": "https://x.com/claudiorlandi/status/2129947951099183588",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog sarcastically dismisses fears about AI and quantum computers breaking RSA-2048 or elliptic curve cryptography, and says everyone should calm down; this is an opinion with no evidence of a break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -369,50 +390,57 @@
      "source": "x:@conordeegan",
      "link": "https://x.com/conordeegan/status/2129605404673839155",
      "opus_confidence": 55
-    },
-    {
-     "summary": "A commenter doubts reports that two rival AI companies jointly said their undisclosed models found cryptographic weaknesses, and questions why post-quantum schemes would be safer than RSA/ECC against AI-driven cryptanalysis.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046042",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author proposes \"Post-Human Cryptography\" as a better label than post-quantum or post-AI, arguing that AI and quantum computing undermine the assumptions behind cryptographic design, but he reports no break or specific attack.",
-     "level": "none",
-     "source": "x:@kostascrypto",
-     "link": "https://x.com/kostascrypto/status/2129443080667373752",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter is skeptical of recent AI-company and NSA cryptographic announcements, saying the threats aren't imminent and RSA-2048 will likely stay unbroken through 2036 unless quantum computers reach thousands of qubits.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046011",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
-     "summary": "A commenter doubts reports that two rival AI companies jointly said their undisclosed models found cryptographic weaknesses, and questions why post-quantum schemes would be safer than RSA/ECC against AI-driven cryptanalysis.",
+     "summary": "Orlandi says a new attack is far slower than known attacks at real-world parameters because of galactic constants, then speculates the NSA might hold an undisclosed total break.",
      "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046042"
+     "link": "https://x.com/claudiorlandi/status/2129947943914684552"
     },
     {
-     "summary": "A commenter is skeptical of recent AI-company and NSA cryptographic announcements, saying the threats aren't imminent and RSA-2048 will likely stay unbroken through 2036 unless quantum computers reach thousands of qubits.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046011"
+     "summary": "Claudio Orlandi relays that OpenAI and Anthropic each said they used unreleased models to find weaknesses in the maths behind internet cryptography, separate from the lattice papers, and ties this to the NSA and big tech urging faster PQC migration.",
+     "level": "claimed",
+     "link": "https://x.com/claudiorlandi/status/2129947946208928146"
     },
     {
-     "summary": "A commenter on Scott Aaronson's blog asks how credible unspecified rumors of P=BQP are, says they are skeptical, and then speculates casually about classical simulation of quantum computers, with no evidence or claimed result.",
+     "summary": "Orlandi says nothing fundamental has changed but AI is pushing the migration from RSA/ECC to post-quantum cryptography to happen faster, citing AI lab timelines moving up to the first half of 2027.",
      "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045906"
+     "link": "https://x.com/claudiorlandi/status/2129947951099183588"
     }
    ],
    "world": "unclear"
   }
  },
  "watch": [
+  {
+   "expert": "Claudio Orlandi",
+   "card": "lattice",
+   "summary": "Tracked expert Claudio Orlandi says that, after reading Anthropic's papers, they describe a quasipolynomial-time quantum algorithm for some structured lattice problems underlying PQC standards, which he calls a big deal.",
+   "link": "https://x.com/claudiorlandi/status/2129947941448348146",
+   "t": 1796654462.8618057
+  },
+  {
+   "expert": "Claudio Orlandi",
+   "card": "general",
+   "summary": "Orlandi says a new attack is far slower than known attacks at real-world parameters because of galactic constants, then speculates the NSA might hold an undisclosed total break.",
+   "link": "https://x.com/claudiorlandi/status/2129947943914684552",
+   "t": 1796654448.0639193
+  },
+  {
+   "expert": "Claudio Orlandi",
+   "card": "general",
+   "summary": "Claudio Orlandi relays that OpenAI and Anthropic each said they used unreleased models to find weaknesses in the maths behind internet cryptography, separate from the lattice papers, and ties this to the NSA and big tech urging faster PQC migration.",
+   "link": "https://x.com/claudiorlandi/status/2129947946208928146",
+   "t": 1796654439.2616243
+  },
+  {
+   "expert": "Claudio Orlandi",
+   "card": "general",
+   "summary": "Orlandi says nothing fundamental has changed but AI is pushing the migration from RSA/ECC to post-quantum cryptography to happen faster, citing AI lab timelines moving up to the first half of 2027.",
+   "link": "https://x.com/claudiorlandi/status/2129947951099183588",
+   "t": 1796654432.5268505
+  },
   {
    "expert": "Yehuda Lindell",
    "card": "ECC",
@@ -454,13 +482,6 @@
    "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
    "link": "https://x.com/paulmillr/status/2128904662678208592",
    "t": 1796490331.043258
-  },
-  {
-   "expert": "Matthew Green",
-   "card": "ECC",
-   "summary": "Matthew Green retweeted a truncated post saying Google will distrust ECDSA P-256 from 15 March 2027. It reads as a trust or deprecation policy announcement, not a claimed break, and the retweet adds no comment or endorsement.",
-   "link": "https://x.com/matthew_d_green/status/2128873196657287605",
-   "t": 1796397928.6018624
   }
  ],
  "markets": [
