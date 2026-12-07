@@ -1,5 +1,5 @@
 {
- "updated": 1796658601,
+ "updated": 1796658902,
  "levels": [
   "green",
   "watch",
@@ -357,6 +357,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Nic Carter says that extrapolating the historical rate of discrete-log record breaks (bit loss per year) is 'terrifying', but he reports no specific break.",
+     "level": "none",
+     "source": "x:@nic_carter",
+     "link": "https://x.com/nic_carter/status/2129965577682681869",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter argues cryptographic security rests on Lindy-style long-term cryptanalysis rather than proven lower bounds, so new constructions aren't inherently better and AI will mainly be destructive to cryptography for now.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -382,13 +389,6 @@
      "level": "rumour",
      "source": "Claudio Orlandi",
      "link": "https://x.com/claudiorlandi/status/2129947951099183588",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog sarcastically dismisses fears about AI and quantum computers breaking RSA-2048 or elliptic curve cryptography, and says everyone should calm down; this is an opinion with no evidence of a break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046129",
      "opus_confidence": null
     }
    ],
@@ -490,7 +490,7 @@
    "yes": 3.9,
    "day": -1.1,
    "week": -4.5,
-   "volume": 931675,
+   "volume": 931676,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
