@@ -1,5 +1,5 @@
 {
- "updated": 1796650501,
+ "updated": 1796650802,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Lindell relays reports, backed by an ONCD/NSA/CISA announcement, that OpenAI and Anthropic found impractical but significantly faster classical attacks on some public-key schemes. He urges migrating off 256-bit curves and pairing-based cryptography, and says the findings do not affect NIST's post-quantum standards or RSA-3072.",
+     "level": "credible",
+     "source": "Yehuda Lindell",
+     "link": "https://x.com/LindellYehuda/status/2129931740697305572",
+     "opus_confidence": 55
+    },
+    {
      "summary": "Lindell dismisses speculation about the Anthropic/OpenAI attacks as uninformed, points to an NSA advisory naming 256-bit elliptic curves and pairing-based crypto, and urges migrating as quickly and safely as possible.",
      "level": "claimed",
      "source": "Yehuda Lindell",
@@ -98,13 +105,6 @@
      "source": "Daniel J. Bernstein",
      "link": "https://x.com/hashbreaker/status/2129703236634316853",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter relays unconfirmed but 'increasingly likely' rumours that AI labs found a classical cube-root speedup against ECC256, and urges Bitcoin to start migrating to post-quantum signatures without delay, while saying there is no immediate threat.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129661978360619049",
-     "opus_confidence": 80
     }
    ],
    "research": [
@@ -421,6 +421,13 @@
   {
    "expert": "Yehuda Lindell",
    "card": "ECC",
+   "summary": "Lindell relays reports, backed by an ONCD/NSA/CISA announcement, that OpenAI and Anthropic found impractical but significantly faster classical attacks on some public-key schemes. He urges migrating off 256-bit curves and pairing-based cryptography, and says the findings do not affect NIST's post-quantum standards or RSA-3072.",
+   "link": "https://x.com/LindellYehuda/status/2129931740697305572",
+   "t": 1796650543.3880427
+  },
+  {
+   "expert": "Yehuda Lindell",
+   "card": "ECC",
    "summary": "Lindell dismisses speculation about the Anthropic/OpenAI attacks as uninformed, points to an NSA advisory naming 256-bit elliptic curves and pairing-based crypto, and urges migrating as quickly and safely as possible.",
    "link": "https://x.com/LindellYehuda/status/2129920748768711155",
    "t": 1796647841.1654007
@@ -464,10 +471,10 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.7,
-   "day": 1.8,
-   "week": -1.7,
-   "volume": 915437,
+   "yes": 6.6,
+   "day": 1.7,
+   "week": -1.8,
+   "volume": 915614,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -478,7 +485,7 @@
    "yes": 30.5,
    "day": -2.0,
    "week": -28.5,
-   "volume": 1326963,
+   "volume": 1327106,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
