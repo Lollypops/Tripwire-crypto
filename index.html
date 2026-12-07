@@ -109,6 +109,8 @@
   @media (max-width:560px){.nav{background:#0f1115}.nav .nl{display:none}.nav .ns{display:inline}.nav a{padding:6px 11px}}
   .ndot{width:10px;height:10px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
   .ndot.amber{background:#f9a825} .ndot.amber-high{background:#ef6c00} .ndot.red{background:#c62828}
+  .status.watch{border-color:#f9a825} .status.watch .light{background:#f9a825;box-shadow:0 0 32px rgba(249,168,37,.6)}
+  .card.watch{border-color:#f9a825} .card.watch .dot{background:#f9a825} .ndot.watch{background:#f9a825}
   .explore{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;align-items:center}
   #about{padding:16px 0 8px}
   #about h3{margin:22px 0 6px;font-size:18px}
@@ -502,6 +504,7 @@
   <h3>How the live signal works</h3>
   <p>A small computer reads public posts from a list of cryptographers and researchers every few minutes. One AI model screens them, a stronger one judges whether the post claims a real break, and a third double-checks. Watchers also track Google's key setup and the HashSmash board. Alerts go to a phone. The colour comes from the strongest signal across the cards.</p>
   <div class="kv"><span class="dot"></span><span><b>Green, calm.</b> Nobody credible has said anything is breaking.</span>
+  <span class="dot" style="background:#f9a825"></span><span><b>Watch.</b> A tracked expert has relayed a possible problem. Not confirmed, and the colour is the same as amber.</span>
   <span class="dot" style="background:#f9a825"></span><span><b>Amber, watching.</b> An expert has raised a possible problem. Not confirmed.</span>
   <span class="dot" style="background:#ef6c00"></span><span><b>Amber-high, worried.</b> More than one source is worried about the same thing. Still not confirmed.</span>
   <span class="dot" style="background:#c62828"></span><span><b>Red, alert.</b> Set by hand, only after a verified practical break.</span></div>
@@ -522,9 +525,10 @@ const WHY = {
   PvsNP: "If P = NP in practice, nearly all public-key crypto fails together.",
   general: "Broad statements about cryptography that name no single primitive."
 };
-const ORDER = {green:0, amber:1, "amber-high":2, red:3};
+const ORDER = {green:0, watch:0.5, amber:1, "amber-high":2, red:3};
 const STATE = {
   green: {word:"Calm", big:"All clear", say:"Nobody credible has said that online security is breaking."},
+  watch: {word:"Watch", big:"Keep an eye on this", say:"A tracked expert has relayed a possible problem. It is not confirmed."},
   amber: {word:"Watching", big:"Keep an eye on this", say:"An expert has raised a possible problem. It is not confirmed."},
   "amber-high": {word:"Worried", big:"Pay attention", say:"More than one source is worried about the same thing. It is still not confirmed."},
   red: {word:"Alert", big:"Alert", say:"Experts report a real, verified break."}
