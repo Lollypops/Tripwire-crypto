@@ -1,5 +1,5 @@
 {
- "updated": 1796635502,
+ "updated": 1796635801,
  "cards": {
   "RSA": {
    "level": "green",
@@ -432,7 +432,7 @@
    "yes": 5.0,
    "day": -0.7,
    "week": -3.3,
-   "volume": 877678,
+   "volume": 877949,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -443,7 +443,7 @@
    "yes": 31.0,
    "day": -1.5,
    "week": -29.5,
-   "volume": 1323775,
+   "volume": 1323995,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -454,7 +454,7 @@
    "yes": 1.8,
    "day": 0.4,
    "week": -1.2,
-   "volume": 81070,
+   "volume": 81080,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -476,7 +476,7 @@
    "yes": 2.8,
    "day": -0.8,
    "week": 0.0,
-   "volume": 117211,
+   "volume": 117474,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
