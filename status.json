@@ -1,5 +1,5 @@
 {
- "updated": 1796661901,
+ "updated": 1796662201,
  "levels": [
   "green",
   "watch",
@@ -131,6 +131,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Lindell reads a claimed elliptic-curve attack as covering secp256k1, since it excludes only P-384 and P-521 and names both EdDSA and P-256, and notes that Bitcoin devs are already migrating.",
+     "level": "claimed",
+     "source": "Yehuda Lindell",
+     "link": "https://x.com/LindellYehuda/status/2129980376336519251",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog quotes a friend explaining how Bitcoin could migrate to quantum-resistant signatures (BIP 361) and what happens to unmigrated coins, as a hypothetical with no report of an actual break.",
      "level": "none",
      "source": "Scott Aaronson",
@@ -157,16 +164,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2128945475562750065",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint presents a post-quantum zero-knowledge proof construction (ZKPoSP) that lets existing BIP32 HD wallet keys stay secure against quantum adversaries; it is a defensive migration paper with no new attack or break claim.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/1508",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Lindell reads a claimed elliptic-curve attack as covering secp256k1, since it excludes only P-384 and P-521 and names both EdDSA and P-256, and notes that Bitcoin devs are already migrating.",
+     "level": "claimed",
+     "link": "https://x.com/LindellYehuda/status/2129980376336519251"
+    },
     {
      "summary": "Replying to a user, Nic Carter says the 1feex address is safe from the discussed attack because it is a P2PKH address whose public key has never been exposed, and the attack does not break hashes.",
      "level": "rumour",
@@ -415,6 +420,13 @@
  "watch": [
   {
    "expert": "Yehuda Lindell",
+   "card": "secp256k1",
+   "summary": "Lindell reads a claimed elliptic-curve attack as covering secp256k1, since it excludes only P-384 and P-521 and names both EdDSA and P-256, and notes that Bitcoin devs are already migrating.",
+   "link": "https://x.com/LindellYehuda/status/2129980376336519251",
+   "t": 1796661929.271133
+  },
+  {
+   "expert": "Yehuda Lindell",
    "card": "ECC",
    "summary": "Lindell tells people to stop speculating and act on the NSA advisory, reading it as an instruction to migrate away from all 256-bit elliptic curves and pairing-based cryptography, while RSA-3072 stays acceptable.",
    "link": "https://x.com/LindellYehuda/status/2129960343136809074",
@@ -475,13 +487,6 @@
    "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
    "link": "https://x.com/matthew_d_green/status/2129587455640973766",
    "t": 1796568408.692405
-  },
-  {
-   "expert": "clanicular",
-   "card": "general",
-   "summary": "The post is a follow list of accounts to learn about the post-quantum transition, with no claim or report of a cryptographic break.",
-   "link": "https://x.com/nic_carter/status/2129302953802530846?a=3EdueXaHna29R1dTiN0&s=35",
-   "t": 1796501436.5772064
   }
  ],
  "markets": [
@@ -531,9 +536,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.6,
-   "day": 0.7,
-   "week": 0.9,
+   "yes": 3.5,
+   "day": 0.6,
+   "week": 0.8,
    "volume": 121214,
    "closed": false,
    "disputed": false,
