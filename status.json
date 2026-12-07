@@ -1,5 +1,5 @@
 {
- "updated": 1796680501,
+ "updated": 1796680801,
  "levels": [
   "green",
   "watch",
@@ -506,8 +506,8 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.9,
    "day": -1.1,
-   "week": -1.1,
-   "volume": 104981,
+   "week": -1.0,
+   "volume": 105006,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
