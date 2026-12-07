@@ -1,5 +1,5 @@
 {
- "updated": 1796657102,
+ "updated": 1796657401,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Lindell tells people to stop speculating and act on the NSA advisory, reading it as an instruction to migrate away from all 256-bit elliptic curves and pairing-based cryptography, while RSA-3072 stays acceptable.",
+     "level": "rumour",
+     "source": "Yehuda Lindell",
+     "link": "https://x.com/LindellYehuda/status/2129960343136809074",
+     "opus_confidence": 80
+    },
+    {
      "summary": "Lindell relays reports, backed by an ONCD/NSA/CISA announcement, that OpenAI and Anthropic found impractical but significantly faster classical attacks on some public-key schemes. He urges migrating off 256-bit curves and pairing-based cryptography, and says the findings do not affect NIST's post-quantum standards or RSA-3072.",
      "level": "credible",
      "source": "Yehuda Lindell",
@@ -98,13 +105,6 @@
      "source": "x:@kostascrypto",
      "link": "https://x.com/kostascrypto/status/2129766326956667011",
      "opus_confidence": 85
-    },
-    {
-     "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
-     "level": "rumour",
-     "source": "Daniel J. Bernstein",
-     "link": "https://x.com/hashbreaker/status/2129703236634316853",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -414,6 +414,13 @@
  },
  "watch": [
   {
+   "expert": "Yehuda Lindell",
+   "card": "ECC",
+   "summary": "Lindell tells people to stop speculating and act on the NSA advisory, reading it as an instruction to migrate away from all 256-bit elliptic curves and pairing-based cryptography, while RSA-3072 stays acceptable.",
+   "link": "https://x.com/LindellYehuda/status/2129960343136809074",
+   "t": 1796657138.5435774
+  },
+  {
    "expert": "Claudio Orlandi",
    "card": "lattice",
    "summary": "Tracked expert Claudio Orlandi says that, after reading Anthropic's papers, they describe a quasipolynomial-time quantum algorithm for some structured lattice problems underlying PQC standards, which he calls a big deal.",
@@ -475,13 +482,6 @@
    "summary": "The post is a follow list of accounts to learn about the post-quantum transition, with no claim or report of a cryptographic break.",
    "link": "https://x.com/nic_carter/status/2129302953802530846?a=3EdueXaHna29R1dTiN0&s=35",
    "t": 1796501436.5772064
-  },
-  {
-   "expert": "Paul Miller",
-   "card": "ECC",
-   "summary": "Paul Miller gives a calm, reassuring estimate that P-256 and secp256k1 would keep about 85 bits of security even under a hypothetical 2^{n/3} attack on elliptic-curve discrete logs, and he does not claim any break exists.",
-   "link": "https://x.com/paulmillr/status/2128904662678208592",
-   "t": 1796490331.043258
   }
  ],
  "markets": [
@@ -490,7 +490,7 @@
    "yes": 3.9,
    "day": -1.1,
    "week": -4.5,
-   "volume": 931672,
+   "volume": 931675,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -501,7 +501,7 @@
    "yes": 30.5,
    "day": -1.0,
    "week": -25.0,
-   "volume": 1327168,
+   "volume": 1327184,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -534,7 +534,7 @@
    "yes": 3.6,
    "day": 0.7,
    "week": 0.9,
-   "volume": 121132,
+   "volume": 121181,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
