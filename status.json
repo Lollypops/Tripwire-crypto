@@ -1,5 +1,5 @@
 {
- "updated": 1796655002,
+ "updated": 1796655302,
  "levels": [
   "green",
   "watch",
@@ -487,10 +487,10 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 4.8,
-   "day": -0.2,
-   "week": -3.6,
-   "volume": 919216,
+   "yes": 4.2,
+   "day": -0.8,
+   "week": -4.2,
+   "volume": 920397,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -501,7 +501,7 @@
    "yes": 30.5,
    "day": -2.0,
    "week": -28.5,
-   "volume": 1327106,
+   "volume": 1327120,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -532,8 +532,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 3.4,
-   "day": 0.4,
-   "week": 0.4,
+   "day": 0.5,
+   "week": 0.5,
    "volume": 121132,
    "closed": false,
    "disputed": false,
