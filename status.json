@@ -1,5 +1,5 @@
 {
- "updated": 1796666701,
+ "updated": 1796667002,
  "levels": [
   "green",
   "watch",
@@ -303,6 +303,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter who runs a prediction-market site discusses how to write resolution rules for P vs NP markets and notes that recent AI results on VP vs VNP do not settle P vs NP; no break is claimed.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10362#comment-2046153",
+     "opus_confidence": null
+    },
+    {
      "summary": "An anonymous commenter calling themselves 'John NSA' claims without evidence to be leaking that P = NP and that P includes PSPACE, which reads as a joke or troll comment with no technical substance.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -328,13 +335,6 @@
      "level": "claimed",
      "source": "x:@CryptoOrrDun",
      "link": "https://x.com/CryptoOrrDun/status/2127516519240233272",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A blog commenter speculates about P vs NP outcomes, such as a non-constructive proof of P=NP or a practical quasi-polynomial algorithm if P!=NP, without claiming any actual result or break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10387#comment-2045180",
      "opus_confidence": null
     }
    ],
@@ -504,8 +504,8 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 30.5,
-   "day": -1.0,
-   "week": -25.0,
+   "day": -0.5,
+   "week": -27.0,
    "volume": 1327927,
    "closed": false,
    "disputed": true,
@@ -514,9 +514,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 0.6,
-   "day": -1.1,
-   "week": -1.6,
+   "yes": 0.8,
+   "day": -0.9,
+   "week": -1.4,
    "volume": 104318,
    "closed": false,
    "disputed": false,
@@ -527,7 +527,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 10.5,
    "day": 1.0,
-   "week": -2.5,
+   "week": -1.5,
    "volume": 21205,
    "closed": false,
    "disputed": false,
@@ -537,8 +537,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 3.5,
-   "day": 0.5,
-   "week": 0.7,
+   "day": 0.6,
+   "week": 0.8,
    "volume": 121214,
    "closed": false,
    "disputed": false,
@@ -560,7 +560,7 @@
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.1,
    "day": -0.1,
-   "week": -0.8,
+   "week": 0.4,
    "volume": 397649,
    "closed": false,
    "disputed": false,
@@ -571,7 +571,7 @@
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 16.5,
    "day": 1.0,
-   "week": -1.5,
+   "week": 6.0,
    "volume": 324900,
    "closed": false,
    "disputed": false,
