@@ -1,5 +1,5 @@
 {
- "updated": 1796682902,
+ "updated": 1796683202,
  "levels": [
   "green",
   "watch",
@@ -338,11 +338,6 @@
      "summary": "An anonymous commenter calling themselves 'John NSA' claims without evidence to be leaking that P = NP and that P includes PSPACE, which reads as a joke or troll comment with no technical substance.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045808"
-    },
-    {
-     "summary": "A commenter on a post titled 'HOLY SHIT...' asks Scott Aaronson how likely P = NP now is, which hints at a surprising result but gives no claim, evidence or details.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2045382"
     }
    ],
    "world": ""
@@ -551,7 +546,7 @@
    "yes": 2.1,
    "day": 0.0,
    "week": 0.0,
-   "volume": 400005,
+   "volume": 402549,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
