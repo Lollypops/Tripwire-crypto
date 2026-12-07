@@ -1,5 +1,5 @@
 {
- "updated": 1796613601,
+ "updated": 1796613901,
  "cards": {
   "RSA": {
    "level": "green",
@@ -178,6 +178,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Paper presents improved Dixon resultant algorithms that speed up algebraic attacks on reduced-round Poseidon CICO problems, including three CICO-2 systems from Ethereum bounty instances, but does not break the full-round hash.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3174",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog questions how AI could 'break' a cryptographic hash by guessing plausible inputs, and echoes another commenter's speculation that the real breakthrough might be SHA-256 collision construction, with no evidence offered.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -204,16 +211,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3076",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper proves stronger security bounds (near-n-bit rather than birthday-scale) for preimage and second-preimage resistance of the JH hash mode in the ideal-permutation model, which is a strengthening result and not a break.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3071",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Paper presents improved Dixon resultant algorithms that speed up algebraic attacks on reduced-round Poseidon CICO problems, including three CICO-2 systems from Ethereum bounty instances, but does not break the full-round hash.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3174"
+    },
     {
      "summary": "A commenter on Aaronson's blog questions how AI could 'break' a cryptographic hash by guessing plausible inputs, and echoes another commenter's speculation that the real breakthrough might be SHA-256 collision construction, with no evidence offered.",
      "level": "rumour",
@@ -427,7 +432,7 @@
    "yes": 5.0,
    "day": -0.9,
    "week": -4.3,
-   "volume": 876111,
+   "volume": 876311,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
