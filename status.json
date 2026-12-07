@@ -1,5 +1,5 @@
 {
- "updated": 1796679302,
+ "updated": 1796679602,
  "levels": [
   "green",
   "watch",
@@ -343,11 +343,6 @@
      "summary": "A commenter on a post titled 'HOLY SHIT...' asks Scott Aaronson how likely P = NP now is, which hints at a surprising result but gives no claim, evidence or details.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10379#comment-2045382"
-    },
-    {
-     "summary": "The author claims to have a proof that P=NP, with a paper and LEAN formalization committed via a SHAvite-3 hash, but the hash value is empty and nothing is verifiable, so it reads as a probable joke or troll.",
-     "level": "claimed",
-     "link": "https://x.com/CryptoOrrDun/status/2127516519240233272"
     }
    ],
    "world": ""
