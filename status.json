@@ -1,5 +1,5 @@
 {
- "updated": 1796652601,
+ "updated": 1796652901,
  "levels": [
   "green",
   "watch",
@@ -230,11 +230,6 @@
      "summary": "A commenter on Aaronson's blog questions how AI could 'break' a cryptographic hash by guessing plausible inputs, and echoes another commenter's speculation that the real breakthrough might be SHA-256 collision construction, with no evidence offered.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045370"
-    },
-    {
-     "summary": "A reply says a hash preimage 'has been found', but it names no hash function, gives no evidence, and the text is truncated, so it could refer to a puzzle or be a joke rather than a real break.",
-     "level": "rumour",
-     "link": "https://x.com/kudinov_mikhail/status/2127403976379469932"
     }
    ],
    "world": ""
@@ -471,9 +466,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.5,
-   "day": 1.6,
-   "week": -1.8,
+   "yes": 6.1,
+   "day": 1.1,
+   "week": -2.2,
    "volume": 915941,
    "closed": false,
    "disputed": false,
