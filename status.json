@@ -1,5 +1,5 @@
 {
- "updated": 1796616302,
+ "updated": 1796616601,
  "cards": {
   "RSA": {
    "level": "green",
@@ -65,6 +65,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The author is skeptical of a rumoured 85-bit attack on elliptic curves, arguing that a bare bit count without memory, parallelism and precomputation costs does not show real-world attack cost.",
+     "level": "rumour",
+     "source": "x:@kostascrypto",
+     "link": "https://x.com/kostascrypto/status/2129789247389335846",
+     "opus_confidence": null
+    },
+    {
      "summary": "The author takes rumors of an elliptic curve breakthrough (128 to 85 bits) as a hypothetical, argues it would not be practically exploitable today, and recommends custody changes such as splitting balances, using multisig, and prioritizing the post-quantum transition.",
      "level": "rumour",
      "source": "x:@kostascrypto",
@@ -91,16 +98,14 @@
      "source": "x:@matthew_d_green",
      "link": "https://x.com/matthew_d_green/status/2129587455640973766",
      "opus_confidence": null
-    },
-    {
-     "summary": "A blog commenter speculates, without evidence or a named source, that unspecified parties hold an undisclosed result related to elliptic curves, and separately asks for surveys on the theoretical grounding of RSA, ECC and lattice schemes.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046044",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The author is skeptical of a rumoured 85-bit attack on elliptic curves, arguing that a bare bit count without memory, parallelism and precomputation costs does not show real-world attack cost.",
+     "level": "rumour",
+     "link": "https://x.com/kostascrypto/status/2129789247389335846"
+    },
     {
      "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
      "level": "rumour",
@@ -110,11 +115,6 @@
      "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
      "level": "claimed",
      "link": "https://x.com/matthew_d_green/status/2129587455640973766"
-    },
-    {
-     "summary": "A blog commenter speculates, without evidence or a named source, that unspecified parties hold an undisclosed result related to elliptic curves, and separately asks for surveys on the theoretical grounding of RSA, ECC and lattice schemes.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046044"
     }
    ],
    "world": "Minicrypt"
