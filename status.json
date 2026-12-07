@@ -1,5 +1,5 @@
 {
- "updated": 1796647801,
+ "updated": 1796648102,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Lindell dismisses speculation about the Anthropic/OpenAI attacks as uninformed, points to an NSA advisory naming 256-bit elliptic curves and pairing-based crypto, and urges migrating as quickly and safely as possible.",
+     "level": "claimed",
+     "source": "Yehuda Lindell",
+     "link": "https://x.com/LindellYehuda/status/2129920748768711155",
+     "opus_confidence": 62
+    },
+    {
      "summary": "The author is skeptical of a rumoured 85-bit attack on elliptic curves, arguing that a bare bit count without memory, parallelism and precomputation costs does not show real-world attack cost.",
      "level": "rumour",
      "source": "x:@kostascrypto",
@@ -98,13 +105,6 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129661978360619049",
      "opus_confidence": 80
-    },
-    {
-     "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
-     "level": "claimed",
-     "source": "Matthew Green",
-     "link": "https://x.com/matthew_d_green/status/2129587455640973766",
-     "opus_confidence": null
     }
    ],
    "research": [
@@ -419,6 +419,13 @@
  },
  "watch": [
   {
+   "expert": "Yehuda Lindell",
+   "card": "ECC",
+   "summary": "Lindell dismisses speculation about the Anthropic/OpenAI attacks as uninformed, points to an NSA advisory naming 256-bit elliptic curves and pairing-based crypto, and urges migrating as quickly and safely as possible.",
+   "link": "https://x.com/LindellYehuda/status/2129920748768711155",
+   "t": 1796647841.1654007
+  },
+  {
    "expert": "Daniel J. Bernstein",
    "card": "ECC",
    "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
@@ -457,8 +464,8 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 6.6,
-   "day": 1.7,
+   "yes": 6.5,
+   "day": 1.6,
    "week": -1.8,
    "volume": 913238,
    "closed": false,
@@ -504,7 +511,7 @@
    "yes": 4.2,
    "day": 1.2,
    "week": 1.3,
-   "volume": 119373,
+   "volume": 119384,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
