@@ -1,5 +1,5 @@
 {
- "updated": 1796641201,
+ "updated": 1796641501,
  "cards": {
   "RSA": {
    "level": "green",
@@ -473,7 +473,7 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 4.1,
+   "yes": 4.2,
    "day": 0.4,
    "week": 1.4,
    "volume": 118631,
