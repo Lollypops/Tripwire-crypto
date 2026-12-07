@@ -1,5 +1,5 @@
 {
- "updated": 1796642401,
+ "updated": 1796642702,
  "cards": {
   "RSA": {
    "level": "green",
@@ -355,6 +355,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog sarcastically dismisses fears about AI and quantum computers breaking RSA-2048 or elliptic curve cryptography, and says everyone should calm down; this is an opinion with no evidence of a break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046129",
+     "opus_confidence": null
+    },
+    {
      "summary": "Deegan says Anthropic and OpenAI confirmed independent, undisclosed weaknesses in the mathematics behind current internet cryptography, with NSA and major tech firms urging faster post-quantum migration, and he urges immediate action, while noting no immediate public threat and a separate Anthropic lattice quantum algorithm that is not a practical attack.",
      "level": "credible",
      "source": "x:@conordeegan",
@@ -380,13 +387,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046011",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A retweet welcoming the crypto industry's growing focus on post-quantum migration, with no claim or evidence of an actual cryptographic break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129309074496057566",
      "opus_confidence": null
     }
    ],
@@ -432,7 +432,7 @@
    "yes": 7.0,
    "day": 2.1,
    "week": -1.2,
-   "volume": 910469,
+   "volume": 910479,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -443,7 +443,7 @@
    "yes": 31.5,
    "day": -0.5,
    "week": -29.0,
-   "volume": 1325244,
+   "volume": 1325254,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -474,8 +474,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 4.2,
-   "day": 0.4,
-   "week": 1.4,
+   "day": 0.5,
+   "week": 1.5,
    "volume": 119268,
    "closed": false,
    "disputed": false,
@@ -498,7 +498,7 @@
    "yes": 2.1,
    "day": -0.1,
    "week": -0.9,
-   "volume": 397374,
+   "volume": 397574,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
