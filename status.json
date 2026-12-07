@@ -1,5 +1,5 @@
 {
- "updated": 1796667601,
+ "updated": 1796667901,
  "levels": [
   "green",
   "watch",
@@ -362,6 +362,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Aztec's founder says an internal post-quantum testnet has been reached and expects a fully post-quantum network in 2027; this is a roadmap update, not a report of a cryptographic break.",
+     "level": "none",
+     "source": "x:@Zac_Aztec",
+     "link": "https://x.com/Zac_Aztec/status/2130003433197351078",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter says that extrapolating the historical rate of discrete-log record breaks (bit loss per year) is 'terrifying', but he reports no specific break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -387,13 +394,6 @@
      "level": "claimed",
      "source": "Claudio Orlandi",
      "link": "https://x.com/claudiorlandi/status/2129947946208928146",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Orlandi says nothing fundamental has changed but AI is pushing the migration from RSA/ECC to post-quantum cryptography to happen faster, citing AI lab timelines moving up to the first half of 2027.",
-     "level": "rumour",
-     "source": "Claudio Orlandi",
-     "link": "https://x.com/claudiorlandi/status/2129947951099183588",
      "opus_confidence": null
     }
    ],
@@ -537,8 +537,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 3.5,
-   "day": 0.5,
-   "week": 0.7,
+   "day": 0.6,
+   "week": 0.8,
    "volume": 121283,
    "closed": false,
    "disputed": false,
