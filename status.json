@@ -1,5 +1,5 @@
 {
- "updated": 1796688001,
+ "updated": 1796688302,
  "levels": [
   "green",
   "watch",
@@ -477,9 +477,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 3.4,
-   "day": -1.6,
-   "week": -5.3,
+   "yes": 3.3,
+   "day": -1.7,
+   "week": -3.6,
    "volume": 935742,
    "closed": false,
    "disputed": false,
@@ -489,8 +489,8 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 29.5,
-   "day": -2.0,
-   "week": -29.5,
+   "day": -2.5,
+   "week": -21.0,
    "volume": 1329197,
    "closed": false,
    "disputed": true,
@@ -522,8 +522,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 3.0,
-   "day": 0.3,
-   "week": 0.3,
+   "day": 0.2,
+   "week": 0.2,
    "volume": 121283,
    "closed": false,
    "disputed": false,
@@ -545,7 +545,7 @@
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 2.1,
    "day": -0.1,
-   "week": 0.0,
+   "week": -0.1,
    "volume": 402549,
    "closed": false,
    "disputed": false,
@@ -556,7 +556,7 @@
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 15.5,
    "day": 0.0,
-   "week": 1.5,
+   "week": -2.0,
    "volume": 336477,
    "closed": false,
    "disputed": false,
