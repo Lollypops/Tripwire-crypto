@@ -1,5 +1,5 @@
 {
- "updated": 1796733301,
+ "updated": 1796733601,
  "levels": [
   "green",
   "watch",
@@ -502,7 +502,7 @@
    "yes": 0.8,
    "day": -1.0,
    "week": 0.1,
-   "volume": 105487,
+   "volume": 105507,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
