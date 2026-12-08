@@ -1,5 +1,5 @@
 {
- "updated": 1796692201,
+ "updated": 1796692501,
  "levels": [
   "green",
   "watch",
@@ -479,7 +479,7 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 3.4,
    "day": -1.6,
-   "week": -3.5,
+   "week": -3.6,
    "volume": 935742,
    "closed": false,
    "disputed": false,
@@ -488,9 +488,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 29.5,
-   "day": -2.5,
-   "week": -21.0,
+   "yes": 30.5,
+   "day": -1.5,
+   "week": -20.0,
    "volume": 1330323,
    "closed": false,
    "disputed": true,
@@ -501,7 +501,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.9,
    "day": -1.1,
-   "week": -1.0,
+   "week": -1.1,
    "volume": 105006,
    "closed": false,
    "disputed": false,
