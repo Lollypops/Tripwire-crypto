@@ -1,5 +1,5 @@
 {
- "updated": 1796754301,
+ "updated": 1796754602,
  "levels": [
   "green",
   "watch",
@@ -513,7 +513,7 @@
    "yes": 7.5,
    "day": -3.0,
    "week": -4.0,
-   "volume": 21959,
+   "volume": 24082,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -521,9 +521,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 2.6,
-   "day": -0.8,
-   "week": 0.7,
+   "yes": 2.9,
+   "day": -0.6,
+   "week": 0.9,
    "volume": 121283,
    "closed": false,
    "disputed": false,
