@@ -1,5 +1,5 @@
 {
- "updated": 1796688902,
+ "updated": 1796689201,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter argues the NSA's guidance on 256-bit ECC just repeats a 2016 policy (CNSS Policy 15) and asks whether Cloudflare's and Google's deprecation of 256-bit ECC reflects anything new or more urgent.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10454#comment-2046181",
+     "opus_confidence": null
+    },
+    {
      "summary": "Nic Carter hints that modeling the history of elliptic curve breaks yields worrying inferences he declines to share, but he reports no specific break or evidence.",
      "level": "rumour",
      "source": "x:@nic_carter",
@@ -98,13 +105,6 @@
      "source": "Yehuda Lindell",
      "link": "https://x.com/LindellYehuda/status/2129960343136809074",
      "opus_confidence": 80
-    },
-    {
-     "summary": "Lindell relays reports, backed by an ONCD/NSA/CISA announcement, that OpenAI and Anthropic found impractical but significantly faster classical attacks on some public-key schemes. He urges migrating off 256-bit curves and pairing-based cryptography, and says the findings do not affect NIST's post-quantum standards or RSA-3072.",
-     "level": "credible",
-     "source": "Yehuda Lindell",
-     "link": "https://x.com/LindellYehuda/status/2129931740697305572",
-     "opus_confidence": 55
     }
    ],
    "research": [
@@ -521,9 +521,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 3.1,
-   "day": 0.4,
-   "week": 0.4,
+   "yes": 3.0,
+   "day": 0.2,
+   "week": 0.2,
    "volume": 121283,
    "closed": false,
    "disputed": false,
