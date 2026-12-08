@@ -1,5 +1,5 @@
 {
- "updated": 1796711402,
+ "updated": 1796711702,
  "levels": [
   "green",
   "watch",
@@ -499,9 +499,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
-   "yes": 0.7,
-   "day": -1.1,
-   "week": 0.0,
+   "yes": 0.8,
+   "day": -1.0,
+   "week": 0.1,
    "volume": 105481,
    "closed": false,
    "disputed": false,
@@ -555,7 +555,7 @@
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 15.5,
-   "day": 0.0,
+   "day": -0.5,
    "week": -3.0,
    "volume": 336977,
    "closed": false,
