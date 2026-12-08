@@ -1,5 +1,5 @@
 {
- "updated": 1796766301,
+ "updated": 1796766602,
  "levels": [
   "green",
   "watch",
@@ -488,9 +488,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 24.5,
-   "day": -5.0,
-   "week": -20.0,
+   "yes": 23.5,
+   "day": -6.0,
+   "week": -21.0,
    "volume": 1348430,
    "closed": false,
    "disputed": true,
