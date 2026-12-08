@@ -1,5 +1,5 @@
 {
- "updated": 1796690402,
+ "updated": 1796690701,
  "levels": [
   "green",
   "watch",
@@ -239,6 +239,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper improves the verification efficiency and signature size of SQIsignHD, an isogeny-based post-quantum signature scheme, and does not claim any break of a tracked assumption.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/2906",
+     "opus_confidence": null
+    },
+    {
      "summary": "Commenter Chris Peikert corrects Scott Aaronson: Anthropic reported only an asymptotic improvement on related problems like Module-LWE, not a weakness in the NIST post-quantum standards.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -264,13 +271,6 @@
      "level": "rumour",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129767714688238040",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author says another tweet overstates the risk to lattice cryptography, calling the lattice paper an interesting theoretical finding that would need an implausibly large quantum computer.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129722615430606904",
      "opus_confidence": null
     }
    ],
@@ -543,9 +543,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 2.1,
-   "day": -0.1,
-   "week": -0.1,
+   "yes": 2.0,
+   "day": -0.2,
+   "week": -0.2,
    "volume": 402549,
    "closed": false,
    "disputed": false,
