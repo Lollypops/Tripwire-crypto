@@ -1,5 +1,5 @@
 {
- "updated": 1796755202,
+ "updated": 1796755502,
  "levels": [
   "green",
   "watch",
@@ -480,7 +480,7 @@
    "yes": 2.9,
    "day": -0.9,
    "week": -3.4,
-   "volume": 938937,
+   "volume": 938962,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -524,7 +524,7 @@
    "yes": 2.9,
    "day": -0.5,
    "week": 0.9,
-   "volume": 121283,
+   "volume": 121482,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -543,9 +543,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.9,
-   "day": -0.1,
-   "week": 0.3,
+   "yes": 1.8,
+   "day": -0.3,
+   "week": 0.1,
    "volume": 403182,
    "closed": false,
    "disputed": false,
