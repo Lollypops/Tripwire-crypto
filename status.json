@@ -1,5 +1,5 @@
 {
- "updated": 1796848202,
+ "updated": 1796848501,
  "levels": [
   "green",
   "watch",
@@ -176,11 +176,6 @@
      "summary": "Replying to a user, Nic Carter says the 1feex address is safe from the discussed attack because it is a P2PKH address whose public key has never been exposed, and the attack does not break hashes.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2128945475562750065"
-    },
-    {
-     "summary": "The author argues that secp256k1 would likely not be spared by a general cryptanalytic breakthrough against other 256-bit elliptic curves, in reply to an unnamed claim that does not mention Bitcoin's curve.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128224334141411521"
     }
    ],
    "world": "Minicrypt"
