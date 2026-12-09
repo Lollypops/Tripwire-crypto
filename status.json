@@ -1,5 +1,5 @@
 {
- "updated": 1796829601,
+ "updated": 1796829902,
  "levels": [
   "green",
   "watch",
@@ -477,9 +477,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 2.7,
+   "yes": 2.8,
    "day": -0.4,
-   "week": -2.5,
+   "week": -2.4,
    "volume": 945851,
    "closed": false,
    "disputed": false,
@@ -524,7 +524,7 @@
    "yes": 2.2,
    "day": -0.8,
    "week": 0.2,
-   "volume": 121513,
+   "volume": 121613,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -557,7 +557,7 @@
    "yes": 15.5,
    "day": 0.0,
    "week": 1.0,
-   "volume": 337121,
+   "volume": 337913,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -606,6 +606,14 @@
    "t": 1796549913.0
   },
   {
+   "title": "bip-0360.mediawiki: bip360: clarify tree roots and depth-zero rationale",
+   "url": "https://github.com/bitcoin/bips/commit/59520473c15be207f36155a0c83f0351de260436",
+   "status": "commit",
+   "kind": "BIP text change",
+   "what": "new",
+   "t": 1796505689.0
+  },
+  {
    "title": "Delving Bitcoin: Practical Quantum Safe Bitcoin",
    "url": "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228",
    "status": "discussion",
@@ -620,6 +628,22 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796431328.0
+  },
+  {
+   "title": "bip-0360.mediawiki: bip360: qualify witness size comparisons",
+   "url": "https://github.com/bitcoin/bips/commit/e635387272fa381567967078a850d47a7e37d6ba",
+   "status": "commit",
+   "kind": "BIP text change",
+   "what": "new",
+   "t": 1796413404.0
+  },
+  {
+   "title": "bip-0360.mediawiki: bip360: restore depth-zero Script execution",
+   "url": "https://github.com/bitcoin/bips/commit/19fd0174b11aaaf31b724c9ba3e5d5a026d4c2ad",
+   "status": "commit",
+   "kind": "BIP text change",
+   "what": "new",
+   "t": 1796412977.0
   },
   {
    "title": "Delving Bitcoin: Ownership-continuity attestations for post-quantum migration (hash-based, no consensus changes)",
@@ -660,30 +684,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1795734063.0
-  },
-  {
-   "title": "Delving Bitcoin: A Bitcoin Quantum Roadmap: Combining BIP-361 and PACTs to Preserve Ownership Rights",
-   "url": "https://delvingbitcoin.org/t/a-bitcoin-quantum-roadmap-combining-bip-361-and-pacts-to-preserve-ownership-rights/3122",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1795602748.0
-  },
-  {
-   "title": "Delving Bitcoin: 676-Byte Knowledge-Asymmetry UTXO Rescue and Stateless Lattice PQ-MPC for Legacy Supply Migration",
-   "url": "https://delvingbitcoin.org/t/676-byte-knowledge-asymmetry-utxo-rescue-and-stateless-lattice-pq-mpc-for-legacy-supply-migration/3116",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1795534700.0
-  },
-  {
-   "title": "bip-0360.mediawiki: Merge pull request #2223 from jeanpablojp/bip360-fix-size-claim",
-   "url": "https://github.com/bitcoin/bips/commit/e7263a4cfe500c89e4269889244606953691ca33",
-   "status": "commit",
-   "kind": "BIP text change",
-   "what": "tracked",
-   "t": 1785729824.0
   }
  ]
 }

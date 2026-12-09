@@ -114,10 +114,14 @@
   .nav a{display:inline-flex;align-items:center;gap:8px}
   .nav a.on{background:#1c2f4d;border-color:#3b5c8f;color:#fff}
   .tabp[hidden]{display:none}
+  ul.links{list-style:none;padding:0;margin:8px 0 0}
+  ul.links li{padding:10px 0;border-bottom:1px solid #22262f}
+  ul.links a{font-weight:600}
+  ul.links .lnote{display:block;color:#9aa0aa;font-size:14px;margin-top:2px}
   .pqmore>summary{cursor:pointer;color:#8ab4f8;margin:8px 0;list-style:none}
   .pqmore>summary::-webkit-details-marker{display:none}
   .nav .ns{display:none}
-  @media (max-width:560px){.nav{background:#0f1115}.nav .nl{display:none}.nav .ns{display:inline}.nav a{padding:6px 10px}.nav{gap:6px}}
+  @media (max-width:560px){.nav{background:#0f1115}.nav .nl{display:none}.nav .ns{display:inline}.nav a{padding:5px 8px;font-size:13px;gap:5px}.nav{gap:5px;padding:8px 10px}}
   .ndot{width:10px;height:10px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
   .ndot.amber{background:#f9a825} .ndot.amber-high{background:#ef6c00} .ndot.red{background:#c62828}
   .status.watch{border-color:#f9a825} .status.watch .light{background:#f9a825;box-shadow:0 0 32px rgba(249,168,37,.6)}
@@ -144,8 +148,8 @@
   <a href="#today" data-tab="today"><span class="ndot" id="ndot"></span><span class="nl">Is it safe today?</span><span class="ns">Today</span></a>
   <a href="#quantum" data-tab="quantum"><span class="nl">Post-quantum</span><span class="ns">Quantum</span></a>
   <a href="#break" data-tab="break"><span class="nl">What could break?</span><span class="ns">Break?</span></a>
-  <a href="#exposure" data-tab="exposure"><span class="nl">Where is my money exposed?</span><span class="ns">Exposure</span></a>
-  <a href="#about" data-tab="about">About</a>
+  <a href="#exposure" data-tab="exposure"><span class="nl">Where is my money exposed?</span><span class="ns">Money</span></a>
+  <a href="#links" data-tab="links"><span class="nl">Links and about</span><span class="ns">Info</span></a>
 </nav>
 
 <div class="tabp" id="tab-today" data-tab="today">
@@ -191,6 +195,7 @@
     <a class="chip" href="#thresholds">What would change this</a>
     <a class="chip" href="#pq">Post-quantum</a>
     <a class="chip" href="#tradfi">Banks and SWIFT</a>
+    <a class="chip" href="#links">Useful links</a>
     <a class="chip" href="#about">How this works</a>
   </div>
 </header>
@@ -542,7 +547,86 @@
 </section>
 </div>
 
-<div class="tabp" id="tab-about" data-tab="about" hidden>
+<div class="tabp" id="tab-links" data-tab="links" hidden>
+<section id="links" style="padding:16px 0 24px">
+  <h2>Useful links</h2>
+  <p class="sub">Everything this page reads or cites, in one place. Links open the original source.</p>
+  <h3 style="font-size:20px;margin-top:28px">Post-quantum trackers</h3>
+  <p class="sub small">Other people&#x27;s scorecards of how ready blockchains are. Each uses its own method, so they will not agree.</p>
+  <ul class="links">
+      <li><a href="https://pqi.fyi/" target="_blank" rel="noopener">Post-Quantum Index (pqi.fyi)</a> <span class="lnote">Scores ten chains 0 to 100 on roadmap, research, account migration, code and delivery. Strict: a press release earns nothing without a spec or code.</span></li>
+      <li><a href="https://qdayindex.com" target="_blank" rel="noopener">QDay Index</a> <span class="lnote">Scores 112 chains on six weighted factors, with open CSV and JSON data.</span></li>
+      <li><a href="https://limechain.tech/blockchain-quantum-readiness-index/" target="_blank" rel="noopener">LimeChain Blockchain Quantum Readiness Index</a> <span class="lnote">Per-chain readiness assessments.</span></li>
+      <li><a href="https://www.projecteleven.com/bitcoin-risq-list" target="_blank" rel="noopener">Project Eleven: Bitcoin RISQ list</a> <span class="lnote">Bitcoin held in addresses whose public keys are exposed.</span></li>
+      <li><a href="https://bitcoinops.org/en/topics/quantum-resistance/" target="_blank" rel="noopener">Bitcoin Optech: quantum resistance</a> <span class="lnote">Running summary of Bitcoin proposals and discussion.</span></li>
+      <li><a href="https://github.com/presidiobtc/bitcoin-quantum" target="_blank" rel="noopener">Presidio Bitcoin quantum hub</a> <span class="lnote">Open knowledge base from the Quantum Bitcoin Summit.</span></li>
+      <li><a href="https://chaincode.com/bitcoin-post-quantum.pdf" target="_blank" rel="noopener">Chaincode Labs: Bitcoin and quantum computing</a> <span class="lnote">Report on the threat and migration options (PDF).</span></li>
+      <li><a href="https://bip360.org" target="_blank" rel="noopener">BIP-360</a> <span class="lnote">The proposal for an address type that hides public keys.</span></li>
+  </ul>
+  <h3 style="font-size:20px;margin-top:28px">Standards and official plans</h3>
+  <ul class="links">
+      <li><a href="https://csrc.nist.gov/pubs/fips/203/final" target="_blank" rel="noopener">NIST FIPS 203 (ML-KEM)</a> <span class="lnote">The post-quantum key-exchange standard.</span></li>
+      <li><a href="https://csrc.nist.gov/pubs/ir/8547/final" target="_blank" rel="noopener">NIST IR 8547</a> <span class="lnote">NIST&#x27;s schedule for retiring RSA and elliptic curves.</span></li>
+      <li><a href="https://ethereum.org/roadmap/security/quantum-resistance/" target="_blank" rel="noopener">ethereum.org: quantum resistance</a> <span class="lnote">Ethereum&#x27;s official roadmap page.</span></li>
+      <li><a href="https://www.swift.com/interfaces-and-integration/release-79" target="_blank" rel="noopener">SWIFT Release 7.9</a> <span class="lnote">Dates for SwiftNet 8.0 and the end of 7.9 support.</span></li>
+      <li><a href="https://github.com/bitcoin/bips" target="_blank" rel="noopener">Bitcoin Improvement Proposals</a> <span class="lnote">Where BIP-360 and BIP-361 are written. Our live feed watches it.</span></li>
+  </ul>
+  <h3 style="font-size:20px;margin-top:28px">Where the discussion happens</h3>
+  <p class="sub small">We check these every five minutes.</p>
+  <ul class="links">
+      <li><a href="https://delvingbitcoin.org/" target="_blank" rel="noopener">Delving Bitcoin</a> <span class="lnote">Bitcoin developers&#x27; forum. Most post-quantum design threads are here.</span></li>
+      <li><a href="https://groups.google.com/g/bitcoindev" target="_blank" rel="noopener">bitcoin-dev mailing list</a> <span class="lnote">The long-running Bitcoin development list.</span></li>
+      <li><a href="https://eprint.iacr.org/" target="_blank" rel="noopener">IACR ePrint archive</a> <span class="lnote">Where cryptography papers appear first.</span></li>
+      <li><a href="https://cirg.org/" target="_blank" rel="noopener">Cryptography Incident Review Group (CIRG)</a> <span class="lnote">Statements from cryptographers on claimed breaks.</span></li>
+  </ul>
+  <h3 style="font-size:20px;margin-top:28px">Researchers we read</h3>
+  <p class="sub small">Their blogs feed the live signal.</p>
+  <ul class="links">
+      <li><a href="https://scottaaronson.blog/" target="_blank" rel="noopener">Scott Aaronson: Shtetl-Optimized</a> <span class="lnote">Quantum computing.</span></li>
+      <li><a href="https://blog.computationalcomplexity.org/" target="_blank" rel="noopener">Computational Complexity (Lance Fortnow)</a> <span class="lnote">Complexity theory, P vs NP.</span></li>
+      <li><a href="https://windowsontheory.org/" target="_blank" rel="noopener">Windows on Theory (Boaz Barak)</a> <span class="lnote">Theory of computing and AI.</span></li>
+      <li><a href="https://terrytao.wordpress.com/" target="_blank" rel="noopener">Terence Tao</a> <span class="lnote">Mathematics.</span></li>
+      <li><a href="https://blog.cryptographyengineering.com/" target="_blank" rel="noopener">A Few Thoughts on Cryptographic Engineering (Matthew Green)</a> <span class="lnote">Applied cryptography.</span></li>
+      <li><a href="https://www.schneier.com/" target="_blank" rel="noopener">Schneier on Security</a> <span class="lnote">Security news and comment.</span></li>
+      <li><a href="https://blog.cr.yp.to/" target="_blank" rel="noopener">The cr.yp.to blog (Daniel J. Bernstein)</a> <span class="lnote">Cryptography and the standards process.</span></li>
+      <li><a href="https://saweis.net/" target="_blank" rel="noopener">Steve Weis</a> <span class="lnote">Cryptography and security.</span></li>
+      <li><a href="https://www.aumasson.jp/" target="_blank" rel="noopener">Jean-Philippe Aumasson</a> <span class="lnote">Cryptography, hash functions.</span></li>
+  </ul>
+  <h3 style="font-size:20px;margin-top:28px">Attacks we track</h3>
+  <ul class="links">
+      <li><a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">HashSmash</a> <span class="lnote">Public board of AI-assisted attacks on reduced-round SHA-256.</span></li>
+      <li><a href="https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html" target="_blank" rel="noopener">EternaX: SHA-256 39-step collisions</a> <span class="lnote">Write-up of a HashSmash result.</span></li>
+      <li><a href="https://asic.tools/en/news/hashsmash-ai-cryptanalysis-sha256-public-competition/" target="_blank" rel="noopener">asic.tools on the HashSmash launch</a> <span class="lnote">News report.</span></li>
+  </ul>
+  <h3 style="font-size:20px;margin-top:28px">Betting markets</h3>
+  <p class="sub small">Live odds on the Today tab come from these Polymarket pages. Thin markets, rough signal only.</p>
+  <ul class="links">
+      <li><a href="https://polymarket.com/event/quantum-breaks-bitcoin-by" target="_blank" rel="noopener">Quantum breaks Bitcoin by…</a></li>
+      <li><a href="https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026" target="_blank" rel="noopener">Bitcoin quantum-resistant upgrade in 2026</a></li>
+      <li><a href="https://polymarket.com/event/will-bitcoin-replace-sha-256-before-2027" target="_blank" rel="noopener">Will Bitcoin replace SHA-256 before 2027</a></li>
+      <li><a href="https://polymarket.com/event/will-rsa-2048-be-factored-by" target="_blank" rel="noopener">Will RSA-2048 be factored by…</a></li>
+      <li><a href="https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026" target="_blank" rel="noopener">Which maths problems will AI solve in 2026</a> <span class="lnote">P vs NP and the Riemann Hypothesis.</span></li>
+  </ul>
+  <h3 style="font-size:20px;margin-top:28px">Canaries</h3>
+  <p class="sub small">Signals that would change if a big provider quietly moved away from RSA.</p>
+  <ul class="links">
+      <li><a href="https://www.googleapis.com/oauth2/v3/certs" target="_blank" rel="noopener">Google&#x27;s signing keys (JWKS)</a> <span class="lnote">We alert if the key types or sizes change.</span></li>
+      <li><a href="https://pki.goog/repository/" target="_blank" rel="noopener">Google Trust Services repository</a> <span class="lnote">Google&#x27;s certificate authority list.</span></li>
+  </ul>
+  <h3 style="font-size:20px;margin-top:28px">Background reading</h3>
+  <ul class="links">
+      <li><a href="https://www.quantamagazine.org/which-computational-universe-do-we-live-in-20220418/" target="_blank" rel="noopener">Quanta: Which computational universe do we live in?</a> <span class="lnote">The five worlds, explained.</span></li>
+      <li><a href="https://blog.computationalcomplexity.org/2004/06/impagliazzos-five-worlds.html" target="_blank" rel="noopener">Lance Fortnow: Impagliazzo&#x27;s five worlds</a> <span class="lnote">The original summary.</span></li>
+  </ul>
+  <h3 style="font-size:20px;margin-top:28px">Posts and charts we cite</h3>
+  <ul class="links">
+      <li><a href="https://pasqualepillitteri.it/en/news/39229/bitcoin-developers-post-quantum-proposals-january" target="_blank" rel="noopener">Nine Bitcoin developers on post-quantum proposals</a> <span class="lnote">News report, December 2026.</span></li>
+      <li><a href="https://x.com/apruden08/status/2127508281056981300" target="_blank" rel="noopener">Post-quantum target dates chart (@apruden08)</a></li>
+      <li><a href="https://x.com/ercwl/status/2127101184595087754" target="_blank" rel="noopener">CIRG members on breaking secp256k1 (@ercwl)</a></li>
+      <li><a href="https://x.com/imjustnewatai/status/2127235107266416832" target="_blank" rel="noopener">What depends on RSA (@imjustnewatai)</a></li>
+  </ul>
+</section>
+
 <section id="about">
   <h2>About this page</h2>
   <p>A living record of our thinking on online financial threats and systems. It starts with a live watch on the maths behind online security: if that maths breaks, money can be taken and it cannot be got back.</p>
@@ -658,7 +742,7 @@ load(); setInterval(load, 60000);
 (function(){
   // Tabs: one panel at a time. The address bar shows the tab (#quantum), so links can be shared.
   // Old section links (#pq, #tradfi, #worlds...) open the tab that holds them and scroll there.
-  const TABS = ["today", "quantum", "break", "exposure", "about"];
+  const TABS = ["today", "quantum", "break", "exposure", "links"];
   const ALIAS = {live: "today"};
   function show(hash, fromClick){
     let id = (hash || "").replace(/^#/, ""); id = ALIAS[id] || id;
