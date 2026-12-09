@@ -1,5 +1,5 @@
 {
- "updated": 1796852701,
+ "updated": 1796853002,
  "levels": [
   "green",
   "watch",
@@ -561,6 +561,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Simply Modernized Bitcoin Cryptography",
+   "url": "https://delvingbitcoin.org/t/simply-modernized-bitcoin-cryptography/3459",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1796848916.0
+  },
+  {
    "title": "Delving Bitcoin: Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
    "url": "https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454",
    "status": "discussion",
@@ -671,14 +679,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796329344.0
-  },
-  {
-   "title": "bip-0360.mediawiki: bip360: fix P2PK example, BIP 350 reference and typos",
-   "url": "https://github.com/bitcoin/bips/commit/5fd96e901f0e92c94ed22d6f8e38222384fede09",
-   "status": "commit",
-   "kind": "BIP text change",
-   "what": "tracked",
-   "t": 1796249974.0
   }
  ]
 }
