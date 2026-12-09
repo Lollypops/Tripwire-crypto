@@ -1,5 +1,5 @@
 {
- "updated": 1796841002,
+ "updated": 1796841302,
  "levels": [
   "green",
   "watch",
@@ -566,6 +566,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+   "url": "https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1796837284.0
+  },
+  {
    "title": "Delving Bitcoin: Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
    "url": "https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446",
    "status": "discussion",
@@ -676,14 +684,6 @@
    "kind": "BIP text change",
    "what": "tracked",
    "t": 1796249974.0
-  },
-  {
-   "title": "Delving Bitcoin: Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
-   "url": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796053440.0
   }
  ]
 }
