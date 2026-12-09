@@ -1,5 +1,5 @@
 {
- "updated": 1796827802,
+ "updated": 1796828102,
  "levels": [
   "green",
   "watch",
@@ -239,6 +239,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Bernstein's blog post title and tags suggest commentary on how lattice cryptography's security claims differ from reality (module structure, worst-case reductions, asymptotics), with no reported break or new attack.",
+     "level": "none",
+     "source": "Daniel J. Bernstein",
+     "link": "http://blog.cr.yp.to/20260630-risk.html",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper shows power side-channel attacks on masked Kyber and Saber implementations on out-of-order processors, which is an implementation-level weakness and not a break of the underlying lattice assumptions.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -265,13 +272,6 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046152",
      "opus_confidence": null
-    },
-    {
-     "summary": "Tracked expert Claudio Orlandi says that, after reading Anthropic's papers, they describe a quasipolynomial-time quantum algorithm for some structured lattice problems underlying PQC standards, which he calls a big deal.",
-     "level": "credible",
-     "source": "Claudio Orlandi",
-     "link": "https://x.com/claudiorlandi/status/2129947941448348146",
-     "opus_confidence": 60
     }
    ],
    "research": [
@@ -347,6 +347,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Bernstein looks at claims that quantum computers won't work, which is commentary on the quantum threat to cryptography and reports no break or weakening.",
+     "level": "none",
+     "source": "Daniel J. Bernstein",
+     "link": "http://blog.cr.yp.to/20250118-flight.html",
+     "opus_confidence": null
+    },
+    {
      "summary": "A retweet of Project Eleven commenting that the post-quantum migration will be harder than engineers expect, which is general commentary and not a report of a break.",
      "level": "none",
      "source": "x:@nic_carter",
@@ -372,13 +379,6 @@
      "level": "none",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129964919369892105",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Orlandi says a new attack is far slower than known attacks at real-world parameters because of galactic constants, then speculates the NSA might hold an undisclosed total break.",
-     "level": "rumour",
-     "source": "Claudio Orlandi",
-     "link": "https://x.com/claudiorlandi/status/2129947943914684552",
      "opus_confidence": null
     }
    ],
@@ -481,9 +481,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 22.0,
-   "day": -6.0,
-   "week": -26.5,
+   "yes": 22.5,
+   "day": -5.5,
+   "week": -26.0,
    "volume": 1369203,
    "closed": false,
    "disputed": true,

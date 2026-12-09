@@ -86,6 +86,12 @@
   .say{font-size:clamp(17px,3vw,20px);margin:6px 0 4px;color:#cfd3d9}
   .small{font-size:14px}
   h2.sec{font-size:clamp(20px,3.5vw,26px);margin:28px 0 8px}
+  details.xfold>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px}
+  details.xfold>summary::-webkit-details-marker{display:none}
+  details.xfold>summary h2{margin-right:auto}
+  details.xfold>summary .xcount{color:#8a8f98;font-size:15px;white-space:nowrap}
+  details.xfold>summary::after{content:"+";color:#8a8f98;font-size:24px;line-height:1}
+  details.xfold[open]>summary::after{content:"\2013"}
   .post{background:#171a21;border-radius:12px;padding:12px 14px;margin:8px 0;border-left:6px solid #1c2f4d}
   .post b{font-size:17px}
   .post small{color:#8a8f98}
@@ -149,8 +155,10 @@
     </div>
   </div>
 
-  <h2 class="sec">What the experts are saying right now</h2>
-  <div id="watch"></div>
+  <details class="xfold" id="xfold">
+    <summary><h2 class="sec">What the experts are saying right now</h2><span class="xcount" id="xcount"></span></summary>
+    <div id="watch"></div>
+  </details>
   <div id="mstrip"></div>
 
   <h2 class="sec">What we are watching</h2>
@@ -567,6 +575,8 @@ async function load(){
       ? s.watch.map(w => `<div class="post"><b>${esc(w.expert)}</b> <small>on ${esc(nameOf(w.card))}</small><br>${esc(w.summary)} ${/^https?:/.test(w.link) ? `<a href="${esc(w.link)}" target="_blank" rel="noopener">read the post</a>` : ""}</div>`).join("")
         + '<p class="sub small"><span class="badge b-expert">Expert opinion</span> Each is a report of what someone said, not a confirmed finding.</p>'
       : '<p class="sub">Nothing from the list today.</p>';
+    const xn = (s.watch || []).length;
+    document.getElementById("xcount").textContent = xn ? (xn === 1 ? "1 post" : xn + " posts") + (document.getElementById("xfold").open ? " · tap to hide" : " · tap to show") : "none today";
     const bf = s.btcpq || [];
     const ago = t => { const h = (Date.now()/1000 - t)/3600; return h < 1 ? "just now" : h < 48 ? Math.round(h) + "h ago" : Math.round(h/24) + "d ago"; };
     const el = document.getElementById("btcfeed");
@@ -616,6 +626,13 @@ load(); setInterval(load, 60000);
     kids.slice(n).forEach(k => body.appendChild(k)); d.appendChild(body); el.appendChild(d);
     d.addEventListener("toggle", () => { s.textContent = d.open ? "Hide" : label; });
   }
+})();
+// Experts section: remember whether this viewer leaves it open (closed by default)
+(function () {
+  const x = document.getElementById("xfold"); if (!x) return;
+  try { if (localStorage.getItem("xfold") === "open") x.open = true; } catch (e) {}
+  const label = () => { const c = document.getElementById("xcount"); if (c) c.textContent = c.textContent.replace(/ · tap to (show|hide)$/, "") + (c.textContent === "none today" ? "" : x.open ? " · tap to hide" : " · tap to show"); };
+  x.addEventListener("toggle", () => { label(); try { localStorage.setItem("xfold", x.open ? "open" : "closed"); } catch (e) {} });
 })();
 </script>
 </body>
