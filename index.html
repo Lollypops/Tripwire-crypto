@@ -111,8 +111,11 @@
   .state{font-weight:700;font-size:14px;color:#cfd3d9}
   .nav a{display:inline-flex;align-items:center;gap:8px}
   .nav a.on{background:#1c2f4d;border-color:#3b5c8f;color:#fff}
+  .tabp[hidden]{display:none}
+  .pqmore>summary{cursor:pointer;color:#8ab4f8;margin:8px 0;list-style:none}
+  .pqmore>summary::-webkit-details-marker{display:none}
   .nav .ns{display:none}
-  @media (max-width:560px){.nav{background:#0f1115}.nav .nl{display:none}.nav .ns{display:inline}.nav a{padding:6px 11px}}
+  @media (max-width:560px){.nav{background:#0f1115}.nav .nl{display:none}.nav .ns{display:inline}.nav a{padding:6px 10px}.nav{gap:6px}}
   .ndot{width:10px;height:10px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
   .ndot.amber{background:#f9a825} .ndot.amber-high{background:#ef6c00} .ndot.red{background:#c62828}
   .status.watch{border-color:#f9a825} .status.watch .light{background:#f9a825;box-shadow:0 0 32px rgba(249,168,37,.6)}
@@ -135,13 +138,15 @@
 <body>
 <div class="wrap">
 
-<nav class="nav" aria-label="Jump to a section">
-  <a href="#live" data-g="live"><span class="ndot" id="ndot"></span><span class="nl">Is it safe today?</span><span class="ns">Today</span></a>
-  <a href="#worlds" data-g="break"><span class="nl">What could break?</span><span class="ns">Could break</span></a>
-  <a href="#tradfi" data-g="exposed"><span class="nl">Where is my money exposed?</span><span class="ns">Exposure</span></a>
-  <a href="#about" data-g="about">About</a>
+<nav class="nav" aria-label="Sections">
+  <a href="#today" data-tab="today"><span class="ndot" id="ndot"></span><span class="nl">Is it safe today?</span><span class="ns">Today</span></a>
+  <a href="#quantum" data-tab="quantum"><span class="nl">Post-quantum</span><span class="ns">Quantum</span></a>
+  <a href="#break" data-tab="break"><span class="nl">What could break?</span><span class="ns">Break?</span></a>
+  <a href="#exposure" data-tab="exposure"><span class="nl">Where is my money exposed?</span><span class="ns">Exposure</span></a>
+  <a href="#about" data-tab="about">About</a>
 </nav>
 
+<div class="tabp" id="tab-today" data-tab="today">
 <header class="top" id="live">
   <h1>Crypto Threat Dashboard</h1>
   <p class="sub">Is the maths that keeps online money safe still holding up? A live check, in plain words.</p>
@@ -172,7 +177,7 @@
     <a class="chip" href="#voices">Cryptographers</a>
     <a class="chip" href="#hashsmash">HashSmash</a>
     <a class="chip" href="#thresholds">What would change this</a>
-    <a class="chip" href="#pq">Post-quantum timeline</a>
+    <a class="chip" href="#pq">Post-quantum</a>
     <a class="chip" href="#tradfi">Banks and SWIFT</a>
     <a class="chip" href="#about">How this works</a>
   </div>
@@ -183,7 +188,66 @@
   <p class="sub"><span class="badge b-primary">Primary source</span> Live odds from Polymarket. These are real-money bets, but several are thin markets with little trading, so treat them as a rough signal, not a forecast. Not betting advice. The coloured bar shows the 24-hour move: red is more than 10 points, amber is 5 to 10, green is under 5.</p>
   <div id="mlist"></div>
 </section>
+</div>
 
+<div class="tabp" id="tab-quantum" data-tab="quantum" hidden>
+<section id="pq" style="padding:16px 0 24px">
+  <h2>Post-quantum: the move to quantum-safe maths</h2>
+  <p class="sub">A large enough quantum computer running Shor's algorithm would break RSA and elliptic-curve signatures, including the ones Bitcoin and Ethereum use. Nobody has built one yet. Below: the latest discussion, then each system's plan for moving to quantum-safe maths. These are schedules, not forecasts of when anything breaks.</p>
+
+  <h3 style="font-size:22px;margin-top:20px">Latest discussions</h3>
+  <p class="sub small">Pull requests, BIP text changes and discussion threads that mention quantum topics, checked every 5 minutes. Titles and status only, taken straight from the source with no AI summary. Not every item is a decision.</p>
+  <div id="btcfeed"><p class="sub">Loading…</p></div>
+
+  <h3 style="font-size:22px;margin-top:32px">Bitcoin</h3>
+  <p class="sub"><span class="badge b-primary">Primary source</span> Bitcoin has no agreed plan or date. BIP-360 (an address type that hides public keys) is a draft and adds no quantum-safe signatures. Draft BIP-361 would phase out old signatures. Nothing is scheduled, and the whole network would have to agree.</p>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> On 3 December 2026 nine Bitcoin developers, including Matt Corallo, said they will write post-quantum signature proposals by the end of January 2027 and are making them their top priority, as <a href="https://pasqualepillitteri.it/en/news/39229/bitcoin-developers-post-quantum-proposals-january" target="_blank" rel="noopener">reported here</a> and in the GSR chart below. That is a deadline for writing proposals, not for activating anything: there is still no activation date, and the network would still have to agree. <b>Our note:</b> we have not checked this against the developers' own posts.</p>
+  <h3 style="font-size:22px;margin-top:28px">Bitcoin's post-quantum roadmap</h3>
+  <figure style="margin:12px 0 16px">
+    <img src="btcroadmap.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Roadmap graphic of Bitcoin post-quantum options, December 2026. 2027 tech upgrade: BIP-360, a hash-only draft from nine developers, and an open NIST lattice proposal. 2028 onwards for legacy coins: do nothing, Hourglass V2 rate limit, or BIP-361 legacy sunset.">
+    <figcaption class="cap">Our summary of an Unchained conversation, December 2026. Unverified.</figcaption>
+  </figure>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> A roadmap graphic we made in December 2026 from a transcript of an Unchained conversation splits the debate in two. It reflects what was said there, not our own research. <b>2027, protecting coins that are in use:</b> BIP-360 (hides public keys), then a hash-only signature draft from the nine developers (named SHRINCS, based on SHA-256, opt-in), set against an open lattice-signature proposal (NIST ML-DSA, pull request #2398). <b>2028 onwards, old coins that never move, including Satoshi's about 1.1 million BTC:</b> do nothing and never freeze; an "Hourglass V2" rate limit that caps spends from the oldest address type; or BIP-361, which would freeze unmigrated coins after a five-year flag day. The graphic's own judgements, such as "zero chain-split risk" and "low Core odds", are opinions, not facts. <b>Our note:</b> these are claims from that conversation. We have not yet checked the names, the proposal details or the pull request against the BIPs repository and Delving Bitcoin.</p>
+  <h3 style="font-size:22px;margin-top:24px">Ethereum</h3>
+  <p class="sub"><span class="badge b-primary">Primary source</span> Ethereum's roadmap targets core post-quantum infrastructure by about 2029, covering validator and account signatures, data availability and ZK proofs, but calls these targets that may shift. <a href="https://ethereum.org/roadmap/security/" target="_blank" rel="noopener">ethereum.org/roadmap/security</a></p>
+  <h3 style="font-size:22px;margin-top:20px">Banks and SWIFT</h3>
+  <p class="sub">This timeline covers banks and financial infrastructure only.</p>
+  <table class="cmp">
+    <tr><th>When</th><th>What</th></tr>
+    <tr><td>2024</td><td>NIST finalised its first three post-quantum standards.</td></tr>
+    <tr><td>January 2026</td><td>The G7 Cyber Expert Group, co-chaired by the US Treasury and the Bank of England, published a roadmap for banks and market infrastructure: take stock, assess risk, then migrate in phases.</td></tr>
+    <tr><td>June 2026</td><td>US Executive Order 14412 turned NIST guidance into federal policy. OMB memo M-26-15 (24 June) sets a five-phase schedule running to 2035.</td></tr>
+    <tr><td>24 August 2026</td><td>The US Treasury launched a Quantum-Readiness Task Force for the financial sector.</td></tr>
+    <tr><td>End of July 2027</td><td>SWIFT plans to release SwiftNet 8.0, a mandatory major release that lays foundations for post-quantum readiness.</td></tr>
+    <tr><td>About 15 months after 8.0</td><td>Support for release 7.9 ends. That leaves a migration window of months, not years, for more than 11,500 connected institutions.</td></tr>
+    <tr><td>2030</td><td>Draft NIST guidance deprecates RSA and elliptic curves. Federal high-value systems must use post-quantum key establishment by 31 December 2030.</td></tr>
+    <tr><td>31 December 2031</td><td>The same federal systems must use post-quantum digital signatures.</td></tr>
+    <tr><td>2035</td><td>Full disallowance of RSA and elliptic curves targeted under the draft NIST schedule.</td></tr>
+  </table>
+  <p class="sub"><span class="badge b-primary">Primary source</span> The 8.0 date and the 15-month window for 7.9 are on <a href="https://www.swift.com/interfaces-and-integration/release-79" target="_blank" rel="noopener">SWIFT's Release 7.9 page</a>. The NIST 2030 and 2035 dates come from a draft and may change.</p>
+  <h3 style="font-size:22px;margin-top:24px">How the targets are moving</h3>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> A <a href="https://x.com/apruden08/status/2127508281056981300" target="_blank" rel="noopener">chart shared by @apruden08</a>, branded Project Eleven (a quantum-security company), says post-quantum deadlines are moving earlier. It shows Ethereum at end-2027, Sui Q1 2027, Zcash end-2027 and NEAR live since July 2026. Google, Cloudflare and Microsoft are at 2029, with Microsoft previously 2033. South Korea's NIS is at 2031 (was 2035), and Singapore's MAS proposes end-2030 for critical systems. It shows JPMorgan Chase, UBS and Visa with no end-to-end date. <b>Our note:</b> the Ethereum date differs from ethereum.org above, which says about 2029. We have not checked the rest against primary sources.</p>
+  <figure style="margin:16px 0 28px">
+    <img src="pqtimeline.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Project Eleven chart of post-quantum target dates. Blockchains, Google, Microsoft and Cloudflare have moved to 2027 to 2029. JPMorgan Chase, UBS and Visa show no end-to-end date.">
+    <figcaption class="cap">Chart from a post by @apruden08, branded Project Eleven. Shown with credit.</figcaption>
+  </figure>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> A newer chart from <b>GSR Research</b> (a crypto market maker), data as of 7 December 2026, lists 18 networks that have set post-quantum target dates. It puts Ethereum "before end of 2027" but marks that as an Ethereum Foundation aim, not an approved schedule, and says it was pulled in from December 2029. That fits ethereum.org's "about 2029" above and suggests the roadmap is being brought forward. It shows Bitcoin with nine developers making post-quantum signatures a top priority and proposals due end of January 2027, with no date for activation. Solana has a mainnet date of 31 March 2027 for post-quantum backup keys, and Celestia is phasing out ECDSA from Q3 2027, done by 2029. <b>Our note:</b> we have not checked these against each network's own announcements.</p>
+  <figure style="margin:16px 0 28px">
+    <img src="gsrpq.jpg" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="GSR Research table: 18 networks have set post-quantum target dates, from Zcash in December 2026 and several networks in Q1 2027, to Ethereum before end of 2027.">
+    <figcaption class="cap">Chart from GSR Research, data as of 7 December 2026. Shown with credit.</figcaption>
+  </figure>
+
+  <section id="pqmarkets" style="display:none">
+    <h3 style="font-size:22px;margin-top:28px">What the betting markets say about quantum</h3>
+    <p class="sub"><span class="badge b-primary">Primary source</span> Live Polymarket odds on the quantum questions. Several are thin markets, so treat them as a rough signal. Not betting advice. <a href="#markets">All markets</a>.</p>
+    <div id="pqmlist"></div>
+  </section>
+
+  <p class="sub" style="margin-top:28px">What individual cryptographers have said about quantum and classical attacks on Bitcoin's curve is under <a href="#voices">Could break</a>. How banks and crypto compare is under <a href="#tradfi">Exposure</a>.</p>
+</section>
+</div>
+
+<div class="tabp" id="tab-break" data-tab="break" hidden>
 <main id="worlds">
   <div class="intro">
     <h2>Which crypto world do we live in?</h2>
@@ -365,54 +429,11 @@
     <tr><td>Lattice schemes (ML-KEM, ML-DSA)</td><td>A reproduced improvement against reduced-size or closely related problems.</td><td>The standard parameter sets fall below their stated security category.</td><td>Practical key recovery on a standard parameter set.</td></tr>
     <tr><td>P vs NP, general</td><td>A proof or algorithm that independent experts judge plausible.</td><td>A usable algorithm for a class of hard problems.</td><td>It breaks a deployed scheme.</td></tr>
   </table>
-  <p class="sub">The rated levels are the standard strength estimates for these key sizes. Quantum computers are tracked separately, through the betting markets and the migration timeline. Amber needs a post judged credible or alarmed, and amber-high needs two independent sources in a day. Both come from automated reading, which can misjudge. Red is always set by hand.</p>
+  <p class="sub">The rated levels are the standard strength estimates for these key sizes. Quantum computers are tracked separately, on the <a href="#pq">Post-quantum tab</a>. Amber needs a post judged credible or alarmed, and amber-high needs two different people within a day. Both last three days. Both come from automated reading, which can misjudge. Red is always set by hand.</p>
 </section>
+</div>
 
-<section id="pq" style="padding:16px 0 24px">
-  <h2>Post-quantum migration plans</h2>
-  <p class="sub">These are schedules for moving to quantum-safe maths, not forecasts of when anything breaks.</p>
-  <h3 style="font-size:22px;margin-top:20px">Banks and SWIFT</h3>
-  <p class="sub">This timeline covers banks and financial infrastructure only.</p>
-  <table class="cmp">
-    <tr><th>When</th><th>What</th></tr>
-    <tr><td>2024</td><td>NIST finalised its first three post-quantum standards.</td></tr>
-    <tr><td>January 2026</td><td>The G7 Cyber Expert Group, co-chaired by the US Treasury and the Bank of England, published a roadmap for banks and market infrastructure: take stock, assess risk, then migrate in phases.</td></tr>
-    <tr><td>June 2026</td><td>US Executive Order 14412 turned NIST guidance into federal policy. OMB memo M-26-15 (24 June) sets a five-phase schedule running to 2035.</td></tr>
-    <tr><td>24 August 2026</td><td>The US Treasury launched a Quantum-Readiness Task Force for the financial sector.</td></tr>
-    <tr><td>End of July 2027</td><td>SWIFT plans to release SwiftNet 8.0, a mandatory major release that lays foundations for post-quantum readiness.</td></tr>
-    <tr><td>About 15 months after 8.0</td><td>Support for release 7.9 ends. That leaves a migration window of months, not years, for more than 11,500 connected institutions.</td></tr>
-    <tr><td>2030</td><td>Draft NIST guidance deprecates RSA and elliptic curves. Federal high-value systems must use post-quantum key establishment by 31 December 2030.</td></tr>
-    <tr><td>31 December 2031</td><td>The same federal systems must use post-quantum digital signatures.</td></tr>
-    <tr><td>2035</td><td>Full disallowance of RSA and elliptic curves targeted under the draft NIST schedule.</td></tr>
-  </table>
-  <p class="sub"><span class="badge b-primary">Primary source</span> The 8.0 date and the 15-month window for 7.9 are on <a href="https://www.swift.com/interfaces-and-integration/release-79" target="_blank" rel="noopener">SWIFT's Release 7.9 page</a>. The NIST 2030 and 2035 dates come from a draft and may change.</p>
-  <h3 style="font-size:22px;margin-top:24px">Ethereum</h3>
-  <p class="sub"><span class="badge b-primary">Primary source</span> Ethereum's roadmap targets core post-quantum infrastructure by about 2029, covering validator and account signatures, data availability and ZK proofs, but calls these targets that may shift. <a href="https://ethereum.org/roadmap/security/" target="_blank" rel="noopener">ethereum.org/roadmap/security</a></p>
-  <h3 style="font-size:22px;margin-top:24px">Bitcoin</h3>
-  <p class="sub"><span class="badge b-primary">Primary source</span> Bitcoin has no agreed plan or date. BIP-360 (an address type that hides public keys) is a draft and adds no quantum-safe signatures. Draft BIP-361 would phase out old signatures. Nothing is scheduled, and the whole network would have to agree.</p>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> On 3 December 2026 nine Bitcoin developers, including Matt Corallo, said they will write post-quantum signature proposals by the end of January 2027 and are making them their top priority, as <a href="https://pasqualepillitteri.it/en/news/39229/bitcoin-developers-post-quantum-proposals-january" target="_blank" rel="noopener">reported here</a> and in the GSR chart below. That is a deadline for writing proposals, not for activating anything: there is still no activation date, and the network would still have to agree. <b>Our note:</b> we have not checked this against the developers' own posts.</p>
-  <h3 style="font-size:22px;margin-top:28px">Bitcoin's post-quantum roadmap</h3>
-  <figure style="margin:12px 0 16px">
-    <img src="btcroadmap.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Roadmap graphic of Bitcoin post-quantum options, December 2026. 2027 tech upgrade: BIP-360, a hash-only draft from nine developers, and an open NIST lattice proposal. 2028 onwards for legacy coins: do nothing, Hourglass V2 rate limit, or BIP-361 legacy sunset.">
-    <figcaption class="cap">Our summary of an Unchained conversation, December 2026. Unverified.</figcaption>
-  </figure>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> A roadmap graphic we made in December 2026 from a transcript of an Unchained conversation splits the debate in two. It reflects what was said there, not our own research. <b>2027, protecting coins that are in use:</b> BIP-360 (hides public keys), then a hash-only signature draft from the nine developers (named SHRINCS, based on SHA-256, opt-in), set against an open lattice-signature proposal (NIST ML-DSA, pull request #2398). <b>2028 onwards, old coins that never move, including Satoshi's about 1.1 million BTC:</b> do nothing and never freeze; an "Hourglass V2" rate limit that caps spends from the oldest address type; or BIP-361, which would freeze unmigrated coins after a five-year flag day. The graphic's own judgements, such as "zero chain-split risk" and "low Core odds", are opinions, not facts. <b>Our note:</b> these are claims from that conversation. We have not yet checked the names, the proposal details or the pull request against the BIPs repository and Delving Bitcoin.</p>
-  <h4 style="font-size:17px;margin:18px 0 6px">Live feed: what is changing</h4>
-  <p class="sub small">Pull requests, BIP text changes and discussion threads that mention quantum topics, checked every 5 minutes. Titles and status only, taken straight from the source with no AI summary. Not every item is a decision.</p>
-  <div id="btcfeed"><p class="sub">Loading…</p></div>
-  <h3 style="font-size:22px;margin-top:24px">How the targets are moving</h3>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> A <a href="https://x.com/apruden08/status/2127508281056981300" target="_blank" rel="noopener">chart shared by @apruden08</a>, branded Project Eleven (a quantum-security company), says post-quantum deadlines are moving earlier. It shows Ethereum at end-2027, Sui Q1 2027, Zcash end-2027 and NEAR live since July 2026. Google, Cloudflare and Microsoft are at 2029, with Microsoft previously 2033. South Korea's NIS is at 2031 (was 2035), and Singapore's MAS proposes end-2030 for critical systems. It shows JPMorgan Chase, UBS and Visa with no end-to-end date. <b>Our note:</b> the Ethereum date differs from ethereum.org above, which says about 2029. We have not checked the rest against primary sources.</p>
-  <figure style="margin:16px 0 28px">
-    <img src="pqtimeline.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Project Eleven chart of post-quantum target dates. Blockchains, Google, Microsoft and Cloudflare have moved to 2027 to 2029. JPMorgan Chase, UBS and Visa show no end-to-end date.">
-    <figcaption class="cap">Chart from a post by @apruden08, branded Project Eleven. Shown with credit.</figcaption>
-  </figure>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> A newer chart from <b>GSR Research</b> (a crypto market maker), data as of 7 December 2026, lists 18 networks that have set post-quantum target dates. It puts Ethereum "before end of 2027" but marks that as an Ethereum Foundation aim, not an approved schedule, and says it was pulled in from December 2029. That fits ethereum.org's "about 2029" above and suggests the roadmap is being brought forward. It shows Bitcoin with nine developers making post-quantum signatures a top priority and proposals due end of January 2027, with no date for activation. Solana has a mainnet date of 31 March 2027 for post-quantum backup keys, and Celestia is phasing out ECDSA from Q3 2027, done by 2029. <b>Our note:</b> we have not checked these against each network's own announcements.</p>
-  <figure style="margin:16px 0 28px">
-    <img src="gsrpq.jpg" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="GSR Research table: 18 networks have set post-quantum target dates, from Zcash in December 2026 and several networks in Q1 2027, to Ethereum before end of 2027.">
-    <figcaption class="cap">Chart from GSR Research, data as of 7 December 2026. Shown with credit.</figcaption>
-  </figure>
-</section>
-
+<div class="tabp" id="tab-exposure" data-tab="exposure" hidden>
 <section id="tradfi">
   <h2>Crypto versus the banking system (SWIFT)</h2>
   <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
@@ -422,7 +443,7 @@
     <tr><td>What proves a payment is real</td><td>A digital signature from the owner's key, checked by anyone</td><td>Signed and encrypted messages between banks, backed by certificates and hardware security modules, plus legal agreements and reconciliation</td></tr>
     <tr><td>Maths it depends on</td><td>Elliptic curves (secp256k1) and hashes</td><td>Public-key cryptography, historically RSA. SWIFT's PKI uses asymmetric keys for signing and encryption.</td></tr>
     <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, recall and reconcile while the money is within reach. Slower and messier, not immune.</td></tr>
-    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A release with post-quantum foundations is planned for July 2027 (see the banks timeline above).</td></tr>
+    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A release with post-quantum foundations is planned for July 2027 (see the <a href="#pq">Post-quantum tab</a>).</td></tr>
     <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, recall or reconcile</td></tr>
   </table>
   <h3 style="font-size:22px;margin-top:28px">How the maths worlds change the picture</h3>
@@ -518,7 +539,9 @@
   <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in, but that strength only holds while the money is still reachable. Once it has crossed a border or been cashed out, the bank system's fraud is as final as crypto's.</p>
   <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft; FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
 </section>
+</div>
 
+<div class="tabp" id="tab-about" data-tab="about" hidden>
 <section id="about">
   <h2>About this page</h2>
   <p>A living record of our thinking on online financial threats and systems. It starts with a live watch on the maths behind online security: if that maths breaks, money can be taken and it cannot be got back.</p>
@@ -534,6 +557,7 @@
   <h3>Limits</h3>
   <p>The signals are automated and unverified. This is an early-warning tripwire, not a verdict, and nothing here is financial advice. The AI models can misread a post, so every item links to its source. The scenarios and comparisons are our own reasoning and may be wrong.</p>
 </section>
+</div>
 
 <div class="foot">Automated, unverified signals plus our own reading. Not advice.<br><br>Labels show how strong the evidence is. <span class="badge b-primary">Primary source</span> comes straight from the original data or document. <span class="badge b-verified">Independently verified</span> has been checked by someone other than the claimant. <span class="badge b-claim">Unverified claim</span> is reported but not checked. <span class="badge b-expert">Expert opinion</span> is what a named expert said. <span class="badge b-own">Our hypothesis</span> is our own reasoning, and may be wrong.</div>
 </div>
@@ -580,10 +604,16 @@ async function load(){
     const bf = s.btcpq || [];
     const ago = t => { const h = (Date.now()/1000 - t)/3600; return h < 1 ? "just now" : h < 48 ? Math.round(h) + "h ago" : Math.round(h/24) + "d ago"; };
     const el = document.getElementById("btcfeed");
-    if (el) el.innerHTML = bf.length ? bf.map(b => `<div class="post"><b>${esc(b.status)}</b> <small>${esc(b.kind)} · ${esc(ago(b.t))}${b.what === "changed" ? " · status changed" : b.what === "new" ? " · new" : ""}</small><br>${esc(b.title)} ${/^https?:/.test(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">open</a>` : ""}</div>`).join("") : '<p class="sub">Nothing tracked yet.</p>';
+    const bpost = b => `<div class="post"><b>${esc(b.status)}</b> <small>${b.kind && b.kind !== b.status ? esc(b.kind) + " · " : ""}${esc(ago(b.t))}${b.what === "changed" ? " · status changed" : b.what === "new" ? " · new" : ""}</small><br>${esc(b.title)} ${/^https?:/.test(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">open</a>` : ""}</div>`;
+    if (el) el.innerHTML = bf.length ? bf.slice(0, 5).map(bpost).join("")
+      + (bf.length > 5 ? `<details class="pqmore"><summary>Show ${bf.length - 5} more</summary>${bf.slice(5).map(bpost).join("")}</details>` : "")
+      : '<p class="sub">Nothing tracked yet.</p>';
     const mk = s.markets || [];
     document.getElementById("markets").style.display = mk.length ? "block" : "none";
     document.getElementById("mlist").innerHTML = mk.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h · ${m.week > 0 ? "+" : ""}${esc(m.week)} this week · $${esc(Number(m.volume).toLocaleString())} traded${m.volume < 20000 ? " · thin market" : ""}${m.disputed ? " · resolution disputed" : ""}${m.closed ? " · closed" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
+    const qm = mk.filter(m => /quantum|RSA-2048|SHA-256/i.test(m.label));
+    document.getElementById("pqmarkets").style.display = qm.length ? "block" : "none";
+    document.getElementById("pqmlist").innerHTML = qm.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h${m.volume < 20000 ? " · thin market" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
     document.getElementById("mstrip").innerHTML = mk.length
       ? '<span class="sub small">Betting markets:</span>' + mk.slice(0, 4).map(m => `<a class="chip" href="#markets">${esc(String(m.label).slice(0, 60))} <b>${esc(m.yes)}%</b></a>`).join("") + '<a class="chip" href="#markets">see all →</a>'
       : "";
@@ -604,18 +634,7 @@ async function load(){
 }
 load(); setInterval(load, 60000);
 (function(){
-  const G = {live:"live", markets:"live", worlds:"break", ai:"break", voices:"break", hashsmash:"break", thresholds:"break", pq:"break", tradfi:"exposed", about:"about"};
-  const ids = Object.keys(G);
-  function spy(){
-    let cur = "live";
-    for (const id of ids){ const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= 120 && el.offsetParent !== null) cur = id; }
-    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = "about";
-    document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("on", a.dataset.g === G[cur]));
-  }
-  addEventListener("scroll", spy, {passive:true}); addEventListener("resize", spy); spy();
-})();
-(function(){
-  const FOLD = {worlds:[2,"Show the five worlds"], voices:[2,"Show what each said"], hashsmash:[3,"Show the full detail"], thresholds:[2,"Show the thresholds"], pq:[2,"Show the timeline"], tradfi:[2,"Show the comparison"], about:[2,"Read more"]};
+  const FOLD = {worlds:[2,"Show the five worlds"], voices:[2,"Show what each said"], hashsmash:[3,"Show the full detail"], thresholds:[2,"Show the thresholds"]};
   for (const id in FOLD){
     const el = document.getElementById(id); if (!el) continue;
     const kids = Array.from(el.children), n = FOLD[id][0], label = FOLD[id][1];
@@ -633,6 +652,29 @@ load(); setInterval(load, 60000);
   try { if (localStorage.getItem("xfold") === "open") x.open = true; } catch (e) {}
   const label = () => { const c = document.getElementById("xcount"); if (c) c.textContent = c.textContent.replace(/ · tap to (show|hide)$/, "") + (c.textContent === "none today" ? "" : x.open ? " · tap to hide" : " · tap to show"); };
   x.addEventListener("toggle", () => { label(); try { localStorage.setItem("xfold", x.open ? "open" : "closed"); } catch (e) {} });
+})();
+(function(){
+  // Tabs: one panel at a time. The address bar shows the tab (#quantum), so links can be shared.
+  // Old section links (#pq, #tradfi, #worlds...) open the tab that holds them and scroll there.
+  const TABS = ["today", "quantum", "break", "exposure", "about"];
+  const ALIAS = {live: "today"};
+  function show(hash, fromClick){
+    let id = (hash || "").replace(/^#/, ""); id = ALIAS[id] || id;
+    let tab = TABS.includes(id) ? id : null, target = null;
+    if (!tab && id){ target = document.getElementById(id); const p = target && target.closest(".tabp"); tab = p ? p.dataset.tab : null; }
+    tab = tab || "today";
+    document.querySelectorAll(".tabp").forEach(p => { p.hidden = p.dataset.tab !== tab; });
+    document.querySelectorAll(".nav a").forEach(a => {
+      const on = a.dataset.tab === tab; a.classList.toggle("on", on);
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    if (target){
+      const f = target.closest("details.fold"); if (f) f.open = true;
+      target.scrollIntoView();
+    } else if (fromClick) scrollTo(0, 0);
+  }
+  addEventListener("hashchange", () => show(location.hash, true));
+  show(location.hash, false);
 })();
 </script>
 </body>

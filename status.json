@@ -1,5 +1,5 @@
 {
- "updated": 1796828702,
+ "updated": 1796829001,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Fortnow's primer relays the OpenAI/Anthropic joint statement that unreleased models found weaknesses in internet cryptography, the NYT report that the weakness is in elliptic curve protocols, and the NSA's advice to move immediately to post-quantum cryptography. He says private-key protocols and hashes are almost surely unaffected.",
+     "level": "credible",
+     "source": "Lance Fortnow",
+     "link": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
+     "opus_confidence": 55
+    },
+    {
      "summary": "A commenter argues the NSA's guidance on 256-bit ECC just repeats a 2016 policy (CNSS Policy 15) and asks whether Cloudflare's and Google's deprecation of 256-bit ECC reflects anything new or more urgent.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -98,13 +105,6 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129994065647206623",
      "opus_confidence": null
-    },
-    {
-     "summary": "Lindell tells people to stop speculating and act on the NSA advisory, reading it as an instruction to migrate away from all 256-bit elliptic curves and pairing-based cryptography, while RSA-3072 stays acceptable.",
-     "level": "rumour",
-     "source": "Yehuda Lindell",
-     "link": "https://x.com/LindellYehuda/status/2129960343136809074",
-     "opus_confidence": 80
     }
    ],
    "research": [
@@ -403,6 +403,13 @@
   }
  },
  "watch": [
+  {
+   "expert": "Lance Fortnow",
+   "card": "ECC",
+   "summary": "Fortnow's primer relays the OpenAI/Anthropic joint statement that unreleased models found weaknesses in internet cryptography, the NYT report that the weakness is in elliptic curve protocols, and the NSA's advice to move immediately to post-quantum cryptography. He says private-key protocols and hashes are almost surely unaffected.",
+   "link": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
+   "t": 1796828736.6595566
+  },
   {
    "expert": "Yehuda Lindell",
    "card": "secp256k1",
