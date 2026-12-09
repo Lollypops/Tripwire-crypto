@@ -83,13 +83,17 @@
   .say{font-size:clamp(17px,3vw,20px);margin:6px 0 4px;color:#cfd3d9}
   .small{font-size:14px}
   h2.sec{font-size:clamp(20px,3.5vw,26px);margin:28px 0 8px}
-  .drivers{background:#1a1810;border:1px solid #4a3f1c;border-left:6px solid #f9a825;border-radius:16px;padding:16px 18px;margin:14px 0}
-  .drivers .dhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
-  .drivers .dtitle{font-size:clamp(18px,3vw,22px);font-weight:700;color:#fff}
-  .drivers .dsub{color:#cfc6a8;margin:6px 0 4px;font-size:15px}
+  details.panel.drivers{background:#1a1810;border-color:#4a3f1c;border-left:6px solid #f9a825}
+  details.panel.drivers>summary:hover{background:#211e13}
+  .drivers .dsub{color:#cfc6a8;margin:4px 0 6px;font-size:15px}
   .drivers ul{margin:6px 0 0;padding-left:18px}
-  .drivers li{margin:8px 0;line-height:1.45}
+  .drivers li{margin:10px 0;line-height:1.5}
   .drivers li a{white-space:nowrap}
+  .drivers .dh{font-size:18px;margin:20px 0 4px;color:#fff}
+  .risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-top:8px}
+  .risk{background:#13151b;border:1px solid #2a2e37;border-radius:12px;padding:12px 14px}
+  .risk p{margin:6px 0 0;color:#cfd3d9;line-height:1.5}
+  .status .kicker{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#9aa0aa;margin-bottom:2px}
   details.panel{background:#171a21;border:1px solid #2a2e37;border-radius:16px;margin:14px 0}
   details.panel>summary{list-style:none;cursor:pointer;padding:16px 18px;display:grid;grid-template-columns:1fr 34px;column-gap:12px;align-items:center}
   details.panel>summary::-webkit-details-marker{display:none}
@@ -161,24 +165,36 @@
   <h1>Crypto Threat Dashboard</h1>
   <p class="sub">Is the maths that keeps online money safe still holding up? A live check, in plain words.</p>
 
+  <details class="panel drivers" id="drivers">
+    <summary><span class="ptitle">What is driving the uncertainty</span><span class="pmeta">NSA and NIST urgency, a joint statement from nine tech firms, 2027 roadmaps, and AI that keeps getting better at maths</span></summary>
+    <div class="pbody">
+      <p class="dsub">Nothing is confirmed broken. Several things moved at once.</p>
+      <ul>
+        <li><span class="badge b-verified">Independently verified</span> <b>Governments say move now.</b> On 2 December 2026 the NSA told owners of national security systems to "immediately" speed up their move to post-quantum cryptography. A joint statement from the NSA, CISA and the White House's cyber office said frontier AI companies had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use". It did not name the companies or the algorithms, and it does not mention quantum computers. NIST's final guidance (October 2026) retires RSA and elliptic curves after 2030 and bars them after 2035. <a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095" target="_blank" rel="noopener">The Register's report</a> · <a href="#pq-banks">Timeline</a></li>
+        <li><span class="badge b-primary">Primary source</span> <b>Big tech backs it.</b> Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle signed a joint statement urging organisations to move to NIST's post-quantum standards and to "accelerate the migration as soon as possible". <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" target="_blank" rel="noopener">Statement</a></li>
+        <li><span class="badge b-claim">Unverified claim</span> <b>Chains are aiming at 2027.</b> The independent Post-Quantum Index lists Solana targeting March 2027, Base the first quarter of 2027, Zcash from early 2027 and Ethereum 2027 to 2029. Bitcoin has no target, but developers say proposals are due by the end of January 2027. Only NEAR has post-quantum signatures live. <a href="https://pqi.fyi/#roadmaps" target="_blank" rel="noopener">Roadmaps</a></li>
+        <li><span class="badge b-claim">Unverified claim</span> <b>The frontier keeps moving.</b> Each new generation of AI models does maths the last one could not, so safety margins keep being re-measured. AI-assisted entries on HashSmash have pushed attacks on SHA-256 to 40 of its 64 rounds. Anthropic says unreleased Claude models helped develop a theoretical quantum attack on maths behind a couple of post-quantum standards, with "no practical, real-world consequences" for today's systems. <a href="#hashsmash">HashSmash</a> · <a href="#voices">What experts say</a></li>
+      </ul>
+      <h3 class="dh">Two different risks</h3>
+      <p class="dsub"><span class="badge b-own">Our hypothesis</span> They are easy to mix up, but they behave differently.</p>
+      <div class="risks">
+        <div class="risk"><b>New maths</b>
+          <p>A faster method for the hard problems under today's cryptography, found by people or by AI. It needs no new hardware and could arrive with little warning. It could also hit post-quantum schemes. This is what the government statement points to. The defence is being able to switch algorithms quickly, and combining two kinds of scheme so one break is not enough.</p></div>
+        <div class="risk"><b>A shorter quantum timeline</b>
+          <p>Better quantum algorithms and hardware shrink the machine needed to break RSA and elliptic curves, including Bitcoin and Ethereum signatures. The fix already exists: NIST's post-quantum standards. Hardware progress is published, so there is usually some warning. The risk is that migration takes longer than the warning gives.</p></div>
+      </div>
+    </div>
+  </details>
+
   <div class="status" id="status">
     <div class="light"></div>
     <div>
+      <div class="kicker">Live signal · cryptography and complexity maths</div>
       <div class="big" id="banner">Loading…</div>
       <div class="say" id="say"></div>
       <div class="sub small" id="updated"></div>
     </div>
   </div>
-
-  <section class="drivers" id="drivers" aria-label="What is driving the uncertainty">
-    <div class="dhead"><span class="dtitle">What is driving the uncertainty</span><span class="badge b-own">Our hypothesis</span></div>
-    <p class="dsub">Nothing is confirmed broken. The worry comes from three things moving at once.</p>
-    <ul>
-      <li><b>Deadlines are now official.</b> NIST's final guidance (October 2026) retires RSA and elliptic curves after 2030 and bars them after 2035. US federal high-value systems must switch by the end of 2030. <a href="#pq-banks">Timeline</a></li>
-      <li><b>Roadmaps are being pulled forward.</b> The independent Post-Quantum Index lists targets of March 2027 for Solana, 2027 for Zcash and 2027 to 2029 for Ethereum. Bitcoin has no target, but developers say proposals are due by the end of January 2027. <a href="#pq-targets">Targets</a> · <a href="https://pqi.fyi/#roadmaps" target="_blank" rel="noopener">Post-Quantum Index roadmaps</a></li>
-      <li><b>Frontier AI is speeding up attacks.</b> AI-assisted entries on the HashSmash board have pushed attacks on SHA-256 to 40 of its 64 rounds, and the Ethereum Foundation is now planning for a "post-quantum, post-AI world". Cryptographers disagree on whether AI could find a real break. <a href="#hashsmash">HashSmash</a> · <a href="#voices">What experts say</a></li>
-    </ul>
-  </section>
 
   <details class="panel" id="xfold">
     <summary><span class="ptitle">What the experts are saying</span><span class="pmeta" id="xcount">Loading…</span></summary>
