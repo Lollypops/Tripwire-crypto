@@ -1,5 +1,5 @@
 {
- "updated": 1796827501,
+ "updated": 1796827802,
  "levels": [
   "green",
   "watch",
@@ -465,13 +465,6 @@
    "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
    "link": "https://x.com/hashbreaker/status/2129703236634316853",
    "t": 1796595933.9954793
-  },
-  {
-   "expert": "Matthew Green",
-   "card": "ECC",
-   "summary": "Matthew Green retweeted an Ethereum Foundation security update saying the BN254 pairing-friendly elliptic curve, used in some zero-knowledge protocols, should now be treated as insecure; the text is truncated and gives no details of a new attack.",
-   "link": "https://x.com/matthew_d_green/status/2129587455640973766",
-   "t": 1796568408.692405
   }
  ],
  "markets": [
