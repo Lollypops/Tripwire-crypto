@@ -1,5 +1,5 @@
 {
- "updated": 1796853301,
+ "updated": 1796853601,
  "levels": [
   "green",
   "watch",
@@ -185,6 +185,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims a practical preimage attack on the 31-step reduced MD5 compression function at about 2^32 cost, and states it does not extend to 32 steps or affect full MD5.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3229",
+     "opus_confidence": null
+    },
+    {
      "summary": "Paper presents improved Dixon resultant algorithms that speed up algebraic attacks on reduced-round Poseidon CICO problems, including three CICO-2 systems from Ethereum bounty instances, but does not break the full-round hash.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -211,16 +218,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10387#comment-2045013",
      "opus_confidence": null
-    },
-    {
-     "summary": "A routine eprint proves tight post-quantum security bounds for Ascon AEAD under nonce misuse, with matching quantum attacks at O(2^{c/3}) queries that do not break the standard security claims.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3076",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims a practical preimage attack on the 31-step reduced MD5 compression function at about 2^32 cost, and states it does not extend to 32 steps or affect full MD5.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3229"
+    },
     {
      "summary": "Paper presents improved Dixon resultant algorithms that speed up algebraic attacks on reduced-round Poseidon CICO problems, including three CICO-2 systems from Ethereum bounty instances, but does not break the full-round hash.",
      "level": "claimed",
@@ -472,9 +477,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 2.9,
+   "yes": 2.8,
    "day": -0.1,
-   "week": -2.9,
+   "week": -3.0,
    "volume": 946898,
    "closed": false,
    "disputed": false,
@@ -538,9 +543,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 1.7,
+   "yes": 1.6,
    "day": -0.1,
-   "week": 0.3,
+   "week": 0.2,
    "volume": 415795,
    "closed": false,
    "disputed": false,
