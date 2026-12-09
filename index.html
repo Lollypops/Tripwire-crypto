@@ -371,22 +371,37 @@
     <tr><td>January 2026</td><td>The G7 Cyber Expert Group, co-chaired by the US Treasury and the Bank of England, published a roadmap for banks and market infrastructure: take stock, assess risk, then migrate in phases.</td></tr>
     <tr><td>June 2026</td><td>US Executive Order 14412 turned NIST guidance into federal policy. OMB memo M-26-15 (24 June) sets a five-phase schedule running to 2035.</td></tr>
     <tr><td>24 August 2026</td><td>The US Treasury launched a Quantum-Readiness Task Force for the financial sector.</td></tr>
-    <tr><td>End of July 2027</td><td>SWIFT plans to release SwiftNet 8.0, its post-quantum-enabled network. It is a mandatory major release with no upgrade path from 7.7.</td></tr>
+    <tr><td>End of July 2027</td><td>SWIFT plans to release SwiftNet 8.0, a mandatory major release that lays foundations for post-quantum readiness.</td></tr>
     <tr><td>About 15 months after 8.0</td><td>Support for release 7.9 ends. That leaves a migration window of months, not years, for more than 11,500 connected institutions.</td></tr>
     <tr><td>2030</td><td>Draft NIST guidance deprecates RSA and elliptic curves. Federal high-value systems must use post-quantum key establishment by 31 December 2030.</td></tr>
     <tr><td>31 December 2031</td><td>The same federal systems must use post-quantum digital signatures.</td></tr>
     <tr><td>2035</td><td>Full disallowance of RSA and elliptic curves targeted under the draft NIST schedule.</td></tr>
   </table>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> The SWIFT dates are a plan reported by a security vendor, Keyfactor, so check SWIFT's own announcements. The NIST 2030 and 2035 dates come from a draft and may change.</p>
+  <p class="sub"><span class="badge b-primary">Primary source</span> The 8.0 date and the 15-month window for 7.9 are on <a href="https://www.swift.com/interfaces-and-integration/release-79" target="_blank" rel="noopener">SWIFT's Release 7.9 page</a>. The NIST 2030 and 2035 dates come from a draft and may change.</p>
   <h3 style="font-size:22px;margin-top:24px">Ethereum</h3>
   <p class="sub"><span class="badge b-primary">Primary source</span> Ethereum's roadmap targets core post-quantum infrastructure by about 2029, covering validator and account signatures, data availability and ZK proofs, but calls these targets that may shift. <a href="https://ethereum.org/roadmap/security/" target="_blank" rel="noopener">ethereum.org/roadmap/security</a></p>
   <h3 style="font-size:22px;margin-top:24px">Bitcoin</h3>
   <p class="sub"><span class="badge b-primary">Primary source</span> Bitcoin has no agreed plan or date. BIP-360 (an address type that hides public keys) is a draft and adds no quantum-safe signatures. Draft BIP-361 would phase out old signatures. Nothing is scheduled, and the whole network would have to agree.</p>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> On 3 December 2026 nine Bitcoin developers, including Matt Corallo, said they will write post-quantum signature proposals by the end of January 2027 and are making them their top priority, as <a href="https://pasqualepillitteri.it/en/news/39229/bitcoin-developers-post-quantum-proposals-january" target="_blank" rel="noopener">reported here</a> and in the GSR chart below. That is a deadline for writing proposals, not for activating anything: there is still no activation date, and the network would still have to agree. <b>Our note:</b> we have not checked this against the developers' own posts.</p>
+  <h3 style="font-size:22px;margin-top:28px">Bitcoin's post-quantum roadmap</h3>
+  <figure style="margin:12px 0 16px">
+    <img src="btcroadmap.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Roadmap graphic of Bitcoin post-quantum options, December 2026. 2027 tech upgrade: BIP-360, a hash-only draft from nine developers, and an open NIST lattice proposal. 2028 onwards for legacy coins: do nothing, Hourglass V2 rate limit, or BIP-361 legacy sunset.">
+    <figcaption class="cap">Our summary of an Unchained conversation, December 2026. Unverified.</figcaption>
+  </figure>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> A roadmap graphic we made in December 2026 from a transcript of an Unchained conversation splits the debate in two. It reflects what was said there, not our own research. <b>2027, protecting coins that are in use:</b> BIP-360 (hides public keys), then a hash-only signature draft from the nine developers (named SHRINCS, based on SHA-256, opt-in), set against an open lattice-signature proposal (NIST ML-DSA, pull request #2398). <b>2028 onwards, old coins that never move, including Satoshi's about 1.1 million BTC:</b> do nothing and never freeze; an "Hourglass V2" rate limit that caps spends from the oldest address type; or BIP-361, which would freeze unmigrated coins after a five-year flag day. The graphic's own judgements, such as "zero chain-split risk" and "low Core odds", are opinions, not facts. <b>Our note:</b> these are claims from that conversation. We have not yet checked the names, the proposal details or the pull request against the BIPs repository and Delving Bitcoin.</p>
+  <h4 style="font-size:17px;margin:18px 0 6px">Live feed: what is changing</h4>
+  <p class="sub small">Pull requests, BIP text changes and discussion threads that mention quantum topics, checked every 5 minutes. Titles and status only, taken straight from the source with no AI summary. Not every item is a decision.</p>
+  <div id="btcfeed"><p class="sub">Loading…</p></div>
   <h3 style="font-size:22px;margin-top:24px">How the targets are moving</h3>
   <p class="sub"><span class="badge b-claim">Unverified claim</span> A <a href="https://x.com/apruden08/status/2127508281056981300" target="_blank" rel="noopener">chart shared by @apruden08</a>, branded Project Eleven (a quantum-security company), says post-quantum deadlines are moving earlier. It shows Ethereum at end-2027, Sui Q1 2027, Zcash end-2027 and NEAR live since July 2026. Google, Cloudflare and Microsoft are at 2029, with Microsoft previously 2033. South Korea's NIS is at 2031 (was 2035), and Singapore's MAS proposes end-2030 for critical systems. It shows JPMorgan Chase, UBS and Visa with no end-to-end date. <b>Our note:</b> the Ethereum date differs from ethereum.org above, which says about 2029. We have not checked the rest against primary sources.</p>
   <figure style="margin:16px 0 28px">
     <img src="pqtimeline.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Project Eleven chart of post-quantum target dates. Blockchains, Google, Microsoft and Cloudflare have moved to 2027 to 2029. JPMorgan Chase, UBS and Visa show no end-to-end date.">
     <figcaption class="cap">Chart from a post by @apruden08, branded Project Eleven. Shown with credit.</figcaption>
+  </figure>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> A newer chart from <b>GSR Research</b> (a crypto market maker), data as of 7 December 2026, lists 18 networks that have set post-quantum target dates. It puts Ethereum "before end of 2027" but marks that as an Ethereum Foundation aim, not an approved schedule, and says it was pulled in from December 2029. That fits ethereum.org's "about 2029" above and suggests the roadmap is being brought forward. It shows Bitcoin with nine developers making post-quantum signatures a top priority and proposals due end of January 2027, with no date for activation. Solana has a mainnet date of 31 March 2027 for post-quantum backup keys, and Celestia is phasing out ECDSA from Q3 2027, done by 2029. <b>Our note:</b> we have not checked these against each network's own announcements.</p>
+  <figure style="margin:16px 0 28px">
+    <img src="gsrpq.jpg" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="GSR Research table: 18 networks have set post-quantum target dates, from Zcash in December 2026 and several networks in Q1 2027, to Ethereum before end of 2027.">
+    <figcaption class="cap">Chart from GSR Research, data as of 7 December 2026. Shown with credit.</figcaption>
   </figure>
 </section>
 
@@ -398,18 +413,18 @@
     <tr><td>What moves</td><td>Coins, recorded on a public ledger</td><td>Payment messages. The money itself settles through correspondent banks and central banks.</td></tr>
     <tr><td>What proves a payment is real</td><td>A digital signature from the owner's key, checked by anyone</td><td>Signed and encrypted messages between banks, backed by certificates and hardware security modules, plus legal agreements and reconciliation</td></tr>
     <tr><td>Maths it depends on</td><td>Elliptic curves (secp256k1) and hashes</td><td>Public-key cryptography, historically RSA. SWIFT's PKI uses asymmetric keys for signing and encryption.</td></tr>
-    <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, reverse and reconcile, provided the money has not already left their reach (see the exit problem below). Slower and messier, not immune.</td></tr>
-    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A post-quantum-ready release is reported for the end of July 2027 (see the banks timeline above).</td></tr>
-    <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, reverse or reconcile</td></tr>
+    <tr><td>If signatures broke</td><td>Coins with exposed public keys could be stolen, and it would be fast and final</td><td>Forged payment messages become possible, but banks can pause, recall and reconcile while the money is within reach. Slower and messier, not immune.</td></tr>
+    <tr><td>How it gets fixed</td><td>A protocol change that the whole network must agree to</td><td>Central upgrades by SWIFT plus every member bank. A release with post-quantum foundations is planned for July 2027 (see the banks timeline above).</td></tr>
+    <tr><td>Who can step in</td><td>Nobody. Code is law, and losses are final.</td><td>Operators, banks and regulators, who can freeze, recall or reconcile</td></tr>
   </table>
   <h3 style="font-size:22px;margin-top:28px">How the maths worlds change the picture</h3>
   <table class="cmp">
     <tr><th>World</th><th>Banks and SWIFT messaging</th><th>Bitcoin-style crypto</th></tr>
     <tr><td>Cryptomania</td><td>Message signing and encryption hold. The usual work is migrating to post-quantum versions on schedule.</td><td>Signatures hold, with the same migration work ahead.</td></tr>
-    <tr><td>Minicrypt</td><td>The signing and key-exchange layers lose their maths. Hashes and symmetric ciphers hold, so the system would need pre-shared keys and hardware-based trust to carry on.</td><td>Signatures fail, so coins with exposed public keys can be stolen. A hash-based fork is the fix.</td></tr>
+    <tr><td>Minicrypt</td><td>Key exchange and today's signatures fail. Hash-based signatures survive, but key exchange needs pre-shared keys and hardware trust.</td><td>Today's signatures fail, so exposed coins can be stolen. Hash-based signatures survive, so a fork can move to them.</td></tr>
     <tr><td>Algorithmica and Heuristica</td><td>Almost every layer fails, so the system falls back to physical and institutional trust.</td><td>Almost everything fails, including hash-based defences.</td></tr>
   </table>
-  <p class="sub">The difference is not the maths, it is what surrounds it. Banks add hardware, closed networks, legal agreements and the ability to pause and reverse payments. Bitcoin has only the maths.</p>
+  <p class="sub">The difference is not the maths, it is what surrounds it. Banks add hardware, closed networks, legal agreements and the ability to pause and recall payments. Bitcoin relies on the maths, consensus rules and software.</p>
   <h3 style="font-size:22px;margin-top:28px">What depends on RSA</h3>
   <p class="sub"><span class="badge b-claim">Unverified claim</span> A <a href="https://x.com/imjustnewatai/status/2127235107266416832" target="_blank" rel="noopener">chart by @imjustnewatai</a> places everyday systems by RSA use and the damage if broken. It is the author's own read. <b>Our note:</b> Bitcoin, Ethereum and passkeys sit on the safe side because they use elliptic curves, but a quantum computer breaks those too, and is generally estimated to need less power to do it than for RSA-2048. If the same method breaks them, they jump to the far right.</p>
   <figure style="margin:16px 0 28px">
@@ -426,8 +441,8 @@
     <li><b>Impersonation.</b> Deepfake voice and video are used to impersonate executives and authorise payments. One 2026 industry paper describes convincing voice and video deepfakes used to authorise payments, redirect funds or extract credentials.</li>
     <li><b>Targeted phishing at scale.</b> AI removes the old giveaways, such as bad grammar, and automates tailored attacks on staff who hold access.</li>
     <li><b>Endpoint and credential theft.</b> This is the route used in 2016, and it is the likeliest target for faster, AI-assisted intrusion.</li>
-    <li><b>Speed.</b> Faster payment rails leave less time to detect and stop a fraudulent payment, so the ability to pause and reverse matters more.</li>
-    <li><b>Slow upgrades.</b> Thousands of members must move together. A mandatory post-quantum-ready release is reported for the end of July 2027, with support for the older release ending about 15 months later, so any gap in the middle is a risk.</li>
+    <li><b>Speed.</b> Faster payment rails leave less time to detect and stop a fraudulent payment, so the ability to pause and recall matters more.</li>
+    <li><b>Slow upgrades.</b> Thousands of members must move together. A mandatory release with post-quantum foundations is planned for the end of July 2027, with support for the older release ending about 15 months later, so any gap in the middle is a risk.</li>
     <li><b>Old keys.</b> A 2020 security guide described 2048-bit RSA keys in hardware, and we have not verified what SWIFT uses today. Recorded traffic and old signatures could matter later under "harvest now, decrypt later", if the maths weakens.</li>
   </ol>
   <h3 style="font-size:22px;margin-top:28px">Other risks the first list missed</h3>
@@ -454,7 +469,7 @@
   <p class="sub"><b>Still thin.</b> We have only sketched the settlement layer, and have not checked SWIFT's current key sizes or how often controls are tested. Verify against SWIFT's own documents.</p>
   <h3 style="font-size:22px;margin-top:28px">The exit problem: where fraud becomes final</h3>
   <p class="sub">Almost every weakness above is a way in: a way to get a fraudulent instruction accepted by a system whose messaging and settlement are otherwise secure. This one is about what happens next, and it may be the crux.</p>
-  <p>Banks can pause, freeze and reverse payments, but only while the money is still within reach. Once a fraudulent payment lands at a bank outside the victim's legal reach, or the funds are withdrawn, moved on or cashed out, there is nothing left to freeze. Reversal is a race against the clock, and the money-laundering word for the end of the race is <b>integration</b>: the stage where stolen money re-enters the economy looking clean and spendable.</p>
+  <p>Settled payments are final, but banks can pause, freeze and recall them while money is within reach. Once a fraudulent payment lands at a bank outside the victim's legal reach, or the funds are withdrawn, moved on or cashed out, there is nothing left to freeze. Recall is a race against the clock. The laundering word for the end of the race is <b>integration</b>: stolen money re-entering the economy looking clean.</p>
   <ul>
     <li><b>What defeats reversal.</b> Speed (fast payment rails), borders (banks and courts that will not cooperate), mule accounts (ordinary people or fronts who receive and forward the money), and cash-out routes such as casinos, cash withdrawals, luxury goods and conversion into crypto.</li>
     <li><b>The 2016 Bangladesh Bank theft.</b> The attackers did not break the messaging maths. They got fraudulent instructions accepted, and most of the money was never recovered because it passed through accounts and casinos in the Philippines. The sources we used say roughly $18 million of the $101 million that went out was recovered.</li>
@@ -468,14 +483,14 @@
   <ul>
     <li><b>Banks and SWIFT.</b> Messaging runs through one central network. Settlement happens in each currency's home system, often run by a central bank. Correspondent banks act as hubs in between. That is hub-based throughout, with a few points everything passes through.</li>
     <li><b>Bitcoin and Ethereum.</b> The ledger and the transfers are peer to peer: no hub decides whether a payment is valid. In practice the edges are more concentrated, with exchanges, custodians, wallet apps, mining pools, a small number of software clients and, for stablecoins, a central issuer.</li>
-    <li><b>The trade-off.</b> A hub is a small target with a big prize, but it is also a place where someone can pause, reverse, freeze or censor. A distributed network has no single point of failure, but nobody can step in: a flaw in the shared rules or a stolen key hits everyone at once and is final, and upgrades need broad agreement.</li>
+    <li><b>The trade-off.</b> A hub is a small target with a big prize, but it is also a place where someone can pause, recall, freeze or censor. A distributed network has no single point of failure, but nobody can step in: a flaw in the shared rules or a stolen key hits everyone at once and is final, and upgrades need broad agreement.</li>
   </ul>
   <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own simplified framing. Real systems are mixtures, and where each one sits is a judgement.</p>
   <h3 style="font-size:22px;margin-top:28px">Who holds your assets</h3>
   <p class="sub">Custody is a different question from payments. This compares ordinary US-listed stocks held through a broker ("street name") with Bitcoin held with your own keys. It is not a comparison of returns.</p>
   <table class="cmp">
     <tr><th></th><th>Brokerage stocks</th><th>Self-custodied Bitcoin</th></tr>
-    <tr><td>What you hold</td><td>A legal claim on your broker, backed by its records at the depository.</td><td>The private keys that can spend the coins. Legal treatment varies by country.</td></tr>
+    <tr><td>What you hold</td><td>Legal ownership of the shares, held via your broker and recorded at the depository.</td><td>The private keys that can spend the coins. Legal treatment varies by country.</td></tr>
     <tr><td>Source of truth</td><td>Private ledgers kept by the broker, clearing firm and depository.</td><td>A public ledger kept by thousands of nodes.</td></tr>
     <tr><td>Checking your holdings</td><td>You ask the institution.</td><td>You can check on your own node, or rely on a service you use.</td></tr>
     <tr><td>Who you depend on</td><td>Brokers, clearing firms and depositories.</td><td>No custodian, but your wallet software, hardware, key generation and backups.</td></tr>
@@ -552,6 +567,10 @@ async function load(){
       ? s.watch.map(w => `<div class="post"><b>${esc(w.expert)}</b> <small>on ${esc(nameOf(w.card))}</small><br>${esc(w.summary)} ${/^https?:/.test(w.link) ? `<a href="${esc(w.link)}" target="_blank" rel="noopener">read the post</a>` : ""}</div>`).join("")
         + '<p class="sub small"><span class="badge b-expert">Expert opinion</span> Each is a report of what someone said, not a confirmed finding.</p>'
       : '<p class="sub">Nothing from the list today.</p>';
+    const bf = s.btcpq || [];
+    const ago = t => { const h = (Date.now()/1000 - t)/3600; return h < 1 ? "just now" : h < 48 ? Math.round(h) + "h ago" : Math.round(h/24) + "d ago"; };
+    const el = document.getElementById("btcfeed");
+    if (el) el.innerHTML = bf.length ? bf.map(b => `<div class="post"><b>${esc(b.status)}</b> <small>${esc(b.kind)} · ${esc(ago(b.t))}${b.what === "changed" ? " · status changed" : b.what === "new" ? " · new" : ""}</small><br>${esc(b.title)} ${/^https?:/.test(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">open</a>` : ""}</div>`).join("") : '<p class="sub">Nothing tracked yet.</p>';
     const mk = s.markets || [];
     document.getElementById("markets").style.display = mk.length ? "block" : "none";
     document.getElementById("mlist").innerHTML = mk.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h · ${m.week > 0 ? "+" : ""}${esc(m.week)} this week · $${esc(Number(m.volume).toLocaleString())} traded${m.volume < 20000 ? " · thin market" : ""}${m.disputed ? " · resolution disputed" : ""}${m.closed ? " · closed" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
