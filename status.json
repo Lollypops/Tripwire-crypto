@@ -1,5 +1,5 @@
 {
- "updated": 1796838301,
+ "updated": 1796838601,
  "levels": [
   "green",
   "watch",
@@ -347,6 +347,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A pingback comment from a combinatorics blog vaguely mentions notable but not catastrophic advances against unnamed cryptographic methods, and says RSA seems safe.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2046282",
+     "opus_confidence": null
+    },
+    {
      "summary": "The Ethereum Foundation introduces a post-quantum and post-AI preparation effort, describing long-running planning for quantum mitigations without reporting any actual break.",
      "level": "none",
      "source": "Ethereum Foundation",
@@ -373,16 +380,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2130016497300844595",
      "opus_confidence": null
-    },
-    {
-     "summary": "Aztec's founder says an internal post-quantum testnet has been reached and expects a fully post-quantum network in 2027; this is a roadmap update, not a report of a cryptographic break.",
-     "level": "none",
-     "source": "x:@Zac_Aztec",
-     "link": "https://x.com/Zac_Aztec/status/2130003433197351078",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A pingback comment from a combinatorics blog vaguely mentions notable but not catastrophic advances against unnamed cryptographic methods, and says RSA seems safe.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2046282"
+    },
     {
      "summary": "Orlandi says a new attack is far slower than known attacks at real-world parameters because of galactic constants, then speculates the NSA might hold an undisclosed total break.",
      "level": "rumour",
@@ -392,11 +397,6 @@
      "summary": "Claudio Orlandi relays that OpenAI and Anthropic each said they used unreleased models to find weaknesses in the maths behind internet cryptography, separate from the lattice papers, and ties this to the NSA and big tech urging faster PQC migration.",
      "level": "claimed",
      "link": "https://x.com/claudiorlandi/status/2129947946208928146"
-    },
-    {
-     "summary": "Orlandi says nothing fundamental has changed but AI is pushing the migration from RSA/ECC to post-quantum cryptography to happen faster, citing AI lab timelines moving up to the first half of 2027.",
-     "level": "rumour",
-     "link": "https://x.com/claudiorlandi/status/2129947951099183588"
     }
    ],
    "world": "unclear"
@@ -477,9 +477,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 2.6,
-   "day": -0.3,
-   "week": -2.5,
+   "yes": 2.8,
+   "day": -0.2,
+   "week": -2.4,
    "volume": 945995,
    "closed": false,
    "disputed": false,
