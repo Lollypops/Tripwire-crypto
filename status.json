@@ -1,5 +1,5 @@
 {
- "updated": 1796830501,
+ "updated": 1796830802,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The Ethereum Foundation warns that the BN254 pairing curve, used by Tornado Cash and other SNARK systems, should now be treated as insecure even against classical attackers, while saying Ethereum L1 is not at risk.",
+     "level": "credible",
+     "source": "Ethereum Foundation",
+     "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+     "opus_confidence": 66
+    },
+    {
      "summary": "Fortnow's primer relays the OpenAI/Anthropic joint statement that unreleased models found weaknesses in internet cryptography, the NYT report that the weakness is in elliptic curve protocols, and the NSA's advice to move immediately to post-quantum cryptography. He says private-key protocols and hashes are almost surely unaffected.",
      "level": "credible",
      "source": "Lance Fortnow",
@@ -97,13 +104,6 @@
      "level": "none",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2130001692074926466",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter discusses hypothetical quantum attack targets on Bitcoin, arguing abandoned wallets with exposed pubkeys would be attacked first, without reporting any actual break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129994065647206623",
      "opus_confidence": null
     }
    ],
@@ -347,6 +347,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "The Ethereum Foundation introduces a post-quantum and post-AI preparation effort, describing long-running planning for quantum mitigations without reporting any actual break.",
+     "level": "none",
+     "source": "Ethereum Foundation",
+     "link": "https://blog.ethereum.org/en/2026/11/23/pqai-0",
+     "opus_confidence": null
+    },
+    {
+     "summary": "The Ethereum Foundation says recent cryptanalysis and frontier AI progress have sharply raised the urgency of post-quantum and post-AI security, and it has shifted its priorities to a 'war mode' without naming a specific break.",
+     "level": "claimed",
+     "source": "Ethereum Foundation",
+     "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+     "opus_confidence": 70
+    },
+    {
      "summary": "Bernstein looks at claims that quantum computers won't work, which is commentary on the quantum threat to cryptography and reports no break or weakening.",
      "level": "none",
      "source": "Daniel J. Bernstein",
@@ -365,20 +379,6 @@
      "level": "none",
      "source": "x:@Zac_Aztec",
      "link": "https://x.com/Zac_Aztec/status/2130003433197351078",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter says that extrapolating the historical rate of discrete-log record breaks (bit loss per year) is 'terrifying', but he reports no specific break.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129965577682681869",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter argues cryptographic security rests on Lindy-style long-term cryptanalysis rather than proven lower bounds, so new constructions aren't inherently better and AI will mainly be destructive to cryptography for now.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129964919369892105",
      "opus_confidence": null
     }
    ],
@@ -403,6 +403,20 @@
   }
  },
  "watch": [
+  {
+   "expert": "Ethereum Foundation",
+   "card": "ECC",
+   "summary": "The Ethereum Foundation warns that the BN254 pairing curve, used by Tornado Cash and other SNARK systems, should now be treated as insecure even against classical attackers, while saying Ethereum L1 is not at risk.",
+   "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+   "t": 1796830555.0620403
+  },
+  {
+   "expert": "Ethereum Foundation",
+   "card": "general",
+   "summary": "The Ethereum Foundation says recent cryptanalysis and frontier AI progress have sharply raised the urgency of post-quantum and post-AI security, and it has shifted its priorities to a 'war mode' without naming a specific break.",
+   "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+   "t": 1796830539.2624032
+  },
   {
    "expert": "Lance Fortnow",
    "card": "ECC",
@@ -458,20 +472,6 @@
    "summary": "Lindell relays reports, backed by an ONCD/NSA/CISA announcement, that OpenAI and Anthropic found impractical but significantly faster classical attacks on some public-key schemes. He urges migrating off 256-bit curves and pairing-based cryptography, and says the findings do not affect NIST's post-quantum standards or RSA-3072.",
    "link": "https://x.com/LindellYehuda/status/2129931740697305572",
    "t": 1796650543.3880427
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "ECC",
-   "summary": "Lindell dismisses speculation about the Anthropic/OpenAI attacks as uninformed, points to an NSA advisory naming 256-bit elliptic curves and pairing-based crypto, and urges migrating as quickly and safely as possible.",
-   "link": "https://x.com/LindellYehuda/status/2129920748768711155",
-   "t": 1796647841.1654007
-  },
-  {
-   "expert": "Daniel J. Bernstein",
-   "card": "ECC",
-   "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
-   "link": "https://x.com/hashbreaker/status/2129703236634316853",
-   "t": 1796595933.9954793
   }
  ],
  "markets": [
@@ -480,7 +480,7 @@
    "yes": 2.8,
    "day": -0.4,
    "week": -2.4,
-   "volume": 945851,
+   "volume": 945975,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -491,7 +491,7 @@
    "yes": 22.0,
    "day": -6.0,
    "week": -25.5,
-   "volume": 1369203,
+   "volume": 1369439,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
