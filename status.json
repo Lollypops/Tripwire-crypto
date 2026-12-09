@@ -1,5 +1,5 @@
 {
- "updated": 1796852101,
+ "updated": 1796852401,
  "levels": [
   "green",
   "watch",
@@ -484,7 +484,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 21.5,
-   "day": -3.0,
+   "day": -2.0,
    "week": -31.0,
    "volume": 1370252,
    "closed": false,
@@ -541,7 +541,7 @@
    "yes": 1.7,
    "day": -0.1,
    "week": 0.3,
-   "volume": 415794,
+   "volume": 415795,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
