@@ -1,5 +1,5 @@
 {
- "updated": 1796782501,
+ "updated": 1796782801,
  "levels": [
   "green",
   "watch",
@@ -239,6 +239,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A theoretical eprint paper strengthening worst-case to average-case reductions for Order-MLWE, which supports lattice security rather than reporting any break.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3163",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper improves the verification efficiency and signature size of SQIsignHD, an isogeny-based post-quantum signature scheme, and does not claim any break of a tracked assumption.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -264,13 +271,6 @@
      "level": "rumour",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/1720",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter rebuts a claim that lattice cryptography is weak, saying the cited Anthropic result would need an impossible 2^1000 quantum operations and that there is no meaningful acknowledged lattice risk, while noting Bitcoin's hash-based signature migration is challenging.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2129767714688238040",
      "opus_confidence": null
     }
    ],
