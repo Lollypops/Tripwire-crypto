@@ -1,5 +1,5 @@
 {
- "updated": 1796831102,
+ "updated": 1796831401,
  "levels": [
   "green",
   "watch",
@@ -566,6 +566,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+   "url": "https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1796827252.0
+  },
+  {
    "title": "Delving Bitcoin: PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
    "url": "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
    "status": "discussion",
@@ -676,14 +684,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796053440.0
-  },
-  {
-   "title": "Delving Bitcoin: Handling PQ signatures on the stack",
-   "url": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1795734063.0
   }
  ]
 }
