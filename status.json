@@ -1,5 +1,5 @@
 {
- "updated": 1796827201,
+ "updated": 1796827501,
  "levels": [
   "green",
   "watch",
@@ -564,5 +564,126 @@
    "flag": "green"
   }
  ],
- "btcpq": []
+ "btcpq": [
+  {
+   "title": "Delving Bitcoin: PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+   "url": "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796619783.0
+  },
+  {
+   "title": "Delving Bitcoin: Separate leaf types for ECC and PQC scripts",
+   "url": "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796592532.0
+  },
+  {
+   "title": "Delving Bitcoin: Making Bitcoin and Elliptic-Curve Assets Quantum-Safe: A Comprehensive Migration Roadmap",
+   "url": "https://delvingbitcoin.org/t/making-bitcoin-and-elliptic-curve-assets-quantum-safe-a-comprehensive-migration-roadmap/3266",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796555523.0
+  },
+  {
+   "title": "Delving Bitcoin: [Discussion] A pre-announced, opt-in chain split as the endgame for quantum-vulnerable legacy outputs",
+   "url": "https://delvingbitcoin.org/t/discussion-a-pre-announced-opt-in-chain-split-as-the-endgame-for-quantum-vulnerable-legacy-outputs/3265",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796554082.0
+  },
+  {
+   "title": "Delving Bitcoin: Post-quantum succession for outputs that cannot migrate: heirs, delegates and the BIP-361 cutoff",
+   "url": "https://delvingbitcoin.org/t/post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff/3261",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796549913.0
+  },
+  {
+   "title": "Delving Bitcoin: Practical Quantum Safe Bitcoin",
+   "url": "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796491243.0
+  },
+  {
+   "title": "Delving Bitcoin: After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+   "url": "https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796431328.0
+  },
+  {
+   "title": "Delving Bitcoin: Ownership-continuity attestations for post-quantum migration (hash-based, no consensus changes)",
+   "url": "https://delvingbitcoin.org/t/ownership-continuity-attestations-for-post-quantum-migration-hash-based-no-consensus-changes/3173",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796371995.0
+  },
+  {
+   "title": "Delving Bitcoin: Joint statement on post-quantum signature prioritization",
+   "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796329344.0
+  },
+  {
+   "title": "bip-0360.mediawiki: bip360: fix P2PK example, BIP 350 reference and typos",
+   "url": "https://github.com/bitcoin/bips/commit/5fd96e901f0e92c94ed22d6f8e38222384fede09",
+   "status": "commit",
+   "kind": "BIP text change",
+   "what": "tracked",
+   "t": 1796249974.0
+  },
+  {
+   "title": "Delving Bitcoin: Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
+   "url": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1796053440.0
+  },
+  {
+   "title": "Delving Bitcoin: Handling PQ signatures on the stack",
+   "url": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1795734063.0
+  },
+  {
+   "title": "Delving Bitcoin: A Bitcoin Quantum Roadmap: Combining BIP-361 and PACTs to Preserve Ownership Rights",
+   "url": "https://delvingbitcoin.org/t/a-bitcoin-quantum-roadmap-combining-bip-361-and-pacts-to-preserve-ownership-rights/3122",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1795602748.0
+  },
+  {
+   "title": "Delving Bitcoin: 676-Byte Knowledge-Asymmetry UTXO Rescue and Stateless Lattice PQ-MPC for Legacy Supply Migration",
+   "url": "https://delvingbitcoin.org/t/676-byte-knowledge-asymmetry-utxo-rescue-and-stateless-lattice-pq-mpc-for-legacy-supply-migration/3116",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "tracked",
+   "t": 1795534700.0
+  },
+  {
+   "title": "bip-0360.mediawiki: Merge pull request #2223 from jeanpablojp/bip360-fix-size-claim",
+   "url": "https://github.com/bitcoin/bips/commit/e7263a4cfe500c89e4269889244606953691ca33",
+   "status": "commit",
+   "kind": "BIP text change",
+   "what": "tracked",
+   "t": 1785729824.0
+  }
+ ]
 }
