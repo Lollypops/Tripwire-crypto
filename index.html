@@ -56,7 +56,6 @@
   .legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:#cfd3d9;margin:8px 0 4px}
   .legend i{display:inline-block;width:26px;height:4px;border-radius:2px;margin-right:8px;vertical-align:middle}
   .legend i.dash{background:repeating-linear-gradient(90deg,#e6e6e6 0 6px,transparent 6px 11px)}
-  #markets{padding:8px 0 48px}
   .mk{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#171a21;border-radius:12px;padding:14px 16px;margin:10px 0}
   .mk small{display:block;color:#8a8f98;font-size:13px;margin-top:4px}
   .mk .pct{font-size:30px;font-weight:700;min-width:84px;text-align:right}
@@ -86,16 +85,19 @@
   .say{font-size:clamp(17px,3vw,20px);margin:6px 0 4px;color:#cfd3d9}
   .small{font-size:14px}
   h2.sec{font-size:clamp(20px,3.5vw,26px);margin:28px 0 8px}
-  details.xfold>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px}
-  details.xfold>summary::-webkit-details-marker{display:none}
-  details.xfold>summary h2{margin-right:auto}
-  details.xfold>summary .xcount{color:#8a8f98;font-size:15px;white-space:nowrap}
-  details.xfold>summary::after{content:"+";color:#8a8f98;font-size:24px;line-height:1}
-  details.xfold[open]>summary::after{content:"\2013"}
+  details.panel{background:#171a21;border:1px solid #2a2e37;border-radius:16px;margin:14px 0}
+  details.panel>summary{list-style:none;cursor:pointer;padding:16px 18px;display:grid;grid-template-columns:1fr 34px;column-gap:12px;align-items:center}
+  details.panel>summary::-webkit-details-marker{display:none}
+  details.panel>summary:hover{background:#1c2029;border-radius:16px}
+  details.panel .ptitle{font-size:clamp(18px,3vw,22px);font-weight:700;color:#fff}
+  details.panel .pmeta{grid-column:1;color:#9aa0aa;font-size:14px;margin-top:4px}
+  details.panel>summary::after{content:"+";grid-column:2;grid-row:1/span 2;width:34px;height:34px;border-radius:50%;background:#1c2f4d;border:1px solid #3b5c8f;color:#fff;font-size:22px;line-height:32px;text-align:center}
+  details.panel[open]>summary::after{content:"\2013"}
+  details.panel .pbody{padding:0 18px 16px}
+  details.panel .grid{margin-top:4px}
   .post{background:#171a21;border-radius:12px;padding:12px 14px;margin:8px 0;border-left:6px solid #1c2f4d}
   .post b{font-size:17px}
   .post small{color:#8a8f98}
-  #mstrip{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;align-items:center}
   .chip{background:#171a21;border:1px solid #2a2e37;border-radius:999px;padding:6px 12px;font-size:14px;color:#cfd3d9;text-decoration:none}
   .chip b{color:#fff}
   .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;margin-top:8px;align-items:start}
@@ -160,18 +162,28 @@
     </div>
   </div>
 
-  <details class="xfold" id="xfold">
-    <summary><h2 class="sec">What the experts are saying right now</h2><span class="xcount" id="xcount"></span></summary>
-    <div id="watch"></div>
+  <details class="panel" id="xfold">
+    <summary><span class="ptitle">What the experts are saying</span><span class="pmeta" id="xcount">Loading…</span></summary>
+    <div class="pbody"><div id="watch"></div></div>
   </details>
-  <div id="mstrip"></div>
 
-  <h2 class="sec">What we are watching</h2>
-  <p class="sub small">Tap one to see why it matters.</p>
-  <div class="grid" id="grid"></div>
+  <details class="panel" id="markets" hidden>
+    <summary><span class="ptitle">What the betting markets say</span><span class="pmeta" id="mcount">Loading…</span></summary>
+    <div class="pbody">
+      <p class="sub small"><span class="badge b-primary">Primary source</span> Live odds from Polymarket. These are real-money bets, but several are thin markets with little trading, so treat them as a rough signal, not a forecast. Not betting advice. The coloured bar shows the 24-hour move: red is more than 10 points, amber is 5 to 10, green is under 5.</p>
+      <div id="mlist"></div>
+    </div>
+  </details>
+
+  <details class="panel" id="watching">
+    <summary><span class="ptitle">What we are watching</span><span class="pmeta" id="gcount">Loading…</span></summary>
+    <div class="pbody">
+      <p class="sub small">One card per area of cryptography. Tap one to see why it matters.</p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </details>
 
   <div class="explore"><span class="sub small">Explore:</span>
-    <a class="chip" href="#markets">Betting markets</a>
     <a class="chip" href="#worlds">Five scenarios</a>
     <a class="chip" href="#ai">AI hacking</a>
     <a class="chip" href="#voices">Cryptographers</a>
@@ -183,11 +195,6 @@
   </div>
 </header>
 
-<section id="markets" style="display:none">
-  <h2>What the betting markets say</h2>
-  <p class="sub"><span class="badge b-primary">Primary source</span> Live odds from Polymarket. These are real-money bets, but several are thin markets with little trading, so treat them as a rough signal, not a forecast. Not betting advice. The coloured bar shows the 24-hour move: red is more than 10 points, amber is 5 to 10, green is under 5.</p>
-  <div id="mlist"></div>
-</section>
 </div>
 
 <div class="tabp" id="tab-quantum" data-tab="quantum" hidden>
@@ -237,13 +244,7 @@
     <figcaption class="cap">Chart from GSR Research, data as of 7 December 2026. Shown with credit.</figcaption>
   </figure>
 
-  <section id="pqmarkets" style="display:none">
-    <h3 style="font-size:22px;margin-top:28px">What the betting markets say about quantum</h3>
-    <p class="sub"><span class="badge b-primary">Primary source</span> Live Polymarket odds on the quantum questions. Several are thin markets, so treat them as a rough signal. Not betting advice. <a href="#markets">All markets</a>.</p>
-    <div id="pqmlist"></div>
-  </section>
-
-  <p class="sub" style="margin-top:28px">What individual cryptographers have said about quantum and classical attacks on Bitcoin's curve is under <a href="#voices">Could break</a>. How banks and crypto compare is under <a href="#tradfi">Exposure</a>.</p>
+  <p class="sub" style="margin-top:28px">What individual cryptographers have said about quantum and classical attacks on Bitcoin's curve is under <a href="#voices">Could break</a>. How banks and crypto compare is under <a href="#tradfi">Exposure</a>. Betting odds on quantum questions are in <a href="#markets">the betting markets panel</a> on Today.</p>
 </section>
 </div>
 
@@ -600,7 +601,9 @@ async function load(){
         + '<p class="sub small"><span class="badge b-expert">Expert opinion</span> Each is a report of what someone said, not a confirmed finding.</p>'
       : '<p class="sub">Nothing from the list today.</p>';
     const xn = (s.watch || []).length;
-    document.getElementById("xcount").textContent = xn ? (xn === 1 ? "1 post" : xn + " posts") + (document.getElementById("xfold").open ? " · tap to hide" : " · tap to show") : "none today";
+    document.getElementById("xcount").textContent = xn
+      ? (xn === 1 ? "1 post" : xn + " posts") + " · latest from " + s.watch[0].expert
+      : "Nothing from the list today";
     const bf = s.btcpq || [];
     const ago = t => { const h = (Date.now()/1000 - t)/3600; return h < 1 ? "just now" : h < 48 ? Math.round(h) + "h ago" : Math.round(h/24) + "d ago"; };
     const el = document.getElementById("btcfeed");
@@ -609,14 +612,13 @@ async function load(){
       + (bf.length > 5 ? `<details class="pqmore"><summary>Show ${bf.length - 5} more</summary>${bf.slice(5).map(bpost).join("")}</details>` : "")
       : '<p class="sub">Nothing tracked yet.</p>';
     const mk = s.markets || [];
-    document.getElementById("markets").style.display = mk.length ? "block" : "none";
+    document.getElementById("markets").hidden = !mk.length;
+    const moved = mk.filter(m => Math.abs(m.day || 0) >= 5).length;
+    document.getElementById("mcount").textContent = mk.length + " markets · " + (moved ? moved + " moved 5 points or more today" : "all steady today");
     document.getElementById("mlist").innerHTML = mk.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h · ${m.week > 0 ? "+" : ""}${esc(m.week)} this week · $${esc(Number(m.volume).toLocaleString())} traded${m.volume < 20000 ? " · thin market" : ""}${m.disputed ? " · resolution disputed" : ""}${m.closed ? " · closed" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
-    const qm = mk.filter(m => /quantum|RSA-2048|SHA-256/i.test(m.label));
-    document.getElementById("pqmarkets").style.display = qm.length ? "block" : "none";
-    document.getElementById("pqmlist").innerHTML = qm.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h${m.volume < 20000 ? " · thin market" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
-    document.getElementById("mstrip").innerHTML = mk.length
-      ? '<span class="sub small">Betting markets:</span>' + mk.slice(0, 4).map(m => `<a class="chip" href="#markets">${esc(String(m.label).slice(0, 60))} <b>${esc(m.yes)}%</b></a>`).join("") + '<a class="chip" href="#markets">see all →</a>'
-      : "";
+    const tally = {}; cards.forEach(([k, c]) => { const w = (STATE[c.level] || STATE.green).word; tally[w] = (tally[w] || 0) + 1; });
+    const worder = ["red", "amber-high", "amber", "watch", "green"].map(l => (STATE[l] || {}).word).filter(Boolean);
+    document.getElementById("gcount").textContent = cards.length + " areas · " + worder.filter(w => tally[w]).map(w => tally[w] + " " + w.toLowerCase()).join(" · ");
     document.getElementById("grid").innerHTML = cards.map(([name,c]) => { const lv = STATE[c.level] || STATE.green; return `
       <details class="card ${esc(c.level)}">
         <summary><span class="dot"></span><b>${esc(nameOf(name))}</b><span class="state">${esc(lv.word)}${(c.research||[]).length ? " · " + c.research.length + " note" + (c.research.length > 1 ? "s" : "") : ""}</span><span class="what">${esc(KID[name]||"")}</span></summary>
@@ -646,12 +648,12 @@ load(); setInterval(load, 60000);
     d.addEventListener("toggle", () => { s.textContent = d.open ? "Hide" : label; });
   }
 })();
-// Experts section: remember whether this viewer leaves it open (closed by default)
+// Today panels: each viewer's open/closed choice is remembered (closed by default)
 (function () {
-  const x = document.getElementById("xfold"); if (!x) return;
-  try { if (localStorage.getItem("xfold") === "open") x.open = true; } catch (e) {}
-  const label = () => { const c = document.getElementById("xcount"); if (c) c.textContent = c.textContent.replace(/ · tap to (show|hide)$/, "") + (c.textContent === "none today" ? "" : x.open ? " · tap to hide" : " · tap to show"); };
-  x.addEventListener("toggle", () => { label(); try { localStorage.setItem("xfold", x.open ? "open" : "closed"); } catch (e) {} });
+  document.querySelectorAll("details.panel").forEach(d => {
+    try { if (localStorage.getItem("panel:" + d.id) === "open") d.open = true; } catch (e) {}
+    d.addEventListener("toggle", () => { try { localStorage.setItem("panel:" + d.id, d.open ? "open" : "closed"); } catch (e) {} });
+  });
 })();
 (function(){
   // Tabs: one panel at a time. The address bar shows the tab (#quantum), so links can be shared.
@@ -669,7 +671,7 @@ load(); setInterval(load, 60000);
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
     if (target){
-      const f = target.closest("details.fold"); if (f) f.open = true;
+      const f = target.closest("details.fold, details.panel"); if (f) f.open = true;
       target.scrollIntoView();
     } else if (fromClick) scrollTo(0, 0);
   }
