@@ -1,5 +1,5 @@
 {
- "updated": 1796818502,
+ "updated": 1796818802,
  "levels": [
   "green",
   "watch",
@@ -239,6 +239,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper shows power side-channel attacks on masked Kyber and Saber implementations on out-of-order processors, which is an implementation-level weakness and not a break of the underlying lattice assumptions.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/123",
+     "opus_confidence": null
+    },
+    {
      "summary": "A theoretical eprint paper strengthening worst-case to average-case reductions for Order-MLWE, which supports lattice security rather than reporting any break.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -265,13 +272,6 @@
      "source": "Claudio Orlandi",
      "link": "https://x.com/claudiorlandi/status/2129947941448348146",
      "opus_confidence": 60
-    },
-    {
-     "summary": "An ePrint paper gives asymptotically faster polynomial-memory combinatorial attacks on small max-norm LWE (including Kyber/Dilithium secret distributions) and a slight improvement for subset-sum, but these are theoretical exponent improvements with no claimed break of practical parameters.",
-     "level": "rumour",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/1720",
-     "opus_confidence": null
     }
    ],
    "research": [
