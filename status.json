@@ -1,5 +1,5 @@
 {
- "updated": 1796806801,
+ "updated": 1796807102,
  "levels": [
   "green",
   "watch",
@@ -479,7 +479,7 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 2.7,
    "day": -0.5,
-   "week": -3.6,
+   "week": -3.5,
    "volume": 940734,
    "closed": false,
    "disputed": false,
@@ -489,8 +489,8 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 21.5,
-   "day": -8.5,
-   "week": -26.0,
+   "day": -8.0,
+   "week": -29.0,
    "volume": 1362822,
    "closed": false,
    "disputed": true,
