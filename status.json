@@ -1,5 +1,5 @@
 {
- "updated": 1796866201,
+ "updated": 1796866501,
  "levels": [
   "green",
   "watch",
@@ -533,7 +533,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.6,
-   "day": -0.1,
+   "day": 0.0,
    "week": 1.1,
    "volume": 206815,
    "closed": false,
