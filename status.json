@@ -1,5 +1,5 @@
 {
- "updated": 1796911501,
+ "updated": 1796911801,
  "levels": [
   "green",
   "watch",
@@ -484,7 +484,7 @@
    "yes": 18.5,
    "day": -3.5,
    "week": -32.0,
-   "volume": 1403981,
+   "volume": 1404035,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -525,9 +525,9 @@
   },
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
-   "yes": 1.6,
-   "day": 0.0,
-   "week": 0.6,
+   "yes": 1.0,
+   "day": -0.6,
+   "week": 0.0,
    "volume": 206815,
    "closed": false,
    "disputed": false,
