@@ -1,5 +1,5 @@
 {
- "updated": 1796938802,
+ "updated": 1796939101,
  "levels": [
   "green",
   "watch",
@@ -512,6 +512,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Why users won\u2019t migrate from secp256k1",
+   "url": "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1796935104.0
+  },
+  {
    "title": "Delving Bitcoin: Hybrid Post Quantum Onion Routing for Lightning Network",
    "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473",
    "status": "discussion",
@@ -622,14 +630,6 @@
    "kind": "BIP text change",
    "what": "new",
    "t": 1796412977.0
-  },
-  {
-   "title": "Delving Bitcoin: Ownership-continuity attestations for post-quantum migration (hash-based, no consensus changes)",
-   "url": "https://delvingbitcoin.org/t/ownership-continuity-attestations-for-post-quantum-migration-hash-based-no-consensus-changes/3173",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796371995.0
   }
  ]
 }
