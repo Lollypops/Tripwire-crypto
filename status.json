@@ -1,5 +1,5 @@
 {
- "updated": 1796934902,
+ "updated": 1796935202,
  "levels": [
   "green",
   "watch",
@@ -437,7 +437,7 @@
    "yes": 19.5,
    "day": -2.5,
    "week": -25.5,
-   "volume": 1407021,
+   "volume": 1407216,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -467,9 +467,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 1.5,
-   "day": -0.4,
-   "week": -0.6,
+   "yes": 1.6,
+   "day": -0.3,
+   "week": -0.5,
    "volume": 129221,
    "closed": false,
    "disputed": false,
