@@ -1,5 +1,5 @@
 {
- "updated": 1796931301,
+ "updated": 1796931602,
  "levels": [
   "green",
   "watch",
@@ -58,11 +58,6 @@
      "summary": "A commenter speculates, from a secondhand claim that the Cloudflare CEO said RSA is 'currently' impacted, that AI has found a classical break of RSA (factoring in P, BPP=BQP or P=NP) that a nation state may be exploiting, but offers no evidence.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045825"
-    },
-    {
-     "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
-     "level": "rumour",
-     "link": "https://x.com/rrwilliams/status/2128572917168418863"
     }
    ],
    "world": ""
@@ -440,9 +435,9 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 19.5,
-   "day": -2.5,
+   "day": -3.0,
    "week": -25.5,
-   "volume": 1406767,
+   "volume": 1407019,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -453,7 +448,7 @@
    "yes": 0.8,
    "day": 0.0,
    "week": -1.1,
-   "volume": 107071,
+   "volume": 107571,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
