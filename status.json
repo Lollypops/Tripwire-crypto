@@ -1,5 +1,5 @@
 {
- "updated": 1796897102,
+ "updated": 1796897401,
  "levels": [
   "green",
   "watch",
@@ -477,7 +477,7 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 2.8,
+   "yes": 2.9,
    "day": 0.1,
    "week": -2.8,
    "volume": 947990,
@@ -491,7 +491,7 @@
    "yes": 18.5,
    "day": -3.5,
    "week": -32.0,
-   "volume": 1403661,
+   "volume": 1403677,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
