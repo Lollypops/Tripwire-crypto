@@ -1,5 +1,5 @@
 {
- "updated": 1796890201,
+ "updated": 1796890502,
  "levels": [
   "green",
   "watch",
@@ -491,7 +491,7 @@
    "yes": 18.5,
    "day": -5.5,
    "week": -38.5,
-   "volume": 1402771,
+   "volume": 1403055,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -524,7 +524,7 @@
    "yes": 1.5,
    "day": -1.2,
    "week": -3.7,
-   "volume": 127633,
+   "volume": 127669,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
