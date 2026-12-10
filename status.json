@@ -1,5 +1,5 @@
 {
- "updated": 1796937002,
+ "updated": 1796937302,
  "levels": [
   "green",
   "watch",
@@ -447,7 +447,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.8,
    "day": 0.0,
-   "week": -1.1,
+   "week": -0.9,
    "volume": 107571,
    "closed": false,
    "disputed": false,
@@ -458,7 +458,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 7.5,
    "day": -1.0,
-   "week": -7.5,
+   "week": -8.0,
    "volume": 29473,
    "closed": false,
    "disputed": false,
