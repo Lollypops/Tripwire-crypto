@@ -1,5 +1,5 @@
 {
- "updated": 1796925602,
+ "updated": 1796925901,
  "levels": [
   "green",
   "watch",
@@ -440,7 +440,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 19.0,
-   "day": -3.0,
+   "day": -2.5,
    "week": -31.5,
    "volume": 1406767,
    "closed": false,
@@ -473,7 +473,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 1.5,
-   "day": -0.8,
+   "day": -0.5,
    "week": -1.2,
    "volume": 129221,
    "closed": false,
