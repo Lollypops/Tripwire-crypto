@@ -1,5 +1,5 @@
 {
- "updated": 1796941802,
+ "updated": 1796942102,
  "levels": [
   "green",
   "watch",
@@ -418,7 +418,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 2.8,
-   "day": -0.1,
+   "day": 0.0,
    "week": -2.8,
    "volume": 948097,
    "closed": false,
@@ -429,7 +429,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 19.5,
-   "day": -2.0,
+   "day": -3.0,
    "week": -27.0,
    "volume": 1407251,
    "closed": false,
@@ -462,7 +462,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 1.6,
-   "day": -0.3,
+   "day": -0.2,
    "week": -0.2,
    "volume": 129346,
    "closed": false,
