@@ -1,5 +1,5 @@
 {
- "updated": 1796862002,
+ "updated": 1796862301,
  "levels": [
   "green",
   "watch",
@@ -491,7 +491,7 @@
    "yes": 19.5,
    "day": -5.0,
    "week": -34.0,
-   "volume": 1375418,
+   "volume": 1377894,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -546,7 +546,7 @@
    "yes": 1.6,
    "day": 0.0,
    "week": 0.2,
-   "volume": 415806,
+   "volume": 415856,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
