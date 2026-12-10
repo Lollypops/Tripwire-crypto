@@ -1,5 +1,5 @@
 {
- "updated": 1796921102,
+ "updated": 1796921401,
  "levels": [
   "green",
   "watch",
@@ -127,7 +127,7 @@
    "world": "Minicrypt"
   },
   "secp256k1": {
-   "level": "watch",
+   "level": "green",
    "note": "",
    "latest": [
     {
@@ -178,7 +178,7 @@
      "link": "https://x.com/nic_carter/status/2128945475562750065"
     }
    ],
-   "world": "Minicrypt"
+   "world": ""
   },
   "hash": {
    "level": "green",
@@ -423,13 +423,6 @@
    "summary": "Fortnow's primer relays the OpenAI/Anthropic joint statement that unreleased models found weaknesses in internet cryptography, the NYT report that the weakness is in elliptic curve protocols, and the NSA's advice to move immediately to post-quantum cryptography. He says private-key protocols and hashes are almost surely unaffected.",
    "link": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
    "t": 1796828736.6595566
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "secp256k1",
-   "summary": "Lindell reads a claimed elliptic-curve attack as covering secp256k1, since it excludes only P-384 and P-521 and names both EdDSA and P-256, and notes that Bitcoin devs are already migrating.",
-   "link": "https://x.com/LindellYehuda/status/2129980376336519251",
-   "t": 1796661929.271133
   }
  ],
  "markets": [
