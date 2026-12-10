@@ -1,5 +1,5 @@
 {
- "updated": 1796941201,
+ "updated": 1796941502,
  "levels": [
   "green",
   "watch",
@@ -328,13 +328,7 @@
      "opus_confidence": null
     }
    ],
-   "research": [
-    {
-     "summary": "An anonymous commenter calling themselves 'John NSA' claims without evidence to be leaking that P = NP and that P includes PSPACE, which reads as a joke or troll comment with no technical substance.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045808"
-    }
-   ],
+   "research": [],
    "world": ""
   },
   "general": {
