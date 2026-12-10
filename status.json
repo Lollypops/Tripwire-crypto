@@ -1,5 +1,5 @@
 {
- "updated": 1796916302,
+ "updated": 1796916601,
  "levels": [
   "green",
   "watch",
@@ -430,13 +430,6 @@
    "summary": "Lindell reads a claimed elliptic-curve attack as covering secp256k1, since it excludes only P-384 and P-521 and names both EdDSA and P-256, and notes that Bitcoin devs are already migrating.",
    "link": "https://x.com/LindellYehuda/status/2129980376336519251",
    "t": 1796661929.271133
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "ECC",
-   "summary": "Lindell tells people to stop speculating and act on the NSA advisory, reading it as an instruction to migrate away from all 256-bit elliptic curves and pairing-based cryptography, while RSA-3072 stays acceptable.",
-   "link": "https://x.com/LindellYehuda/status/2129960343136809074",
-   "t": 1796657138.5435774
   }
  ],
  "markets": [
