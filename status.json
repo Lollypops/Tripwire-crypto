@@ -1,5 +1,5 @@
 {
- "updated": 1796909701,
+ "updated": 1796910002,
  "levels": [
   "green",
   "watch",
@@ -465,13 +465,6 @@
    "summary": "Orlandi says nothing fundamental has changed but AI is pushing the migration from RSA/ECC to post-quantum cryptography to happen faster, citing AI lab timelines moving up to the first half of 2027.",
    "link": "https://x.com/claudiorlandi/status/2129947951099183588",
    "t": 1796654432.5268505
-  },
-  {
-   "expert": "Yehuda Lindell",
-   "card": "ECC",
-   "summary": "Lindell relays reports, backed by an ONCD/NSA/CISA announcement, that OpenAI and Anthropic found impractical but significantly faster classical attacks on some public-key schemes. He urges migrating off 256-bit curves and pairing-based cryptography, and says the findings do not affect NIST's post-quantum standards or RSA-3072.",
-   "link": "https://x.com/LindellYehuda/status/2129931740697305572",
-   "t": 1796650543.3880427
   }
  ],
  "markets": [
@@ -491,7 +484,7 @@
    "yes": 18.5,
    "day": -3.5,
    "week": -32.0,
-   "volume": 1403870,
+   "volume": 1403949,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
