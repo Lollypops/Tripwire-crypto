@@ -1,5 +1,5 @@
 {
- "updated": 1796870401,
+ "updated": 1796870701,
  "levels": [
   "green",
   "watch",
@@ -480,7 +480,7 @@
    "yes": 2.8,
    "day": -0.1,
    "week": -2.9,
-   "volume": 947546,
+   "volume": 947842,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -565,6 +565,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Hybrid Post Quantum Onion Routing for Lightning Network",
+   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1796866598.0
+  },
   {
    "title": "Delving Bitcoin: Simply Modernized Bitcoin Cryptography",
    "url": "https://delvingbitcoin.org/t/simply-modernized-bitcoin-cryptography/3459",
@@ -676,14 +684,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796371995.0
-  },
-  {
-   "title": "Delving Bitcoin: Joint statement on post-quantum signature prioritization",
-   "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796329344.0
   }
  ]
 }
