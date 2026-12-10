@@ -1,5 +1,5 @@
 {
- "updated": 1796913602,
+ "updated": 1796913901,
  "levels": [
   "green",
   "watch",
@@ -235,7 +235,7 @@
    "world": ""
   },
   "lattice": {
-   "level": "amber",
+   "level": "green",
    "note": "",
    "latest": [
     {
@@ -291,7 +291,7 @@
      "link": "https://scottaaronson.blog/?p=10454#comment-2046152"
     }
    ],
-   "world": "Minicrypt"
+   "world": ""
   },
   "PvsNP": {
    "level": "green",
@@ -437,34 +437,6 @@
    "summary": "Lindell tells people to stop speculating and act on the NSA advisory, reading it as an instruction to migrate away from all 256-bit elliptic curves and pairing-based cryptography, while RSA-3072 stays acceptable.",
    "link": "https://x.com/LindellYehuda/status/2129960343136809074",
    "t": 1796657138.5435774
-  },
-  {
-   "expert": "Claudio Orlandi",
-   "card": "lattice",
-   "summary": "Tracked expert Claudio Orlandi says that, after reading Anthropic's papers, they describe a quasipolynomial-time quantum algorithm for some structured lattice problems underlying PQC standards, which he calls a big deal.",
-   "link": "https://x.com/claudiorlandi/status/2129947941448348146",
-   "t": 1796654462.8618057
-  },
-  {
-   "expert": "Claudio Orlandi",
-   "card": "general",
-   "summary": "Orlandi says a new attack is far slower than known attacks at real-world parameters because of galactic constants, then speculates the NSA might hold an undisclosed total break.",
-   "link": "https://x.com/claudiorlandi/status/2129947943914684552",
-   "t": 1796654448.0639193
-  },
-  {
-   "expert": "Claudio Orlandi",
-   "card": "general",
-   "summary": "Claudio Orlandi relays that OpenAI and Anthropic each said they used unreleased models to find weaknesses in the maths behind internet cryptography, separate from the lattice papers, and ties this to the NSA and big tech urging faster PQC migration.",
-   "link": "https://x.com/claudiorlandi/status/2129947946208928146",
-   "t": 1796654439.2616243
-  },
-  {
-   "expert": "Claudio Orlandi",
-   "card": "general",
-   "summary": "Orlandi says nothing fundamental has changed but AI is pushing the migration from RSA/ECC to post-quantum cryptography to happen faster, citing AI lab timelines moving up to the first half of 2027.",
-   "link": "https://x.com/claudiorlandi/status/2129947951099183588",
-   "t": 1796654432.5268505
   }
  ],
  "markets": [
