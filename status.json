@@ -1,5 +1,5 @@
 {
- "updated": 1796913002,
+ "updated": 1796913301,
  "levels": [
   "green",
   "watch",
@@ -239,6 +239,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A paper speeds up the claw-search attack on the endomorphism ring problem, which underlies SQIsign, a post-quantum isogeny scheme. It cuts estimated list-construction cost by about 3.6 to 9.4 bits at NIST level I, but the authors say this is not a full break and a complete security assessment is still needed.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3138",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper proposes a two-stage algebraic attack on LWE that improves complexity estimates over earlier Gr\u00f6bner-basis results for Kyber with limited samples, but it does not claim a practical break.",
      "level": "rumour",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -265,16 +272,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3163",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper improves the verification efficiency and signature size of SQIsignHD, an isogeny-based post-quantum signature scheme, and does not claim any break of a tracked assumption.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/2906",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A paper speeds up the claw-search attack on the endomorphism ring problem, which underlies SQIsign, a post-quantum isogeny scheme. It cuts estimated list-construction cost by about 3.6 to 9.4 bits at NIST level I, but the authors say this is not a full break and a complete security assessment is still needed.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3138"
+    },
     {
      "summary": "An ePrint paper proposes a two-stage algebraic attack on LWE that improves complexity estimates over earlier Gr\u00f6bner-basis results for Kyber with limited samples, but it does not claim a practical break.",
      "level": "rumour",
@@ -284,11 +289,6 @@
      "summary": "Commenter Chris Peikert corrects Scott Aaronson: Anthropic reported only an asymptotic improvement on related problems like Module-LWE, not a weakness in the NIST post-quantum standards.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046152"
-    },
-    {
-     "summary": "An ePrint paper gives asymptotically faster polynomial-memory combinatorial attacks on small max-norm LWE (including Kyber/Dilithium secret distributions) and a slight improvement for subset-sum, but these are theoretical exponent improvements with no claimed break of practical parameters.",
-     "level": "rumour",
-     "link": "https://eprint.iacr.org/2026/1720"
     }
    ],
    "world": "Minicrypt"
@@ -482,7 +482,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 18.5,
-   "day": -3.5,
+   "day": -4.0,
    "week": -32.0,
    "volume": 1404035,
    "closed": false,
