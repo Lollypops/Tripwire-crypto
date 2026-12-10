@@ -1,5 +1,5 @@
 {
- "updated": 1796871302,
+ "updated": 1796871601,
  "levels": [
   "green",
   "watch",
@@ -239,6 +239,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper proposes a two-stage algebraic attack on LWE that improves complexity estimates over earlier Gr\u00f6bner-basis results for Kyber with limited samples, but it does not claim a practical break.",
+     "level": "rumour",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/688",
+     "opus_confidence": null
+    },
+    {
      "summary": "Bernstein's blog post title and tags suggest commentary on how lattice cryptography's security claims differ from reality (module structure, worst-case reductions, asymptotics), with no reported break or new attack.",
      "level": "none",
      "source": "Daniel J. Bernstein",
@@ -265,16 +272,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/2906",
      "opus_confidence": null
-    },
-    {
-     "summary": "Commenter Chris Peikert corrects Scott Aaronson: Anthropic reported only an asymptotic improvement on related problems like Module-LWE, not a weakness in the NIST post-quantum standards.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046152",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper proposes a two-stage algebraic attack on LWE that improves complexity estimates over earlier Gr\u00f6bner-basis results for Kyber with limited samples, but it does not claim a practical break.",
+     "level": "rumour",
+     "link": "https://eprint.iacr.org/2026/688"
+    },
     {
      "summary": "Commenter Chris Peikert corrects Scott Aaronson: Anthropic reported only an asymptotic improvement on related problems like Module-LWE, not a weakness in the NIST post-quantum standards.",
      "level": "claimed",
@@ -284,11 +289,6 @@
      "summary": "An ePrint paper gives asymptotically faster polynomial-memory combinatorial attacks on small max-norm LWE (including Kyber/Dilithium secret distributions) and a slight improvement for subset-sum, but these are theoretical exponent improvements with no claimed break of practical parameters.",
      "level": "rumour",
      "link": "https://eprint.iacr.org/2026/1720"
-    },
-    {
-     "summary": "Nic Carter rebuts a claim that lattice cryptography is weak, saying the cited Anthropic result would need an impossible 2^1000 quantum operations and that there is no meaningful acknowledged lattice risk, while noting Bitcoin's hash-based signature migration is challenging.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2129767714688238040"
     }
    ],
    "world": "Minicrypt"
@@ -488,9 +488,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 18.0,
-   "day": -5.5,
-   "week": -35.5,
+   "yes": 17.5,
+   "day": -6.0,
+   "week": -36.0,
    "volume": 1399616,
    "closed": false,
    "disputed": true,
