@@ -1,5 +1,5 @@
 {
- "updated": 1797015001,
+ "updated": 1797015302,
  "levels": [
   "green",
   "watch",
@@ -501,6 +501,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Draft BIP: SegWit v3 512-bit Curve Upgrade \u2014 \"The Big Beautiful Curve\" (Finney-512)",
+   "url": "https://delvingbitcoin.org/t/draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512/3557",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797011434.0
+  },
+  {
    "title": "Delving Bitcoin: QuHash: An efficient hash-based UTXO commitment",
    "url": "https://delvingbitcoin.org/t/quhash-an-efficient-hash-based-utxo-commitment/3544",
    "status": "discussion",
@@ -611,14 +619,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796431328.0
-  },
-  {
-   "title": "bip-0360.mediawiki: bip360: qualify witness size comparisons",
-   "url": "https://github.com/bitcoin/bips/commit/e635387272fa381567967078a850d47a7e37d6ba",
-   "status": "commit",
-   "kind": "BIP text change",
-   "what": "new",
-   "t": 1796413404.0
   }
  ]
 }
