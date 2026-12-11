@@ -44,8 +44,8 @@
   #ai .cap{color:#8a8f98;font-size:13px}
   #ai ol{padding-left:20px;margin:12px 0}
   #ai li{margin:6px 0}
-  #tab-exposure ol{padding-left:20px;margin:12px 0} #tab-exposure li{margin:8px 0}
-  #tab-exposure .cap{color:#8a8f98;font-size:13px}
+  #money ol{padding-left:20px;margin:12px 0} #money li{margin:8px 0}
+  #money .cap{color:#8a8f98;font-size:13px}
   table.cmp{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
   table.cmp td,table.cmp th{border-bottom:1px solid #2a2e37;padding:10px 8px;text-align:left;vertical-align:top}
   table.cmp td:first-child{font-weight:700;white-space:nowrap}
@@ -147,6 +147,16 @@
   .fold>summary::after{content:"\25BE"}
   .fold[open]>summary::after{content:"\25B4"}
   .foldbody{margin-top:14px}
+  details.more{margin:4px 0 14px}
+  details.more>summary{display:inline-block;list-style:none;cursor:pointer;color:#8fb4e8;font-size:15px;padding:2px 0}
+  details.more>summary::-webkit-details-marker{display:none}
+  details.more>summary::after{content:" \25BE"}
+  details.more[open]>summary::after{content:" \25B4"}
+  details.more>summary:hover{color:#fff}
+  figure.frame{margin:12px 0 20px;background:#0c0e12;border:1px solid #2a2e37;border-radius:16px;padding:10px;box-shadow:0 2px 14px rgba(0,0,0,.35)}
+  figure.frame img{display:block;width:100%;height:auto;border-radius:10px;filter:brightness(.82) saturate(.8);transition:filter .2s}
+  figure.frame a:hover img,figure.frame a:focus img{filter:none}
+  figure.frame figcaption{margin:8px 4px 0;color:#8a8f98;font-size:13px}
   .eli5{border-left:6px solid #3b5c8f;background:#171a21;border-radius:12px;padding:14px 16px;margin:14px 0}
   .eli5 p{margin:0 0 8px}
 </style>
@@ -158,8 +168,7 @@
   <a href="#today" data-tab="today"><span class="ndot" id="ndot"></span><span class="nl">Is it safe today?</span><span class="ns">Today</span></a>
   <a href="#bitcoin" data-tab="bitcoin"><span class="nl">Breaking Bitcoin</span><span class="ns">Bitcoin</span></a>
   <a href="#others" data-tab="others"><span class="nl">Breaking everything else</span><span class="ns">Others</span></a>
-  <a href="#break" data-tab="break"><span class="nl">What could break?</span><span class="ns">Break?</span></a>
-  <a href="#exposure" data-tab="exposure"><span class="nl">Where is my money exposed?</span><span class="ns">Money</span></a>
+  <a href="#break" data-tab="break"><span class="nl">Broken</span><span class="ns">Broken</span></a>
   <a href="#links" data-tab="links"><span class="nl">Links and about</span><span class="ns">Info</span></a>
 </nav>
 
@@ -239,10 +248,14 @@
 <div class="tabp" id="tab-bitcoin" data-tab="bitcoin" hidden>
 <section id="pq" style="padding:16px 0 24px">
   <h2>Breaking Bitcoin: two ways it could break, one way out</h2>
-  <p class="sub">Bitcoin's signatures rest on an elliptic curve (secp256k1). Two different things could break it: <b>new maths</b>, found faster with AI, or a <b>quantum computer</b> running Shor's algorithm. They differ in who, how fast and how much warning we get, but they lead to the same migration path and the same fight over old coins. Nobody has broken the curve yet. The map below is the structure of this tab. These are schedules and scenarios, not forecasts of when anything breaks. Other blockchains and the banks are on <a href="#others">Breaking everything else</a>.</p>
-  <figure style="margin:12px 0 20px" id="pq-map">
-    <img src="breakpaths.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Map of Bitcoin's break paths as of December 2026. Left, in amber, a maths break driven by AI: frontier AI labs, new number theory, weeks to months of warning, hits secp256k1 and maybe P-521, spares SHA-256 hash signatures, and exposed public keys are drained fast. Right, in cyan, a quantum break: nation-state labs running Shor's algorithm, years of warning, hits all elliptic curves, spares SHA-256, and exposed keys are drained over time. Centre, the shared migration path: joint statement in December, BIPs due late January 2027, a new bc1z address that shows only a Merkle root, two spending leaves (P-521 curve and SHRINCS hash signatures), a built-in canary point, optional double-bagging with an old-curve signature, and target activation mid-2027. Bottom, the old coins decision for about 2 to 3 million BTC including Satoshi's: do nothing, freeze under BIP-361, freeze and give to miners, freeze with recovery, or the Hourglass one-output-per-block limit. Exchanges may taint stolen coins anyway. OG Bitcoiners argue property rights and no freeze; institutions argue protect the price and freeze. A separate red box: a SHA-256 break breaks mining and hash signatures, with no safe harbour. Signals to watch: canary point moves, 2009 coins move, exchange cold wallets migrate, HashSmash frontier jumps.">
-    <figcaption class="cap">Break-paths map, December 2026. It mixes our own reasoning with unverified claims about the proposals; the panels below say which is which.</figcaption>
+  <p class="sub">Two things could break Bitcoin's signatures: <b>new maths found with AI</b>, or a <b>quantum computer</b>. Both lead to the same way out. Nobody has broken it yet.</p>
+  <details class="more">
+    <summary>Read more</summary>
+    <p class="sub">Bitcoin's signatures rest on an elliptic curve (secp256k1). The two threats differ in who, how fast and how much warning we get, but they lead to the same migration path and the same fight over old coins. The map below is the structure of this tab. These are schedules and scenarios, not forecasts of when anything breaks. Other blockchains and the banks are on <a href="#others">Breaking everything else</a>.</p>
+  </details>
+  <figure class="frame" id="pq-map">
+    <a href="breakpaths.webp" target="_blank" rel="noopener" title="Open the map full size"><img src="breakpaths.webp" loading="lazy" width="1599" height="899" alt="Map of Bitcoin's break paths as of December 2026. Left, in amber, a maths break driven by AI: frontier AI labs, new number theory, weeks to months of warning, hits secp256k1 and maybe P-521, spares SHA-256 hash signatures, and exposed public keys are drained fast. Right, in cyan, a quantum break: nation-state labs running Shor's algorithm, years of warning, hits all elliptic curves, spares SHA-256, and exposed keys are drained over time. Centre, the shared migration path: joint statement in December, BIPs due late January 2027, a new bc1z address that shows only a Merkle root, two spending leaves (P-521 curve and SHRINCS hash signatures), a built-in canary point, optional double-bagging with an old-curve signature, and target activation mid-2027. Bottom, the old coins decision for about 2 to 3 million BTC including Satoshi's: do nothing, freeze under BIP-361, freeze and give to miners, freeze with recovery, or the Hourglass one-output-per-block limit. Exchanges may taint stolen coins anyway. OG Bitcoiners argue property rights and no freeze; institutions argue protect the price and freeze. A separate red box: a SHA-256 break breaks mining and hash signatures, with no safe harbour. Signals to watch: canary point moves, 2009 coins move, exchange cold wallets migrate, HashSmash frontier jumps."></a>
+    <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels below say which is which.</figcaption>
   </figure>
 
 <details class="panel" id="pq-feed">
@@ -331,7 +344,7 @@
   </ul>
   </div>
 </details>
-  <p class="sub" style="margin-top:28px">What individual cryptographers have said about quantum and classical attacks on Bitcoin's curve is under <a href="#voices">Could break</a>. How banks and crypto compare is under <a href="#tradfi">Exposure</a>. Betting odds on quantum questions are in <a href="#markets">the betting markets panel</a> on Today.</p>
+  <p class="sub" style="margin-top:28px">What individual cryptographers have said about quantum and classical attacks on Bitcoin's curve is under <a href="#voices">Broken</a>. How banks and crypto compare is under <a href="#tradfi">Broken</a>. Betting odds on quantum questions are in <a href="#markets">the betting markets panel</a> on Today.</p>
 </section>
 </div>
 
@@ -375,16 +388,24 @@
   <p class="sub"><span class="badge b-claim">Unverified claim</span> For current targets across ten chains, see the <a href="https://pqi.fyi/#roadmaps" target="_blank" rel="noopener">Post-Quantum Index roadmaps</a>. As of 8 December 2026 it lists Solana aiming for 31 March 2027, Zcash for the first quarter to late 2027 and Ethereum for 2027 to 2029. Bitcoin has no target; developers aim to have drafts written by January 2027. Only NEAR has post-quantum signatures live on mainnet. <b>Our note:</b> this is an independent index, and we have not checked each date against the networks' own announcements.</p>
   </div>
 </details>
-  <p class="sub" style="margin-top:28px">Which kinds of maths could fail, and what that would mean, is under <a href="#break">What could break?</a>. How banks and crypto compare is under <a href="#tradfi">Exposure</a>.</p>
+  <p class="sub" style="margin-top:28px">Which kinds of maths could fail, and what that would mean, is under <a href="#break">Broken</a>. How banks and crypto compare is under <a href="#tradfi">Broken</a>.</p>
 </section>
 </div>
 
 <div class="tabp" id="tab-break" data-tab="break" hidden>
 <section id="breaktab" style="padding:16px 0 4px">
-  <h2>What could break?</h2>
-  <p class="sub">The maths under online money rests on assumptions nobody has proved. These sections cover what could give way, how far attacks have got, what experts say, and what would make us change our view.</p>
+  <h2>Broken: what could give way, and where your money is exposed</h2>
+  <p class="sub">The maths under online money rests on assumptions nobody has proved. This tab covers what could give way, how close attacks have got, and what a break would mean for crypto and for banks. Nothing here says the maths is broken today: the live status is on <a href="#today">Today</a>.</p>
+  <div class="explore"><span class="sub small">Jump to:</span>
+    <a class="chip" href="#g-maths">The maths</a>
+    <a class="chip" href="#g-attacks">Attacks and evidence</a>
+    <a class="chip" href="#tradfi">Where your money is exposed</a>
+    <a class="chip" href="#g-theft">How money gets stolen</a>
+  </div>
 </section>
 
+  <h3 id="g-maths" style="font-size:22px;margin:36px 0 4px;color:#fff">The maths: what could give way</h3>
+  <p class="sub">Which assumptions could fail, and which kinds of cryptography would survive.</p>
 <details class="panel" id="worlds">
   <summary><span class="ptitle">Which crypto world do we live in?</span><span class="pmeta">Five possible worlds, from worst to best for cryptography</span></summary>
   <div class="pbody">
@@ -468,7 +489,8 @@
   </div>
 </details>
 
-
+  <h3 id="g-attacks" style="font-size:22px;margin:36px 0 4px;color:#fff">Attacks and evidence: how close is anyone?</h3>
+  <p class="sub">How AI and researchers are pushing on the maths, what experts say, and what would make us change our view.</p>
 <details class="panel" id="ai">
   <summary><span class="ptitle">How AI hacking risk may play out for crypto</span><span class="pmeta">One view: crypto is hit first, then hardens faster than traditional finance</span></summary>
   <div class="pbody">
@@ -513,7 +535,6 @@
   <p class="cap"><span class="badge b-own">Our hypothesis</span> Our own conceptual redraw of an idea from Delphi Digital's Figure 25. Not measured data and not a forecast: the shape, not the level, is the claim, and the timing of the crossover is uncertain.</p>
   </div>
 </details>
-
 <details class="panel" id="voices">
   <summary><span class="ptitle">What cryptographers have said about breaking Bitcoin's curve</span><span class="pmeta">Seven members of the Cryptography Incident Review Group on classical, AI and quantum attacks</span></summary>
   <div class="pbody">
@@ -532,7 +553,6 @@
   <p class="cap">Source: a graphic shared in a post by @ercwl on X, 29 November 2026 (<a href="https://x.com/ercwl/status/2127101184595087754" target="_blank" rel="noopener">link</a>), compiled from members' own public statements between December 2025 and November 2026. The graphic says CIRG has published no group position. We could not read the original post ourselves, we have not checked each statement against its source, and the odds are the members' own rough views, not measurements. Not advice.</p>
   </div>
 </details>
-
 <details class="panel" id="hashsmash">
   <summary><span class="ptitle">HashSmash: how far AI has pushed attacks on hashes</span><span class="pmeta">The best public attack on SHA-256 reaches 40 of its 64 rounds</span></summary>
   <div class="pbody">
@@ -555,7 +575,6 @@
   <p class="cap">Sources: <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">the HashSmash board</a>, read on 29 November 2026; <a href="https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html" target="_blank" rel="noopener">EternaX write-up</a> by one of the filers, 21 October 2026, which is a secondary source we could not check against the competition board; <a href="https://asic.tools/en/news/hashsmash-ai-cryptanalysis-sha256-public-competition/" target="_blank" rel="noopener">asic.tools report on the launch</a>. The board shows rounds rather than steps, and we have treated them as the same count. Not advice.</p>
   </div>
 </details>
-
 <details class="panel" id="thresholds">
   <summary><span class="ptitle">What would change our assessment</span><span class="pmeta">The evidence we need before a card changes colour</span></summary>
   <div class="pbody">
@@ -580,14 +599,12 @@
   <p class="sub">The rated levels are the standard strength estimates for these key sizes. Quantum computers are tracked separately, on the <a href="#pq">Breaking Bitcoin</a> and <a href="#pq-others">Breaking everything else</a> tabs. Amber needs a post judged credible or alarmed, and amber-high needs two different people within a day. Both last three days. Both come from automated reading, which can misjudge. Red is always set by hand.</p>
   </div>
 </details>
-</div>
 
-<div class="tabp" id="tab-exposure" data-tab="exposure" hidden>
-<section id="tradfi" style="padding:16px 0 4px">
-  <h2>Crypto versus the banking system (SWIFT)</h2>
-  <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. This is a rough comparison, not a ranking.</p>
+<div id="money">
+<section id="tradfi" style="padding:0">
+  <h3 style="font-size:22px;margin:36px 0 4px;color:#fff">Where your money is exposed</h3>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. Crypto against the banking system (SWIFT): a rough comparison, not a ranking.</p>
 </section>
-
 <details class="panel" id="tf-side-by-side">
   <summary><span class="ptitle">Side by side</span><span class="pmeta">What moves, what proves a payment is real, and who can step in</span></summary>
   <div class="pbody">
@@ -624,6 +641,36 @@
   </figure>
   </div>
 </details>
+<details class="panel" id="tf-who-holds-your-assets">
+  <summary><span class="ptitle">Who holds your assets</span><span class="pmeta">Shares held through a broker compared with Bitcoin in your own keys</span></summary>
+  <div class="pbody">
+  <p class="sub">Custody is a different question from payments. This compares ordinary US-listed stocks held through a broker ("street name") with Bitcoin held with your own keys. It is not a comparison of returns.</p>
+  <table class="cmp">
+    <tr><th></th><th>Brokerage stocks</th><th>Self-custodied Bitcoin</th></tr>
+    <tr><td>What you hold</td><td>Legal ownership of the shares, held via your broker and recorded at the depository.</td><td>The private keys that can spend the coins. Legal treatment varies by country.</td></tr>
+    <tr><td>Source of truth</td><td>Private ledgers kept by the broker, clearing firm and depository.</td><td>A public ledger kept by thousands of nodes.</td></tr>
+    <tr><td>Checking your holdings</td><td>You ask the institution.</td><td>You can check on your own node, or rely on a service you use.</td></tr>
+    <tr><td>Who you depend on</td><td>Brokers, clearing firms and depositories.</td><td>No custodian, but your wallet software, hardware, key generation and backups.</td></tr>
+    <tr><td>Moving assets</td><td>Intermediaries process your instruction, and errors can often be corrected.</td><td>You broadcast a signed transaction without approval. A mistake, such as a wrong address, is final.</td></tr>
+    <tr><td>Freezes and restrictions</td><td>Institutions and regulators can freeze accounts and halt trading.</td><td>No one can freeze coins in your own wallet at the protocol level. Exchanges and issuers can freeze what they hold.</td></tr>
+    <tr><td>If you lose access</td><td>Identity checks restore the account, and the institution rebuilds records if needed.</td><td>A backup restores access. With no keys and no backup, the coins are gone for good.</td></tr>
+    <tr><td>Theft and loss</td><td>Regulation and conditional insurance may cover some losses.</td><td>No protocol insurance, and no one can reverse a theft.</td></tr>
+    <tr><td>Cyberattack</td><td>A compromised institution can affect many customers at once.</td><td>Stolen keys affect one wallet. A flaw in shared software or weak key generation can affect many, and a flaw in the maths would affect all.</td></tr>
+    <tr><td>If the maths breaks</td><td>Ownership rests on institutional records and law, so systems can be upgraded and records restored.</td><td>Coins with exposed public keys can be taken, fast and final. The fix needs the whole network to agree.</td></tr>
+    <tr><td>Physical safety</td><td>Holding stocks does not depend on you keeping a secret.</td><td>Holding keys can make you a target for coercion.</td></tr>
+    <tr><td>Inheritance</td><td>An established legal process through the estate and the broker.</td><td>Needs a plan your family can actually carry out. Without one, the coins can be lost.</td></tr>
+    <tr><td>Availability</td><td>Depends on the broker's systems and market hours.</td><td>The network runs continuously. Your access depends on your keys and devices.</td></tr>
+    <tr><td>Enforcement</td><td>Courts and regulators enforce your rights.</td><td>The network's rules enforce spending authority. Legal recourse is limited.</td></tr>
+  </table>
+  <p><b>In short:</b> stocks give legally protected ownership through intermediaries you have to trust. Bitcoin gives control without intermediaries, with all the responsibility and little recourse.</p>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own summary, rewritten and extended from a comparison graphic shared with us. Simplified, US-centric for stocks, and not advice.</p>
+  <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in, but that strength only holds while the money is still reachable. Once it has crossed a border or been cashed out, the bank system's fraud is as final as crypto's.</p>
+  <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft; FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
+  </div>
+</details>
+
+  <h3 id="g-theft" style="font-size:22px;margin:36px 0 4px;color:#fff">How money actually gets stolen</h3>
+  <p class="sub">Most real losses come through systems and people, not broken maths. Where the risk sits and where theft becomes final.</p>
 <details class="panel" id="tf-where-the-real-risk-probably-s">
   <summary><span class="ptitle">Where the real risk probably sits</span><span class="pmeta">Past SWIFT thefts came through banks&#x27; own systems, not broken maths</span></summary>
   <div class="pbody">
@@ -698,33 +745,7 @@
   <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own simplified framing. Real systems are mixtures, and where each one sits is a judgement.</p>
   </div>
 </details>
-<details class="panel" id="tf-who-holds-your-assets">
-  <summary><span class="ptitle">Who holds your assets</span><span class="pmeta">Shares held through a broker compared with Bitcoin in your own keys</span></summary>
-  <div class="pbody">
-  <p class="sub">Custody is a different question from payments. This compares ordinary US-listed stocks held through a broker ("street name") with Bitcoin held with your own keys. It is not a comparison of returns.</p>
-  <table class="cmp">
-    <tr><th></th><th>Brokerage stocks</th><th>Self-custodied Bitcoin</th></tr>
-    <tr><td>What you hold</td><td>Legal ownership of the shares, held via your broker and recorded at the depository.</td><td>The private keys that can spend the coins. Legal treatment varies by country.</td></tr>
-    <tr><td>Source of truth</td><td>Private ledgers kept by the broker, clearing firm and depository.</td><td>A public ledger kept by thousands of nodes.</td></tr>
-    <tr><td>Checking your holdings</td><td>You ask the institution.</td><td>You can check on your own node, or rely on a service you use.</td></tr>
-    <tr><td>Who you depend on</td><td>Brokers, clearing firms and depositories.</td><td>No custodian, but your wallet software, hardware, key generation and backups.</td></tr>
-    <tr><td>Moving assets</td><td>Intermediaries process your instruction, and errors can often be corrected.</td><td>You broadcast a signed transaction without approval. A mistake, such as a wrong address, is final.</td></tr>
-    <tr><td>Freezes and restrictions</td><td>Institutions and regulators can freeze accounts and halt trading.</td><td>No one can freeze coins in your own wallet at the protocol level. Exchanges and issuers can freeze what they hold.</td></tr>
-    <tr><td>If you lose access</td><td>Identity checks restore the account, and the institution rebuilds records if needed.</td><td>A backup restores access. With no keys and no backup, the coins are gone for good.</td></tr>
-    <tr><td>Theft and loss</td><td>Regulation and conditional insurance may cover some losses.</td><td>No protocol insurance, and no one can reverse a theft.</td></tr>
-    <tr><td>Cyberattack</td><td>A compromised institution can affect many customers at once.</td><td>Stolen keys affect one wallet. A flaw in shared software or weak key generation can affect many, and a flaw in the maths would affect all.</td></tr>
-    <tr><td>If the maths breaks</td><td>Ownership rests on institutional records and law, so systems can be upgraded and records restored.</td><td>Coins with exposed public keys can be taken, fast and final. The fix needs the whole network to agree.</td></tr>
-    <tr><td>Physical safety</td><td>Holding stocks does not depend on you keeping a secret.</td><td>Holding keys can make you a target for coercion.</td></tr>
-    <tr><td>Inheritance</td><td>An established legal process through the estate and the broker.</td><td>Needs a plan your family can actually carry out. Without one, the coins can be lost.</td></tr>
-    <tr><td>Availability</td><td>Depends on the broker's systems and market hours.</td><td>The network runs continuously. Your access depends on your keys and devices.</td></tr>
-    <tr><td>Enforcement</td><td>Courts and regulators enforce your rights.</td><td>The network's rules enforce spending authority. Legal recourse is limited.</td></tr>
-  </table>
-  <p><b>In short:</b> stocks give legally protected ownership through intermediaries you have to trust. Bitcoin gives control without intermediaries, with all the responsibility and little recourse.</p>
-  <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own summary, rewritten and extended from a comparison graphic shared with us. Simplified, US-centric for stocks, and not advice.</p>
-  <p>Takeaway: crypto's weakness is that a break is fast and final. The bank system's weakness is that it is old, spread across many endpoints, and slow to upgrade. Its strength is hardware, closed access, and people who can step in, but that strength only holds while the money is still reachable. Once it has crossed a border or been cashed out, the bank system's fraud is as final as crypto's.</p>
-  <p class="cap">Sources: SWIFT Customer Security Controls Framework v2026; Federal Reserve note on cyber risk and financial stability; IMF, FSB and ESRB cyber-risk papers; Ledger and EU CERT work on hardware security modules; Bangladesh Bank v. RCBC (NY Appellate Division, 2024); Keyfactor, "Post-Quantum Readiness: The Timeline Is Now Written Down" (schedule); SWIFT Customer Security Programme documents; incident analyses of the 2016 Bangladesh Bank theft; FS-ISAC and industry reports on AI-generated fraud (2026). Secondary reports, not verified against SWIFT directly. Not advice.</p>
-  </div>
-</details>
+</div>
 </div>
 
 <div class="tabp" id="tab-links" data-tab="links" hidden>
@@ -950,8 +971,8 @@ load(); setInterval(load, 60000);
 (function(){
   // Tabs: one panel at a time. The address bar shows the tab (#bitcoin), so links can be shared.
   // Old section links (#pq, #tradfi, #worlds...) open the tab that holds them and scroll there.
-  const TABS = ["today", "bitcoin", "others", "break", "exposure", "links"];
-  const ALIAS = {live: "today", quantum: "bitcoin"};  // #quantum was the old Post-quantum tab
+  const TABS = ["today", "bitcoin", "others", "break", "links"];
+  const ALIAS = {live: "today", quantum: "bitcoin", exposure: "break"};  // old tabs: #quantum (Post-quantum), #exposure (merged into Broken)
   function show(hash, fromClick){
     let id = (hash || "").replace(/^#/, ""); id = ALIAS[id] || id;
     let tab = TABS.includes(id) ? id : null, target = null;
