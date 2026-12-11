@@ -1,5 +1,5 @@
 {
- "updated": 1796958301,
+ "updated": 1796958602,
  "levels": [
   "green",
   "watch",
@@ -419,7 +419,7 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 2.9,
    "day": 0.0,
-   "week": -2.7,
+   "week": -2.8,
    "volume": 948187,
    "closed": false,
    "disputed": false,
@@ -430,7 +430,7 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 19.5,
    "day": 2.0,
-   "week": -24.0,
+   "week": -26.5,
    "volume": 1407512,
    "closed": false,
    "disputed": true,
@@ -474,7 +474,7 @@
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.6,
    "day": 0.0,
-   "week": -0.3,
+   "week": -0.2,
    "volume": 206815,
    "closed": false,
    "disputed": false,
