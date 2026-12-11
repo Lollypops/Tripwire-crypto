@@ -1,5 +1,5 @@
 {
- "updated": 1796990701,
+ "updated": 1796991002,
  "levels": [
   "green",
   "watch",
@@ -53,11 +53,6 @@
      "summary": "The author quotes Martin Shkreli saying P=BQP would break RSA, with no verifiable evidence of an actual proof or break, and the 'it's so over' reaction reads as meme-style hyperbole.",
      "level": "rumour",
      "link": "https://x.com/rynorhn/status/2128949058609774710"
-    },
-    {
-     "summary": "A commenter speculates, from a secondhand claim that the Cloudflare CEO said RSA is 'currently' impacted, that AI has found a classical break of RSA (factoring in P, BPP=BQP or P=NP) that a nation state may be exploiting, but offers no evidence.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045825"
     }
    ],
    "world": ""
@@ -430,7 +425,7 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 17.0,
    "day": -1.5,
-   "week": -29.5,
+   "week": -31.5,
    "volume": 1414117,
    "closed": false,
    "disputed": true,
@@ -441,7 +436,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.8,
    "day": 0.0,
-   "week": -0.2,
+   "week": -0.1,
    "volume": 107571,
    "closed": false,
    "disputed": false,
@@ -474,7 +469,7 @@
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.0,
    "day": -0.6,
-   "week": -0.7,
+   "week": -0.3,
    "volume": 206815,
    "closed": false,
    "disputed": false,
@@ -495,7 +490,7 @@
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 15.5,
-   "day": -0.5,
+   "day": 0.0,
    "week": -1.0,
    "volume": 340910,
    "closed": false,
