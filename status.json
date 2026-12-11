@@ -1,5 +1,5 @@
 {
- "updated": 1797023401,
+ "updated": 1797023701,
  "levels": [
   "green",
   "watch",
@@ -414,7 +414,7 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 21.0,
    "day": 1.5,
-   "week": -18.5,
+   "week": -19.5,
    "volume": 1424355,
    "closed": false,
    "disputed": true,
@@ -447,7 +447,7 @@
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 0.5,
    "day": -1.1,
-   "week": -2.1,
+   "week": -2.8,
    "volume": 173802,
    "closed": false,
    "disputed": false,
@@ -469,7 +469,7 @@
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 0.9,
    "day": -0.4,
-   "week": -1.4,
+   "week": -0.9,
    "volume": 427338,
    "closed": false,
    "disputed": false,
