@@ -1,5 +1,5 @@
 {
- "updated": 1797024901,
+ "updated": 1797025202,
  "levels": [
   "green",
   "watch",
@@ -470,7 +470,7 @@
    "yes": 0.9,
    "day": -0.4,
    "week": -0.9,
-   "volume": 427338,
+   "volume": 427438,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
