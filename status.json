@@ -1,5 +1,5 @@
 {
- "updated": 1796996701,
+ "updated": 1796997002,
  "levels": [
   "green",
   "watch",
@@ -501,6 +501,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: QuHash: An efficient hash-based UTXO commitment",
+   "url": "https://delvingbitcoin.org/t/quhash-an-efficient-hash-based-utxo-commitment/3544",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1796992913.0
+  },
+  {
    "title": "Delving Bitcoin: Why users won\u2019t migrate from secp256k1",
    "url": "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514",
    "status": "discussion",
@@ -611,14 +619,6 @@
    "kind": "BIP text change",
    "what": "new",
    "t": 1796413404.0
-  },
-  {
-   "title": "bip-0360.mediawiki: bip360: restore depth-zero Script execution",
-   "url": "https://github.com/bitcoin/bips/commit/19fd0174b11aaaf31b724c9ba3e5d5a026d4c2ad",
-   "status": "commit",
-   "kind": "BIP text change",
-   "what": "new",
-   "t": 1796412977.0
   }
  ]
 }
