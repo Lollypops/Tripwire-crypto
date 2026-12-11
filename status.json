@@ -1,5 +1,5 @@
 {
- "updated": 1797027901,
+ "updated": 1797028202,
  "levels": [
   "green",
   "watch",
@@ -490,6 +490,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Hashcover and beyond: a three-tier path with SHRINCS, bigger curves, and tripwires",
+   "url": "https://delvingbitcoin.org/t/hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires/3567",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797024207.0
+  },
+  {
    "title": "Delving Bitcoin: Draft BIP: SegWit v3 512-bit Curve Upgrade \u2014 \"The Big Beautiful Curve\" (Finney-512)",
    "url": "https://delvingbitcoin.org/t/draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512/3557",
    "status": "discussion",
@@ -600,14 +608,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796491243.0
-  },
-  {
-   "title": "Delving Bitcoin: After the joint statement: what wallets should tell everyday users about quantum exposure right now",
-   "url": "https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796431328.0
   }
  ]
 }
