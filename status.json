@@ -1,5 +1,5 @@
 {
- "updated": 1797023101,
+ "updated": 1797023401,
  "levels": [
   "green",
   "watch",
@@ -402,9 +402,9 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 2.5,
-   "day": -0.3,
+   "day": -0.2,
    "week": -3.0,
-   "volume": 953977,
+   "volume": 953978,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -425,7 +425,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.5,
    "day": -0.2,
-   "week": -0.4,
+   "week": -0.6,
    "volume": 108285,
    "closed": false,
    "disputed": false,
