@@ -1,5 +1,5 @@
 {
- "updated": 1797021002,
+ "updated": 1797021301,
  "levels": [
   "green",
   "watch",
@@ -48,13 +48,7 @@
      "opus_confidence": null
     }
    ],
-   "research": [
-    {
-     "summary": "The author quotes Martin Shkreli saying P=BQP would break RSA, with no verifiable evidence of an actual proof or break, and the 'it's so over' reaction reads as meme-style hyperbole.",
-     "level": "rumour",
-     "link": "https://x.com/rynorhn/status/2128949058609774710"
-    }
-   ],
+   "research": [],
    "world": ""
   },
   "ECC": {
@@ -418,9 +412,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 21.0,
-   "day": 1.5,
-   "week": -18.5,
+   "yes": 20.5,
+   "day": 1.0,
+   "week": -19.0,
    "volume": 1423961,
    "closed": false,
    "disputed": true,
@@ -452,7 +446,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 0.5,
-   "day": -0.9,
+   "day": -1.1,
    "week": -2.1,
    "volume": 172657,
    "closed": false,
