@@ -147,12 +147,12 @@
   .fold>summary::after{content:"\25BE"}
   .fold[open]>summary::after{content:"\25B4"}
   .foldbody{margin-top:14px}
-  details.more{margin:4px 0 14px}
-  details.more>summary{display:inline-block;list-style:none;cursor:pointer;color:#8fb4e8;font-size:15px;padding:2px 0}
-  details.more>summary::-webkit-details-marker{display:none}
-  details.more>summary::after{content:" \25BE"}
-  details.more[open]>summary::after{content:" \25B4"}
-  details.more>summary:hover{color:#fff}
+  details.readmore{margin:4px 0 14px}
+  details.readmore>summary{display:inline-block;list-style:none;cursor:pointer;color:#8fb4e8;font-size:15px;padding:2px 0}
+  details.readmore>summary::-webkit-details-marker{display:none}
+  details.readmore>summary::after{content:" \25BE"}
+  details.readmore[open]>summary::after{content:" \25B4"}
+  details.readmore>summary:hover{color:#fff}
   figure.frame{margin:12px 0 20px;background:#0c0e12;border:1px solid #2a2e37;border-radius:16px;padding:10px;box-shadow:0 2px 14px rgba(0,0,0,.35)}
   figure.frame img{display:block;width:100%;height:auto;border-radius:10px;filter:brightness(.82) saturate(.8);transition:filter .2s}
   figure.frame a:hover img,figure.frame a:focus img{filter:none}
@@ -168,7 +168,6 @@
   <a href="#today" data-tab="today"><span class="ndot" id="ndot"></span><span class="nl">Is it safe today?</span><span class="ns">Today</span></a>
   <a href="#bitcoin" data-tab="bitcoin"><span class="nl">Breaking Bitcoin</span><span class="ns">Bitcoin</span></a>
   <a href="#others" data-tab="others"><span class="nl">Breaking everything else</span><span class="ns">Others</span></a>
-  <a href="#break" data-tab="break"><span class="nl">Broken</span><span class="ns">Broken</span></a>
   <a href="#links" data-tab="links"><span class="nl">Links and about</span><span class="ns">Info</span></a>
 </nav>
 
@@ -249,7 +248,7 @@
 <section id="pq" style="padding:16px 0 24px">
   <h2>Breaking Bitcoin: two ways it could break, one way out</h2>
   <p class="sub">Two things could break Bitcoin's signatures: <b>new maths found with AI</b>, or a <b>quantum computer</b>. Both lead to the same way out. Nobody has broken it yet.</p>
-  <details class="more">
+  <details class="readmore">
     <summary>Read more</summary>
     <p class="sub">Bitcoin's signatures rest on an elliptic curve (secp256k1). The two threats differ in who, how fast and how much warning we get, but they lead to the same migration path and the same fight over old coins. The map below is the structure of this tab. These are schedules and scenarios, not forecasts of when anything breaks. Other blockchains and the banks are on <a href="#others">Breaking everything else</a>.</p>
   </details>
@@ -287,6 +286,24 @@
     <li>A spending limit such as Hourglass suits a slow quantum drain. Against an AI break that drains coins within weeks, it slows the theft but cannot stop it.</li>
   </ul>
   <p class="sub" id="pq-sha"><span class="badge b-own">Our hypothesis</span> <b>A SHA-256 break is different: there is no safe harbour.</b> Every escape route above relies on hashes. If SHA-256 broke, mining and the hash-based signatures would fail together. That is why the <a href="#hashsmash">HashSmash board</a> matters: it tracks attacks on SHA-256 itself.</p>
+  </div>
+</details>
+<details class="panel" id="voices">
+  <summary><span class="ptitle">What cryptographers have said about breaking Bitcoin's curve</span><span class="pmeta">Seven members of the Cryptography Incident Review Group on classical, AI and quantum attacks</span></summary>
+  <div class="pbody">
+  <p class="sub"><span class="badge b-expert">Expert opinion</span><span class="badge b-claim">Unverified claim</span> Seven members of the Cryptography Incident Review Group (CIRG) have said something in public about breaking secp256k1, the curve Bitcoin uses. Fourteen of the 21 members have no public statement that the compiler could find. This is a summary in our own words, not a group position.</p>
+  <table class="cmp">
+    <tr><th>Member</th><th>Classical or AI maths</th><th>Quantum computer</th></tr>
+    <tr><td>Matthew Green<br><small>Johns Hopkins</small></td><td><b>Possible.</b> About 15% that we lose confidence in public-key encryption. A fundamental break is conceivable within two years, but he knows of no imminent result.</td><td><b>Yes, but not soon.</b> Sceptical of near-term hardware. Would bet heavily against one by 2029, and even by 2035.</td></tr>
+    <tr><td>Vinod Vaikuntanathan<br><small>MIT</small></td><td><b>Possible.</b> A better discrete-log algorithm would not surprise him. No number. It has no impact yet, but that could change.</td><td>Not stated.</td></tr>
+    <tr><td>Stefano Tessaro<br><small>U. Washington</small></td><td><b>Possible.</b> AI may bring classical attacks closer, with public-key crypto targeted first. Many schemes may admit faster-than-brute-force attacks.</td><td>Not stated.</td></tr>
+    <tr><td>Chris Peikert<br><small>U. Michigan</small></td><td><b>Unlikely, but not unthinkable.</b> Thinner security margins are likely. A full break is less likely.</td><td><b>A credible risk.</b> Under 1% by 2029, and 5 to 10% or more by 2031 to 2036.</td></tr>
+    <tr><td>Dan Boneh<br><small>Stanford</small></td><td>No view on elliptic curves. Says the recent AI maths result contained no cryptography.</td><td><b>Yes.</b> Co-authored Google's secp256k1 attack estimate. Unlikely before 2035.</td></tr>
+    <tr><td>Justin Thaler<br><small>Georgetown, a16z</small></td><td><b>No.</b> AI cannot find an algorithm that is not there.</td><td><b>Yes, but not soon.</b> The 2020s are highly unlikely, and even 2035 is ambitious.</td></tr>
+    <tr><td>Ryan Williams<br><small>MIT</small></td><td><b>Not from current results.</b> Had an AI model check his own result, and the cryptosystems appear safe.</td><td>Not stated.</td></tr>
+  </table>
+  <p><b>Our reading.</b> The views are mixed on classical and AI attacks: three say a break is possible, one says unlikely but not unthinkable, two say no or not from current results, and one gave no view. Nobody says a break exists. The quantum estimates are all for the 2030s or later.</p>
+  <p class="cap">Source: a graphic shared in a post by @ercwl on X, 29 November 2026 (<a href="https://x.com/ercwl/status/2127101184595087754" target="_blank" rel="noopener">link</a>), compiled from members' own public statements between December 2025 and November 2026. The graphic says CIRG has published no group position. We could not read the original post ourselves, we have not checked each statement against its source, and the odds are the members' own rough views, not measurements. Not advice.</p>
   </div>
 </details>
 <details class="panel" id="pq-bitcoin">
@@ -344,68 +361,30 @@
   </ul>
   </div>
 </details>
-  <p class="sub" style="margin-top:28px">What individual cryptographers have said about quantum and classical attacks on Bitcoin's curve is under <a href="#voices">Broken</a>. How banks and crypto compare is under <a href="#tradfi">Broken</a>. Betting odds on quantum questions are in <a href="#markets">the betting markets panel</a> on Today.</p>
+  <p class="sub" style="margin-top:28px">How banks and crypto compare is under <a href="#tradfi">Breaking everything else</a>. Betting odds on quantum questions are in <a href="#markets">the betting markets panel</a> on Today.</p>
 </section>
 </div>
 
 <div class="tabp" id="tab-others" data-tab="others" hidden>
-<section id="pq-others" style="padding:16px 0 24px">
-  <h2>Breaking everything else: the move to quantum-safe maths</h2>
-  <p class="sub">The same maths that protects Bitcoin protects other blockchains, banks and the web. A large enough quantum computer running Shor's algorithm would break RSA and elliptic-curve signatures everywhere. Nobody has built one yet. Below: each system's plan for moving to quantum-safe maths. These are schedules, not forecasts of when anything breaks. Bitcoin has its own tab, <a href="#pq">Breaking Bitcoin</a>.</p>
-<details class="panel" id="pq-ethereum">
-  <summary><span class="ptitle">Ethereum</span><span class="pmeta">Core post-quantum work targeted for about 2029</span></summary>
-  <div class="pbody">
-  <p class="sub"><span class="badge b-primary">Primary source</span> Ethereum's roadmap targets core post-quantum infrastructure by about 2029, covering validator and account signatures, data availability and ZK proofs, but calls these targets that may shift. <a href="https://ethereum.org/roadmap/security/" target="_blank" rel="noopener">ethereum.org/roadmap/security</a></p>
-  </div>
-</details>
-<details class="panel" id="pq-banks">
-  <summary><span class="ptitle">Banks and SWIFT</span><span class="pmeta">SwiftNet 8.0 due end of July 2027. NIST retires RSA and elliptic curves after 2030</span></summary>
-  <div class="pbody">
-  <p class="sub">This timeline covers banks and financial infrastructure only.</p>
-  <table class="cmp">
-    <tr><th>When</th><th>What</th></tr>
-    <tr><td>2024</td><td>NIST finalised its first three post-quantum standards.</td></tr>
-    <tr><td>January 2026</td><td>The G7 Cyber Expert Group, co-chaired by the US Treasury and the Bank of England, published a roadmap for banks and market infrastructure: take stock, assess risk, then migrate in phases.</td></tr>
-    <tr><td>June 2026</td><td>US Executive Order 14412 turned NIST guidance into federal policy. OMB memo M-26-15 (24 June) sets a five-phase schedule running to 2035.</td></tr>
-    <tr><td>24 August 2026</td><td>The US Treasury launched a Quantum-Readiness Task Force for the financial sector.</td></tr>
-    <tr><td>End of July 2027</td><td>SWIFT plans to release SwiftNet 8.0, a mandatory major release that lays foundations for post-quantum readiness.</td></tr>
-    <tr><td>About 15 months after 8.0</td><td>Support for release 7.9 ends. That leaves a migration window of months, not years, for more than 11,500 connected institutions.</td></tr>
-    <tr><td>2030</td><td>NIST deprecates RSA and elliptic curves after 2030 (final guidance, NIST IR 8547, October 2026). Federal high-value systems must use post-quantum key establishment by 31 December 2030.</td></tr>
-    <tr><td>31 December 2031</td><td>The same federal systems must use post-quantum digital signatures.</td></tr>
-    <tr><td>2035</td><td>NIST disallows RSA and elliptic curves under its standards after 2035, the same target the US set in 2022 for finishing the federal move.</td></tr>
-  </table>
-  <p class="sub"><span class="badge b-primary">Primary source</span> The 8.0 date and the 15-month window for 7.9 are on <a href="https://www.swift.com/interfaces-and-integration/release-79" target="_blank" rel="noopener">SWIFT's Release 7.9 page</a>. The NIST 2030 and 2035 dates are in the final <a href="https://csrc.nist.gov/pubs/ir/8547/final" target="_blank" rel="noopener">NIST IR 8547</a> (October 2026). They apply to US federal systems and NIST standards. Banks elsewhere follow their own regulators.</p>
-  </div>
-</details>
-<details class="panel" id="pq-targets">
-  <summary><span class="ptitle">How the targets are moving</span><span class="pmeta">A Project Eleven chart and the Post-Quantum Index roadmaps for ten chains</span></summary>
-  <div class="pbody">
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> A <a href="https://x.com/apruden08/status/2127508281056981300" target="_blank" rel="noopener">chart shared by @apruden08</a>, branded Project Eleven (a quantum-security company), says post-quantum deadlines are moving earlier. It shows Ethereum at end-2027, Sui Q1 2027, Zcash end-2027 and NEAR live since July 2026. Google, Cloudflare and Microsoft are at 2029, with Microsoft previously 2033. South Korea's NIS is at 2031 (was 2035), and Singapore's MAS proposes end-2030 for critical systems. It shows JPMorgan Chase, UBS and Visa with no end-to-end date. <b>Our note:</b> the Ethereum date differs from ethereum.org above, which says about 2029. We have not checked the rest against primary sources.</p>
-  <figure style="margin:16px 0 28px">
-    <img src="pqtimeline.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Project Eleven chart of post-quantum target dates. Blockchains, Google, Microsoft and Cloudflare have moved to 2027 to 2029. JPMorgan Chase, UBS and Visa show no end-to-end date.">
-    <figcaption class="cap">Chart from a post by @apruden08, branded Project Eleven. Shown with credit.</figcaption>
-  </figure>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> For current targets across ten chains, see the <a href="https://pqi.fyi/#roadmaps" target="_blank" rel="noopener">Post-Quantum Index roadmaps</a>. As of 8 December 2026 it lists Solana aiming for 31 March 2027, Zcash for the first quarter to late 2027 and Ethereum for 2027 to 2029. Bitcoin has no target; developers aim to have drafts written by January 2027. Only NEAR has post-quantum signatures live on mainnet. <b>Our note:</b> this is an independent index, and we have not checked each date against the networks' own announcements.</p>
-  </div>
-</details>
-  <p class="sub" style="margin-top:28px">Which kinds of maths could fail, and what that would mean, is under <a href="#break">Broken</a>. How banks and crypto compare is under <a href="#tradfi">Broken</a>.</p>
-</section>
-</div>
-
-<div class="tabp" id="tab-break" data-tab="break" hidden>
-<section id="breaktab" style="padding:16px 0 4px">
-  <h2>Broken: what could give way, and where your money is exposed</h2>
-  <p class="sub">The maths under online money rests on assumptions nobody has proved. This tab covers what could give way, how close attacks have got, and what a break would mean for crypto and for banks. Nothing here says the maths is broken today: the live status is on <a href="#today">Today</a>.</p>
+<section id="pq-others" style="padding:16px 0 4px">
+  <h2>Breaking everything else: what could give way, and the way out</h2>
+  <p class="sub">The maths that protects Bitcoin also protects other blockchains, banks and the web. Nobody has broken it yet. The live status is on <a href="#today">Today</a>.</p>
+  <details class="readmore">
+    <summary>Read more</summary>
+    <p class="sub">The maths under online money rests on assumptions nobody has proved. A large enough quantum computer running Shor's algorithm would break RSA and elliptic-curve signatures everywhere, and new maths found with AI could break some of them sooner. This tab asks four questions: could the maths break, who loses if it does, how money really gets stolen today, and what the way out is. These are scenarios and schedules, not forecasts of when anything breaks. Bitcoin has its own tab, <a href="#pq">Breaking Bitcoin</a>.</p>
+  </details>
   <div class="explore"><span class="sub small">Jump to:</span>
-    <a class="chip" href="#g-maths">The maths</a>
-    <a class="chip" href="#g-attacks">Attacks and evidence</a>
-    <a class="chip" href="#tradfi">Where your money is exposed</a>
-    <a class="chip" href="#g-theft">How money gets stolen</a>
+    <a class="chip" href="#g-maths">Could the maths break?</a>
+    <a class="chip" href="#tradfi">Who loses?</a>
+    <a class="chip" href="#g-theft">How money really gets stolen</a>
+    <a class="chip" href="#g-plans">The way out</a>
   </div>
 </section>
+<span id="breaktab"></span>
 
-  <h3 id="g-maths" style="font-size:22px;margin:36px 0 4px;color:#fff">The maths: what could give way</h3>
-  <p class="sub">Which assumptions could fail, and which kinds of cryptography would survive.</p>
+  <h3 id="g-maths" style="font-size:22px;margin:36px 0 4px;color:#fff">Could the maths break?</h3>
+<span id="g-attacks"></span>
+  <p class="sub">Which assumptions could fail, how close attacks have got, and what would make us change our view.</p>
 <details class="panel" id="worlds">
   <summary><span class="ptitle">Which crypto world do we live in?</span><span class="pmeta">Five possible worlds, from worst to best for cryptography</span></summary>
   <div class="pbody">
@@ -488,71 +467,6 @@
   <p class="sub"><span class="badge b-own">Our hypothesis</span> A plausible ordering, not an established one: RSA and elliptic curves have the thinnest margin, hashes and AES the widest.</p>
   </div>
 </details>
-
-  <h3 id="g-attacks" style="font-size:22px;margin:36px 0 4px;color:#fff">Attacks and evidence: how close is anyone?</h3>
-  <p class="sub">How AI and researchers are pushing on the maths, what experts say, and what would make us change our view.</p>
-<details class="panel" id="ai">
-  <summary><span class="ptitle">How AI hacking risk may play out for crypto</span><span class="pmeta">One view: crypto is hit first, then hardens faster than traditional finance</span></summary>
-  <div class="pbody">
-  <p class="sub">One view of how AI-assisted hackers could go after crypto: crypto is hit first, then hardens faster than traditional finance. This chart is about black-hat attacks on code, keys, wallets and websites, such as smart-contract exploits and stolen keys. It is not about a break in the underlying maths of cryptography, such as RSA or elliptic curves falling, or an attack on the messaging protocols built on them. That would be a different outcome with a different timeline, covered by the worlds above. Read the shapes, not the numbers.</p>
-  <svg viewBox="0 0 640 370" role="img" aria-label="Conceptual chart of exposure to AI-assisted hacking over time, not a break in the underlying maths. Crypto starts exposed and peaks early, then falls below traditional finance once AI audits and verification become standard. A floor of risk in keys, front-ends and people never hardens.">
-    <rect x="0" y="0" width="640" height="370" rx="14" fill="#171a21"/>
-    <rect x="40" y="30" width="200" height="304" fill="#1d212b"/>
-    <rect x="240" y="30" width="200" height="304" fill="#171a21"/>
-    <rect x="440" y="30" width="180" height="304" fill="#1d212b"/>
-    <text x="40" y="20" font-size="14" fill="#8a8f98">Exposure to AI-assisted hackers (higher is worse)</text>
-    <text x="52" y="60" font-size="30" font-weight="700" fill="#e6e6e6">1</text>
-    <text x="76" y="58" font-size="15" fill="#cfd3d9">Attackers first</text>
-    <text x="252" y="60" font-size="30" font-weight="700" fill="#e6e6e6">2</text>
-    <text x="276" y="58" font-size="15" fill="#cfd3d9">Defenders catch up</text>
-    <text x="452" y="60" font-size="30" font-weight="700" fill="#e6e6e6">3</text>
-    <text x="476" y="58" font-size="15" fill="#cfd3d9">Hardened</text>
-    <line x1="40" y1="334" x2="620" y2="334" stroke="#3a3f4a" stroke-width="2"/>
-    <line x1="40" y1="30" x2="40" y2="334" stroke="#3a3f4a" stroke-width="2"/>
-    <path d="M40 255 C 130 252, 230 232, 300 215 C 370 198, 430 182, 500 180 C 550 178, 590 180, 620 181" fill="none" stroke="#9aa0a8" stroke-width="4" stroke-linecap="round"/>
-    <path d="M40 290 C 130 280, 220 278, 300 285 C 400 295, 520 300, 620 300" fill="none" stroke="#e6e6e6" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
-    <path d="M40 170 C 70 140, 100 92, 130 92 C 190 92, 235 165, 300 215 C 360 260, 460 280, 620 290" fill="none" stroke="#4c8dff" stroke-width="4" stroke-linecap="round"/>
-    <text x="130" y="80" font-size="15" text-anchor="middle" fill="#cfd3d9">Peak AI exploit risk</text>
-    <line x1="300" y1="206" x2="300" y2="124" stroke="#8a8f98" stroke-width="2" stroke-dasharray="3 3"/>
-    <circle cx="300" cy="215" r="7" fill="#0f1115" stroke="#ffffff" stroke-width="3"/>
-    <text x="308" y="130" font-size="15" fill="#e6e6e6">Crossover:</text>
-    <text x="308" y="148" font-size="15" fill="#e6e6e6">crypto looks safer</text>
-    <text x="308" y="166" font-size="15" fill="#e6e6e6">than traditional finance</text>
-    <text x="612" y="322" font-size="15" text-anchor="end" fill="#cfd3d9">Risk that never hardens</text>
-    <text x="40" y="356" font-size="15" fill="#8a8f98">Today</text>
-    <text x="620" y="356" font-size="15" text-anchor="end" fill="#8a8f98">Time →</text>
-  </svg>
-  <div class="legend">
-    <span><i style="background:#4c8dff"></i>Crypto (open, immutable code)</span>
-    <span><i style="background:#9aa0a8"></i>Traditional finance (closed, legacy code)</span>
-    <span><i class="dash"></i>Floor: keys, front-ends and people</span>
-  </div>
-  <ol>
-    <li><b>AI offence first.</b> Open code is scanned first, and losses on-chain are final.</li>
-    <li><b>AI defence catches up.</b> AI audits and formal verification become the default.</li>
-    <li><b>Hardened.</b> Verified contracts last. The risk that never hardens sits in keys, front-ends and people.</li>
-  </ol>
-  <p class="cap"><span class="badge b-own">Our hypothesis</span> Our own conceptual redraw of an idea from Delphi Digital's Figure 25. Not measured data and not a forecast: the shape, not the level, is the claim, and the timing of the crossover is uncertain.</p>
-  </div>
-</details>
-<details class="panel" id="voices">
-  <summary><span class="ptitle">What cryptographers have said about breaking Bitcoin's curve</span><span class="pmeta">Seven members of the Cryptography Incident Review Group on classical, AI and quantum attacks</span></summary>
-  <div class="pbody">
-  <p class="sub"><span class="badge b-expert">Expert opinion</span><span class="badge b-claim">Unverified claim</span> Seven members of the Cryptography Incident Review Group (CIRG) have said something in public about breaking secp256k1, the curve Bitcoin uses. Fourteen of the 21 members have no public statement that the compiler could find. This is a summary in our own words, not a group position.</p>
-  <table class="cmp">
-    <tr><th>Member</th><th>Classical or AI maths</th><th>Quantum computer</th></tr>
-    <tr><td>Matthew Green<br><small>Johns Hopkins</small></td><td><b>Possible.</b> About 15% that we lose confidence in public-key encryption. A fundamental break is conceivable within two years, but he knows of no imminent result.</td><td><b>Yes, but not soon.</b> Sceptical of near-term hardware. Would bet heavily against one by 2029, and even by 2035.</td></tr>
-    <tr><td>Vinod Vaikuntanathan<br><small>MIT</small></td><td><b>Possible.</b> A better discrete-log algorithm would not surprise him. No number. It has no impact yet, but that could change.</td><td>Not stated.</td></tr>
-    <tr><td>Stefano Tessaro<br><small>U. Washington</small></td><td><b>Possible.</b> AI may bring classical attacks closer, with public-key crypto targeted first. Many schemes may admit faster-than-brute-force attacks.</td><td>Not stated.</td></tr>
-    <tr><td>Chris Peikert<br><small>U. Michigan</small></td><td><b>Unlikely, but not unthinkable.</b> Thinner security margins are likely. A full break is less likely.</td><td><b>A credible risk.</b> Under 1% by 2029, and 5 to 10% or more by 2031 to 2036.</td></tr>
-    <tr><td>Dan Boneh<br><small>Stanford</small></td><td>No view on elliptic curves. Says the recent AI maths result contained no cryptography.</td><td><b>Yes.</b> Co-authored Google's secp256k1 attack estimate. Unlikely before 2035.</td></tr>
-    <tr><td>Justin Thaler<br><small>Georgetown, a16z</small></td><td><b>No.</b> AI cannot find an algorithm that is not there.</td><td><b>Yes, but not soon.</b> The 2020s are highly unlikely, and even 2035 is ambitious.</td></tr>
-    <tr><td>Ryan Williams<br><small>MIT</small></td><td><b>Not from current results.</b> Had an AI model check his own result, and the cryptosystems appear safe.</td><td>Not stated.</td></tr>
-  </table>
-  <p><b>Our reading.</b> The views are mixed on classical and AI attacks: three say a break is possible, one says unlikely but not unthinkable, two say no or not from current results, and one gave no view. Nobody says a break exists. The quantum estimates are all for the 2030s or later.</p>
-  <p class="cap">Source: a graphic shared in a post by @ercwl on X, 29 November 2026 (<a href="https://x.com/ercwl/status/2127101184595087754" target="_blank" rel="noopener">link</a>), compiled from members' own public statements between December 2025 and November 2026. The graphic says CIRG has published no group position. We could not read the original post ourselves, we have not checked each statement against its source, and the odds are the members' own rough views, not measurements. Not advice.</p>
-  </div>
-</details>
 <details class="panel" id="hashsmash">
   <summary><span class="ptitle">HashSmash: how far AI has pushed attacks on hashes</span><span class="pmeta">The best public attack on SHA-256 reaches 40 of its 64 rounds</span></summary>
   <div class="pbody">
@@ -596,13 +510,13 @@
     <tr><td>Lattice schemes (ML-KEM, ML-DSA)</td><td>A reproduced improvement against reduced-size or closely related problems.</td><td>The standard parameter sets fall below their stated security category.</td><td>Practical key recovery on a standard parameter set.</td></tr>
     <tr><td>P vs NP, general</td><td>A proof or algorithm that independent experts judge plausible.</td><td>A usable algorithm for a class of hard problems.</td><td>It breaks a deployed scheme.</td></tr>
   </table>
-  <p class="sub">The rated levels are the standard strength estimates for these key sizes. Quantum computers are tracked separately, on the <a href="#pq">Breaking Bitcoin</a> and <a href="#pq-others">Breaking everything else</a> tabs. Amber needs a post judged credible or alarmed, and amber-high needs two different people within a day. Both last three days. Both come from automated reading, which can misjudge. Red is always set by hand.</p>
+  <p class="sub">The rated levels are the standard strength estimates for these key sizes. Quantum computers are tracked separately: Bitcoin on <a href="#pq">Breaking Bitcoin</a>, everything else in <a href="#g-plans">The way out</a> below. Amber needs a post judged credible or alarmed, and amber-high needs two different people within a day. Both last three days. Both come from automated reading, which can misjudge. Red is always set by hand.</p>
   </div>
 </details>
 
 <div id="money">
 <section id="tradfi" style="padding:0">
-  <h3 style="font-size:22px;margin:36px 0 4px;color:#fff">Where your money is exposed</h3>
+  <h3 style="font-size:22px;margin:36px 0 4px;color:#fff">If it breaks, who loses?</h3>
   <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. Crypto against the banking system (SWIFT): a rough comparison, not a ranking.</p>
 </section>
 <details class="panel" id="tf-side-by-side">
@@ -669,8 +583,52 @@
   </div>
 </details>
 
-  <h3 id="g-theft" style="font-size:22px;margin:36px 0 4px;color:#fff">How money actually gets stolen</h3>
-  <p class="sub">Most real losses come through systems and people, not broken maths. Where the risk sits and where theft becomes final.</p>
+  <h3 id="g-theft" style="font-size:22px;margin:36px 0 4px;color:#fff">How money really gets stolen</h3>
+  <p class="sub">Most real losses come through code, systems and people, not broken maths: how attackers get in, and where theft becomes final.</p>
+<details class="panel" id="ai">
+  <summary><span class="ptitle">How AI hacking risk may play out for crypto</span><span class="pmeta">One view: crypto is hit first, then hardens faster than traditional finance</span></summary>
+  <div class="pbody">
+  <p class="sub">One view of how AI-assisted hackers could go after crypto: crypto is hit first, then hardens faster than traditional finance. This chart is about black-hat attacks on code, keys, wallets and websites, such as smart-contract exploits and stolen keys. It is not about a break in the underlying maths of cryptography, such as RSA or elliptic curves falling, or an attack on the messaging protocols built on them. That would be a different outcome with a different timeline, covered by the worlds above. Read the shapes, not the numbers.</p>
+  <svg viewBox="0 0 640 370" role="img" aria-label="Conceptual chart of exposure to AI-assisted hacking over time, not a break in the underlying maths. Crypto starts exposed and peaks early, then falls below traditional finance once AI audits and verification become standard. A floor of risk in keys, front-ends and people never hardens.">
+    <rect x="0" y="0" width="640" height="370" rx="14" fill="#171a21"/>
+    <rect x="40" y="30" width="200" height="304" fill="#1d212b"/>
+    <rect x="240" y="30" width="200" height="304" fill="#171a21"/>
+    <rect x="440" y="30" width="180" height="304" fill="#1d212b"/>
+    <text x="40" y="20" font-size="14" fill="#8a8f98">Exposure to AI-assisted hackers (higher is worse)</text>
+    <text x="52" y="60" font-size="30" font-weight="700" fill="#e6e6e6">1</text>
+    <text x="76" y="58" font-size="15" fill="#cfd3d9">Attackers first</text>
+    <text x="252" y="60" font-size="30" font-weight="700" fill="#e6e6e6">2</text>
+    <text x="276" y="58" font-size="15" fill="#cfd3d9">Defenders catch up</text>
+    <text x="452" y="60" font-size="30" font-weight="700" fill="#e6e6e6">3</text>
+    <text x="476" y="58" font-size="15" fill="#cfd3d9">Hardened</text>
+    <line x1="40" y1="334" x2="620" y2="334" stroke="#3a3f4a" stroke-width="2"/>
+    <line x1="40" y1="30" x2="40" y2="334" stroke="#3a3f4a" stroke-width="2"/>
+    <path d="M40 255 C 130 252, 230 232, 300 215 C 370 198, 430 182, 500 180 C 550 178, 590 180, 620 181" fill="none" stroke="#9aa0a8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M40 290 C 130 280, 220 278, 300 285 C 400 295, 520 300, 620 300" fill="none" stroke="#e6e6e6" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+    <path d="M40 170 C 70 140, 100 92, 130 92 C 190 92, 235 165, 300 215 C 360 260, 460 280, 620 290" fill="none" stroke="#4c8dff" stroke-width="4" stroke-linecap="round"/>
+    <text x="130" y="80" font-size="15" text-anchor="middle" fill="#cfd3d9">Peak AI exploit risk</text>
+    <line x1="300" y1="206" x2="300" y2="124" stroke="#8a8f98" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="300" cy="215" r="7" fill="#0f1115" stroke="#ffffff" stroke-width="3"/>
+    <text x="308" y="130" font-size="15" fill="#e6e6e6">Crossover:</text>
+    <text x="308" y="148" font-size="15" fill="#e6e6e6">crypto looks safer</text>
+    <text x="308" y="166" font-size="15" fill="#e6e6e6">than traditional finance</text>
+    <text x="612" y="322" font-size="15" text-anchor="end" fill="#cfd3d9">Risk that never hardens</text>
+    <text x="40" y="356" font-size="15" fill="#8a8f98">Today</text>
+    <text x="620" y="356" font-size="15" text-anchor="end" fill="#8a8f98">Time →</text>
+  </svg>
+  <div class="legend">
+    <span><i style="background:#4c8dff"></i>Crypto (open, immutable code)</span>
+    <span><i style="background:#9aa0a8"></i>Traditional finance (closed, legacy code)</span>
+    <span><i class="dash"></i>Floor: keys, front-ends and people</span>
+  </div>
+  <ol>
+    <li><b>AI offence first.</b> Open code is scanned first, and losses on-chain are final.</li>
+    <li><b>AI defence catches up.</b> AI audits and formal verification become the default.</li>
+    <li><b>Hardened.</b> Verified contracts last. The risk that never hardens sits in keys, front-ends and people.</li>
+  </ol>
+  <p class="cap"><span class="badge b-own">Our hypothesis</span> Our own conceptual redraw of an idea from Delphi Digital's Figure 25. Not measured data and not a forecast: the shape, not the level, is the claim, and the timing of the crossover is uncertain.</p>
+  </div>
+</details>
 <details class="panel" id="tf-where-the-real-risk-probably-s">
   <summary><span class="ptitle">Where the real risk probably sits</span><span class="pmeta">Past SWIFT thefts came through banks&#x27; own systems, not broken maths</span></summary>
   <div class="pbody">
@@ -689,7 +647,7 @@
   </div>
 </details>
 <details class="panel" id="tf-other-risks-the-first-list-mis">
-  <summary><span class="ptitle">Other risks the first list missed</span><span class="pmeta">A second pass, from regulators, SWIFT and security research</span></summary>
+  <summary><span class="ptitle">More ways in</span><span class="pmeta">A second pass, from regulators, SWIFT and security research</span></summary>
   <div class="pbody">
   <p class="sub">A second pass, drawn from regulators, SWIFT's own framework and security research. Still not exhaustive.</p>
   <ol>
@@ -708,14 +666,23 @@
   </div>
 </details>
 <details class="panel" id="tf-messaging-is-not-settlement">
-  <summary><span class="ptitle">Messaging is not settlement</span><span class="pmeta">SWIFT carries the instruction. The money moves somewhere else</span></summary>
+  <summary><span class="ptitle">How the money moves</span><span class="pmeta">Messaging is not settlement, and networks come in different shapes</span></summary>
   <div class="pbody">
+  <h4 style="font-size:18px;margin:4px 0 6px">Messaging is not settlement</h4>
   <p class="sub">SWIFT carries the payment instruction. The money itself moves in each currency's home system, so a SWIFT failure and a settlement failure are different problems.</p>
   <figure style="margin:16px 0 28px">
     <img src="messagingsettlement.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Two-layer diagram. Top layer, messaging: SWIFT, plus CIPS in China and SPFS in Russia. Bottom layer, settlement in each currency's home system: Fedwire and CHIPS for dollars, CLS for foreign exchange, T2 and TIPS for euro, with SEPA as a rulebook and EBA Clearing private systems alongside. Ireland uses the Eurosystem platforms rather than a separate national system.">
     <figcaption class="cap">Messaging carries the instruction. Settlement is where the money moves, in each currency's home system. Sources: Central Bank of Ireland, ECB and EBA Clearing documents. Simplified, and not a complete map.</figcaption>
   </figure>
   <p class="sub"><b>Still thin.</b> We have only sketched the settlement layer, and have not checked SWIFT's current key sizes or how often controls are tested. Verify against SWIFT's own documents.</p>
+  <h4 id="tf-different-shapes-different-ris" style="font-size:18px;margin:24px 0 6px">Different shapes, different risks</h4>
+  <p class="sub">Networks come in three basic shapes (a scheme from Paul Baran, 1964): <b>centralised</b>, with one hub; <b>decentralised</b>, with several hubs; and <b>distributed</b>, where every node links to a few others and there is no hub. Money systems use different shapes for messaging and for transfer, and that changes what can go wrong.</p>
+  <ul>
+    <li><b>Banks and SWIFT.</b> Messaging runs through one central network. Settlement happens in each currency's home system, often run by a central bank. Correspondent banks act as hubs in between. That is hub-based throughout, with a few points everything passes through.</li>
+    <li><b>Bitcoin and Ethereum.</b> The ledger and the transfers are peer to peer: no hub decides whether a payment is valid. In practice the edges are more concentrated, with exchanges, custodians, wallet apps, mining pools, a small number of software clients and, for stablecoins, a central issuer.</li>
+    <li><b>The trade-off.</b> A hub is a small target with a big prize, but it is also a place where someone can pause, recall, freeze or censor. A distributed network has no single point of failure, but nobody can step in: a flaw in the shared rules or a stolen key hits everyone at once and is final, and upgrades need broad agreement.</li>
+  </ul>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own simplified framing. Real systems are mixtures, and where each one sits is a judgement.</p>
   </div>
 </details>
 <details class="panel" id="tf-the-exit-problem-where-fraud-b">
@@ -733,19 +700,41 @@
   <p class="sub">Our own framing, built from the Bangladesh Bank case and general money-laundering concepts. We have not looked at current recall and freeze statistics, which vary widely by country and rail, so treat this as a starting point and not a measured result.</p>
   </div>
 </details>
-<details class="panel" id="tf-different-shapes-different-ris">
-  <summary><span class="ptitle">Different shapes, different risks</span><span class="pmeta">One hub, several hubs, or a fully distributed network</span></summary>
+</div>
+
+  <h3 id="g-plans" style="font-size:22px;margin:36px 0 4px;color:#fff">The way out: the move to quantum-safe maths</h3>
+  <p class="sub">The banks' and other blockchains' plans for moving to quantum-safe maths. These are schedules, not forecasts.</p>
+<details class="panel" id="pq-banks">
+  <summary><span class="ptitle">Banks and SWIFT</span><span class="pmeta">SwiftNet 8.0 due end of July 2027. NIST retires RSA and elliptic curves after 2030</span></summary>
   <div class="pbody">
-  <p class="sub">Networks come in three basic shapes (a scheme from Paul Baran, 1964): <b>centralised</b>, with one hub; <b>decentralised</b>, with several hubs; and <b>distributed</b>, where every node links to a few others and there is no hub. Money systems use different shapes for messaging and for transfer, and that changes what can go wrong.</p>
-  <ul>
-    <li><b>Banks and SWIFT.</b> Messaging runs through one central network. Settlement happens in each currency's home system, often run by a central bank. Correspondent banks act as hubs in between. That is hub-based throughout, with a few points everything passes through.</li>
-    <li><b>Bitcoin and Ethereum.</b> The ledger and the transfers are peer to peer: no hub decides whether a payment is valid. In practice the edges are more concentrated, with exchanges, custodians, wallet apps, mining pools, a small number of software clients and, for stablecoins, a central issuer.</li>
-    <li><b>The trade-off.</b> A hub is a small target with a big prize, but it is also a place where someone can pause, recall, freeze or censor. A distributed network has no single point of failure, but nobody can step in: a flaw in the shared rules or a stolen key hits everyone at once and is final, and upgrades need broad agreement.</li>
-  </ul>
-  <p class="sub"><span class="badge b-own">Our hypothesis</span> Our own simplified framing. Real systems are mixtures, and where each one sits is a judgement.</p>
+  <p class="sub">This timeline covers banks and financial infrastructure only.</p>
+  <table class="cmp">
+    <tr><th>When</th><th>What</th></tr>
+    <tr><td>2024</td><td>NIST finalised its first three post-quantum standards.</td></tr>
+    <tr><td>January 2026</td><td>The G7 Cyber Expert Group, co-chaired by the US Treasury and the Bank of England, published a roadmap for banks and market infrastructure: take stock, assess risk, then migrate in phases.</td></tr>
+    <tr><td>June 2026</td><td>US Executive Order 14412 turned NIST guidance into federal policy. OMB memo M-26-15 (24 June) sets a five-phase schedule running to 2035.</td></tr>
+    <tr><td>24 August 2026</td><td>The US Treasury launched a Quantum-Readiness Task Force for the financial sector.</td></tr>
+    <tr><td>End of July 2027</td><td>SWIFT plans to release SwiftNet 8.0, a mandatory major release that lays foundations for post-quantum readiness.</td></tr>
+    <tr><td>About 15 months after 8.0</td><td>Support for release 7.9 ends. That leaves a migration window of months, not years, for more than 11,500 connected institutions.</td></tr>
+    <tr><td>2030</td><td>NIST deprecates RSA and elliptic curves after 2030 (final guidance, NIST IR 8547, October 2026). Federal high-value systems must use post-quantum key establishment by 31 December 2030.</td></tr>
+    <tr><td>31 December 2031</td><td>The same federal systems must use post-quantum digital signatures.</td></tr>
+    <tr><td>2035</td><td>NIST disallows RSA and elliptic curves under its standards after 2035, the same target the US set in 2022 for finishing the federal move.</td></tr>
+  </table>
+  <p class="sub"><span class="badge b-primary">Primary source</span> The 8.0 date and the 15-month window for 7.9 are on <a href="https://www.swift.com/interfaces-and-integration/release-79" target="_blank" rel="noopener">SWIFT's Release 7.9 page</a>. The NIST 2030 and 2035 dates are in the final <a href="https://csrc.nist.gov/pubs/ir/8547/final" target="_blank" rel="noopener">NIST IR 8547</a> (October 2026). They apply to US federal systems and NIST standards. Banks elsewhere follow their own regulators.</p>
   </div>
 </details>
-</div>
+<details class="panel" id="pq-targets">
+  <summary><span class="ptitle">Other blockchains</span><span class="pmeta">Ethereum aims for about 2029, and how other chains' targets are moving</span></summary>
+  <div class="pbody">
+  <p class="sub" id="pq-ethereum"><span class="badge b-primary">Primary source</span> Ethereum's roadmap targets core post-quantum infrastructure by about 2029, covering validator and account signatures, data availability and ZK proofs, but calls these targets that may shift. <a href="https://ethereum.org/roadmap/security/" target="_blank" rel="noopener">ethereum.org/roadmap/security</a></p>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> A <a href="https://x.com/apruden08/status/2127508281056981300" target="_blank" rel="noopener">chart shared by @apruden08</a>, branded Project Eleven (a quantum-security company), says post-quantum deadlines are moving earlier. It shows Ethereum at end-2027, Sui Q1 2027, Zcash end-2027 and NEAR live since July 2026. Google, Cloudflare and Microsoft are at 2029, with Microsoft previously 2033. South Korea's NIS is at 2031 (was 2035), and Singapore's MAS proposes end-2030 for critical systems. It shows JPMorgan Chase, UBS and Visa with no end-to-end date. <b>Our note:</b> the Ethereum date differs from ethereum.org above, which says about 2029. We have not checked the rest against primary sources.</p>
+  <figure style="margin:16px 0 28px">
+    <img src="pqtimeline.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Project Eleven chart of post-quantum target dates. Blockchains, Google, Microsoft and Cloudflare have moved to 2027 to 2029. JPMorgan Chase, UBS and Visa show no end-to-end date.">
+    <figcaption class="cap">Chart from a post by @apruden08, branded Project Eleven. Shown with credit.</figcaption>
+  </figure>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> For current targets across ten chains, see the <a href="https://pqi.fyi/#roadmaps" target="_blank" rel="noopener">Post-Quantum Index roadmaps</a>. As of 8 December 2026 it lists Solana aiming for 31 March 2027, Zcash for the first quarter to late 2027 and Ethereum for 2027 to 2029. Bitcoin has no target; developers aim to have drafts written by January 2027. Only NEAR has post-quantum signatures live on mainnet. <b>Our note:</b> this is an independent index, and we have not checked each date against the networks' own announcements.</p>
+  </div>
+</details>
 </div>
 
 <div class="tabp" id="tab-links" data-tab="links" hidden>
@@ -971,8 +960,8 @@ load(); setInterval(load, 60000);
 (function(){
   // Tabs: one panel at a time. The address bar shows the tab (#bitcoin), so links can be shared.
   // Old section links (#pq, #tradfi, #worlds...) open the tab that holds them and scroll there.
-  const TABS = ["today", "bitcoin", "others", "break", "links"];
-  const ALIAS = {live: "today", quantum: "bitcoin", exposure: "break"};  // old tabs: #quantum (Post-quantum), #exposure (merged into Broken)
+  const TABS = ["today", "bitcoin", "others", "links"];
+  const ALIAS = {live: "today", quantum: "bitcoin", exposure: "others", "break": "others"};  // old tabs: #quantum (Post-quantum), #exposure and #break (merged into Breaking everything else)
   function show(hash, fromClick){
     let id = (hash || "").replace(/^#/, ""); id = ALIAS[id] || id;
     let tab = TABS.includes(id) ? id : null, target = null;
