@@ -1,5 +1,5 @@
 {
- "updated": 1797020101,
+ "updated": 1797020401,
  "levels": [
   "green",
   "watch",
@@ -161,11 +161,6 @@
      "summary": "Lindell reads a claimed elliptic-curve attack as covering secp256k1, since it excludes only P-384 and P-521 and names both EdDSA and P-256, and notes that Bitcoin devs are already migrating.",
      "level": "claimed",
      "link": "https://x.com/LindellYehuda/status/2129980376336519251"
-    },
-    {
-     "summary": "Replying to a user, Nic Carter says the 1feex address is safe from the discussed attack because it is a P2PKH address whose public key has never been exposed, and the attack does not break hashes.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2128945475562750065"
     }
    ],
    "world": ""
@@ -423,9 +418,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 20.5,
-   "day": 1.0,
-   "week": -19.0,
+   "yes": 20.0,
+   "day": 0.5,
+   "week": -19.5,
    "volume": 1423919,
    "closed": false,
    "disputed": true,
@@ -456,8 +451,8 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
-   "yes": 0.4,
-   "day": -1.0,
+   "yes": 0.5,
+   "day": -0.9,
    "week": -2.1,
    "volume": 172657,
    "closed": false,
