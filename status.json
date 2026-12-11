@@ -1,5 +1,5 @@
 {
- "updated": 1796967601,
+ "updated": 1796967901,
  "levels": [
   "green",
   "watch",
@@ -336,6 +336,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A paper proving tight post-quantum security bounds for Ascon AEAD under nonce misuse, with matching quantum attacks that only show the bounds are tight and do not break the standard.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3076",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter dismisses the rumoured NSA/AI-company pause on AI cryptography research as an excuse for a botched announcement, and says no quantum computer or algorithm exists that breaks current cryptography.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -362,13 +369,6 @@
      "source": "Ethereum Foundation",
      "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
      "opus_confidence": 70
-    },
-    {
-     "summary": "Bernstein looks at claims that quantum computers won't work, which is commentary on the quantum threat to cryptography and reports no break or weakening.",
-     "level": "none",
-     "source": "Daniel J. Bernstein",
-     "link": "http://blog.cr.yp.to/20250118-flight.html",
-     "opus_confidence": null
     }
    ],
    "research": [
