@@ -1,5 +1,5 @@
 {
- "updated": 1797110702,
+ "updated": 1797111001,
  "levels": [
   "green",
   "watch",
@@ -390,10 +390,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 97.1,
-   "day": 76.1,
-   "week": 60.6,
-   "volume": 1530898,
+   "yes": 97.5,
+   "day": 76.4,
+   "week": 61.0,
+   "volume": 1537489,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -467,6 +467,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: QSAVE No burn, Quantum Migration Proposal, Quantum Secure Asset Verification & Escrow (QSAVE)",
+   "url": "https://delvingbitcoin.org/t/qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave/3607",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797106932.0
+  },
   {
    "title": "Delving Bitcoin: Deriving SHRINCS keys from a BIP39 seed phrase",
    "url": "https://delvingbitcoin.org/t/deriving-shrincs-keys-from-a-bip39-seed-phrase/3583",
@@ -578,14 +586,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796555523.0
-  },
-  {
-   "title": "Delving Bitcoin: [Discussion] A pre-announced, opt-in chain split as the endgame for quantum-vulnerable legacy outputs",
-   "url": "https://delvingbitcoin.org/t/discussion-a-pre-announced-opt-in-chain-split-as-the-endgame-for-quantum-vulnerable-legacy-outputs/3265",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796554082.0
   }
  ]
 }
