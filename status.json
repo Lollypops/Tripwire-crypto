@@ -1,5 +1,5 @@
 {
- "updated": 1797068101,
+ "updated": 1797068401,
  "levels": [
   "green",
   "watch",
@@ -415,7 +415,7 @@
    "yes": 18.5,
    "day": 1.5,
    "week": -17.5,
-   "volume": 1425839,
+   "volume": 1425939,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -489,6 +489,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Deriving SHRINCS keys from a BIP39 seed phrase",
+   "url": "https://delvingbitcoin.org/t/deriving-shrincs-keys-from-a-bip39-seed-phrase/3583",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797064238.0
+  },
   {
    "title": "Delving Bitcoin: Hybrid Post Quantum Lightning Channels",
    "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575",
@@ -600,14 +608,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796554082.0
-  },
-  {
-   "title": "Delving Bitcoin: Post-quantum succession for outputs that cannot migrate: heirs, delegates and the BIP-361 cutoff",
-   "url": "https://delvingbitcoin.org/t/post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff/3261",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796549913.0
   }
  ]
 }
