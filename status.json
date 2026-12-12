@@ -1,5 +1,5 @@
 {
- "updated": 1797110401,
+ "updated": 1797110702,
  "levels": [
   "green",
   "watch",
@@ -379,9 +379,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 2.9,
-   "day": 0.3,
-   "week": -2.9,
+   "yes": 3.1,
+   "day": 0.6,
+   "week": -2.6,
    "volume": 995512,
    "closed": false,
    "disputed": false,
@@ -390,9 +390,9 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 96.8,
-   "day": 75.8,
-   "week": 60.3,
+   "yes": 97.1,
+   "day": 76.1,
+   "week": 60.6,
    "volume": 1530898,
    "closed": false,
    "disputed": true,
@@ -426,7 +426,7 @@
    "yes": 0.4,
    "day": -0.1,
    "week": -3.8,
-   "volume": 185603,
+   "volume": 185613,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
