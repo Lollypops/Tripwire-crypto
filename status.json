@@ -1,5 +1,5 @@
 {
- "updated": 1797075301,
+ "updated": 1797075602,
  "levels": [
   "green",
   "watch",
@@ -402,7 +402,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 2.0,
-   "day": -0.6,
+   "day": -0.5,
    "week": -3.6,
    "volume": 965476,
    "closed": false,
@@ -457,7 +457,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.0,
-   "day": -0.6,
+   "day": 0.0,
    "week": -0.1,
    "volume": 206815,
    "closed": false,
