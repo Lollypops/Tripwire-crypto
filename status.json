@@ -1,5 +1,5 @@
 {
- "updated": 1797049502,
+ "updated": 1797049801,
  "levels": [
   "green",
   "watch",
@@ -490,6 +490,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Hybrid Post Quantum Lightning Channels",
+   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797045602.0
+  },
+  {
    "title": "Delving Bitcoin: The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
    "url": "https://delvingbitcoin.org/t/the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity/3574",
    "status": "discussion",
@@ -600,14 +608,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796549913.0
-  },
-  {
-   "title": "bip-0360.mediawiki: bip360: clarify tree roots and depth-zero rationale",
-   "url": "https://github.com/bitcoin/bips/commit/59520473c15be207f36155a0c83f0351de260436",
-   "status": "commit",
-   "kind": "BIP text change",
-   "what": "new",
-   "t": 1796505689.0
   }
  ]
 }
