@@ -1,5 +1,5 @@
 {
- "updated": 1797089701,
+ "updated": 1797090002,
  "levels": [
   "green",
   "watch",
@@ -52,7 +52,7 @@
    "world": ""
   },
   "ECC": {
-   "level": "amber",
+   "level": "green",
    "note": "",
    "latest": [
     {
@@ -108,7 +108,7 @@
      "link": "https://x.com/hashbreaker/status/2129703236634316853"
     }
    ],
-   "world": "Minicrypt"
+   "world": ""
   },
   "secp256k1": {
    "level": "green",
@@ -316,7 +316,7 @@
    "world": ""
   },
   "general": {
-   "level": "amber",
+   "level": "green",
    "note": "",
    "latest": [
     {
@@ -372,31 +372,16 @@
      "link": "https://x.com/claudiorlandi/status/2129947943914684552"
     }
    ],
-   "world": "unclear"
+   "world": ""
   }
  },
- "watch": [
-  {
-   "expert": "Ethereum Foundation",
-   "card": "ECC",
-   "summary": "The Ethereum Foundation warns that the BN254 pairing curve, used by Tornado Cash and other SNARK systems, should now be treated as insecure even against classical attackers, while saying Ethereum L1 is not at risk.",
-   "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
-   "t": 1796830555.0620403
-  },
-  {
-   "expert": "Ethereum Foundation",
-   "card": "general",
-   "summary": "The Ethereum Foundation says recent cryptanalysis and frontier AI progress have sharply raised the urgency of post-quantum and post-AI security, and it has shifted its priorities to a 'war mode' without naming a specific break.",
-   "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
-   "t": 1796830539.2624032
-  }
- ],
+ "watch": [],
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 2.4,
-   "day": -0.3,
-   "week": -3.3,
+   "yes": 2.3,
+   "day": -0.4,
+   "week": -3.4,
    "volume": 976133,
    "closed": false,
    "disputed": false,
@@ -406,7 +391,7 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 18.5,
-   "day": -1.5,
+   "day": -4.0,
    "week": -20.5,
    "volume": 1426364,
    "closed": false,
