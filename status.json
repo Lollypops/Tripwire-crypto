@@ -1,5 +1,5 @@
 {
- "updated": 1797087902,
+ "updated": 1797088201,
  "levels": [
   "green",
   "watch",
@@ -52,7 +52,7 @@
    "world": ""
   },
   "ECC": {
-   "level": "amber-high",
+   "level": "amber",
    "note": "",
    "latest": [
     {
@@ -389,13 +389,6 @@
    "summary": "The Ethereum Foundation says recent cryptanalysis and frontier AI progress have sharply raised the urgency of post-quantum and post-AI security, and it has shifted its priorities to a 'war mode' without naming a specific break.",
    "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
    "t": 1796830539.2624032
-  },
-  {
-   "expert": "Lance Fortnow",
-   "card": "ECC",
-   "summary": "Fortnow's primer relays the OpenAI/Anthropic joint statement that unreleased models found weaknesses in internet cryptography, the NYT report that the weakness is in elliptic curve protocols, and the NSA's advice to move immediately to post-quantum cryptography. He says private-key protocols and hashes are almost surely unaffected.",
-   "link": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
-   "t": 1796828736.6595566
   }
  ],
  "markets": [
@@ -458,7 +451,7 @@
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.0,
    "day": 0.0,
-   "week": -0.1,
+   "week": 0.0,
    "volume": 206815,
    "closed": false,
    "disputed": false,
