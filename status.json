@@ -1,5 +1,5 @@
 {
- "updated": 1797046802,
+ "updated": 1797047102,
  "levels": [
   "green",
   "watch",
@@ -490,6 +490,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+   "url": "https://delvingbitcoin.org/t/the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity/3574",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797042930.0
+  },
+  {
    "title": "Delving Bitcoin: Hashcover and beyond: a three-tier path with SHRINCS, bigger curves, and tripwires",
    "url": "https://delvingbitcoin.org/t/hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires/3567",
    "status": "discussion",
@@ -600,14 +608,6 @@
    "kind": "BIP text change",
    "what": "new",
    "t": 1796505689.0
-  },
-  {
-   "title": "Delving Bitcoin: Practical Quantum Safe Bitcoin",
-   "url": "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796491243.0
   }
  ]
 }
