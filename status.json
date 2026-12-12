@@ -1,5 +1,5 @@
 {
- "updated": 1797115201,
+ "updated": 1797115501,
  "levels": [
   "green",
   "watch",
@@ -379,7 +379,7 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 3.3,
+   "yes": 3.4,
    "day": 0.8,
    "week": -2.5,
    "volume": 996047,
@@ -390,10 +390,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 97.9,
-   "day": 76.8,
-   "week": 61.4,
-   "volume": 1546968,
+   "yes": 98.0,
+   "day": 77.0,
+   "week": 61.5,
+   "volume": 1551657,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -426,7 +426,7 @@
    "yes": 0.4,
    "day": -0.1,
    "week": -3.8,
-   "volume": 185613,
+   "volume": 186809,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -459,7 +459,7 @@
    "yes": 15.5,
    "day": 1.0,
    "week": 0.0,
-   "volume": 343971,
+   "volume": 343991,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
@@ -467,6 +467,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+   "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797111600.0
+  },
   {
    "title": "Delving Bitcoin: QSAVE No burn, Quantum Migration Proposal, Quantum Secure Asset Verification & Escrow (QSAVE)",
    "url": "https://delvingbitcoin.org/t/qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave/3607",
@@ -578,14 +586,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796592532.0
-  },
-  {
-   "title": "Delving Bitcoin: Making Bitcoin and Elliptic-Curve Assets Quantum-Safe: A Comprehensive Migration Roadmap",
-   "url": "https://delvingbitcoin.org/t/making-bitcoin-and-elliptic-curve-assets-quantum-safe-a-comprehensive-migration-roadmap/3266",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796555523.0
   }
  ]
 }
