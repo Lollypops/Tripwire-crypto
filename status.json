@@ -1,5 +1,5 @@
 {
- "updated": 1797056702,
+ "updated": 1797057002,
  "levels": [
   "green",
   "watch",
@@ -401,9 +401,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 2.5,
-   "day": -0.1,
-   "week": -3.1,
+   "yes": 2.1,
+   "day": -0.7,
+   "week": -3.6,
    "volume": 954399,
    "closed": false,
    "disputed": false,
@@ -467,9 +467,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.9,
-   "day": -0.5,
-   "week": -1.5,
+   "yes": 0.8,
+   "day": -0.7,
+   "week": -1.6,
    "volume": 428089,
    "closed": false,
    "disputed": false,
