@@ -1,5 +1,5 @@
 {
- "updated": 1797050102,
+ "updated": 1797050401,
  "levels": [
   "green",
   "watch",
@@ -404,7 +404,7 @@
    "yes": 2.5,
    "day": -0.3,
    "week": -3.1,
-   "volume": 953999,
+   "volume": 954399,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -415,7 +415,7 @@
    "yes": 18.5,
    "day": -1.0,
    "week": -20.0,
-   "volume": 1425608,
+   "volume": 1425618,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
