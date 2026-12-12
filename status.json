@@ -1,5 +1,5 @@
 {
- "updated": 1797066601,
+ "updated": 1797066902,
  "levels": [
   "green",
   "watch",
@@ -414,7 +414,7 @@
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 18.5,
    "day": -1.0,
-   "week": -20.0,
+   "week": -17.5,
    "volume": 1425839,
    "closed": false,
    "disputed": true,
@@ -425,7 +425,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2026",
    "yes": 0.5,
    "day": -0.2,
-   "week": -0.6,
+   "week": -1.2,
    "volume": 108285,
    "closed": false,
    "disputed": false,
@@ -436,7 +436,7 @@
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 7.5,
    "day": 0.0,
-   "week": -3.0,
+   "week": 0.0,
    "volume": 29834,
    "closed": false,
    "disputed": false,
