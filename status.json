@@ -1,5 +1,5 @@
 {
- "updated": 1797060902,
+ "updated": 1797061202,
  "levels": [
   "green",
   "watch",
@@ -401,10 +401,10 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 1.9,
-   "day": -0.8,
-   "week": -3.7,
-   "volume": 965365,
+   "yes": 2.0,
+   "day": -0.7,
+   "week": -3.6,
+   "volume": 965376,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -457,7 +457,7 @@
   {
    "label": "Bitcoin replaces SHA-256 before 2027",
    "yes": 1.0,
-   "day": -0.6,
+   "day": -0.5,
    "week": -0.1,
    "volume": 206815,
    "closed": false,
@@ -468,7 +468,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 0.8,
-   "day": -0.7,
+   "day": -0.5,
    "week": -1.6,
    "volume": 436173,
    "closed": false,
