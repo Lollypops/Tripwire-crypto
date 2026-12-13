@@ -1,5 +1,5 @@
 {
- "updated": 1797150902,
+ "updated": 1797151202,
  "levels": [
   "green",
   "watch",
@@ -379,9 +379,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 2.8,
-   "day": 0.8,
-   "week": -2.9,
+   "yes": 3.0,
+   "day": 1.0,
+   "week": -2.7,
    "volume": 1001262,
    "closed": false,
    "disputed": false,
@@ -393,7 +393,7 @@
    "yes": 100.0,
    "day": 81.2,
    "week": 66.2,
-   "volume": 1716496,
+   "volume": 1716510,
    "closed": true,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -415,7 +415,7 @@
    "yes": 7.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 29834,
+   "volume": 29877,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
