@@ -1,5 +1,5 @@
 {
- "updated": 1797121202,
+ "updated": 1797121502,
  "levels": [
   "green",
   "watch",
@@ -390,10 +390,10 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 100.0,
-   "day": 79.0,
-   "week": 64.5,
-   "volume": 1614371,
+   "yes": 99.9,
+   "day": 78.8,
+   "week": 64.3,
+   "volume": 1616956,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -445,9 +445,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.5,
-   "day": -0.3,
-   "week": -1.7,
+   "yes": 0.7,
+   "day": -0.1,
+   "week": -1.6,
    "volume": 437462,
    "closed": false,
    "disputed": false,
