@@ -1,5 +1,5 @@
 {
- "updated": 1797165901,
+ "updated": 1797166202,
  "levels": [
   "green",
   "watch",
@@ -223,6 +223,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims a single Rowhammer bit-flip in the shared sampling logic of standard Kyber and Dilithium implementations allows full secret key recovery, which is an implementation fault attack and not a break of the underlying lattice assumptions.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3328",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper shows a specific lattice-based certificateless signature scheme for VANETs (LBSP) has a deterministic universal forgery, while explicitly stating that MLWE hardness is not affected.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -249,16 +256,14 @@
      "source": "Daniel J. Bernstein",
      "link": "http://blog.cr.yp.to/20260630-risk.html",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper shows power side-channel attacks on masked Kyber and Saber implementations on out-of-order processors, which is an implementation-level weakness and not a break of the underlying lattice assumptions.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/123",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims a single Rowhammer bit-flip in the shared sampling logic of standard Kyber and Dilithium implementations allows full secret key recovery, which is an implementation fault attack and not a break of the underlying lattice assumptions.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3328"
+    },
     {
      "summary": "An ePrint paper shows a specific lattice-based certificateless signature scheme for VANETs (LBSP) has a deterministic universal forgery, while explicitly stating that MLWE hardness is not affected.",
      "level": "claimed",
@@ -268,11 +273,6 @@
      "summary": "A paper speeds up the claw-search attack on the endomorphism ring problem, which underlies SQIsign, a post-quantum isogeny scheme. It cuts estimated list-construction cost by about 3.6 to 9.4 bits at NIST level I, but the authors say this is not a full break and a complete security assessment is still needed.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3138"
-    },
-    {
-     "summary": "An ePrint paper proposes a two-stage algebraic attack on LWE that improves complexity estimates over earlier Gr\u00f6bner-basis results for Kyber with limited samples, but it does not claim a practical break.",
-     "level": "rumour",
-     "link": "https://eprint.iacr.org/2026/688"
     }
    ],
    "world": ""
