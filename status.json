@@ -1,5 +1,5 @@
 {
- "updated": 1797167102,
+ "updated": 1797167401,
  "levels": [
   "green",
   "watch",
@@ -325,6 +325,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper claims related-key boomerang attacks on full 32-round HIGHT, recovering the key at modeled cost 2^65 on a class of 2^103 related keys, with reduced-round (25-round) experiments.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3341",
+     "opus_confidence": null
+    },
+    {
      "summary": "A paper proving tight post-quantum security bounds for Ascon AEAD under nonce misuse, with matching quantum attacks that only show the bounds are tight and do not break the standard.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -351,16 +358,14 @@
      "source": "Ethereum Foundation",
      "link": "https://blog.ethereum.org/en/2026/11/23/pqai-0",
      "opus_confidence": null
-    },
-    {
-     "summary": "The Ethereum Foundation says recent cryptanalysis and frontier AI progress have sharply raised the urgency of post-quantum and post-AI security, and it has shifted its priorities to a 'war mode' without naming a specific break.",
-     "level": "claimed",
-     "source": "Ethereum Foundation",
-     "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
-     "opus_confidence": 70
     }
    ],
    "research": [
+    {
+     "summary": "An eprint paper claims related-key boomerang attacks on full 32-round HIGHT, recovering the key at modeled cost 2^65 on a class of 2^103 related keys, with reduced-round (25-round) experiments.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3341"
+    },
     {
      "summary": "A commenter dismisses the rumoured NSA/AI-company pause on AI cryptography research as an excuse for a botched announcement, and says no quantum computer or algorithm exists that breaks current cryptography.",
      "level": "rumour",
@@ -370,11 +375,6 @@
      "summary": "A pingback comment from a combinatorics blog vaguely mentions notable but not catastrophic advances against unnamed cryptographic methods, and says RSA seems safe.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10405#comment-2046282"
-    },
-    {
-     "summary": "Orlandi says a new attack is far slower than known attacks at real-world parameters because of galactic constants, then speculates the NSA might hold an undisclosed total break.",
-     "level": "rumour",
-     "link": "https://x.com/claudiorlandi/status/2129947943914684552"
     }
    ],
    "world": ""
@@ -451,7 +451,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 0.7,
-   "day": -0.1,
+   "day": 0.1,
    "week": -1.5,
    "volume": 440630,
    "closed": false,
