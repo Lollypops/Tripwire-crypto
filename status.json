@@ -1,5 +1,5 @@
 {
- "updated": 1797166202,
+ "updated": 1797166502,
  "levels": [
   "green",
   "watch",
@@ -164,6 +164,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper presents improved reduced-round collision attacks on the Hirose double-block-length hash constructions Romulus-H and HCF-AES-256, which is routine cryptanalysis and not a break of full-round primitives.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3332",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint paper claims the first practical collision attack on 45-step reduced-round RIPEMD-160, extending the previous result by three steps; this is a reduced-round result, not a break of the full hash.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -189,13 +196,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045370",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A reply says a hash preimage 'has been found', but it names no hash function, gives no evidence, and the text is truncated, so it could refer to a puzzle or be a joke rather than a real break.",
-     "level": "rumour",
-     "source": "x:@kudinov_mikhail",
-     "link": "https://x.com/kudinov_mikhail/status/2127403976379469932",
      "opus_confidence": null
     }
    ],
