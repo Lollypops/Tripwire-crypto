@@ -1,5 +1,5 @@
 {
- "updated": 1797153002,
+ "updated": 1797153302,
  "levels": [
   "green",
   "watch",
@@ -381,7 +381,7 @@
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 3.5,
    "day": 1.5,
-   "week": -2.2,
+   "week": -1.5,
    "volume": 1006601,
    "closed": false,
    "disputed": false,
@@ -425,7 +425,7 @@
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 0.4,
    "day": 0.1,
-   "week": -3.2,
+   "week": -2.5,
    "volume": 186828,
    "closed": false,
    "disputed": false,
