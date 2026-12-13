@@ -1,5 +1,5 @@
 {
- "updated": 1797200701,
+ "updated": 1797201001,
  "levels": [
   "green",
   "watch",
@@ -101,11 +101,6 @@
      "summary": "The author is skeptical of a rumoured 85-bit attack on elliptic curves, arguing that a bare bit count without memory, parallelism and precomputation costs does not show real-world attack cost.",
      "level": "rumour",
      "link": "https://x.com/kostascrypto/status/2129789247389335846"
-    },
-    {
-     "summary": "A truncated retweet hypothetically muses about adversaries suspecting P-256 is broken, which insinuates a weakness but offers no evidence or concrete claim, and the retweeting author adds no endorsement.",
-     "level": "rumour",
-     "link": "https://x.com/hashbreaker/status/2129703236634316853"
     }
    ],
    "world": ""
