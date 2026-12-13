@@ -1,5 +1,5 @@
 {
- "updated": 1797150302,
+ "updated": 1797150602,
  "levels": [
   "green",
   "watch",
@@ -218,6 +218,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper shows a specific lattice-based certificateless signature scheme for VANETs (LBSP) has a deterministic universal forgery, while explicitly stating that MLWE hardness is not affected.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3257",
+     "opus_confidence": null
+    },
+    {
      "summary": "A paper speeds up the claw-search attack on the endomorphism ring problem, which underlies SQIsign, a post-quantum isogeny scheme. It cuts estimated list-construction cost by about 3.6 to 9.4 bits at NIST level I, but the authors say this is not a full break and a complete security assessment is still needed.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -244,16 +251,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/123",
      "opus_confidence": null
-    },
-    {
-     "summary": "A theoretical eprint paper strengthening worst-case to average-case reductions for Order-MLWE, which supports lattice security rather than reporting any break.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3163",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper shows a specific lattice-based certificateless signature scheme for VANETs (LBSP) has a deterministic universal forgery, while explicitly stating that MLWE hardness is not affected.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3257"
+    },
     {
      "summary": "A paper speeds up the claw-search attack on the endomorphism ring problem, which underlies SQIsign, a post-quantum isogeny scheme. It cuts estimated list-construction cost by about 3.6 to 9.4 bits at NIST level I, but the authors say this is not a full break and a complete security assessment is still needed.",
      "level": "claimed",
@@ -263,11 +268,6 @@
      "summary": "An ePrint paper proposes a two-stage algebraic attack on LWE that improves complexity estimates over earlier Gr\u00f6bner-basis results for Kyber with limited samples, but it does not claim a practical break.",
      "level": "rumour",
      "link": "https://eprint.iacr.org/2026/688"
-    },
-    {
-     "summary": "Commenter Chris Peikert corrects Scott Aaronson: Anthropic reported only an asymptotic improvement on related problems like Module-LWE, not a weakness in the NIST post-quantum standards.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046152"
     }
    ],
    "world": ""
@@ -390,7 +390,7 @@
   },
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
-   "yes": 99.7,
+   "yes": 99.8,
    "day": 81.2,
    "week": 66.2,
    "volume": 1716496,
