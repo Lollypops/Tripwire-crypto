@@ -1,5 +1,5 @@
 {
- "updated": 1797144002,
+ "updated": 1797144301,
  "levels": [
   "green",
   "watch",
@@ -391,9 +391,9 @@
   {
    "label": "An AI lab announces it has solved the Riemann Hypothesis in 2026",
    "yes": 99.8,
-   "day": 81.2,
-   "week": 66.2,
-   "volume": 1685047,
+   "day": 81.3,
+   "week": 66.3,
+   "volume": 1685068,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
