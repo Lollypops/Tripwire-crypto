@@ -1,5 +1,5 @@
 {
- "updated": 1797263702,
+ "updated": 1797264001,
  "levels": [
   "green",
   "watch",
@@ -416,7 +416,7 @@
    "yes": 0.3,
    "day": 0.0,
    "week": -3.1,
-   "volume": 186833,
+   "volume": 186868,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -435,9 +435,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.7,
+   "yes": 0.6,
    "day": -0.1,
-   "week": -1.4,
+   "week": -1.5,
    "volume": 450303,
    "closed": false,
    "disputed": false,
