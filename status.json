@@ -1,5 +1,5 @@
 {
- "updated": 1797221102,
+ "updated": 1797221402,
  "levels": [
   "green",
   "watch",
@@ -96,11 +96,6 @@
      "summary": "Nic Carter hints that modeling the history of elliptic curve breaks yields worrying inferences he declines to share, but he reports no specific break or evidence.",
      "level": "rumour",
      "link": "https://x.com/nic_carter/status/2130028524001984650"
-    },
-    {
-     "summary": "The author is skeptical of a rumoured 85-bit attack on elliptic curves, arguing that a bare bit count without memory, parallelism and precomputation costs does not show real-world attack cost.",
-     "level": "rumour",
-     "link": "https://x.com/kostascrypto/status/2129789247389335846"
     }
    ],
    "world": ""
@@ -443,7 +438,7 @@
    "yes": 0.6,
    "day": -0.1,
    "week": -1.6,
-   "volume": 440692,
+   "volume": 449103,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
