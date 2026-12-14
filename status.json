@@ -1,5 +1,5 @@
 {
- "updated": 1797222602,
+ "updated": 1797222901,
  "levels": [
   "green",
   "watch",
@@ -370,7 +370,7 @@
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
    "yes": 3.8,
-   "day": 0.6,
+   "day": 0.7,
    "week": -1.2,
    "volume": 1024967,
    "closed": false,
@@ -435,9 +435,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.5,
-   "day": -0.2,
-   "week": -1.7,
+   "yes": 0.6,
+   "day": -0.1,
+   "week": -1.6,
    "volume": 449353,
    "closed": false,
    "disputed": false,
@@ -457,6 +457,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
+   "url": "https://delvingbitcoin.org/t/p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output/3650",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797218932.0
+  },
   {
    "title": "Delving Bitcoin: Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
    "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
@@ -568,14 +576,6 @@
    "kind": "discussion",
    "what": "tracked",
    "t": 1796619783.0
-  },
-  {
-   "title": "Delving Bitcoin: Separate leaf types for ECC and PQC scripts",
-   "url": "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796592532.0
   }
  ]
 }
