@@ -1,5 +1,5 @@
 {
- "updated": 1797251702,
+ "updated": 1797252001,
  "levels": [
   "green",
   "watch",
@@ -435,9 +435,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.7,
+   "yes": 0.6,
    "day": -0.1,
-   "week": -1.4,
+   "week": -1.5,
    "volume": 450303,
    "closed": false,
    "disputed": false,
@@ -457,6 +457,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Hiding PQC delegation in EC private keys",
+   "url": "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797247877.0
+  },
   {
    "title": "Delving Bitcoin: Subject: Question About the Technical Direction of Bitcoin\u2019s Post-Quantum Upgrade",
    "url": "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654",
@@ -568,14 +576,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1796837284.0
-  },
-  {
-   "title": "Delving Bitcoin: Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
-   "url": "https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1796827252.0
   }
  ]
 }
