@@ -1,5 +1,5 @@
 {
- "updated": 1797252301,
+ "updated": 1797252601,
  "levels": [
   "green",
   "watch",
@@ -435,9 +435,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.7,
+   "yes": 0.6,
    "day": -0.1,
-   "week": -1.4,
+   "week": -1.5,
    "volume": 450303,
    "closed": false,
    "disputed": false,
@@ -457,6 +457,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: SHRINCS: subaccounts for stateful signatures after a seed restore",
+   "url": "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797248409.0
+  },
   {
    "title": "Delving Bitcoin: Hiding PQC delegation in EC private keys",
    "url": "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665",
@@ -568,14 +576,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1796848916.0
-  },
-  {
-   "title": "Delving Bitcoin: Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
-   "url": "https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1796837284.0
   }
  ]
 }
