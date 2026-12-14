@@ -1,5 +1,5 @@
 {
- "updated": 1797227102,
+ "updated": 1797227402,
  "levels": [
   "green",
   "watch",
@@ -458,6 +458,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Subject: Question About the Technical Direction of Bitcoin\u2019s Post-Quantum Upgrade",
+   "url": "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797223228.0
+  },
+  {
    "title": "Delving Bitcoin: P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
    "url": "https://delvingbitcoin.org/t/p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output/3650",
    "status": "discussion",
@@ -568,14 +576,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1796827252.0
-  },
-  {
-   "title": "Delving Bitcoin: PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
-   "url": "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "tracked",
-   "t": 1796619783.0
   }
  ]
 }
