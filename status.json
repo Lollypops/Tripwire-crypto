@@ -1,5 +1,5 @@
 {
- "updated": 1797257402,
+ "updated": 1797257702,
  "levels": [
   "green",
   "watch",
@@ -435,9 +435,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.7,
+   "yes": 0.6,
    "day": -0.1,
-   "week": -1.4,
+   "week": -1.5,
    "volume": 450303,
    "closed": false,
    "disputed": false,
@@ -457,6 +457,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Recovering PSBT approval state after wallet or coordinator loss",
+   "url": "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797253505.0
+  },
   {
    "title": "Delving Bitcoin: SHRINCS: subaccounts for stateful signatures after a seed restore",
    "url": "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666",
@@ -568,14 +576,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1796866598.0
-  },
-  {
-   "title": "Delving Bitcoin: Simply Modernized Bitcoin Cryptography",
-   "url": "https://delvingbitcoin.org/t/simply-modernized-bitcoin-cryptography/3459",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1796848916.0
   }
  ]
 }
