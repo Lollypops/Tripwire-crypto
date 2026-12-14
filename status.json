@@ -1,5 +1,5 @@
 {
- "updated": 1797268201,
+ "updated": 1797268502,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper proposes QCAP, a Bitcoin-compatible quantum canary address protocol that would signal when a quantum computer can break the elliptic curve discrete log problem; it reports no break.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/618",
+     "opus_confidence": null
+    },
+    {
      "summary": "The Ethereum Foundation warns that the BN254 pairing curve, used by Tornado Cash and other SNARK systems, should now be treated as insecure even against classical attackers, while saying Ethereum L1 is not at risk.",
      "level": "credible",
      "source": "Ethereum Foundation",
@@ -81,13 +88,6 @@
      "level": "rumour",
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2130028524001984650",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter clarifies that he is offering a heavily caveated thought exercise on how discrete-log security has historically declined after an initial break (about 15 bits per year), explicitly not a projection or claim that ECC is breaking.",
-     "level": "none",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2130001692074926466",
      "opus_confidence": null
     }
    ],
@@ -363,9 +363,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 3.1,
+   "yes": 3.0,
    "day": -0.5,
-   "week": -0.8,
+   "week": -0.9,
    "volume": 1029568,
    "closed": false,
    "disputed": false,
