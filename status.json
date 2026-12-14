@@ -1,5 +1,5 @@
 {
- "updated": 1797284702,
+ "updated": 1797285001,
  "levels": [
   "green",
   "watch",
@@ -423,9 +423,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.6,
+   "yes": 0.7,
    "day": -0.1,
-   "week": -1.5,
+   "week": -1.4,
    "volume": 450404,
    "closed": false,
    "disputed": false,
@@ -437,7 +437,7 @@
    "yes": 14.5,
    "day": -1.0,
    "week": -1.0,
-   "volume": 345201,
+   "volume": 345501,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
