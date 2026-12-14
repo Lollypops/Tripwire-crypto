@@ -1,5 +1,5 @@
 {
- "updated": 1797278402,
+ "updated": 1797278702,
  "levels": [
   "green",
   "watch",
@@ -91,13 +91,7 @@
      "opus_confidence": null
     }
    ],
-   "research": [
-    {
-     "summary": "Nic Carter hints that modeling the history of elliptic curve breaks yields worrying inferences he declines to share, but he reports no specific break or evidence.",
-     "level": "rumour",
-     "link": "https://x.com/nic_carter/status/2130028524001984650"
-    }
-   ],
+   "research": [],
    "world": ""
   },
   "secp256k1": {
