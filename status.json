@@ -1,5 +1,5 @@
 {
- "updated": 1797238201,
+ "updated": 1797238502,
  "levels": [
   "green",
   "watch",
@@ -369,9 +369,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 3.8,
-   "day": 0.2,
-   "week": -1.2,
+   "yes": 2.9,
+   "day": -0.5,
+   "week": -2.0,
    "volume": 1024967,
    "closed": false,
    "disputed": false,
