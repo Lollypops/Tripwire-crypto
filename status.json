@@ -1,5 +1,5 @@
 {
- "updated": 1797288601,
+ "updated": 1797288902,
  "levels": [
   "green",
   "watch",
@@ -196,6 +196,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper gives a security proof for FALCON in the quantum random oracle model, reducing it to NTRU and RISIS problems, which strengthens confidence in lattice signatures and reports no break.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3034",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims a single Rowhammer bit-flip in the shared sampling logic of standard Kyber and Dilithium implementations allows full secret key recovery, which is an implementation fault attack and not a break of the underlying lattice assumptions.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -221,13 +228,6 @@
      "level": "rumour",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/688",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Bernstein's blog post title and tags suggest commentary on how lattice cryptography's security claims differ from reality (module structure, worst-case reductions, asymptotics), with no reported break or new attack.",
-     "level": "none",
-     "source": "Daniel J. Bernstein",
-     "link": "http://blog.cr.yp.to/20260630-risk.html",
      "opus_confidence": null
     }
    ],
@@ -437,7 +437,7 @@
    "yes": 14.5,
    "day": -1.0,
    "week": -1.0,
-   "volume": 345501,
+   "volume": 345701,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
