@@ -1,5 +1,5 @@
 {
- "updated": 1797261602,
+ "updated": 1797261902,
  "levels": [
   "green",
   "watch",
@@ -369,10 +369,10 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 3.2,
-   "day": -0.4,
-   "week": -0.7,
-   "volume": 1029445,
+   "yes": 3.1,
+   "day": -0.6,
+   "week": -0.8,
+   "volume": 1029465,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -402,9 +402,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
-   "yes": 9.0,
-   "day": 1.5,
-   "week": -1.5,
+   "yes": 8.5,
+   "day": 1.0,
+   "week": -2.0,
    "volume": 31242,
    "closed": false,
    "disputed": false,
@@ -435,9 +435,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.6,
+   "yes": 0.7,
    "day": -0.1,
-   "week": -1.5,
+   "week": -1.4,
    "volume": 450303,
    "closed": false,
    "disputed": false,
