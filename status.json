@@ -1,5 +1,5 @@
 {
- "updated": 1797278702,
+ "updated": 1797279002,
  "levels": [
   "green",
   "watch",
@@ -446,6 +446,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: OP_ROTATEKEYVERIFY: Making address reuse safe against slow quantum/ai attacks",
+   "url": "https://delvingbitcoin.org/t/op-rotatekeyverify-making-address-reuse-safe-against-slow-quantum-ai-attacks/3686",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797274989.0
+  },
+  {
    "title": "Delving Bitcoin: Recovering PSBT approval state after wallet or coordinator loss",
    "url": "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676",
    "status": "discussion",
@@ -556,14 +564,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1796935104.0
-  },
-  {
-   "title": "Delving Bitcoin: Hybrid Post Quantum Onion Routing for Lightning Network",
-   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1796866598.0
   }
  ]
 }
