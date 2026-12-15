@@ -177,6 +177,7 @@
 <nav class="nav" aria-label="Sections">
   <a href="#today" data-tab="today"><span class="ndot" id="ndot"></span><span class="nl">Is it safe today?</span><span class="ns">Today</span></a>
   <a href="#bitcoin" data-tab="bitcoin"><span class="nl">Breaking Bitcoin</span><span class="ns">Bitcoin</span></a>
+  <a href="#fixing" data-tab="fixing"><span class="nl">Fixing Bitcoin</span><span class="ns">Fixes</span></a>
   <a href="#others" data-tab="others"><span class="nl">Breaking everything else</span><span class="ns">Others</span></a>
   <a href="#links" data-tab="links"><span class="nl">Links and about</span><span class="ns">Info</span></a>
 </nav>
@@ -277,15 +278,15 @@
 
 <div class="tabp" id="tab-bitcoin" data-tab="bitcoin" hidden>
 <section id="pq" style="padding:16px 0 24px">
-  <h2>Breaking Bitcoin: two ways it could break, one way out</h2>
-  <p class="sub">Two things could break Bitcoin's signatures: <b>new maths found with AI</b>, or a <b>quantum computer</b>. Both lead to the same way out. Nobody has broken it yet.</p>
+  <h2>Breaking Bitcoin: two ways it could break</h2>
+  <p class="sub">Two things could break Bitcoin's signatures: <b>new maths found with AI</b>, or a <b>quantum computer</b>. Nobody has broken it yet. Both lead to the same way out, covered on <a href="#fixing">Fixing Bitcoin</a>.</p>
   <details class="readmore">
     <summary>Read more</summary>
-    <p class="sub">Bitcoin's signatures rest on an elliptic curve (secp256k1). The two threats differ in who, how fast and how much warning we get, but they lead to the same migration path and the same fight over old coins. The map below is the structure of this tab. These are schedules and scenarios, not forecasts of when anything breaks. Other blockchains and the banks are on <a href="#others">Breaking everything else</a>.</p>
+    <p class="sub">Bitcoin's signatures rest on an elliptic curve (secp256k1). The two threats differ in who, how fast and how much warning we get, but they lead to the same migration path and the same fight over old coins. The map below covers this tab and <a href="#fixing">Fixing Bitcoin</a>: the threats here, the way out there. These are schedules and scenarios, not forecasts of when anything breaks. Other blockchains and the banks are on <a href="#others">Breaking everything else</a>.</p>
   </details>
   <figure class="frame" id="pq-map">
     <a href="breakpaths.webp" target="_blank" rel="noopener" title="Open the map full size"><img src="breakpaths.webp" loading="lazy" width="1599" height="899" alt="Map of Bitcoin's break paths as of December 2026. Left, in amber, a maths break driven by AI: frontier AI labs, new number theory, weeks to months of warning, hits secp256k1 and maybe P-521, spares SHA-256 hash signatures, and exposed public keys are drained fast. Right, in cyan, a quantum break: nation-state labs running Shor's algorithm, years of warning, hits all elliptic curves, spares SHA-256, and exposed keys are drained over time. Centre, the shared migration path: joint statement in December, BIPs due late January 2027, a new bc1z address that shows only a Merkle root, two spending leaves (P-521 curve and SHRINCS hash signatures), a built-in canary point, optional double-bagging with an old-curve signature, and target activation mid-2027. Bottom, the old coins decision for about 2 to 3 million BTC including Satoshi's: do nothing, freeze under BIP-361, freeze and give to miners, freeze with recovery, or the Hourglass one-output-per-block limit. Exchanges may taint stolen coins anyway. OG Bitcoiners argue property rights and no freeze; institutions argue protect the price and freeze. A separate red box: a SHA-256 break breaks mining and hash signatures, with no safe harbour. Signals to watch: canary point moves, 2009 coins move, exchange cold wallets migrate, HashSmash frontier jumps."></a>
-    <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels below say which is which.</figcaption>
+    <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels below and on Fixing Bitcoin say which is which.</figcaption>
   </figure>
 
 <details class="panel" id="pq-threatmodel">
@@ -337,13 +338,6 @@
 </details>
 
 
-<details class="panel" id="pq-feed">
-  <summary><span class="ptitle">Latest discussions</span><span class="pmeta" id="feedmeta">Bitcoin pull requests, BIP changes and forum threads</span></summary>
-  <div class="pbody">
-  <p class="sub small">Pull requests, BIP text changes and discussion threads that mention quantum topics, checked every 5 minutes. Titles and status only, taken straight from the source with no AI summary. Not every item is a decision.</p>
-  <div id="btcfeed"><p class="sub">Loading…</p></div>
-  </div>
-</details>
 <details class="panel" id="pq-paths">
   <summary><span class="ptitle">Two ways it breaks</span><span class="pmeta">A maths break (AI) gives weeks of warning; a quantum break gives years. Both end with exposed keys drained</span></summary>
   <div class="pbody">
@@ -433,6 +427,26 @@
   <p class="cap">Source: a graphic shared in a post by @ercwl on X, 29 November 2026 (<a href="https://x.com/ercwl/status/2127101184595087754" target="_blank" rel="noopener">link</a>), compiled from members' own public statements between December 2025 and November 2026. The graphic says CIRG has published no group position. We could not read the original post ourselves, we have not checked each statement against its source, and the odds are the members' own rough views, not measurements. Not advice.</p>
   </div>
 </details>
+<details class="panel" id="pq-signals">
+  <summary><span class="ptitle">Signals to watch</span><span class="pmeta">What would tell us a break has started</span></summary>
+  <div class="pbody">
+  <ul class="bpl">
+    <li><b>The canary point moves.</b> Only possible once the canary exists, after activation.</li>
+    <li><b>Coins from 2009 move.</b> Satoshi-era coins with exposed keys waking up. Not tracked by this page yet.</li>
+    <li><b>Exchange cold wallets migrate.</b> A sign that big holders expect a break. Not tracked by this page yet.</li>
+    <li><b>The HashSmash frontier jumps.</b> Tracked: see the <a href="#hashsmash">HashSmash board</a>.</li>
+  </ul>
+  </div>
+</details>
+  <p class="sub" style="margin-top:28px">How banks and crypto compare is under <a href="#tradfi">Breaking everything else</a>. Betting odds on a break, quantum and Satoshi's coins are in <a href="#markets">the betting markets panel</a> on Today.</p>
+</section>
+</div>
+
+<div class="tabp" id="tab-fixing" data-tab="fixing" hidden>
+<section id="fix" style="padding:16px 0 24px">
+  <h2>Fixing Bitcoin: the way out, and the fight over old coins</h2>
+  <p class="sub">Whichever way the maths breaks, the fix is the same: move coins to new addresses that use quantum-safe signatures. Two questions are still open: <b>how fast Bitcoin can agree the upgrade</b>, and <b>what happens to old coins that nobody moves</b>. What could break it is on <a href="#bitcoin">Breaking Bitcoin</a>.</p>
+
 <details class="panel" id="pq-bitcoin">
   <summary><span class="ptitle">Bitcoin: the shared migration path</span><span class="pmeta">No agreed plan or date. Developers aim to have proposals written by the end of January 2027</span></summary>
   <div class="pbody">
@@ -458,6 +472,7 @@
   <p class="sub"><span class="badge b-claim">Unverified claim</span> A roadmap graphic we made in December 2026 from a transcript of an Unchained conversation splits the debate in two. It reflects what was said there, not our own research. <b>2027, protecting coins that are in use:</b> BIP-360 (hides public keys), then a hash-only signature draft from the nine developers (named SHRINCS, based on SHA-256, opt-in), set against an open lattice-signature proposal (NIST ML-DSA, pull request #2398). <b>2028 onwards, old coins that never move, including Satoshi's about 1.1 million BTC:</b> do nothing and never freeze; an "Hourglass V2" rate limit that caps spends from the oldest address type; or BIP-361, which would freeze unmigrated coins after a five-year flag day. The graphic's own judgements, such as "zero chain-split risk" and "low Core odds", are opinions, not facts. <b>Our note:</b> these are claims from that conversation. We have not yet checked the names, the proposal details or the pull request against the BIPs repository and Delving Bitcoin.</p>
   </div>
 </details>
+
 <details class="panel" id="pq-oldcoins">
   <summary><span class="ptitle">The old coins decision</span><span class="pmeta">About 2 to 3 million BTC, including Satoshi's, can't migrate. Freeze them or not?</span></summary>
   <div class="pbody">
@@ -477,18 +492,16 @@
   <p class="sub"><span class="badge b-own">Our hypothesis</span> The two camps: <b>OG Bitcoiners</b> argue property rights and no freeze; <b>institutions</b> argue protecting the price and a freeze. Whatever is chosen, exchanges may refuse ("taint") stolen coins anyway.</p>
   </div>
 </details>
-<details class="panel" id="pq-signals">
-  <summary><span class="ptitle">Signals to watch</span><span class="pmeta">What would tell us a break has started</span></summary>
+
+<details class="panel" id="pq-feed">
+  <summary><span class="ptitle">Latest discussions</span><span class="pmeta" id="feedmeta">Bitcoin pull requests, BIP changes and forum threads</span></summary>
   <div class="pbody">
-  <ul class="bpl">
-    <li><b>The canary point moves.</b> Only possible once the canary exists, after activation.</li>
-    <li><b>Coins from 2009 move.</b> Satoshi-era coins with exposed keys waking up. Not tracked by this page yet.</li>
-    <li><b>Exchange cold wallets migrate.</b> A sign that big holders expect a break. Not tracked by this page yet.</li>
-    <li><b>The HashSmash frontier jumps.</b> Tracked: see the <a href="#hashsmash">HashSmash board</a>.</li>
-  </ul>
+  <p class="sub small">Pull requests, BIP text changes and discussion threads that mention quantum topics, checked every 5 minutes. Titles and status only, taken straight from the source with no AI summary. Not every item is a decision.</p>
+  <div id="btcfeed"><p class="sub">Loading…</p></div>
   </div>
 </details>
-  <p class="sub" style="margin-top:28px">How banks and crypto compare is under <a href="#tradfi">Breaking everything else</a>. Betting odds on a break, quantum and Satoshi's coins are in <a href="#markets">the betting markets panel</a> on Today.</p>
+
+  <p class="sub" style="margin-top:28px">How other blockchains are moving is under <a href="#pq-targets">Other blockchains</a>. Odds on BIP-360 activating are in <a href="#markets">the betting markets panel</a> on Today.</p>
 </section>
 </div>
 
@@ -1092,7 +1105,7 @@ load(); setInterval(load, 60000);
 (function(){
   // Tabs: one panel at a time. The address bar shows the tab (#bitcoin), so links can be shared.
   // Old section links (#pq, #tradfi, #worlds...) open the tab that holds them and scroll there.
-  const TABS = ["today", "bitcoin", "others", "links"];
+  const TABS = ["today", "bitcoin", "fixing", "others", "links"];
   const ALIAS = {live: "today", quantum: "bitcoin", exposure: "others", "break": "others"};  // old tabs: #quantum (Post-quantum), #exposure and #break (merged into Breaking everything else)
   function show(hash, fromClick){
     let id = (hash || "").replace(/^#/, ""); id = ALIAS[id] || id;

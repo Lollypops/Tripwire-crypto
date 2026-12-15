@@ -1,5 +1,5 @@
 {
- "updated": 1797378601,
+ "updated": 1797378901,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog links a GitHub preprint that claims a proof of L(1/2)-time classical discrete log on elliptic curves.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046830",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter asserts as known fact that 256-bit elliptic curves are fragile and possibly already attackable by a well-funded nation-state, with details withheld, and says migration is urgent.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,15 @@
      "source": "Lance Fortnow",
      "link": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
      "opus_confidence": 55
-    },
-    {
-     "summary": "A commenter argues the NSA's guidance on 256-bit ECC just repeats a 2016 policy (CNSS Policy 15) and asks whether Cloudflare's and Google's deprecation of 256-bit ECC reflects anything new or more urgent.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046181",
-     "opus_confidence": null
     }
    ],
-   "research": [],
+   "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog links a GitHub preprint that claims a proof of L(1/2)-time classical discrete log on elliptic curves.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046830"
+    }
+   ],
    "world": "Minicrypt"
   },
   "secp256k1": {
