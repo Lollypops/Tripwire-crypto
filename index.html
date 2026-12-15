@@ -337,6 +337,53 @@
   <p class="sub" id="pq-sha"><span class="badge b-own">Our hypothesis</span> <b>A SHA-256 break is different: there is no safe harbour.</b> Every escape route above relies on hashes. If SHA-256 broke, mining and the hash-based signatures would fail together. That is why the <a href="#hashsmash">HashSmash board</a> matters: it tracks attacks on SHA-256 itself.</p>
   </div>
 </details>
+<details class="panel" id="pq-attackers">
+  <summary><span class="ptitle">Maths break: who would steal the coins?</span><span class="pmeta">Labs are most likely to find it first and least likely to steal. The danger is who gets it next</span></summary>
+  <div class="pbody">
+  <style>
+    #pq-attackers table.wh td:first-child{white-space:normal;width:17%}
+    #pq-attackers .lv{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;border-radius:6px;margin:0 4px 4px 0}
+    #pq-attackers .lv.hi{background:#4a1c1c;color:#ef9a9a} #pq-attackers .lv.md{background:#4a3b0c;color:#ffe082} #pq-attackers .lv.lo{background:#143a22;color:#a5d6a7}
+    @media (max-width:700px){#pq-attackers table.wh td:nth-child(2)::before{content:"Assessment: ";font-weight:700}#pq-attackers table.wh td:nth-child(3)::before{content:"Impact: ";font-weight:700}#pq-attackers table.wh td:nth-child(4)::before{content:"Decisions: ";font-weight:700}#pq-attackers table.wh td:first-child{width:100%}}
+  </style>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths behind Bitcoin's signatures breaks, the question is no longer whether coins can be stolen, but who gets the method, when, and what they do with it. This is our own scenario thinking, not a forecast. "Finds it" means the chance this group is first to get a working break. "Steals" means the chance it uses the break to take coins.</p>
+  <table class="cmp wh">
+    <tr><th>Who</th><th>Assessment</th><th>Impact</th><th>Decisions</th></tr>
+    <tr><td>Frontier AI labs<br><small>OpenAI, Anthropic, Google and others</small></td>
+      <td><span class="lv hi">Finds it: high</span><span class="lv lo">Steals: very low</span><br>They have the AI and the compute, and two of them have already said they found weaknesses in some internet cryptography. Theft would be a crime that ends the company, so they are far more likely to warn people than to use it.</td>
+      <td>Little direct theft. The big effect is the announcement itself: a confirmed break hits confidence and the price at once. Their timing sets how long everyone else has to move.</td>
+      <td>How long to keep the details private, and who to tell first (Bitcoin developers, exchanges, governments). Publishing the method too early hands it to every group below.</td></tr>
+    <tr><td>Nation states: big intelligence agencies<br><small>US, China, Russia and allies</small></td>
+      <td><span class="lv md">Finds it: medium</span><span class="lv lo">Steals: low</span><br>They could find it themselves, take it from a lab, or be briefed by one. A spy agency gets more from a secret break of web and messaging encryption than from stealing coins, and moving coins would reveal what it can do.</td>
+      <td>A quiet break: little visible theft, but no warning either. If they ever moved coins, it would most likely be large old wallets, at a moment that suits them.</td>
+      <td>Watch for very old dormant coins moving, which may be the only sign. Governments must also decide whether to tell Bitcoin, banks and the public, or keep the capability.</td></tr>
+    <tr><td>Nation-state thieves<br><small>North Korea's Lazarus group and similar</small></td>
+      <td><span class="lv lo">Finds it: low</span><span class="lv hi">Steals: very high</span><br>Unlikely to find a break on their own, but they are already the biggest crypto thieves (the FBI blamed North Korea for the roughly $1.5 billion Bybit theft in February 2025). Given the method by a leak or a paper, they would use it at once.</td>
+      <td>Fast, large-scale draining of the biggest exposed wallets, laundered through mixers and cross-chain swaps. This is the most likely route to "millions of coins stolen".</td>
+      <td>Exchanges must decide whether to freeze or blacklist stolen coins. Bitcoin must decide whether to freeze old exposed coins before this group can reach them.</td></tr>
+    <tr><td>Insiders and leaks<br><small>Staff, contractors, stolen AI models</small></td>
+      <td><span class="lv md">Finds it: medium</span><span class="lv hi">Steals: high</span><br>Every group that is briefed widens the circle. A lab employee, a contractor, or someone who steals a model that can reproduce the result could carry the method out before anyone has migrated.</td>
+      <td>Targeted theft that skips the canary and goes straight for large exposed wallets, so it gets a head start. It could look like a normal transfer at first.</td>
+      <td>Keep the gap between the private finding and a public migration as short as possible. Labs decide how tightly they control the result and the models that found it.</td></tr>
+    <tr><td>Criminal gangs<br><small>Ransomware and fraud groups</small></td>
+      <td><span class="lv lo">Finds it: very low</span><span class="lv hi">Steals: very high</span><br>They will not find it, but once working tools leak or get published they have the money, the computers and the ways to launder coins.</td>
+      <td>Many fast thefts once the attack is cheap, including snatching coins in the minutes between a transaction being sent and confirmed.</td>
+      <td>How fast wallets and exchanges move to new addresses, and whether they pause withdrawals while that happens.</td></tr>
+    <tr><td>"Randomers"<br><small>Independent researchers, hobbyists, puzzle hunters</small></td>
+      <td><span class="lv lo">Finds it: low</span><span class="lv md">Steals: medium</span><br>A lone researcher could publish a partial result. Once a paper or code is public, anyone with a decent computer can try it, and some will.</td>
+      <td>A noisy free-for-all: the Bitcoin puzzle wallets and canary coins go first, then any exposed coins. Each theft is smaller, but there are many, and the panic is public.</td>
+      <td>Whether to publish a full method or a warning only. The day full details come out is the most dangerous day, unless coins have already moved.</td></tr>
+  </table>
+  <p class="sub"><b>What decides who can do it: how cheap the break is.</b></p>
+  <ul class="bpl">
+    <li><b>Costly per key</b> (a big data centre for weeks per key): only labs and nation states can do it, and they would go only for the largest wallets. Most holders have time.</li>
+    <li><b>Cheap per key</b> (hours on a few graphics cards): criminal gangs and randomers join in, and every exposed coin is at risk at once.</li>
+    <li><b>Laptop speed</b>: even coins that have never shown their public key are at risk, in the minutes while a transaction waits to be confirmed. Spending normally is no longer safe.</li>
+  </ul>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> <b>The decisions that matter most.</b> For holders: move coins off addresses whose public key is already visible (reused addresses, very old wallets, Taproot) before any public details come out. For Bitcoin: agree in advance what happens to exposed coins nobody moves (see <a href="#pq-oldcoins">the old coins decision</a>). For labs and governments: how long to wait before publishing, and who to tell first. Signs to watch are in <a href="#pq-signals">Signals to watch</a>, and the betting odds on Satoshi's coins moving are on the Today tab.</p>
+  </div>
+</details>
+
 <details class="panel" id="voices">
   <summary><span class="ptitle">What cryptographers have said about breaking Bitcoin's curve</span><span class="pmeta">Seven members of the Cryptography Incident Review Group on classical, AI and quantum attacks</span></summary>
   <div class="pbody">
@@ -410,7 +457,7 @@
   </ul>
   </div>
 </details>
-  <p class="sub" style="margin-top:28px">How banks and crypto compare is under <a href="#tradfi">Breaking everything else</a>. Betting odds on quantum questions are in <a href="#markets">the betting markets panel</a> on Today.</p>
+  <p class="sub" style="margin-top:28px">How banks and crypto compare is under <a href="#tradfi">Breaking everything else</a>. Betting odds on a break, quantum and Satoshi's coins are in <a href="#markets">the betting markets panel</a> on Today.</p>
 </section>
 </div>
 
@@ -861,15 +908,19 @@
   </div>
 </details>
 <details class="panel" id="ln-betting-markets">
-  <summary><span class="ptitle">Betting markets</span><span class="pmeta">5 links · The Polymarket pages behind the odds on Today</span></summary>
+  <summary><span class="ptitle">Betting markets</span><span class="pmeta">9 links · The Polymarket pages behind the odds on Today</span></summary>
   <div class="pbody">
   <p class="sub small">Live odds on the Today tab come from these Polymarket pages. Thin markets, rough signal only.</p>
   <ul class="links">
+      <li><a href="https://polymarket.com/event/bitcoin-cryptography-broken-by" target="_blank" rel="noopener">Bitcoin's cryptography broken by…</a></li>
+      <li><a href="https://polymarket.com/event/secp256k1-broken-by" target="_blank" rel="noopener">secp256k1 broken by…</a></li>
+      <li><a href="https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found" target="_blank" rel="noopener">Cloudflare CEO's encryption warning: what was found?</a> <span class="lnote">Elliptic-curve and RSA weakness.</span></li>
+      <li><a href="https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026" target="_blank" rel="noopener">Will Satoshi move any Bitcoin by…</a></li>
       <li><a href="https://polymarket.com/event/quantum-breaks-bitcoin-by" target="_blank" rel="noopener">Quantum breaks Bitcoin by…</a></li>
-      <li><a href="https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026" target="_blank" rel="noopener">Bitcoin quantum-resistant upgrade in 2026</a></li>
-      <li><a href="https://polymarket.com/event/will-bitcoin-replace-sha-256-before-2027" target="_blank" rel="noopener">Will Bitcoin replace SHA-256 before 2027</a></li>
       <li><a href="https://polymarket.com/event/will-rsa-2048-be-factored-by" target="_blank" rel="noopener">Will RSA-2048 be factored by…</a></li>
-      <li><a href="https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026" target="_blank" rel="noopener">Which maths problems will AI solve in 2026</a> <span class="lnote">P vs NP and the Riemann Hypothesis.</span></li>
+      <li><a href="https://polymarket.com/event/will-a-polynomial-time-classical-factoring-algorithm-be-found-byptptpt" target="_blank" rel="noopener">Polynomial-time classical factoring found by…</a></li>
+      <li><a href="https://polymarket.com/event/sha-256-collision-released-byptptpt" target="_blank" rel="noopener">SHA-256 collision released by…</a></li>
+      <li><a href="https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026" target="_blank" rel="noopener">Bitcoin BIP-360 activated by…</a></li>
   </ul>
   </div>
 </details>
