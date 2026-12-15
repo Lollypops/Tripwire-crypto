@@ -1,5 +1,5 @@
 {
- "updated": 1797340202,
+ "updated": 1797340502,
  "levels": [
   "green",
   "watch",
@@ -360,7 +360,7 @@
    "yes": 4.5,
    "day": 1.5,
    "week": 1.2,
-   "volume": 1041206,
+   "volume": 1041415,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -445,6 +445,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Could someone run a paired SHRINCS benchmark on a Jade Plus?",
+   "url": "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797336412.0
+  },
   {
    "title": "Delving Bitcoin: Quality Assurance in Bitcoin's Post-Quantum Efforts",
    "url": "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709",
@@ -556,14 +564,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797042930.0
-  },
-  {
-   "title": "Delving Bitcoin: Hashcover and beyond: a three-tier path with SHRINCS, bigger curves, and tripwires",
-   "url": "https://delvingbitcoin.org/t/hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires/3567",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797024207.0
   }
  ]
 }
