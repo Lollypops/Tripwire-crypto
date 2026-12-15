@@ -1,5 +1,5 @@
 {
- "updated": 1797361502,
+ "updated": 1797361801,
  "levels": [
   "green",
   "watch",
@@ -357,9 +357,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 4.3,
-   "day": 1.2,
-   "week": 1.4,
+   "yes": 4.2,
+   "day": 1.1,
+   "week": 1.3,
    "volume": 1042406,
    "closed": false,
    "disputed": false,
@@ -426,7 +426,7 @@
    "yes": 0.4,
    "day": -0.1,
    "week": -1.3,
-   "volume": 453212,
+   "volume": 453232,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
