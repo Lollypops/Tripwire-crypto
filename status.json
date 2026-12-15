@@ -1,5 +1,5 @@
 {
- "updated": 1797321601,
+ "updated": 1797321902,
  "levels": [
   "green",
   "watch",
@@ -360,7 +360,7 @@
    "yes": 3.1,
    "day": -0.6,
    "week": -0.1,
-   "volume": 1030082,
+   "volume": 1030092,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -391,7 +391,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key by end of 2027",
    "yes": 9.5,
-   "day": 1.0,
+   "day": 0.5,
    "week": -1.0,
    "volume": 32997,
    "closed": false,
@@ -435,7 +435,7 @@
   {
    "label": "RSA-2048 is factored by end of 2027 (new market, very thin)",
    "yes": 14.5,
-   "day": -1.0,
+   "day": 0.0,
    "week": -1.0,
    "volume": 345894,
    "closed": false,
