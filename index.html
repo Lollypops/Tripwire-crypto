@@ -257,6 +257,55 @@
     <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels below say which is which.</figcaption>
   </figure>
 
+<details class="panel" id="pq-threatmodel">
+  <summary><span class="ptitle">Why this matters: how a break hits Bitcoin</span><span class="pmeta">Every route ends at loss of confidence, and that hits the price first</span></summary>
+  <div class="pbody">
+  <style>
+    #tm-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}
+    #tm-svg{display:block;width:100%;min-width:600px;max-width:820px;height:auto}
+    #tm-svg text{font-family:system-ui,sans-serif}
+    #tm-svg .h{font-size:14px;font-weight:700} #tm-svg .s{font-size:12px}
+    #tm-svg .co rect{fill:#2e1b14;stroke:#d85a30} #tm-svg .co .h{fill:#f5c4b3} #tm-svg .co .s{fill:#f0997b}
+    #tm-svg .gr rect{fill:#1c2029;stroke:#3a3f4a} #tm-svg .gr .h{fill:#e6e6e6} #tm-svg .gr .s{fill:#9aa0a8}
+    #tm-svg .am rect{fill:#4a3b0c;stroke:#f9a825} #tm-svg .am .h{fill:#ffe082} #tm-svg .am .s{fill:#fac775}
+    #tm-svg .nt rect{fill:none;stroke:#6b7280;stroke-dasharray:4 3} #tm-svg .nt .h{fill:#e6e6e6} #tm-svg .nt .s{fill:#9aa0a8}
+    #tm-svg .ln{fill:none;stroke:#6b7280;stroke-width:1}
+  </style>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> Only two threats can steal coins directly. The rest work through doubt, and doubt can move the price before anything is actually broken.</p>
+  <div id="tm-wrap">
+  <svg id="tm-svg" viewBox="0 0 680 515" role="img" aria-labelledby="tm-t tm-d"><title id="tm-t">Bitcoin threat model</title><desc id="tm-d">Six threats flow through what is exposed to two outcomes, coins stolen and loss of confidence. An elliptic curve break is sudden with no warning; quantum computers are gradual with visible progress. RSA, SHA-256, bugs and migration, and a false alarm cause doubt without theft. How many coins are at risk depends on how severe the break is and how far migration has got.</desc>
+  <defs><marker id="tm-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#9aa0a8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <g class="co"><rect x="30" y="40" width="210" height="56" rx="8"/><text class="h" x="135" y="62" text-anchor="middle">Elliptic curve break</text><text class="s" x="135" y="82" text-anchor="middle">Sudden, no warning</text></g>
+  <g class="co"><rect x="30" y="110" width="210" height="56" rx="8"/><text class="h" x="135" y="132" text-anchor="middle">Quantum computers</text><text class="s" x="135" y="152" text-anchor="middle">Gradual, visible progress</text></g>
+  <g class="gr"><rect x="30" y="200" width="210" height="56" rx="8"/><text class="h" x="135" y="222" text-anchor="middle">RSA / factoring break</text><text class="s" x="135" y="242" text-anchor="middle">Hits banks and the web</text></g>
+  <g class="gr"><rect x="30" y="270" width="210" height="56" rx="8"/><text class="h" x="135" y="292" text-anchor="middle">SHA-256 break</text><text class="s" x="135" y="312" text-anchor="middle">Least likely</text></g>
+  <g class="gr"><rect x="30" y="340" width="210" height="56" rx="8"/><text class="h" x="135" y="362" text-anchor="middle">Bugs and migration</text><text class="s" x="135" y="382" text-anchor="middle">Forks, wrong scheme</text></g>
+  <g class="gr"><rect x="30" y="410" width="210" height="56" rx="8"/><text class="h" x="135" y="432" text-anchor="middle">False alarm</text><text class="s" x="135" y="452" text-anchor="middle">Wrong "it's broken" claim</text></g>
+  <path class="ln" d="M240 68 L256 68 L256 158"/><path class="ln" d="M240 138 L256 138"/>
+  <line class="ln" x1="256" y1="88" x2="270" y2="88" marker-end="url(#tm-arrow)"/><line class="ln" x1="256" y1="158" x2="270" y2="158" marker-end="url(#tm-arrow)"/>
+  <path class="ln" d="M240 228 L256 228 L256 438 L240 438"/><path class="ln" d="M240 298 L256 298"/><path class="ln" d="M240 368 L256 368"/>
+  <line class="ln" x1="256" y1="333" x2="270" y2="333" marker-end="url(#tm-arrow)"/>
+  <g class="gr"><rect x="272" y="60" width="176" height="56" rx="8"/><text class="h" x="360" y="82" text-anchor="middle">Exposed public keys</text><text class="s" x="360" y="102" text-anchor="middle">Hit first</text></g>
+  <g class="gr"><rect x="272" y="130" width="176" height="56" rx="8"/><text class="h" x="360" y="152" text-anchor="middle">All other coins</text><text class="s" x="360" y="172" text-anchor="middle">At risk while sending</text></g>
+  <line class="ln" x1="360" y1="186" x2="360" y2="200" stroke-dasharray="3 3"/>
+  <g class="nt"><rect x="272" y="200" width="176" height="92" rx="8"/><text class="h" x="360" y="223" text-anchor="middle">How many coins?</text><text class="s" x="360" y="245" text-anchor="middle">Depends on how severe</text><text class="s" x="360" y="263" text-anchor="middle">the break is, and how</text><text class="s" x="360" y="281" text-anchor="middle">far migration has got</text></g>
+  <g class="gr"><rect x="272" y="305" width="176" height="56" rx="8"/><text class="h" x="360" y="327" text-anchor="middle">Doubt, no theft</text><text class="s" x="360" y="347" text-anchor="middle">Price falls on fear</text></g>
+  <path class="ln" d="M448 88 L464 88 L464 158 L448 158"/>
+  <line class="ln" x1="464" y1="123" x2="478" y2="123" marker-end="url(#tm-arrow)"/>
+  <path class="ln" d="M448 333 L464 333 L464 300 L478 300" marker-end="url(#tm-arrow)"/>
+  <g class="co"><rect x="480" y="95" width="160" height="56" rx="8"/><text class="h" x="560" y="117" text-anchor="middle">Coins stolen</text><text class="s" x="560" y="137" text-anchor="middle">Direct losses</text></g>
+  <line class="ln" x1="560" y1="151" x2="560" y2="226" marker-end="url(#tm-arrow)"/>
+  <g class="am"><rect x="480" y="230" width="160" height="100" rx="8" stroke-width="1.5"/><text class="h" x="560" y="273" text-anchor="middle">Loss of confidence</text><text class="s" x="560" y="295" text-anchor="middle">Immediate price hit</text></g>
+  <g class="co"><rect x="30" y="487" width="14" height="14" rx="3"/></g><text class="s" x="52" y="498" fill="#9aa0a8">Can steal coins</text>
+  <g class="gr"><rect x="170" y="487" width="14" height="14" rx="3"/></g><text class="s" x="192" y="498" fill="#9aa0a8">Shakes confidence</text>
+  <g class="am"><rect x="350" y="487" width="14" height="14" rx="3"/></g><text class="s" x="372" y="498" fill="#9aa0a8">Main outcome</text>
+  </svg>
+  </div>
+  <p class="sub small"><span class="badge b-own">Our hypothesis</span> A maths break is sudden and could come with no warning. Quantum progress is gradual and public, so it can be watched. The two are linked: a maths result can cut the quantum effort needed, so both timelines shrink together. Coins whose public keys are already on the chain are open to theft as soon as a break exists. Other coins are at risk only between sending a transaction and its confirmation. How many coins that adds up to depends on how severe the break is and how far migration has got when it lands.</p>
+  </div>
+</details>
+
+
 <details class="panel" id="pq-feed">
   <summary><span class="ptitle">Latest discussions</span><span class="pmeta" id="feedmeta">Bitcoin pull requests, BIP changes and forum threads</span></summary>
   <div class="pbody">

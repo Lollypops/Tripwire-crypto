@@ -1,5 +1,5 @@
 {
- "updated": 1797357602,
+ "updated": 1797357901,
  "levels": [
   "green",
   "watch",
@@ -52,9 +52,16 @@
    "world": ""
   },
   "ECC": {
-   "level": "green",
+   "level": "amber",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter asserts as known fact that 256-bit elliptic curves are fragile and possibly already attackable by a well-funded nation-state, with details withheld, and says migration is urgent.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046808",
+     "opus_confidence": 88
+    },
     {
      "summary": "An ePrint paper proposes QCAP, a Bitcoin-compatible quantum canary address protocol that would signal when a quantum computer can break the elliptic curve discrete log problem; it reports no break.",
      "level": "none",
@@ -82,17 +89,10 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046181",
      "opus_confidence": null
-    },
-    {
-     "summary": "Nic Carter hints that modeling the history of elliptic curve breaks yields worrying inferences he declines to share, but he reports no specific break or evidence.",
-     "level": "rumour",
-     "source": "x:@nic_carter",
-     "link": "https://x.com/nic_carter/status/2130028524001984650",
-     "opus_confidence": null
     }
    ],
    "research": [],
-   "world": ""
+   "world": "Minicrypt"
   },
   "secp256k1": {
    "level": "green",
