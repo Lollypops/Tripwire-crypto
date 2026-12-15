@@ -1,5 +1,5 @@
 {
- "updated": 1797292802,
+ "updated": 1797293101,
  "levels": [
   "green",
   "watch",
@@ -298,6 +298,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog speculates hypothetically about scenarios where cryptography is broken versus not as AI advances, with no claim or report of an actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10487#comment-2046744",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter speculates about what an alleged 'cryptographic crisis' announcement could mean and lists possible broken assumptions, treating the announcement only as a premise and offering no evidence of a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -323,13 +330,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046285",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A pingback comment from a combinatorics blog vaguely mentions notable but not catastrophic advances against unnamed cryptographic methods, and says RSA seems safe.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2046282",
      "opus_confidence": null
     }
    ],
@@ -403,8 +403,8 @@
    "label": "Bitcoin activates a quantum-resistant upgrade in 2026",
    "yes": 0.4,
    "day": 0.1,
-   "week": -2.7,
-   "volume": 186868,
+   "week": -2.6,
+   "volume": 186869,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -423,9 +423,9 @@
   },
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
-   "yes": 0.7,
+   "yes": 0.6,
    "day": -0.1,
-   "week": -1.4,
+   "week": -1.5,
    "volume": 450404,
    "closed": false,
    "disputed": false,
