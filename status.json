@@ -1,5 +1,5 @@
 {
- "updated": 1797325202,
+ "updated": 1797325502,
  "levels": [
   "green",
   "watch",
@@ -424,7 +424,7 @@
   {
    "label": "RSA-2048 is factored by end of 2026 (new market, very thin)",
    "yes": 0.4,
-   "day": -0.1,
+   "day": -0.2,
    "week": -1.5,
    "volume": 452992,
    "closed": false,
