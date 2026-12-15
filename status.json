@@ -1,5 +1,5 @@
 {
- "updated": 1797334202,
+ "updated": 1797334502,
  "levels": [
   "green",
   "watch",
@@ -446,6 +446,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Quality Assurance in Bitcoin's Post-Quantum Efforts",
+   "url": "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797330546.0
+  },
+  {
    "title": "Delving Bitcoin: A directory of post-quantum proposals and prototypes (pqbitcoin.fans)",
    "url": "https://delvingbitcoin.org/t/a-directory-of-post-quantum-proposals-and-prototypes-pqbitcoin-fans/3703",
    "status": "discussion",
@@ -556,14 +564,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797024207.0
-  },
-  {
-   "title": "Delving Bitcoin: Draft BIP: SegWit v3 512-bit Curve Upgrade \u2014 \"The Big Beautiful Curve\" (Finney-512)",
-   "url": "https://delvingbitcoin.org/t/draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512/3557",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797011434.0
   }
  ]
 }
