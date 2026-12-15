@@ -1,5 +1,5 @@
 {
- "updated": 1797318002,
+ "updated": 1797318301,
  "levels": [
   "green",
   "watch",
@@ -298,6 +298,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Aaronson comments, apparently with sarcasm, on Anthropic's reported ban on using Claude to develop methods for breaking widely used cryptography, without reporting any actual break.",
+     "level": "none",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10494",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog speculates hypothetically about scenarios where cryptography is broken versus not as AI advances, with no claim or report of an actual break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -323,13 +330,6 @@
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3076",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter dismisses the rumoured NSA/AI-company pause on AI cryptography research as an excuse for a botched announcement, and says no quantum computer or algorithm exists that breaks current cryptography.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046285",
      "opus_confidence": null
     }
    ],
