@@ -1,5 +1,5 @@
 {
- "updated": 1797325801,
+ "updated": 1797326102,
  "levels": [
   "green",
   "watch",
@@ -360,7 +360,7 @@
    "yes": 3.9,
    "day": 0.9,
    "week": 0.7,
-   "volume": 1030092,
+   "volume": 1038008,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -445,6 +445,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: A directory of post-quantum proposals and prototypes (pqbitcoin.fans)",
+   "url": "https://delvingbitcoin.org/t/a-directory-of-post-quantum-proposals-and-prototypes-pqbitcoin-fans/3703",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797322042.0
+  },
   {
    "title": "Delving Bitcoin: Tripwire Vault - An application-layer, opt-in mechanism for disabling ECC spending paths",
    "url": "https://delvingbitcoin.org/t/tripwire-vault-an-application-layer-opt-in-mechanism-for-disabling-ecc-spending-paths/3698",
@@ -556,14 +564,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797011434.0
-  },
-  {
-   "title": "Delving Bitcoin: QuHash: An efficient hash-based UTXO commitment",
-   "url": "https://delvingbitcoin.org/t/quhash-an-efficient-hash-based-utxo-commitment/3544",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1796992913.0
   }
  ]
 }
