@@ -1,5 +1,5 @@
 {
- "updated": 1797341101,
+ "updated": 1797341401,
  "levels": [
   "green",
   "watch",
@@ -196,6 +196,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims decision-level distinguishing attacks on Known-Covariance Ring/Module-LWE at even moduli, a nonstandard LWE variant. It explicitly disclaims key recovery and any contradiction of standard search-hardness evidence.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3290",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint paper proves worst-case NP-completeness of quasi-cyclic syndrome decoding in the low-weight regime, a theoretical hardness result that does not break or weaken any cryptosystem.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -222,16 +229,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3257",
      "opus_confidence": null
-    },
-    {
-     "summary": "A paper speeds up the claw-search attack on the endomorphism ring problem, which underlies SQIsign, a post-quantum isogeny scheme. It cuts estimated list-construction cost by about 3.6 to 9.4 bits at NIST level I, but the authors say this is not a full break and a complete security assessment is still needed.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3138",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims decision-level distinguishing attacks on Known-Covariance Ring/Module-LWE at even moduli, a nonstandard LWE variant. It explicitly disclaims key recovery and any contradiction of standard search-hardness evidence.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3290"
+    },
     {
      "summary": "An ePrint paper claims a single Rowhammer bit-flip in the shared sampling logic of standard Kyber and Dilithium implementations allows full secret key recovery, which is an implementation fault attack and not a break of the underlying lattice assumptions.",
      "level": "claimed",
@@ -241,11 +246,6 @@
      "summary": "An ePrint paper shows a specific lattice-based certificateless signature scheme for VANETs (LBSP) has a deterministic universal forgery, while explicitly stating that MLWE hardness is not affected.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3257"
-    },
-    {
-     "summary": "A paper speeds up the claw-search attack on the endomorphism ring problem, which underlies SQIsign, a post-quantum isogeny scheme. It cuts estimated list-construction cost by about 3.6 to 9.4 bits at NIST level I, but the authors say this is not a full break and a complete security assessment is still needed.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3138"
     }
    ],
    "world": ""
