@@ -1,5 +1,5 @@
 {
- "updated": 1797319802,
+ "updated": 1797320101,
  "levels": [
   "green",
   "watch",
@@ -196,6 +196,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper proves worst-case NP-completeness of quasi-cyclic syndrome decoding in the low-weight regime, a theoretical hardness result that does not break or weaken any cryptosystem.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3059",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper gives a security proof for FALCON in the quantum random oracle model, reducing it to NTRU and RISIS problems, which strengthens confidence in lattice signatures and reports no break.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -221,13 +228,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3138",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper proposes a two-stage algebraic attack on LWE that improves complexity estimates over earlier Gr\u00f6bner-basis results for Kyber with limited samples, but it does not claim a practical break.",
-     "level": "rumour",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/688",
      "opus_confidence": null
     }
    ],
@@ -357,9 +357,9 @@
  "markets": [
   {
    "label": "An AI lab announces it has solved P vs NP in 2026",
-   "yes": 3.3,
-   "day": -0.4,
-   "week": 0.1,
+   "yes": 3.2,
+   "day": -0.5,
+   "week": 0.0,
    "volume": 1030042,
    "closed": false,
    "disputed": false,
