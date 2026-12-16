@@ -1,5 +1,5 @@
 {
- "updated": 1797432301,
+ "updated": 1797432601,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An anonymous commenter says they have been prompting LLMs to attack ECC with char-p differential geometry analogues and got an algorithm matching Zhang's complexity, but gives no verifiable result.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046858",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog says a paper's new elliptic-curve algorithm is infeasible as written (crossover around 500-bit curves) but is sloppy and likely to be improved substantially.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10494#comment-2046830",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter asserts as known fact that 256-bit elliptic curves are fragile and possibly already attackable by a well-funded nation-state, with details withheld, and says migration is urgent.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046808",
-     "opus_confidence": 88
     }
    ],
    "research": [
+    {
+     "summary": "An anonymous commenter says they have been prompting LLMs to attack ECC with char-p differential geometry analogues and got an algorithm matching Zhang's complexity, but gives no verifiable result.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046858"
+    },
     {
      "summary": "A commenter on Aaronson's blog says a paper's new elliptic-curve algorithm is infeasible as written (crossover around 500-bit curves) but is sloppy and likely to be improved substantially.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "An ordinary commenter on Aaronson's blog skeptically asks why proponents of a purported ECC discrete log breakthrough have not shown a toy-curve break, and suspects nothing practical is currently breakable.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10494#comment-2046838"
-    },
-    {
-     "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046837"
     }
    ],
    "world": "Minicrypt"
@@ -524,14 +524,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 25.0,
-   "day": 16.5,
-   "week": 23.5,
+   "yes": 27.5,
+   "day": -5.5,
+   "week": 1.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "red"
+   "flag": "amber"
   }
  ],
  "btcpq": [
