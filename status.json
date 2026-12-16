@@ -1,5 +1,5 @@
 {
- "updated": 1797443101,
+ "updated": 1797443402,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter says P-256 is not broken, since Google still allows it until March 15, but argues that a well-resourced state actor could gain break capability within months, so banks should plan PQC migration now.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046876",
+     "opus_confidence": null
+    },
+    {
      "summary": "An anonymous commenter says they have been prompting LLMs to attack ECC with char-p differential geometry analogues and got an algorithm matching Zhang's complexity, but gives no verifiable result.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -81,13 +88,6 @@
      "level": "claimed",
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10494#comment-2046837",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog links a GitHub preprint that claims a proof of L(1/2)-time classical discrete log on elliptic curves.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046830",
      "opus_confidence": null
     }
    ],
@@ -425,14 +425,14 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 43.0,
-   "day": -10.5,
-   "week": -5.0,
-   "volume": 209411,
+   "yes": 48.5,
+   "day": -5.0,
+   "week": 0.5,
+   "volume": 209600,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-   "flag": "red"
+   "flag": "amber"
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
