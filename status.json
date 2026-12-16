@@ -1,5 +1,5 @@
 {
- "updated": 1797408902,
+ "updated": 1797409202,
  "levels": [
   "green",
   "watch",
@@ -437,8 +437,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 8.8,
-   "day": 1.7,
-   "week": -2.8,
+   "day": 1.8,
+   "week": -2.7,
    "volume": 120342,
    "closed": false,
    "disputed": false,
@@ -469,9 +469,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
-   "yes": 2.2,
+   "yes": 2.3,
    "day": 0.4,
-   "week": -2.0,
+   "week": -1.9,
    "volume": 31801,
    "closed": false,
    "disputed": false,
