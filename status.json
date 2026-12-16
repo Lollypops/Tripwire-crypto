@@ -1,5 +1,5 @@
 {
- "updated": 1797428702,
+ "updated": 1797429001,
  "levels": [
   "green",
   "watch",
@@ -212,6 +212,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper gives the first formal random-oracle-model security proof of Falcon via R\u00e9nyi divergence, concluding Falcon-512 only barely meets its 120-bit target and Falcon-1024 meets its claimed level; no break is reported.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2024/1769",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper gives a provable LWE dual attack with modulus switching and CRT secret recovery, but its updated experiments show no reduction in estimated attack cost, so there is no practical break of Kyber or Dilithium.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -237,13 +244,6 @@
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3034",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims a single Rowhammer bit-flip in the shared sampling logic of standard Kyber and Dilithium implementations allows full secret key recovery, which is an implementation fault attack and not a break of the underlying lattice assumptions.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3328",
      "opus_confidence": null
     }
    ],
