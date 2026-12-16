@@ -1,5 +1,5 @@
 {
- "updated": 1797459002,
+ "updated": 1797459301,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog shares his own paper refining Kaiyi Zhang's claimed L[1/2]-time elliptic-curve discrete log algorithm, with conditional complexity consequences that are not independently verified.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046904",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter on Aaronson's blog points to a MathOverflow thread with good expositions of Kaiyi Zhang's (and GPT's) reported advance on elliptic curve discrete log, without assessing its severity.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046906",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog post about a claimed AI-assisted elliptic curve discrete log advance asks what 'Arithmetic Tensor Geometry' is and whether it is a real new paradigm, without asserting a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -75,37 +89,23 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046895",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog asks whether a claimed new elliptic curve discrete log advance would cut attack cost to roughly 10\u221an bits, and says a further drop would be very bad.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046896",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter thanks Scott Aaronson for a post on Kaiyi Zhang's (and GPT's) claimed advance on elliptic curve discrete log, adding no technical content or assessment of their own.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046903",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "A commenter on Scott Aaronson's blog shares his own paper refining Kaiyi Zhang's claimed L[1/2]-time elliptic-curve discrete log algorithm, with conditional complexity consequences that are not independently verified.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046904"
+    },
+    {
+     "summary": "A commenter on Aaronson's blog points to a MathOverflow thread with good expositions of Kaiyi Zhang's (and GPT's) reported advance on elliptic curve discrete log, without assessing its severity.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046906"
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog post about a claimed AI-assisted elliptic curve discrete log advance asks what 'Arithmetic Tensor Geometry' is and whether it is a real new paradigm, without asserting a break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046892"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog links to a Bitcoin Magazine article about an AI-built paper claiming a new method against elliptic curve discrete log, with no endorsement or verification, and the author is not a tracked expert.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046893"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog says the community has quickly improved Kaiyi Zhang's (and GPT's) elliptic curve discrete log algorithm beyond Pollard's rho, and links two tweets as support.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046895"
     }
    ],
    "world": "Minicrypt"
@@ -460,9 +460,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 17.0,
+   "yes": 17.5,
    "day": 0.0,
-   "week": -2.0,
+   "week": -1.5,
    "volume": 327242,
    "closed": false,
    "disputed": true,
@@ -526,14 +526,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 42.0,
-   "day": 3.0,
-   "week": 12.5,
+   "yes": 44.5,
+   "day": 5.5,
+   "week": 15.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "green"
+   "flag": "amber"
   }
  ],
  "btcpq": [
