@@ -1,5 +1,5 @@
 {
- "updated": 1797384902,
+ "updated": 1797385201,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
+     "level": "claimed",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046837",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog links a GitHub preprint that claims a proof of L(1/2)-time classical discrete log on elliptic curves.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "Ethereum Foundation",
      "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
      "opus_confidence": 66
-    },
-    {
-     "summary": "Fortnow's primer relays the OpenAI/Anthropic joint statement that unreleased models found weaknesses in internet cryptography, the NYT report that the weakness is in elliptic curve protocols, and the NSA's advice to move immediately to post-quantum cryptography. He says private-key protocols and hashes are almost surely unaffected.",
-     "level": "credible",
-     "source": "Lance Fortnow",
-     "link": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
-     "opus_confidence": 55
     }
    ],
    "research": [
+    {
+     "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046837"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog links a GitHub preprint that claims a proof of L(1/2)-time classical discrete log on elliptic curves.",
      "level": "claimed",
@@ -359,7 +364,15 @@
    "world": ""
   }
  },
- "watch": [],
+ "watch": [
+  {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
+   "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
+   "link": "https://scottaaronson.blog/?p=10494#comment-2046837",
+   "t": 1797384934.5103557
+  }
+ ],
  "markets": [
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
@@ -451,10 +464,10 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
-   "yes": 1.9,
-   "day": -0.2,
-   "week": -2.4,
-   "volume": 30633,
+   "yes": 2.1,
+   "day": 0.1,
+   "week": -2.2,
+   "volume": 30787,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
