@@ -348,12 +348,6 @@
     <tr><td>Defence</td><td>Canary coins move, so the curve leaves freeze</td><td>Canary coins move, so the curve leaves freeze</td></tr>
     <tr><td>Outcome</td><td>Exposed public keys drained fast</td><td>Exposed public keys drained over time</td></tr>
   </table>
-  <p class="sub"><b>Where each defence fails.</b></p>
-  <ul class="bpl">
-    <li>The P-521 leaf only helps against a maths break aimed at Bitcoin's own curve. A quantum computer breaks P-521 too, so everything then depends on the canary freezing the curve leaves in time.</li>
-    <li>The canary only works if someone breaks it before draining real coins. An attacker who skips the canary and goes straight for big exposed wallets gets a head start.</li>
-    <li>A spending limit such as Hourglass suits a slow quantum drain. Against an AI break that drains coins within weeks, it slows the theft but cannot stop it.</li>
-  </ul>
   <p class="sub" id="pq-sha"><span class="badge b-own">Our hypothesis</span> <b>A SHA-256 break is different: there is no safe harbour.</b> Every escape route above relies on hashes. If SHA-256 broke, mining and the hash-based signatures would fail together. That is why the <a href="#hashsmash">HashSmash board</a> matters: it tracks attacks on SHA-256 itself.</p>
   </div>
 </details>
