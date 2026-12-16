@@ -1,5 +1,5 @@
 {
- "updated": 1797415502,
+ "updated": 1797415801,
  "levels": [
   "green",
   "watch",
@@ -461,7 +461,7 @@
    "yes": 17.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 315032,
+   "volume": 315042,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -525,13 +525,13 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 31.0,
-   "day": 10.5,
+   "day": 7.0,
    "week": 5.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "red"
+   "flag": "amber"
   }
  ],
  "btcpq": [
