@@ -1,5 +1,5 @@
 {
- "updated": 1797420902,
+ "updated": 1797421202,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Aaronson's blog says a paper's new elliptic-curve algorithm is infeasible as written (crossover around 500-bit curves) but is sloppy and likely to be improved substantially.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046846",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ordinary commenter on Aaronson's blog skeptically asks why proponents of a purported ECC discrete log breakthrough have not shown a toy-curve break, and suspects nothing practical is currently breakable.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10494#comment-2046808",
      "opus_confidence": 88
-    },
-    {
-     "summary": "An ePrint paper proposes QCAP, a Bitcoin-compatible quantum canary address protocol that would signal when a quantum computer can break the elliptic curve discrete log problem; it reports no break.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/618",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Aaronson's blog says a paper's new elliptic-curve algorithm is infeasible as written (crossover around 500-bit curves) but is sloppy and likely to be improved substantially.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046846"
+    },
     {
      "summary": "An ordinary commenter on Aaronson's blog skeptically asks why proponents of a purported ECC discrete log breakthrough have not shown a toy-curve break, and suspects nothing practical is currently breakable.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10494#comment-2046837"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog links a GitHub preprint that claims a proof of L(1/2)-time classical discrete log on elliptic curves.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046830"
     }
    ],
    "world": "Minicrypt"
@@ -314,6 +314,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter asks, as a hypothetical, whether halving a constant (\u221a12) in a cryptographers' statement would effectively break Bitcoin for someone with $100M, and claims no break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046849",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint paper claims a classical quasipolynomial-time distinguisher against Goppa-based Classic McEliece that applies to NIST parameter sets, plus heuristic key-recovery and decryption attacks that are not yet practical.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -339,13 +346,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10487#comment-2046744",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates about what an alleged 'cryptographic crisis' announcement could mean and lists possible broken assumptions, treating the announcement only as a premise and offering no evidence of a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046548",
      "opus_confidence": null
     }
    ],
