@@ -1,5 +1,5 @@
 {
- "updated": 1797442802,
+ "updated": 1797443101,
  "levels": [
   "green",
   "watch",
@@ -425,10 +425,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 39.5,
-   "day": -14.0,
-   "week": -8.5,
-   "volume": 207660,
+   "yes": 43.0,
+   "day": -10.5,
+   "week": -5.0,
+   "volume": 209411,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
