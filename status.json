@@ -1,5 +1,5 @@
 {
- "updated": 1797429601,
+ "updated": 1797429902,
  "levels": [
   "green",
   "watch",
@@ -514,7 +514,7 @@
   {
    "label": "A SHA-256 collision is published, by end of 2027 (thin)",
    "yes": 9.0,
-   "day": -0.5,
+   "day": 0.0,
    "week": -4.5,
    "volume": 6386,
    "closed": false,
@@ -524,9 +524,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 29.0,
-   "day": 4.5,
-   "week": 3.0,
+   "yes": 30.5,
+   "day": -3.0,
+   "week": 4.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
