@@ -440,7 +440,7 @@
     <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels on this tab and on Breaking Bitcoin say which is which.</figcaption>
   </figure>
 
-<details open class="panel" id="pq-bitcoin">
+<details class="panel" id="pq-bitcoin">
   <summary><span class="ptitle">Rough overview of roadmap in development</span><span class="pmeta">Our summary of an Unchained conversation, December 2026. Unverified.</span></summary>
   <div class="pbody">
   <figure class="frame">
@@ -449,7 +449,7 @@
   </div>
 </details>
 
-<details open class="panel" id="pq-camps">
+<details class="panel" id="pq-camps">
   <summary><span class="ptitle">Where the developers stand on the plan</span><span class="pmeta">A detailed map of the camps and the six design goals, 15 December 2026, by Ryan Gentry</span></summary>
   <div class="pbody">
   <p class="sub"><span class="badge b-expert">Expert opinion</span> Ryan Gentry's assessment of the current plan, in more detail than the roadmap above. <a href="https://x.com/RyanTheGentry/status/2132849925952061664" target="_blank" rel="noopener">Read his update on X</a>.</p>
@@ -1091,12 +1091,9 @@ async function load(){
   }catch(e){ document.getElementById("updated").textContent = "No data yet."; document.getElementById("banner").textContent = "Waiting for data"; }
 }
 load(); setInterval(load, 60000);
-// Today panels: each viewer's open/closed choice is remembered (closed by default)
+// Panels always start closed. Clear the old remembered open/closed choices.
 (function () {
-  document.querySelectorAll("details.panel").forEach(d => {
-    try { if (localStorage.getItem("panel:" + d.id) === "open") d.open = true; } catch (e) {}
-    d.addEventListener("toggle", () => { try { localStorage.setItem("panel:" + d.id, d.open ? "open" : "closed"); } catch (e) {} });
-  });
+  try { Object.keys(localStorage).forEach(k => { if (k.indexOf("panel:") === 0) localStorage.removeItem(k); }); } catch (e) {}
 })();
 (function(){
   // Tabs: one panel at a time. The address bar shows the tab (#bitcoin), so links can be shared.
