@@ -1,5 +1,5 @@
 {
- "updated": 1797447301,
+ "updated": 1797447602,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A pingback to a Shtetl-Optimized post titled as Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, with a general remark that AIs are solving open math and CS problems; no details on the advance or its practical impact.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046881",
+     "opus_confidence": null
+    },
+    {
+     "summary": "Scott Aaronson blogs about a reported advance by Kaiyi Zhang (with GPT) on elliptic curve discrete log, which he heard from colleagues and which is already circulating on Hacker News; the snippet gives no verification or urging of action.",
+     "level": "claimed",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10496",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter says P-256 is not broken, since Google still allows it until March 15, but argues that a well-resourced state actor could gain break capability within months, so banks should plan PQC migration now.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -75,37 +89,23 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10494#comment-2046846",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ordinary commenter on Aaronson's blog skeptically asks why proponents of a purported ECC discrete log breakthrough have not shown a toy-curve break, and suspects nothing practical is currently breakable.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046838",
-     "opus_confidence": null
-    },
-    {
-     "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
-     "level": "claimed",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046837",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "A pingback to a Shtetl-Optimized post titled as Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, with a general remark that AIs are solving open math and CS problems; no details on the advance or its practical impact.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046881"
+    },
+    {
+     "summary": "Scott Aaronson blogs about a reported advance by Kaiyi Zhang (with GPT) on elliptic curve discrete log, which he heard from colleagues and which is already circulating on Hacker News; the snippet gives no verification or urging of action.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496"
+    },
+    {
      "summary": "An anonymous commenter says they have been prompting LLMs to attack ECC with char-p differential geometry analogues and got an algorithm matching Zhang's complexity, but gives no verifiable result.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10494#comment-2046858"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog says a paper's new elliptic-curve algorithm is infeasible as written (crossover around 500-bit curves) but is sloppy and likely to be improved substantially.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046846"
-    },
-    {
-     "summary": "An ordinary commenter on Aaronson's blog skeptically asks why proponents of a purported ECC discrete log breakthrough have not shown a toy-curve break, and suspects nothing practical is currently breakable.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046838"
     }
    ],
    "world": "Minicrypt"
@@ -373,6 +373,13 @@
   {
    "expert": "Scott Aaronson",
    "card": "ECC",
+   "summary": "Scott Aaronson blogs about a reported advance by Kaiyi Zhang (with GPT) on elliptic curve discrete log, which he heard from colleagues and which is already circulating on Hacker News; the snippet gives no verification or urging of action.",
+   "link": "https://scottaaronson.blog/?p=10496",
+   "t": 1797447330.4638865
+  },
+  {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
    "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
    "link": "https://scottaaronson.blog/?p=10494#comment-2046837",
    "t": 1797384934.5103557
@@ -524,9 +531,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 39.5,
-   "day": 6.0,
-   "week": 10.0,
+   "yes": 40.5,
+   "day": 7.0,
+   "week": 11.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
