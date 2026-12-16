@@ -441,36 +441,17 @@
 <section id="fix" style="padding:16px 0 24px">
   <h2>Fixing Bitcoin: the way out, and the fight over old coins</h2>
   <p class="sub">Whichever way the maths breaks, the fix is the same: move coins to new addresses that use quantum-safe signatures. Two questions are still open: <b>how fast Bitcoin can agree the upgrade</b>, and <b>what happens to old coins that nobody moves</b>. What could break it is on <a href="#bitcoin">Breaking Bitcoin</a>.</p>
-  <figure class="frame" id="fix-roadmap">
-    <img src="btcroadmap.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Timeline grid of the path forward for Bitcoin, in four columns: technical, social, code and implementation. January 2027: draft post-quantum schemes, a developer meeting to pick one or two, write specs on the mailing list, open funding. April 2027: pick one scheme after benchmarking size, reach consensus on size, fees and coins, release reference code, industry hardware and software tests. September 2027: cryptographers audit the scheme, advocacy to rally implementers, hardware wallet signing support, ecosystem tests about 90% done. 2028 onwards: activation, likely as a soft fork, the community sets a deadline, wallet and payment infrastructure upgrades, and users migrate over years, with some coins lost.">
-    <figcaption class="cap">The path forward at a glance: our summary of an Unchained conversation, December 2026. Unverified.</figcaption>
-  </figure>
-  <details class="readmore">
-    <summary>Read more about this graphic</summary>
-    <p class="sub"><span class="badge b-claim">Unverified claim</span> The Unchained conversation behind this graphic splits the debate in two. This reflects what was said there, not our own research. <b>2027, protecting coins that are in use:</b> BIP-360 (hides public keys), then a hash-only signature draft from the nine developers (named SHRINCS, based on SHA-256, opt-in), set against an open lattice-signature proposal (NIST ML-DSA, pull request #2398). <b>2028 onwards, old coins that never move, including Satoshi's about 1.1 million BTC:</b> do nothing and never freeze; an "Hourglass V2" rate limit that caps spends from the oldest address type; or BIP-361, which would freeze unmigrated coins after a five-year flag day. The conversation's own judgements, such as "zero chain-split risk" and "low Core odds", are opinions, not facts. <b>Our note:</b> these are claims from that conversation. We have not yet checked the names, the proposal details or the pull request against the BIPs repository and Delving Bitcoin.</p>
-  </details>
   <figure class="frame" id="pq-map">
     <a href="breakpaths.webp" target="_blank" rel="noopener" title="Open the map full size"><img src="breakpaths.webp" loading="lazy" width="1599" height="899" alt="Map of Bitcoin's break paths as of December 2026. Left, in amber, a maths break driven by AI: frontier AI labs, new number theory, weeks to months of warning, hits secp256k1 and maybe P-521, spares SHA-256 hash signatures, and exposed public keys are drained fast. Right, in cyan, a quantum break: nation-state labs running Shor's algorithm, years of warning, hits all elliptic curves, spares SHA-256, and exposed keys are drained over time. Centre, the shared migration path: joint statement in December, BIPs due late January 2027, a new bc1z address that shows only a Merkle root, two spending leaves (P-521 curve and SHRINCS hash signatures), a built-in canary point, optional double-bagging with an old-curve signature, and target activation mid-2027. Bottom, the old coins decision for about 2 to 3 million BTC including Satoshi's: do nothing, freeze under BIP-361, freeze and give to miners, freeze with recovery, or the Hourglass one-output-per-block limit. Exchanges may taint stolen coins anyway. OG Bitcoiners argue property rights and no freeze; institutions argue protect the price and freeze. A separate red box: a SHA-256 break breaks mining and hash signatures, with no safe harbour. Signals to watch: canary point moves, 2009 coins move, exchange cold wallets migrate, HashSmash frontier jumps."></a>
     <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels on this tab and on Breaking Bitcoin say which is which.</figcaption>
   </figure>
 
-<details class="panel" id="pq-bitcoin">
-  <summary><span class="ptitle">Bitcoin: the shared migration path</span><span class="pmeta">No agreed plan or date. Developers aim to have proposals written by the end of January 2027</span></summary>
+<details open class="panel" id="pq-bitcoin">
+  <summary><span class="ptitle">Rough overview of roadmap in development</span><span class="pmeta">Our summary of an Unchained conversation, December 2026. Unverified.</span></summary>
   <div class="pbody">
-  <p class="sub"><span class="badge b-primary">Primary source</span> Bitcoin has no agreed plan or date. BIP-360 (an address type that hides public keys) is a draft and adds no quantum-safe signatures. Draft BIP-361 would phase out old signatures. Nothing is scheduled, and the whole network would have to agree.</p>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> On 3 December 2026 nine Bitcoin developers, including Matt Corallo, said they will write post-quantum signature proposals by the end of January 2027 and are making them their top priority, as <a href="https://pasqualepillitteri.it/en/news/39229/bitcoin-developers-post-quantum-proposals-january" target="_blank" rel="noopener">reported here</a>. That is a deadline for writing proposals, not for activating anything: there is still no activation date, and the network would still have to agree. <b>Our note:</b> we have not checked this against the developers' own posts.</p>
-  <p class="sub"><span class="badge b-claim">Unverified claim</span> The path on the map, step by step. It is the same whichever way the curve breaks.</p>
-  <ul class="bpl">
-    <li><b>December 2026:</b> joint statement from the developers.</li>
-    <li><b>Late January 2027:</b> BIPs due.</li>
-    <li><b>A new bc1z address</b> that puts only a Merkle root on the chain, so no public key is exposed.</li>
-    <li><b>Two spending leaves:</b> one using the P-521 curve, one using SHRINCS hash signatures.</li>
-    <li><b>Two kinds of SHRINCS:</b> stateless (about 60 times the size, safe for cold storage) and stateful (about 6 times the size, but losing count of signatures leaks the key).</li>
-    <li><b>A canary point built in:</b> if the canary coins move, the elliptic-curve leaves freeze.</li>
-    <li><b>Optional double-bagging:</b> sign with the new scheme and an old-curve signature together.</li>
-    <li><b>Target activation:</b> mid-2027.</li>
-  </ul>
-  <p class="sub"><b>Our note:</b> we have not checked these details against the BIPs repository. The Unchained conversation sets SHRINCS against a lattice proposal (ML-DSA), while the map pairs it with P-521. Which pairing the January drafts use is still open.</p>
+  <figure class="frame">
+    <img src="btcroadmap.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Timeline grid of the path forward for Bitcoin, in four columns: technical, social, code and implementation. January 2027: draft post-quantum schemes, a developer meeting to pick one or two, write specs on the mailing list, open funding. April 2027: pick one scheme after benchmarking size, reach consensus on size, fees and coins, release reference code, industry hardware and software tests. September 2027: cryptographers audit the scheme, advocacy to rally implementers, hardware wallet signing support, ecosystem tests about 90% done. 2028 onwards: activation, likely as a soft fork, the community sets a deadline, wallet and payment infrastructure upgrades, and users migrate over years, with some coins lost.">
+  </figure>
   </div>
 </details>
 
