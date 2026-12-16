@@ -1,5 +1,5 @@
 {
- "updated": 1797384302,
+ "updated": 1797384602,
  "levels": [
   "green",
   "watch",
@@ -421,7 +421,7 @@
    "yes": 7.2,
    "day": 0.2,
    "week": -4.2,
-   "volume": 117278,
+   "volume": 118053,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
