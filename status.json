@@ -1,5 +1,5 @@
 {
- "updated": 1797388801,
+ "updated": 1797389102,
  "levels": [
   "green",
   "watch",
@@ -207,6 +207,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper gives a provable LWE dual attack with modulus switching and CRT secret recovery, but its updated experiments show no reduction in estimated attack cost, so there is no practical break of Kyber or Dilithium.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2025/859",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims decision-level distinguishing attacks on Known-Covariance Ring/Module-LWE at even moduli, a nonstandard LWE variant. It explicitly disclaims key recovery and any contradiction of standard search-hardness evidence.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -232,13 +239,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3328",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper shows a specific lattice-based certificateless signature scheme for VANETs (LBSP) has a deterministic universal forgery, while explicitly stating that MLWE hardness is not affected.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3257",
      "opus_confidence": null
     }
    ],
