@@ -1,5 +1,5 @@
 {
- "updated": 1797431102,
+ "updated": 1797431401,
  "levels": [
   "green",
   "watch",
@@ -425,10 +425,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 51.5,
-   "day": -3.0,
-   "week": -7.0,
-   "volume": 204562,
+   "yes": 50.5,
+   "day": -4.0,
+   "week": -8.0,
+   "volume": 204622,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -524,9 +524,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 28.5,
-   "day": -5.0,
-   "week": 2.5,
+   "yes": 26.5,
+   "day": -7.0,
+   "week": 0.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
