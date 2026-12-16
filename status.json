@@ -1,5 +1,5 @@
 {
- "updated": 1797396002,
+ "updated": 1797396302,
  "levels": [
   "green",
   "watch",
@@ -314,6 +314,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper claims a classical quasipolynomial-time distinguisher against Goppa-based Classic McEliece that applies to NIST parameter sets, plus heuristic key-recovery and decryption attacks that are not yet practical.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/1630",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter poses a hypothetical about whether someone holding a proof of an RSA or discrete log break should release it, without reporting any actual break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -340,16 +347,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046548",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper claims related-key boomerang attacks on full 32-round HIGHT, recovering the key at modeled cost 2^65 on a class of 2^103 related keys, with reduced-round (25-round) experiments.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3341",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An eprint paper claims a classical quasipolynomial-time distinguisher against Goppa-based Classic McEliece that applies to NIST parameter sets, plus heuristic key-recovery and decryption attacks that are not yet practical.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/1630"
+    },
     {
      "summary": "A commenter speculates about what an alleged 'cryptographic crisis' announcement could mean and lists possible broken assumptions, treating the announcement only as a premise and offering no evidence of a break.",
      "level": "rumour",
@@ -359,11 +364,6 @@
      "summary": "An eprint paper claims related-key boomerang attacks on full 32-round HIGHT, recovering the key at modeled cost 2^65 on a class of 2^103 related keys, with reduced-round (25-round) experiments.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3341"
-    },
-    {
-     "summary": "A commenter dismisses the rumoured NSA/AI-company pause on AI cryptography research as an excuse for a botched announcement, and says no quantum computer or algorithm exists that breaks current cryptography.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046285"
     }
    ],
    "world": ""
