@@ -1,5 +1,5 @@
 {
- "updated": 1797381302,
+ "updated": 1797381601,
  "levels": [
   "green",
   "watch",
@@ -304,6 +304,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter poses a hypothetical about whether someone holding a proof of an RSA or discrete log break should release it, without reporting any actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046834",
+     "opus_confidence": null
+    },
+    {
      "summary": "Aaronson comments, apparently with sarcasm, on Anthropic's reported ban on using Claude to develop methods for breaking widely used cryptography, without reporting any actual break.",
      "level": "none",
      "source": "Scott Aaronson",
@@ -329,13 +336,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3341",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A paper proving tight post-quantum security bounds for Ascon AEAD under nonce misuse, with matching quantum attacks that only show the bounds are tight and do not break the standard.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3076",
      "opus_confidence": null
     }
    ],
