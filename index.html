@@ -631,7 +631,7 @@
 <div id="money">
 <section id="tradfi" style="padding:0">
   <h3 style="font-size:22px;margin:36px 0 4px;color:#fff">If it breaks, who loses?</h3>
-  <p class="sub"><span class="badge b-own">Our hypothesis</span> If the maths under public-key cryptography broke, banks would not be spared. They rely on the same family of tools, in different places. Crypto against the banking system (SWIFT): a rough comparison, not a ranking.</p>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> Two ways it could break. If the maths under public-key cryptography broke, banks would not be spared: they rely on the same family of tools, in different places. But AI-driven attacks on the systems themselves may hit banks first, because payment rails are far easier to take offline than a blockchain (see <a href="#tf-systems">If AI attacks the systems</a>). Crypto against the banking system (SWIFT): a rough comparison, not a ranking.</p>
 </section>
 <details class="panel" id="tf-side-by-side">
   <summary><span class="ptitle">Side by side</span><span class="pmeta">What moves, what proves a payment is real, and who can step in</span></summary>
@@ -697,6 +697,32 @@
   </div>
 </details>
 
+<details class="panel" id="tf-systems">
+  <summary><span class="ptitle">If AI attacks the systems, not the maths</span><span class="pmeta">Payment rails can be knocked offline far more easily than a blockchain</span></summary>
+  <div class="pbody">
+  <p><span class="badge b-own">Our hypothesis</span> The bigger near-term risk to banks may not be broken maths at all. AI hacking tools go after what surrounds the maths: decades-old code, outsourced connections, websites, portals and staff. The banking system does not have to be robbed to fail. It only has to stop.</p>
+  <table class="cmp">
+    <tr><th>Attack</th><th>Bitcoin network</th><th>Banks and payment rails</th></tr>
+    <tr><td>Transactions compromised</td><td>Every node checks every transaction. A forged one is rejected and the rest keep flowing.</td><td>Forged or altered payments force banks to pause and reconcile, which freezes honest payments too.</td></tr>
+    <tr><td>Communications compromised</td><td>No central messaging channel. Transactions and blocks spread peer to peer over many routes.</td><td>If payment messaging or internal networks can't be trusted, banks stop sending until they can.</td></tr>
+    <tr><td>Flooding attacks (DDoS)</td><td>Thousands of nodes. Flooding some leaves the rest running.</td><td>Online banking, card processors and public portals have a few entry points that can be flooded.</td></tr>
+    <tr><td>Legacy code</td><td>One open, heavily reviewed codebase, but a bug in it would hit everyone at once.</td><td>Decades of patched systems that are slow to fix and now cheap for AI to probe.</td></tr>
+    <tr><td>Flaws that force systems offline</td><td>Nodes upgrade one at a time and blocks keep coming.</td><td>Systems are taken down to patch, and customers can't pay in the meantime.</td></tr>
+    <tr><td>Loss of confidence</td><td>No counterparty to lose faith in, though the price can fall sharply on fear.</td><td>If a bank or processor may be breached, others stop dealing with it, cutting off its customers. Withdrawals can turn into a run.</td></tr>
+  </table>
+  <p><b>Recent examples.</b> <span class="badge b-claim">Unverified claim</span> Reported in <a href="https://x.com/RyanTheGentry/status/2132849925952061664" target="_blank" rel="noopener">Ryan Gentry's 15 December update</a>, not checked by us:</p>
+  <ul>
+    <li>SOCRadar says attackers used open-source AI hacking agents to breach three payment processors and steal 737,793 card numbers, mostly Visa and Mastercard, for $230.03 in AI costs.</li>
+    <li>A US State Department payment system was hacked and shut down.</li>
+    <li>An outage at Principal Financial's 401(k) service affected 11 million workers and $625 billion in assets.</li>
+    <li>AI-driven attacks took more than 17 state unemployment portals offline. Maryland declared a state of emergency and deployed the National Guard.</li>
+    <li>Over the same period, the Bitcoin network stayed up throughout.</li>
+  </ul>
+  <p>Older and better sourced: the Federal Reserve cites a major bank that could not send or receive SWIFT payment messages for 19 hours (see <a href="#tf-other-risks-the-first-list-mis">More ways in</a>).</p>
+  <p><b>Where Bitcoin is still exposed.</b> The network is hard to stop, but most people reach it through exchanges, custodians, payment apps and banks for cash in and out. Those are centralised and can be flooded, breached or frozen just like a bank.</p>
+  <p><b>In short:</b> a maths break hits crypto hardest, because theft is fast and final. A systems attack hits banks hardest, because they can be stopped. Banks tend to fail by freezing, and Bitcoin by losing coins.</p>
+  </div>
+</details>
   <h3 id="g-theft" style="font-size:22px;margin:36px 0 4px;color:#fff">How money really gets stolen</h3>
   <p class="sub">Most real losses come through code, systems and people, not broken maths: how attackers get in, and where theft becomes final.</p>
 <details class="panel" id="ai">
