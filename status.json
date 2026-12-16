@@ -1,5 +1,5 @@
 {
- "updated": 1797458102,
+ "updated": 1797458401,
  "levels": [
   "green",
   "watch",
@@ -198,11 +198,6 @@
      "summary": "An eprint paper claims the first practical collision attack on 45-step reduced-round RIPEMD-160, extending the previous result by three steps; this is a reduced-round result, not a break of the full hash.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3312"
-    },
-    {
-     "summary": "An ePrint paper claims a practical preimage attack on the 31-step reduced MD5 compression function at about 2^32 cost, and states it does not extend to 32 steps or affect full MD5.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3229"
     }
    ],
    "world": ""
@@ -468,7 +463,7 @@
    "yes": 17.5,
    "day": 0.0,
    "week": -1.5,
-   "volume": 327150,
+   "volume": 327242,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -531,9 +526,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 40.5,
-   "day": 3.0,
-   "week": 11.0,
+   "yes": 41.0,
+   "day": 3.5,
+   "week": 11.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
