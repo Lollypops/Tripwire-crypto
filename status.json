@@ -1,5 +1,5 @@
 {
- "updated": 1797436801,
+ "updated": 1797437102,
  "levels": [
   "green",
   "watch",
@@ -415,7 +415,7 @@
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
    "yes": 34.5,
-   "day": 3.0,
+   "day": -1.0,
    "week": -0.5,
    "volume": 6446,
    "closed": false,
@@ -425,14 +425,14 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 46.5,
-   "day": -8.0,
-   "week": -1.5,
-   "volume": 206008,
+   "yes": 40.5,
+   "day": -13.0,
+   "week": -7.5,
+   "volume": 206319,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-   "flag": "amber"
+   "flag": "red"
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
