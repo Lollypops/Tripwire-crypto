@@ -1,5 +1,5 @@
 {
- "updated": 1797398402,
+ "updated": 1797398701,
  "levels": [
   "green",
   "watch",
@@ -505,7 +505,7 @@
    "yes": 20.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 42365,
+   "volume": 42369,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-a-polynomial-time-classical-factoring-algorithm-be-found-byptptpt",
@@ -524,9 +524,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 42.0,
+   "yes": 47.0,
    "day": 10.5,
-   "week": 16.5,
+   "week": 21.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
