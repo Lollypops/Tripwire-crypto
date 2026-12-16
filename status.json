@@ -1,5 +1,5 @@
 {
- "updated": 1797448502,
+ "updated": 1797448801,
  "levels": [
   "green",
   "watch",
@@ -543,6 +543,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: CRABS: An idea for dealerless coalition signatures for SHRINCS",
+   "url": "https://delvingbitcoin.org/t/crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs/3754",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797444837.0
+  },
+  {
    "title": "bip-0360.mediawiki: BIP 360: Minor change to P2MR witness detail size explanation (#2406)",
    "url": "https://github.com/bitcoin/bips/commit/c383715916d7c25d3840c9689b9c03eb00cfbfe4",
    "status": "commit",
@@ -653,14 +661,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797064238.0
-  },
-  {
-   "title": "Delving Bitcoin: Hybrid Post Quantum Lightning Channels",
-   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797045602.0
   }
  ]
 }
