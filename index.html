@@ -265,7 +265,6 @@
     <a class="chip" href="#ai">AI hacking</a>
     <a class="chip" href="#voices">Cryptographers</a>
     <a class="chip" href="#hashsmash">HashSmash</a>
-    <a class="chip" href="#thresholds">What would change this</a>
     <a class="chip" href="#pq">Breaking Bitcoin</a>
     <a class="chip" href="#pq-others">Breaking everything else</a>
     <a class="chip" href="#tradfi">Banks and SWIFT</a>
@@ -523,7 +522,7 @@
 
   <h3 id="g-maths" style="font-size:22px;margin:36px 0 4px;color:#fff">Could the maths break?</h3>
 <span id="g-attacks"></span>
-  <p class="sub">Which assumptions could fail, how close attacks have got, and what would make us change our view.</p>
+  <p class="sub">Which assumptions could fail, and how close attacks have got.</p>
 <details class="panel" id="worlds">
   <summary><span class="ptitle">Which crypto world do we live in?</span><span class="pmeta">Five possible worlds, from worst to best for cryptography</span></summary>
   <div class="pbody">
@@ -626,30 +625,6 @@
   <p><b>What it does not mean.</b> It is not a break of SHA-256. No colliding pair has been produced, about 2<sup>118</sup> operations is far beyond anything computable, and at least 24 of the 64 steps are still untouched. The "accepted" status is a decision by the competition's reviewers, not peer review. The result rests on stated assumptions, and the authors give the tail estimate about four bits of uncertainty.</p>
   <p><b>Our reading.</b> Cutting rounds off a hash and attacking the shorter version is how hashes are normally studied, and the steady, partial progress is expected. The new part is the speed and the use of AI agents. The thing to watch is the gap between 40 rounds and 64, not the 40. A jump in the number of steps, or a full-round result, would move the hash card.</p>
   <p class="cap">Sources: <a href="https://www.yukon.org/hashsmash" target="_blank" rel="noopener">the HashSmash board</a>, read on 29 November 2026; <a href="https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html" target="_blank" rel="noopener">EternaX write-up</a> by one of the filers, 21 October 2026, which is a secondary source we could not check against the competition board; <a href="https://asic.tools/en/news/hashsmash-ai-cryptanalysis-sha256-public-competition/" target="_blank" rel="noopener">asic.tools report on the launch</a>. The board shows rounds rather than steps, and we have treated them as the same count. Not advice.</p>
-  </div>
-</details>
-<details class="panel" id="thresholds">
-  <summary><span class="ptitle">What would change our assessment</span><span class="pmeta">The evidence we need before a card changes colour</span></summary>
-  <div class="pbody">
-  <p class="sub"><span class="badge b-own">Our hypothesis</span> Thresholds set in advance, so we react to evidence and not to headlines. Each rung needs more proof than the one before. The thresholds differ by primitive, because a break means something different for RSA, a curve, a hash or a lattice scheme.</p>
-  <table class="cmp">
-    <tr><th>Rung</th><th>What has happened</th><th>What we do</th><th>Colour</th></tr>
-    <tr><td>1. Investigate</td><td>An unverified claim of a mathematical breakthrough.</td><td>Find the source, read what is actually claimed.</td><td>Noted on the card, no colour change</td></tr>
-    <tr><td>2. Elevated monitoring</td><td>An independently reproduced improvement against a reduced or restricted version (fewer rounds, smaller sizes).</td><td>Watch the people and boards involved closely.</td><td>Amber, once judged credible</td></tr>
-    <tr><td>3. Material warning</td><td>A verified, substantial cut in the security of the full-strength scheme.</td><td>Start checking our own exposure and migration plans.</td><td>Amber-high</td></tr>
-    <tr><td>4. Critical warning</td><td>An attack that is economically feasible against a deployed scheme.</td><td>Assume exposed keys are at risk.</td><td>Red, set by hand</td></tr>
-    <tr><td>5. Confirmed threat</td><td>Verified exploitation in the wild.</td><td>Act on it.</td><td>Red, set by hand</td></tr>
-  </table>
-  <h3 style="font-size:20px;margin-top:24px">What each rung looks like, by primitive</h3>
-  <table class="cmp">
-    <tr><th>Primitive</th><th>Rung 2</th><th>Rung 3</th><th>Rung 4</th></tr>
-    <tr><td>RSA</td><td>A faster factoring method, reproduced on moduli well below 2048 bits.</td><td>A verified method that cuts the cost of attacking 2048-bit keys below their rated level (about 2<sup>112</sup> operations).</td><td>A 2048-bit key factored, or an attack cost within reach of a funded attacker.</td></tr>
-    <tr><td>Elliptic curves, including secp256k1</td><td>Faster discrete logs on small or special curves, reproduced.</td><td>A verified method that cuts the cost of attacking a 256-bit curve below its rated level (about 2<sup>128</sup>).</td><td>A real private key recovered from a public key.</td></tr>
-    <tr><td>Hashes (SHA-256)</td><td>The HashSmash frontier moves to more rounds than today (40 of 64), reproduced.</td><td>Collisions or preimages on most rounds, or a cost below the rated 2<sup>128</sup> for collisions.</td><td>A practical full-strength collision or preimage.</td></tr>
-    <tr><td>Lattice schemes (ML-KEM, ML-DSA)</td><td>A reproduced improvement against reduced-size or closely related problems.</td><td>The standard parameter sets fall below their stated security category.</td><td>Practical key recovery on a standard parameter set.</td></tr>
-    <tr><td>P vs NP, general</td><td>A proof or algorithm that independent experts judge plausible.</td><td>A usable algorithm for a class of hard problems.</td><td>It breaks a deployed scheme.</td></tr>
-  </table>
-  <p class="sub">The rated levels are the standard strength estimates for these key sizes. Quantum computers are tracked separately: Bitcoin on <a href="#pq">Breaking Bitcoin</a>, everything else in <a href="#g-plans">The way out</a> below. Amber needs a post judged credible or alarmed, and amber-high needs two different people within a day. Both last three days. Both come from automated reading, which can misjudge. Red is always set by hand.</p>
   </div>
 </details>
 
