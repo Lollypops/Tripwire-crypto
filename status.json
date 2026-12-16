@@ -1,5 +1,5 @@
 {
- "updated": 1797391201,
+ "updated": 1797391501,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ordinary commenter on Aaronson's blog skeptically asks why proponents of a purported ECC discrete log breakthrough have not shown a toy-curve break, and suspects nothing practical is currently breakable.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046838",
+     "opus_confidence": null
+    },
+    {
      "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
      "level": "claimed",
      "source": "Scott Aaronson",
@@ -82,16 +89,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/618",
      "opus_confidence": null
-    },
-    {
-     "summary": "The Ethereum Foundation warns that the BN254 pairing curve, used by Tornado Cash and other SNARK systems, should now be treated as insecure even against classical attackers, while saying Ethereum L1 is not at risk.",
-     "level": "credible",
-     "source": "Ethereum Foundation",
-     "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
-     "opus_confidence": 66
     }
    ],
    "research": [
+    {
+     "summary": "An ordinary commenter on Aaronson's blog skeptically asks why proponents of a purported ECC discrete log breakthrough have not shown a toy-curve break, and suspects nothing practical is currently breakable.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10494#comment-2046838"
+    },
     {
      "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
      "level": "claimed",
