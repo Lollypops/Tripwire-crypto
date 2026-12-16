@@ -1,5 +1,5 @@
 {
- "updated": 1797401401,
+ "updated": 1797401701,
  "levels": [
   "green",
   "watch",
@@ -427,7 +427,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 52.5,
    "day": -3.0,
-   "week": -17.5,
+   "week": -15.5,
    "volume": 202827,
    "closed": false,
    "disputed": false,
@@ -471,7 +471,7 @@
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
    "yes": 2.1,
    "day": 0.2,
-   "week": -2.2,
+   "week": -2.1,
    "volume": 30831,
    "closed": false,
    "disputed": false,
@@ -524,9 +524,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 42.5,
+   "yes": 41.5,
    "day": 10.5,
-   "week": 17.0,
+   "week": 14.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
