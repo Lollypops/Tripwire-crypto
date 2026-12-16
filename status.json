@@ -1,5 +1,5 @@
 {
- "updated": 1797456902,
+ "updated": 1797457202,
  "levels": [
   "green",
   "watch",
@@ -56,56 +56,56 @@
    "note": "",
    "latest": [
     {
-     "summary": "A pingback to a Shtetl-Optimized post titled as Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, with a general remark that AIs are solving open math and CS problems; no details on the advance or its practical impact.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046881",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Scott Aaronson blogs about a reported advance by Kaiyi Zhang (with GPT) on elliptic curve discrete log, which he heard from colleagues and which is already circulating on Hacker News; the snippet gives no verification or urging of action.",
-     "level": "claimed",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10496",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter says P-256 is not broken, since Google still allows it until March 15, but argues that a well-resourced state actor could gain break capability within months, so banks should plan PQC migration now.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046876",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An anonymous commenter says they have been prompting LLMs to attack ECC with char-p differential geometry analogues and got an algorithm matching Zhang's complexity, but gives no verifiable result.",
+     "summary": "A commenter on Scott Aaronson's blog post about a claimed AI-assisted elliptic curve discrete log advance asks what 'Arithmetic Tensor Geometry' is and whether it is a real new paradigm, without asserting a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046858",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046892",
      "opus_confidence": null
     },
     {
-     "summary": "A commenter on Aaronson's blog says a paper's new elliptic-curve algorithm is infeasible as written (crossover around 500-bit curves) but is sloppy and likely to be improved substantially.",
+     "summary": "A commenter on Scott Aaronson's blog links to a Bitcoin Magazine article about an AI-built paper claiming a new method against elliptic curve discrete log, with no endorsement or verification, and the author is not a tracked expert.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046846",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046893",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter on Scott Aaronson's blog says the community has quickly improved Kaiyi Zhang's (and GPT's) elliptic curve discrete log algorithm beyond Pollard's rho, and links two tweets as support.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046895",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter on Scott Aaronson's blog asks whether a claimed new elliptic curve discrete log advance would cut attack cost to roughly 10\u221an bits, and says a further drop would be very bad.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046896",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter thanks Scott Aaronson for a post on Kaiyi Zhang's (and GPT's) claimed advance on elliptic curve discrete log, adding no technical content or assessment of their own.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046903",
      "opus_confidence": null
     }
    ],
    "research": [
     {
-     "summary": "A pingback to a Shtetl-Optimized post titled as Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, with a general remark that AIs are solving open math and CS problems; no details on the advance or its practical impact.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046881"
-    },
-    {
-     "summary": "Scott Aaronson blogs about a reported advance by Kaiyi Zhang (with GPT) on elliptic curve discrete log, which he heard from colleagues and which is already circulating on Hacker News; the snippet gives no verification or urging of action.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496"
-    },
-    {
-     "summary": "An anonymous commenter says they have been prompting LLMs to attack ECC with char-p differential geometry analogues and got an algorithm matching Zhang's complexity, but gives no verifiable result.",
+     "summary": "A commenter on Scott Aaronson's blog post about a claimed AI-assisted elliptic curve discrete log advance asks what 'Arithmetic Tensor Geometry' is and whether it is a real new paradigm, without asserting a break.",
      "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046858"
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046892"
+    },
+    {
+     "summary": "A commenter on Scott Aaronson's blog links to a Bitcoin Magazine article about an AI-built paper claiming a new method against elliptic curve discrete log, with no endorsement or verification, and the author is not a tracked expert.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046893"
+    },
+    {
+     "summary": "A commenter on Scott Aaronson's blog says the community has quickly improved Kaiyi Zhang's (and GPT's) elliptic curve discrete log algorithm beyond Pollard's rho, and links two tweets as support.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046895"
     }
    ],
    "world": "Minicrypt"
@@ -314,6 +314,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates that proprietary AI companies might be motivated to break internet encryption and privately demonstrate it to governments to justify regulation, which is a hypothetical rather than a report of an actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046899",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter asks, as a hypothetical, whether halving a constant (\u221a12) in a cryptographers' statement would effectively break Bitcoin for someone with $100M, and claims no break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -339,13 +346,6 @@
      "level": "none",
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10494",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog speculates hypothetically about scenarios where cryptography is broken versus not as AI advances, with no claim or report of an actual break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10487#comment-2046744",
      "opus_confidence": null
     }
    ],
@@ -432,10 +432,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 44.0,
-   "day": -9.5,
-   "week": -17.0,
-   "volume": 209977,
+   "yes": 43.5,
+   "day": -10.0,
+   "week": -17.5,
+   "volume": 209982,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -532,13 +532,13 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 40.5,
-   "day": 6.0,
+   "day": 3.0,
    "week": 11.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "green"
   }
  ],
  "btcpq": [
