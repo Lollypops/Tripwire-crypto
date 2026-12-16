@@ -333,15 +333,16 @@
 
 
 <details class="panel" id="pq-paths">
-  <summary><span class="ptitle">Two ways it breaks</span><span class="pmeta">A maths break (AI) gives weeks of warning; a quantum break gives years. Both end with exposed keys drained</span></summary>
+  <summary><span class="ptitle">Two ways it breaks</span><span class="pmeta">A maths break (AI) may give weeks of warning, or none; a quantum break gives years. Both end with exposed keys drained</span></summary>
   <div class="pbody">
   <p class="sub"><span class="badge b-own">Our hypothesis</span> How the two failure modes compare. This is our own scenario thinking, not a forecast.</p>
   <table class="cmp bp">
     <tr><th></th><th>Maths break (AI)</th><th>Quantum break</th></tr>
     <tr><td>Who</td><td>Frontier AI labs with GPU data centres</td><td>Nation-state quantum labs (US, China)</td></tr>
     <tr><td>How</td><td>New number theory that takes bits of security off the curve</td><td>Shor's algorithm on real hardware</td></tr>
-    <tr><td>Pace</td><td>Hill-climbing in small steps (10%, 11%, 12%...)</td><td>Visible milestones: qubit counts and error rates</td></tr>
-    <tr><td>Warning time</td><td>Weeks to months, and maybe with no visible hardware</td><td>Years, because the physical build is slow</td></tr>
+    <tr><td>Pace</td><td>Could be small steps (10%, 11%, 12%...) or big jumps (10%, 20%, 40%...). Maths breakthroughs often come in leaps, and AI is speeding them up.</td><td>Visible milestones: qubit counts and error rates</td></tr>
+    <tr><td>Warning time</td><td>Weeks to months, maybe none, and with no visible hardware</td><td>Years, because the physical build is slow</td></tr>
+    <tr><td>Who else gets it</td><td>Anyone, once open-source AI models can find what the frontier labs found. Then it is public, and the labs' restrictions no longer protect anyone.</td><td>Only the few states that can build the hardware</td></tr>
     <tr><td>Hits</td><td>secp256k1, maybe P-521</td><td>All elliptic curves, P-521 included</td></tr>
     <tr><td>Spared</td><td>SHA-256 hash signatures</td><td>SHA-256 (Grover's algorithm gives only a weak speed-up)</td></tr>
     <tr><td>Defence</td><td>Canary coins move, so the curve leaves freeze</td><td>Canary coins move, so the curve leaves freeze</td></tr>
