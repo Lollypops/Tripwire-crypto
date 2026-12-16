@@ -1,5 +1,5 @@
 {
- "updated": 1797451201,
+ "updated": 1797451501,
  "levels": [
   "green",
   "watch",
@@ -543,6 +543,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: A small SHRINCS signature verification lab with fixed test vectors (regtest, offline)",
+   "url": "https://delvingbitcoin.org/t/a-small-shrincs-signature-verification-lab-with-fixed-test-vectors-regtest-offline/3757",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797447491.0
+  },
+  {
    "title": "Delving Bitcoin: CRABS: An idea for dealerless coalition signatures for SHRINCS",
    "url": "https://delvingbitcoin.org/t/crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs/3754",
    "status": "discussion",
@@ -653,14 +661,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797106932.0
-  },
-  {
-   "title": "Delving Bitcoin: Deriving SHRINCS keys from a BIP39 seed phrase",
-   "url": "https://delvingbitcoin.org/t/deriving-shrincs-keys-from-a-bip39-seed-phrase/3583",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797064238.0
   }
  ]
 }
