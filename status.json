@@ -1,5 +1,5 @@
 {
- "updated": 1797545401,
+ "updated": 1797545466,
  "levels": [
   "green",
   "watch",
@@ -764,6 +764,28 @@
    "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
    "strong": false,
    "t": 1796209200
+  },
+  {
+   "kind": "paper",
+   "source": "Advances in Cryptology \u2013 ASIACRYPT 2026",
+   "cards": [
+    "RSA"
+   ],
+   "title": "Partial Key Exposure Attacks on CRT-RSA and Its Additive Exponent Blinding Variant",
+   "url": "https://doi.org/10.1007/978-3-032-45176-7_20",
+   "strong": false,
+   "t": 1796169600
+  },
+  {
+   "kind": "paper",
+   "source": "Advances in Cryptology \u2013 ASIACRYPT 2026",
+   "cards": [
+    "lattice"
+   ],
+   "title": "iO from LWE with Structured Preimage",
+   "url": "https://doi.org/10.1007/978-3-032-45176-7_1",
+   "strong": false,
+   "t": 1796169600
   },
   {
    "kind": "official",

@@ -1091,7 +1091,7 @@ async function load(){
     document.getElementById("mlist").innerHTML = mk.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h · ${m.week > 0 ? "+" : ""}${esc(m.week)} this week · $${esc(Number(m.volume).toLocaleString())} traded${m.volume < 20000 ? " · thin market" : ""}${m.disputed ? " · resolution disputed" : ""}${m.closed ? " · closed" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
     const of = s.official || [];
     document.getElementById("ocount").textContent = of.length
-      ? of.filter(o => o.strong).length + " with break wording · newest " + ago(of[0].t) + ": " + esc(of[0].source)
+      ? of.filter(o => o.strong).length + " with break wording · newest " + ago(of[0].t) + ": " + of[0].source
       : "Nothing yet";
     document.getElementById("olist").innerHTML = of.length ? of.map(o => `<div class="post"><b>${esc(o.source)}</b> <small>${o.kind === "paper" ? "paper" : "official"} · ${esc((o.cards || []).map(nameOf).join(", "))} · ${esc(ago(o.t))}${o.strong ? " · break wording" : ""}</small><br>${esc(o.title)} ${/^https?:/.test(o.url) ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">read it</a>` : ""}</div>`).join("")
       : '<p class="sub">Nothing found yet.</p>';
