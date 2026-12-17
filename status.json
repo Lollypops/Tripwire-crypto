@@ -1,5 +1,5 @@
 {
- "updated": 1797518701,
+ "updated": 1797519001,
  "levels": [
   "green",
   "watch",
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 27.0,
-   "day": -2.0,
-   "week": -3.5,
+   "yes": 27.5,
+   "day": -1.5,
+   "week": -3.0,
    "volume": 6718,
    "closed": false,
    "disputed": false,
@@ -535,8 +535,8 @@
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
    "yes": 2.2,
    "day": 0.1,
-   "week": -0.9,
-   "volume": 32790,
+   "week": -1.0,
+   "volume": 32794,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
@@ -588,14 +588,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 32.5,
-   "day": 3.5,
-   "week": 6.5,
+   "yes": 35.0,
+   "day": 6.0,
+   "week": 9.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "green"
+   "flag": "amber"
   }
  ],
  "btcpq": [
