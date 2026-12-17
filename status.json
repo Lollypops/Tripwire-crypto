@@ -1,5 +1,5 @@
 {
- "updated": 1797466802,
+ "updated": 1797467101,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "The commenter, apparently Aaronson replying to a reader, says Kaiyi Zhang's reported elliptic-curve discrete log advance might beat Pollard's rho for ECDSA with one or two new ideas, while denying it proves more than that.",
+     "level": "claimed",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046921",
+     "opus_confidence": null
+    },
+    {
+     "summary": "Scott Aaronson, replying in a thread on Kaiyi Zhang's (and GPT's) elliptic curve discrete log advance, says a commenter's explanation of it is correct as far as he knows. He does not say it is a practical break.",
+     "level": "claimed",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046922",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog asks whether a purported advance on elliptic curve discrete log (Kaiyi Zhang/GPT) rules out other attack lines that avoid a trade-off between parameters C and D*.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -75,37 +89,23 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046908",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog makes a mathematical aside about the sqrt(12) constant in the formula from Kaiyi Zhang's (and GPT's) claimed advance on elliptic curve discrete log, without assessing whether it is a real break.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046912",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog shares his own paper refining Kaiyi Zhang's claimed L[1/2]-time elliptic-curve discrete log algorithm, with conditional complexity consequences that are not independently verified.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046904",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "The commenter, apparently Aaronson replying to a reader, says Kaiyi Zhang's reported elliptic-curve discrete log advance might beat Pollard's rho for ECDSA with one or two new ideas, while denying it proves more than that.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046921"
+    },
+    {
+     "summary": "Scott Aaronson, replying in a thread on Kaiyi Zhang's (and GPT's) elliptic curve discrete log advance, says a commenter's explanation of it is correct as far as he knows. He does not say it is a practical break.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046922"
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog asks whether a purported advance on elliptic curve discrete log (Kaiyi Zhang/GPT) rules out other attack lines that avoid a trade-off between parameters C and D*.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046916"
-    },
-    {
-     "summary": "A commenter named Scott Caveny (not Aaronson) reacts to a reported elliptic curve discrete log advance by suggesting a long BTC put ladder, which is market speculation and not a claim of a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046907"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog says Pollard's rho was not the best publicly known elliptic curve discrete log algorithm, and links two IACR ePrint preprints. This sits under a post about a claimed ECDLP advance by Kaiyi Zhang and GPT.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046908"
     }
    ],
    "world": "Minicrypt"
@@ -315,6 +315,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on a thread about a claimed elliptic curve discrete log advance says government attempts to suppress cryptography research are ill-advised and that the answer is building more secure schemes. They report no break themselves.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046920",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter speculates that proprietary AI companies might be motivated to break internet encryption and privately demonstrate it to governments to justify regulation, which is a hypothetical rather than a report of an actual break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -341,16 +348,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10494#comment-2046834",
      "opus_confidence": null
-    },
-    {
-     "summary": "Aaronson comments, apparently with sarcasm, on Anthropic's reported ban on using Claude to develop methods for breaking widely used cryptography, without reporting any actual break.",
-     "level": "none",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10494",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on a thread about a claimed elliptic curve discrete log advance says government attempts to suppress cryptography research are ill-advised and that the answer is building more secure schemes. They report no break themselves.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046920"
+    },
     {
      "summary": "An eprint paper claims a classical quasipolynomial-time distinguisher against Goppa-based Classic McEliece that applies to NIST parameter sets, plus heuristic key-recovery and decryption attacks that are not yet practical.",
      "level": "claimed",
@@ -360,17 +365,26 @@
      "summary": "A commenter speculates about what an alleged 'cryptographic crisis' announcement could mean and lists possible broken assumptions, treating the announcement only as a premise and offering no evidence of a break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10454#comment-2046548"
-    },
-    {
-     "summary": "An eprint paper claims related-key boomerang attacks on full 32-round HIGHT, recovering the key at modeled cost 2^65 on a class of 2^103 related keys, with reduced-round (25-round) experiments.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3341"
     }
    ],
    "world": ""
   }
  },
  "watch": [
+  {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
+   "summary": "The commenter, apparently Aaronson replying to a reader, says Kaiyi Zhang's reported elliptic-curve discrete log advance might beat Pollard's rho for ECDSA with one or two new ideas, while denying it proves more than that.",
+   "link": "https://scottaaronson.blog/?p=10496#comment-2046921",
+   "t": 1797466869.7804945
+  },
+  {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
+   "summary": "Scott Aaronson, replying in a thread on Kaiyi Zhang's (and GPT's) elliptic curve discrete log advance, says a commenter's explanation of it is correct as far as he knows. He does not say it is a practical break.",
+   "link": "https://scottaaronson.blog/?p=10496#comment-2046922",
+   "t": 1797466860.9700537
+  },
   {
    "expert": "Scott Aaronson",
    "card": "ECC",
@@ -451,7 +465,7 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 8.7,
+   "yes": 8.8,
    "day": 1.5,
    "week": -2.8,
    "volume": 120393,
