@@ -1,5 +1,5 @@
 {
- "updated": 1797466501,
+ "updated": 1797466802,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog asks whether a purported advance on elliptic curve discrete log (Kaiyi Zhang/GPT) rules out other attack lines that avoid a trade-off between parameters C and D*.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046916",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter named Scott Caveny (not Aaronson) reacts to a reported elliptic curve discrete log advance by suggesting a long BTC put ladder, which is market speculation and not a claim of a break.",
      "level": "rumour",
      "source": "Scott Aaronson",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046904",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog points to a MathOverflow thread with good expositions of Kaiyi Zhang's (and GPT's) reported advance on elliptic curve discrete log, without assessing its severity.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046906",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog asks whether a purported advance on elliptic curve discrete log (Kaiyi Zhang/GPT) rules out other attack lines that avoid a trade-off between parameters C and D*.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046916"
+    },
     {
      "summary": "A commenter named Scott Caveny (not Aaronson) reacts to a reported elliptic curve discrete log advance by suggesting a long BTC put ladder, which is market speculation and not a claim of a break.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's blog says Pollard's rho was not the best publicly known elliptic curve discrete log algorithm, and links two IACR ePrint preprints. This sits under a post about a claimed ECDLP advance by Kaiyi Zhang and GPT.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046908"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog makes a mathematical aside about the sqrt(12) constant in the formula from Kaiyi Zhang's (and GPT's) claimed advance on elliptic curve discrete log, without assessing whether it is a real break.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046912"
     }
    ],
    "world": "Minicrypt"
@@ -443,7 +443,7 @@
    "yes": 45.5,
    "day": -8.0,
    "week": -15.0,
-   "volume": 210652,
+   "volume": 210654,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -451,7 +451,7 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 8.8,
+   "yes": 8.7,
    "day": 1.5,
    "week": -2.8,
    "volume": 120393,
