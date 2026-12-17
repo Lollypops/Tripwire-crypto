@@ -1,5 +1,5 @@
 {
- "updated": 1797520201,
+ "updated": 1797520502,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on a blog thread about an AI-assisted advance on elliptic curve discrete log offers general remarks on how AI produces Lean proofs, without reporting or assessing a break themselves.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046962",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on a thread about a claimed AI-assisted advance on elliptic curve discrete log explains the underlying 'spectral space' mathematics and announces a forthcoming manuscript, without asserting a practical break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046941",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter (Scott Gabriel, not Aaronson) notes an AI-assisted result improving discrete log in characteristic-2 fields from quasipolynomial to polynomial time, but says those fields are barely used in cryptography, so practical impact is minimal.",
-     "level": "claimed",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046939",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on a blog thread about an AI-assisted advance on elliptic curve discrete log offers general remarks on how AI produces Lean proofs, without reporting or assessing a break themselves.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046962"
+    },
     {
      "summary": "A commenter on a thread about a claimed AI-assisted advance on elliptic curve discrete log explains the underlying 'spectral space' mathematics and announces a forthcoming manuscript, without asserting a practical break.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
      "level": "claimed",
      "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log was resubmitted under a different title on hexagonmath.org.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046948"
     }
    ],
    "world": "Minicrypt"
@@ -469,7 +469,7 @@
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by mid-2027 (thin)",
    "yes": 15.5,
    "day": -1.5,
-   "week": 2.0,
+   "week": 2.5,
    "volume": 12814,
    "closed": false,
    "disputed": false,
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 27.0,
-   "day": -7.5,
-   "week": -3.5,
+   "yes": 27.5,
+   "day": -7.0,
+   "week": -1.0,
    "volume": 6718,
    "closed": false,
    "disputed": false,
@@ -491,7 +491,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 45.5,
    "day": -2.5,
-   "week": -5.0,
+   "week": -2.5,
    "volume": 210751,
    "closed": false,
    "disputed": false,
@@ -513,7 +513,7 @@
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 13.5,
    "day": 1.0,
-   "week": 3.0,
+   "week": 0.5,
    "volume": 663014,
    "closed": false,
    "disputed": false,
@@ -524,7 +524,7 @@
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 17.5,
    "day": 0.0,
-   "week": -1.0,
+   "week": -3.0,
    "volume": 327273,
    "closed": false,
    "disputed": true,
@@ -533,9 +533,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
-   "yes": 2.2,
-   "day": 0.1,
-   "week": -1.0,
+   "yes": 2.1,
+   "day": 0.0,
+   "week": -1.1,
    "volume": 32794,
    "closed": false,
    "disputed": false,
@@ -579,7 +579,7 @@
    "label": "A SHA-256 collision is published, by end of 2027 (thin)",
    "yes": 9.0,
    "day": 0.0,
-   "week": 1.5,
+   "week": -0.5,
    "volume": 6386,
    "closed": false,
    "disputed": false,
@@ -588,14 +588,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 30.0,
-   "day": -20.0,
-   "week": 4.0,
+   "yes": 41.0,
+   "day": -9.0,
+   "week": 15.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "red"
+   "flag": "amber"
   }
  ],
  "btcpq": [
