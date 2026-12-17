@@ -1,5 +1,5 @@
 {
- "updated": 1797549001,
+ "updated": 1797549301,
  "levels": [
   "green",
   "watch",
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 29.5,
-   "day": -5.0,
-   "week": 1.0,
+   "yes": 29.0,
+   "day": -5.5,
+   "week": 0.5,
    "volume": 6896,
    "closed": false,
    "disputed": false,
