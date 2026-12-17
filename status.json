@@ -1,5 +1,5 @@
 {
- "updated": 1797468001,
+ "updated": 1797468301,
  "levels": [
   "green",
   "watch",
@@ -454,9 +454,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 46.0,
-   "day": -7.5,
-   "week": -14.5,
+   "yes": 45.5,
+   "day": -8.0,
+   "week": -15.0,
    "volume": 210654,
    "closed": false,
    "disputed": false,
@@ -466,8 +466,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 8.8,
-   "day": 1.5,
-   "week": -2.8,
+   "day": 1.6,
+   "week": -2.7,
    "volume": 120393,
    "closed": false,
    "disputed": false,
@@ -553,9 +553,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 46.0,
-   "day": 8.5,
-   "week": 17.5,
+   "yes": 42.5,
+   "day": 5.0,
+   "week": 14.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
