@@ -1,5 +1,5 @@
 {
- "updated": 1797519901,
+ "updated": 1797520201,
  "levels": [
   "green",
   "watch",
@@ -468,7 +468,7 @@
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by mid-2027 (thin)",
    "yes": 15.5,
-   "day": -2.0,
+   "day": -1.5,
    "week": 2.0,
    "volume": 12814,
    "closed": false,
@@ -478,25 +478,25 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 27.5,
-   "day": -1.5,
-   "week": -3.0,
+   "yes": 27.0,
+   "day": -7.5,
+   "week": -3.5,
    "volume": 6718,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/secp256k1-broken-by",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 45.5,
-   "day": -5.0,
+   "day": -2.5,
    "week": -5.0,
    "volume": 210751,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
@@ -514,7 +514,7 @@
    "yes": 13.5,
    "day": 1.0,
    "week": 3.0,
-   "volume": 662674,
+   "volume": 663014,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -588,14 +588,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 35.0,
-   "day": 6.0,
-   "week": 9.0,
+   "yes": 30.0,
+   "day": -20.0,
+   "week": 4.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "red"
   }
  ],
  "btcpq": [
