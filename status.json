@@ -1,5 +1,5 @@
 {
- "updated": 1797471901,
+ "updated": 1797472201,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog asks about the use of O() notation for exponents in a post on a claimed advance in elliptic curve discrete log; this is a notation question, not a report of a break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046932",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on a thread about a claimed elliptic-curve discrete log advance notes that P-256 was absent from the NSA's CNSA 1.0 list a decade ago, hinting at speculation about NSA foreknowledge without reporting a break themselves.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -81,13 +88,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046924",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The commenter, apparently Aaronson replying to a reader, says Kaiyi Zhang's reported elliptic-curve discrete log advance might beat Pollard's rho for ECDSA with one or two new ideas, while denying it proves more than that.",
-     "level": "claimed",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046921",
      "opus_confidence": null
     }
    ],
@@ -560,9 +560,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 42.5,
-   "day": 3.5,
-   "week": 14.0,
+   "yes": 43.5,
+   "day": 4.5,
+   "week": 15.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
