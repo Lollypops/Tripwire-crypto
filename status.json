@@ -1,5 +1,5 @@
 {
- "updated": 1797498601,
+ "updated": 1797498901,
  "levels": [
   "green",
   "watch",
@@ -467,10 +467,10 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by mid-2027 (thin)",
-   "yes": 17.5,
+   "yes": 15.5,
    "day": 0.5,
-   "week": 1.0,
-   "volume": 12360,
+   "week": 2.0,
+   "volume": 12814,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/secp256k1-broken-by",
@@ -535,7 +535,7 @@
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
    "yes": 2.2,
    "day": 0.1,
-   "week": -1.7,
+   "week": -1.1,
    "volume": 32790,
    "closed": false,
    "disputed": false,
@@ -557,7 +557,7 @@
    "label": "RSA-2048 is factored, by end of 2027",
    "yes": 14.5,
    "day": 0.0,
-   "week": -1.0,
+   "week": -1.5,
    "volume": 345971,
    "closed": false,
    "disputed": false,
