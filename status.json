@@ -1,5 +1,5 @@
 {
- "updated": 1797504002,
+ "updated": 1797504302,
  "levels": [
   "green",
   "watch",
@@ -445,10 +445,10 @@
  "markets": [
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
-   "yes": 14.0,
+   "yes": 12.5,
    "day": 0.0,
-   "week": 6.5,
-   "volume": 93810,
+   "week": 5.0,
+   "volume": 94060,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -456,10 +456,10 @@
   },
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
-   "yes": 17.0,
+   "yes": 15.5,
    "day": 0.0,
-   "week": 4.5,
-   "volume": 68251,
+   "week": 3.0,
+   "volume": 68271,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -478,10 +478,10 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 34.5,
+   "yes": 28.5,
    "day": -1.0,
-   "week": 0.5,
-   "volume": 6446,
+   "week": -5.5,
+   "volume": 6666,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/secp256k1-broken-by",
@@ -500,9 +500,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 8.7,
-   "day": -0.2,
-   "week": -3.8,
+   "yes": 8.8,
+   "day": -0.1,
+   "week": -3.7,
    "volume": 120402,
    "closed": false,
    "disputed": false,
