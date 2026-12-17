@@ -1,5 +1,5 @@
 {
- "updated": 1797509401,
+ "updated": 1797509701,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
+     "level": "claimed",
+     "source": "Bruce Schneier",
+     "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log was resubmitted under a different title on hexagonmath.org.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046938",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog relays an unverified claim that Kaiyi Zhang has a polynomial-time discrete log algorithm for binary fields, with the paper reportedly pulled 'for security reasons', and asks what it means.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046936",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
+     "level": "claimed",
+     "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log was resubmitted under a different title on hexagonmath.org.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "Aaronson's comment on his post about Kaiyi Zhang's AI-assisted advance on elliptic curve discrete log is general commentary on AI and math, with only a hypothetical prompt for an L[1/2] ECDLP algorithm and no claim of an actual break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046941"
-    },
-    {
-     "summary": "A commenter (Scott Gabriel, not Aaronson) notes an AI-assisted result improving discrete log in characteristic-2 fields from quasipolynomial to polynomial time, but says those fields are barely used in cryptography, so practical impact is minimal.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046939"
     }
    ],
    "world": "Minicrypt"
@@ -372,6 +372,13 @@
  },
  "watch": [
   {
+   "expert": "Bruce Schneier",
+   "card": "ECC",
+   "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
+   "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+   "t": 1797509444.3745608
+  },
+  {
    "expert": "Scott Aaronson",
    "card": "ECC",
    "summary": "Aaronson's comment on his post about Kaiyi Zhang's AI-assisted advance on elliptic curve discrete log is general commentary on AI and math, with only a hypothetical prompt for an L[1/2] ECDLP algorithm and no claim of an actual break.",
@@ -433,13 +440,6 @@
    "summary": "Scott Aaronson blogs about a reported advance by Kaiyi Zhang (with GPT) on elliptic curve discrete log, which he heard from colleagues and which is already circulating on Hacker News; the snippet gives no verification or urging of action.",
    "link": "https://scottaaronson.blog/?p=10496",
    "t": 1797447330.4638865
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "In a reply on the 'Statement from Cryptographers' thread, the author relays a claimed L(1/2) classical ECC discrete-log proof and responds with Chernobyl-style dread, without independently verifying it.",
-   "link": "https://scottaaronson.blog/?p=10494#comment-2046837",
-   "t": 1797384934.5103557
   }
  ],
  "markets": [
@@ -524,7 +524,7 @@
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 17.5,
    "day": 0.0,
-   "week": 0.0,
+   "week": -1.0,
    "volume": 327273,
    "closed": false,
    "disputed": true,
@@ -557,7 +557,7 @@
    "label": "RSA-2048 is factored, by end of 2027",
    "yes": 14.5,
    "day": 0.0,
-   "week": -1.5,
+   "week": -1.0,
    "volume": 345971,
    "closed": false,
    "disputed": false,
