@@ -1,5 +1,5 @@
 {
- "updated": 1797533102,
+ "updated": 1797533402,
  "levels": [
   "green",
   "watch",
@@ -533,9 +533,9 @@
   },
   {
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
-   "yes": 2.3,
+   "yes": 2.2,
    "day": 0.1,
-   "week": -0.5,
+   "week": -0.7,
    "volume": 32794,
    "closed": false,
    "disputed": false,
@@ -569,7 +569,7 @@
    "yes": 20.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 42409,
+   "volume": 42457,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-a-polynomial-time-classical-factoring-algorithm-be-found-byptptpt",
@@ -588,9 +588,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 42.5,
-   "day": 2.0,
-   "week": 16.5,
+   "yes": 36.0,
+   "day": -4.5,
+   "week": 10.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
