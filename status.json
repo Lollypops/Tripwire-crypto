@@ -1,5 +1,5 @@
 {
- "updated": 1797523201,
+ "updated": 1797523502,
  "levels": [
   "green",
   "watch",
@@ -490,13 +490,13 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 45.5,
-   "day": -1.0,
+   "day": 5.0,
    "week": -2.5,
    "volume": 210794,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
@@ -588,14 +588,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 39.5,
-   "day": -7.0,
-   "week": 14.0,
+   "yes": 40.5,
+   "day": 10.5,
+   "week": 15.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "red"
   }
  ],
  "btcpq": [
