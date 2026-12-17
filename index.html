@@ -249,6 +249,15 @@
     <div class="pbody">
       <p class="sub small"><span class="badge b-primary">Primary source</span> Live odds from Polymarket. These are real-money bets, but several are thin markets with little trading, so treat them as a rough signal, not a forecast. Not betting advice. The coloured bar shows the 24-hour move: red is more than 10 points, amber is 5 to 10, green is under 5.</p>
       <div id="mlist"></div>
+      <p class="sub small">The secp256k1 market settles Yes on a public key-recovery demonstration, a peer-reviewed paper in named venues, a written statement from a named official body, or two major outlets calling it broken. The second and third are tracked in <a href="#official">Official statements and peer-reviewed papers</a>.</p>
+    </div>
+  </details>
+
+  <details class="panel" id="official">
+    <summary><span class="ptitle">Official statements and peer-reviewed papers</span><span class="pmeta" id="ocount">Loading…</span></summary>
+    <div class="pbody">
+      <p class="sub small"><span class="badge b-primary">Primary source</span> What would actually settle the question. We watch the official bodies and the peer-reviewed venues that the "secp256k1 broken by" market counts: NIST, CISA, the UK's NCSC, Germany's BSI and the IACR, plus the Journal of Cryptology, CRYPTO, EUROCRYPT, ASIACRYPT, IEEE S&amp;P, USENIX Security, ACM CCS, Nature, Science and PNAS. CIRG has its own watcher. The NSA and France's ANSSI block automated readers, so we cannot check them here. A statement that uses break wording raises its card to "Watching". A paper with break wording raises it to "Watch", because many papers attack reduced or toy versions. Most items here are routine.</p>
+      <div id="olist"></div>
     </div>
   </details>
 
@@ -1080,6 +1089,12 @@ async function load(){
     const moved = mk.filter(m => Math.abs(m.day || 0) >= 5).length;
     document.getElementById("mcount").textContent = mk.length + " markets · " + (moved ? moved + " moved 5 points or more today" : "all steady today");
     document.getElementById("mlist").innerHTML = mk.map(m => `<div class="mk ${esc(m.flag || "green")}"><div><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a><small>${(m.day ?? 0) > 0 ? "+" : ""}${esc(m.day ?? 0)} points in 24h · ${m.week > 0 ? "+" : ""}${esc(m.week)} this week · $${esc(Number(m.volume).toLocaleString())} traded${m.volume < 20000 ? " · thin market" : ""}${m.disputed ? " · resolution disputed" : ""}${m.closed ? " · closed" : ""}</small></div><div class="pct">${esc(m.yes)}%</div></div>`).join("");
+    const of = s.official || [];
+    document.getElementById("ocount").textContent = of.length
+      ? of.filter(o => o.strong).length + " with break wording · newest " + ago(of[0].t) + ": " + esc(of[0].source)
+      : "Nothing yet";
+    document.getElementById("olist").innerHTML = of.length ? of.map(o => `<div class="post"><b>${esc(o.source)}</b> <small>${o.kind === "paper" ? "paper" : "official"} · ${esc((o.cards || []).map(nameOf).join(", "))} · ${esc(ago(o.t))}${o.strong ? " · break wording" : ""}</small><br>${esc(o.title)} ${/^https?:/.test(o.url) ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">read it</a>` : ""}</div>`).join("")
+      : '<p class="sub">Nothing found yet.</p>';
     const tally = {}; cards.forEach(([k, c]) => { const w = (STATE[c.level] || STATE.green).word; tally[w] = (tally[w] || 0) + 1; });
     const worder = ["red", "amber-high", "amber", "watch", "green"].map(l => (STATE[l] || {}).word).filter(Boolean);
     document.getElementById("gcount").textContent = cards.length + " areas · " + worder.filter(w => tally[w]).map(w => tally[w] + " " + w.toLowerCase()).join(" · ");

@@ -1,5 +1,5 @@
 {
- "updated": 1797545101,
+ "updated": 1797545401,
  "levels": [
   "green",
   "watch",
@@ -448,7 +448,7 @@
    "yes": 8.5,
    "day": 0.0,
    "week": 1.0,
-   "volume": 124038,
+   "volume": 125119,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -478,14 +478,14 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 28.5,
-   "day": -6.0,
-   "week": 0.0,
-   "volume": 6756,
+   "yes": 30.0,
+   "day": -4.5,
+   "week": 1.5,
+   "volume": 6896,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/secp256k1-broken-by",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
@@ -588,14 +588,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 25.0,
-   "day": 3.0,
-   "week": 18.0,
+   "yes": 33.0,
+   "day": -10.5,
+   "week": 7.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "green"
+   "flag": "red"
   }
  ],
  "btcpq": [
@@ -718,6 +718,63 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797111600.0
+  }
+ ],
+ "official": [
+  {
+   "kind": "official",
+   "source": "UK NCSC",
+   "cards": [
+    "general"
+   ],
+   "title": "Supporting the UK through the migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+   "strong": false,
+   "t": 1797418800
+  },
+  {
+   "kind": "official",
+   "source": "UK NCSC",
+   "cards": [
+    "general"
+   ],
+   "title": "Cryptographic agility: part of your PQC migration",
+   "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+   "strong": false,
+   "t": 1796295600
+  },
+  {
+   "kind": "official",
+   "source": "CISA",
+   "cards": [
+    "general"
+   ],
+   "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+   "strong": true,
+   "t": 1796209200
+  },
+  {
+   "kind": "official",
+   "source": "UK NCSC",
+   "cards": [
+    "general"
+   ],
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "strong": false,
+   "t": 1796209200
+  },
+  {
+   "kind": "official",
+   "source": "UK NCSC",
+   "cards": [
+    "general"
+   ],
+   "title": "NCSC statement on recent post-quantum cryptography research",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+   "strong": false,
+   "t": 1796122800
   }
  ]
 }
