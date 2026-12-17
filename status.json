@@ -1,5 +1,5 @@
 {
- "updated": 1797503702,
+ "updated": 1797504002,
  "levels": [
   "green",
   "watch",
@@ -445,10 +445,10 @@
  "markets": [
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
-   "yes": 14.5,
+   "yes": 14.0,
    "day": 0.0,
-   "week": 7.0,
-   "volume": 91813,
+   "week": 6.5,
+   "volume": 93810,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -456,10 +456,10 @@
   },
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
-   "yes": 18.0,
+   "yes": 17.0,
    "day": 0.0,
-   "week": 5.5,
-   "volume": 67052,
+   "week": 4.5,
+   "volume": 68251,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -501,7 +501,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 8.7,
-   "day": -0.3,
+   "day": -0.2,
    "week": -3.8,
    "volume": 120402,
    "closed": false,
@@ -588,9 +588,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 37.0,
-   "day": 6.0,
-   "week": 12.0,
+   "yes": 37.5,
+   "day": 6.5,
+   "week": 12.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
