@@ -1,5 +1,5 @@
 {
- "updated": 1797525001,
+ "updated": 1797525302,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log has drawn no advisories from Bitcoin, the NSA, CAs or AI labs, and says something seems amiss.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046964",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter relays that a new paper builds on the Kaiyi Zhang/GPT elliptic curve discrete log advance and claims an L[1/2, 2] subexponential algorithm, though with a large hidden constant.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046968",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on a blog thread about an AI-assisted advance on elliptic curve discrete log offers general remarks on how AI produces Lean proofs, without reporting or assessing a break themselves.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -75,37 +89,23 @@
      "source": "Bruce Schneier",
      "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log was resubmitted under a different title on hexagonmath.org.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046948",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Aaronson's comment on his post about Kaiyi Zhang's AI-assisted advance on elliptic curve discrete log is general commentary on AI and math, with only a hypothetical prompt for an L[1/2] ECDLP algorithm and no claim of an actual break.",
-     "level": "rumour",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046941",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log has drawn no advisories from Bitcoin, the NSA, CAs or AI labs, and says something seems amiss.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046964"
+    },
+    {
+     "summary": "A commenter relays that a new paper builds on the Kaiyi Zhang/GPT elliptic curve discrete log advance and claims an L[1/2, 2] subexponential algorithm, though with a large hidden constant.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046968"
+    },
+    {
      "summary": "A commenter on a blog thread about an AI-assisted advance on elliptic curve discrete log offers general remarks on how AI produces Lean proofs, without reporting or assessing a break themselves.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046962"
-    },
-    {
-     "summary": "A commenter on a thread about a claimed AI-assisted advance on elliptic curve discrete log explains the underlying 'spectral space' mathematics and announces a forthcoming manuscript, without asserting a practical break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046952"
-    },
-    {
-     "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
-     "level": "claimed",
-     "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"
     }
    ],
    "world": "Minicrypt"
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 29.0,
-   "day": -5.5,
-   "week": 0.5,
+   "yes": 29.5,
+   "day": -5.0,
+   "week": 1.0,
    "volume": 6756,
    "closed": false,
    "disputed": false,
@@ -490,7 +490,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 45.5,
-   "day": 5.0,
+   "day": 6.0,
    "week": -2.5,
    "volume": 210794,
    "closed": false,
@@ -588,14 +588,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 38.5,
-   "day": 8.5,
-   "week": 13.0,
+   "yes": 42.5,
+   "day": 11.5,
+   "week": 17.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "red"
   }
  ],
  "btcpq": [
