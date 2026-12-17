@@ -1,5 +1,5 @@
 {
- "updated": 1797469502,
+ "updated": 1797469802,
  "levels": [
   "green",
   "watch",
@@ -468,7 +468,7 @@
    "yes": 8.8,
    "day": 1.5,
    "week": -2.8,
-   "volume": 120393,
+   "volume": 120402,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -499,7 +499,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
    "yes": 2.1,
-   "day": 0.2,
+   "day": 0.1,
    "week": -1.7,
    "volume": 32790,
    "closed": false,
@@ -554,13 +554,13 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 42.5,
-   "day": 5.0,
+   "day": 4.5,
    "week": 14.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "green"
   }
  ],
  "btcpq": [
