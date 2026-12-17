@@ -1,5 +1,5 @@
 {
- "updated": 1797472801,
+ "updated": 1797473102,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's post about a claimed elliptic curve discrete log advance argues that Bitcoin's 3.5% drop already prices in the news, and dares others to short it.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046934",
+     "opus_confidence": null
+    },
+    {
      "summary": "Replying to a commenter in a thread about a claimed advance on elliptic curve discrete log, Scott Aaronson says a 'by 2029' timeline for a break now feels slow to him, which suggests he has shortened his expectations. He does not claim a break exists.",
      "level": "rumour",
      "source": "Scott Aaronson",
@@ -82,16 +89,14 @@
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046928",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog says a new paper improves the leading constant to 2.00 in a claimed AI-assisted advance on elliptic curve discrete log, and says overhead issues can be solved with AI.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046923",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's post about a claimed elliptic curve discrete log advance argues that Bitcoin's 3.5% drop already prices in the news, and dares others to short it.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046934"
+    },
     {
      "summary": "A commenter on a thread about a claimed elliptic-curve discrete log advance notes that P-256 was absent from the NSA's CNSA 1.0 list a decade ago, hinting at speculation about NSA foreknowledge without reporting a break themselves.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046928"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog says a new paper improves the leading constant to 2.00 in a claimed AI-assisted advance on elliptic curve discrete log, and says overhead issues can be solved with AI.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046923"
     }
    ],
    "world": "Minicrypt"
@@ -567,14 +567,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 44.0,
-   "day": 5.0,
-   "week": 15.5,
+   "yes": 42.5,
+   "day": 3.5,
+   "week": 14.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "green"
   }
  ],
  "btcpq": [
