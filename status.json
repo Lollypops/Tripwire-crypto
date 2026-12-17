@@ -1,5 +1,5 @@
 {
- "updated": 1797483902,
+ "updated": 1797484201,
  "levels": [
   "green",
   "watch",
@@ -589,7 +589,7 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 42.5,
-   "day": 3.5,
+   "day": -4.5,
    "week": 14.0,
    "volume": 5100,
    "closed": false,
