@@ -1,5 +1,5 @@
 {
- "updated": 1797508801,
+ "updated": 1797509102,
  "levels": [
   "green",
   "watch",
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 27.0,
+   "yes": 27.5,
    "day": -1.0,
-   "week": -7.0,
+   "week": -6.5,
    "volume": 6667,
    "closed": false,
    "disputed": false,
@@ -502,7 +502,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 8.8,
    "day": 0.1,
-   "week": -3.8,
+   "week": -3.7,
    "volume": 120402,
    "closed": false,
    "disputed": false,
