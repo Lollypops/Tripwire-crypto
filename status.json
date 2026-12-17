@@ -1,5 +1,5 @@
 {
- "updated": 1797505802,
+ "updated": 1797506101,
  "levels": [
   "green",
   "watch",
@@ -445,10 +445,10 @@
  "markets": [
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
-   "yes": 12.5,
+   "yes": 11.5,
    "day": 0.0,
-   "week": 5.0,
-   "volume": 95588,
+   "week": 4.0,
+   "volume": 95724,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
