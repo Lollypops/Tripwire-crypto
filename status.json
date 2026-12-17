@@ -1,5 +1,5 @@
 {
- "updated": 1797534302,
+ "updated": 1797534602,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Aaronson's blog discusses the preprints on a claimed elliptic curve discrete log advance, noting that the tensor geometry framework has little detail beyond Theorem 1.1, without asserting a real break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046981",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog thanks him for a clear post on a recent paper claiming an advance on elliptic curve discrete log, but gives no details and makes no claim of a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046962",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on a thread about a claimed AI-assisted advance on elliptic curve discrete log explains the underlying 'spectral space' mathematics and announces a forthcoming manuscript, without asserting a practical break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046952",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Aaronson's blog discusses the preprints on a claimed elliptic curve discrete log advance, noting that the tensor geometry framework has little detail beyond Theorem 1.1, without asserting a real break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046981"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog thanks him for a clear post on a recent paper claiming an advance on elliptic curve discrete log, but gives no details and makes no claim of a break.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log has drawn no advisories from Bitcoin, the NSA, CAs or AI labs, and says something seems amiss.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046964"
-    },
-    {
-     "summary": "A commenter relays that a new paper builds on the Kaiyi Zhang/GPT elliptic curve discrete log advance and claims an L[1/2, 2] subexponential algorithm, though with a large hidden constant.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046968"
     }
    ],
    "world": "Minicrypt"
@@ -588,9 +588,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 31.0,
-   "day": -9.5,
-   "week": 5.0,
+   "yes": 48.0,
+   "day": 7.5,
+   "week": 22.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
