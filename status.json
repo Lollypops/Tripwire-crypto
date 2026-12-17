@@ -1,5 +1,5 @@
 {
- "updated": 1797472502,
+ "updated": 1797472801,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Replying to a commenter in a thread about a claimed advance on elliptic curve discrete log, Scott Aaronson says a 'by 2029' timeline for a break now feels slow to him, which suggests he has shortened his expectations. He does not claim a break exists.",
+     "level": "rumour",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046935",
+     "opus_confidence": 80
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog asks about the use of O() notation for exponents in a post on a claimed advance in elliptic curve discrete log; this is a notation question, not a report of a break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -81,13 +88,6 @@
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046923",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog, replying to a post about a claimed advance on elliptic curve discrete log, says the Bitcoin community is slow to react and notes the Ethereum Foundation's recommendation to move to hash-based signatures by 2029.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046924",
      "opus_confidence": null
     }
    ],
@@ -374,6 +374,13 @@
   {
    "expert": "Scott Aaronson",
    "card": "ECC",
+   "summary": "Replying to a commenter in a thread about a claimed advance on elliptic curve discrete log, Scott Aaronson says a 'by 2029' timeline for a break now feels slow to him, which suggests he has shortened his expectations. He does not claim a break exists.",
+   "link": "https://scottaaronson.blog/?p=10496#comment-2046935",
+   "t": 1797472545.3237555
+  },
+  {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
    "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046928",
    "t": 1797471329.8271139
@@ -560,14 +567,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 43.5,
-   "day": 4.5,
-   "week": 15.0,
+   "yes": 44.0,
+   "day": 5.0,
+   "week": 15.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "green"
+   "flag": "amber"
   }
  ],
  "btcpq": [
