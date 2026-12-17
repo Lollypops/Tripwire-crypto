@@ -1,5 +1,5 @@
 {
- "updated": 1797506701,
+ "updated": 1797507001,
  "levels": [
   "green",
   "watch",
@@ -445,10 +445,10 @@
  "markets": [
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
-   "yes": 8.5,
+   "yes": 9.0,
    "day": 0.0,
-   "week": 1.0,
-   "volume": 119580,
+   "week": 1.5,
+   "volume": 119887,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -456,10 +456,10 @@
   },
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
-   "yes": 10.5,
+   "yes": 11.5,
    "day": 0.0,
-   "week": -2.0,
-   "volume": 100287,
+   "week": -1.0,
+   "volume": 101078,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -500,9 +500,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 8.8,
-   "day": 0.1,
-   "week": -3.6,
+   "yes": 8.7,
+   "day": 0.0,
+   "week": -3.8,
    "volume": 120402,
    "closed": false,
    "disputed": false,
@@ -511,10 +511,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 12.5,
-   "day": 1.0,
-   "week": 2.0,
-   "volume": 660891,
+   "yes": 13.5,
+   "day": 2.0,
+   "week": 3.0,
+   "volume": 662674,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
