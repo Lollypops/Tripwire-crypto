@@ -1,5 +1,5 @@
 {
- "updated": 1797471301,
+ "updated": 1797471602,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
+     "level": "claimed",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046928",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog says a new paper improves the leading constant to 2.00 in a claimed AI-assisted advance on elliptic curve discrete log, and says overhead issues can be solved with AI.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046922",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog asks whether a purported advance on elliptic curve discrete log (Kaiyi Zhang/GPT) rules out other attack lines that avoid a trade-off between parameters C and D*.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046916",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046928"
+    },
     {
      "summary": "A commenter on Aaronson's blog says a new paper improves the leading constant to 2.00 in a claimed AI-assisted advance on elliptic curve discrete log, and says overhead issues can be solved with AI.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's blog, replying to a post about a claimed advance on elliptic curve discrete log, says the Bitcoin community is slow to react and notes the Ethereum Foundation's recommendation to move to hash-based signatures by 2029.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046924"
-    },
-    {
-     "summary": "The commenter, apparently Aaronson replying to a reader, says Kaiyi Zhang's reported elliptic-curve discrete log advance might beat Pollard's rho for ECDSA with one or two new ideas, while denying it proves more than that.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046921"
     }
    ],
    "world": "Minicrypt"
@@ -374,6 +374,13 @@
   {
    "expert": "Scott Aaronson",
    "card": "ECC",
+   "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
+   "link": "https://scottaaronson.blog/?p=10496#comment-2046928",
+   "t": 1797471329.8271139
+  },
+  {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
    "summary": "The commenter, apparently Aaronson replying to a reader, says Kaiyi Zhang's reported elliptic-curve discrete log advance might beat Pollard's rho for ECDSA with one or two new ideas, while denying it proves more than that.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046921",
    "t": 1797466869.7804945
@@ -466,7 +473,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 8.8,
-   "day": 1.5,
+   "day": 0.2,
    "week": -2.8,
    "volume": 120402,
    "closed": false,
@@ -554,7 +561,7 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 42.5,
-   "day": 4.5,
+   "day": 3.5,
    "week": 14.0,
    "volume": 5100,
    "closed": false,
