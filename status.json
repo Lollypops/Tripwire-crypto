@@ -1,5 +1,5 @@
 {
- "updated": 1797473702,
+ "updated": 1797474001,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog relays an unverified claim that Kaiyi Zhang has a polynomial-time discrete log algorithm for binary fields, with the paper reportedly pulled 'for security reasons', and asks what it means.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046936",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's post about a claimed elliptic curve discrete log advance argues that Bitcoin's 3.5% drop already prices in the news, and dares others to short it.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046929",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
-     "level": "claimed",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046928",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog relays an unverified claim that Kaiyi Zhang has a polynomial-time discrete log algorithm for binary fields, with the paper reportedly pulled 'for security reasons', and asks what it means.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046936"
+    },
     {
      "summary": "A commenter on Scott Aaronson's post about a claimed elliptic curve discrete log advance argues that Bitcoin's 3.5% drop already prices in the news, and dares others to short it.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "A commenter on a thread about a claimed elliptic-curve discrete log advance notes that P-256 was absent from the NSA's CNSA 1.0 list a decade ago, hinting at speculation about NSA foreknowledge without reporting a break themselves.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046929"
-    },
-    {
-     "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046928"
     }
    ],
    "world": "Minicrypt"
