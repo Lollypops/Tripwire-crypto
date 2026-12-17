@@ -1,5 +1,5 @@
 {
- "updated": 1797465901,
+ "updated": 1797466201,
  "levels": [
   "green",
   "watch",
@@ -443,7 +443,7 @@
    "yes": 45.5,
    "day": -8.0,
    "week": -15.5,
-   "volume": 210514,
+   "volume": 210652,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -540,13 +540,13 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 45.0,
-   "day": 6.0,
+   "day": 4.0,
    "week": 15.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "green"
   }
  ],
  "btcpq": [
