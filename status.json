@@ -1,5 +1,5 @@
 {
- "updated": 1797471602,
+ "updated": 1797471901,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on a thread about a claimed elliptic-curve discrete log advance notes that P-256 was absent from the NSA's CNSA 1.0 list a decade ago, hinting at speculation about NSA foreknowledge without reporting a break themselves.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046929",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
      "level": "claimed",
      "source": "Scott Aaronson",
@@ -82,16 +89,14 @@
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046921",
      "opus_confidence": null
-    },
-    {
-     "summary": "Scott Aaronson, replying in a thread on Kaiyi Zhang's (and GPT's) elliptic curve discrete log advance, says a commenter's explanation of it is correct as far as he knows. He does not say it is a practical break.",
-     "level": "claimed",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046922",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on a thread about a claimed elliptic-curve discrete log advance notes that P-256 was absent from the NSA's CNSA 1.0 list a decade ago, hinting at speculation about NSA foreknowledge without reporting a break themselves.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046929"
+    },
     {
      "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Aaronson's blog says a new paper improves the leading constant to 2.00 in a claimed AI-assisted advance on elliptic curve discrete log, and says overhead issues can be solved with AI.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046923"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog, replying to a post about a claimed advance on elliptic curve discrete log, says the Bitcoin community is slow to react and notes the Ethereum Foundation's recommendation to move to hash-based signatures by 2029.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046924"
     }
    ],
    "world": "Minicrypt"
