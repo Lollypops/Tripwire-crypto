@@ -1,5 +1,5 @@
 {
- "updated": 1797474001,
+ "updated": 1797474302,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter (Scott Michael, not Aaronson) relays that the linked tweets claim a new elliptic-curve discrete log method beating Pollard's rho, but only for 16,384-bit curves, not the 256/384-bit sizes used in practice.",
+     "level": "claimed",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046938",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog relays an unverified claim that Kaiyi Zhang has a polynomial-time discrete log algorithm for binary fields, with the paper reportedly pulled 'for security reasons', and asks what it means.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046932",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on a thread about a claimed elliptic-curve discrete log advance notes that P-256 was absent from the NSA's CNSA 1.0 list a decade ago, hinting at speculation about NSA foreknowledge without reporting a break themselves.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046929",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter (Scott Michael, not Aaronson) relays that the linked tweets claim a new elliptic-curve discrete log method beating Pollard's rho, but only for 16,384-bit curves, not the 256/384-bit sizes used in practice.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046938"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog relays an unverified claim that Kaiyi Zhang has a polynomial-time discrete log algorithm for binary fields, with the paper reportedly pulled 'for security reasons', and asks what it means.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's post about a claimed elliptic curve discrete log advance argues that Bitcoin's 3.5% drop already prices in the news, and dares others to short it.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046934"
-    },
-    {
-     "summary": "A commenter on a thread about a claimed elliptic-curve discrete log advance notes that P-256 was absent from the NSA's CNSA 1.0 list a decade ago, hinting at speculation about NSA foreknowledge without reporting a break themselves.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046929"
     }
    ],
    "world": "Minicrypt"
@@ -374,6 +374,13 @@
   {
    "expert": "Scott Aaronson",
    "card": "ECC",
+   "summary": "A commenter (Scott Michael, not Aaronson) relays that the linked tweets claim a new elliptic-curve discrete log method beating Pollard's rho, but only for 16,384-bit curves, not the 256/384-bit sizes used in practice.",
+   "link": "https://scottaaronson.blog/?p=10496#comment-2046938",
+   "t": 1797474025.9420774
+  },
+  {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
    "summary": "Replying to a commenter in a thread about a claimed advance on elliptic curve discrete log, Scott Aaronson says a 'by 2029' timeline for a break now feels slow to him, which suggests he has shortened his expectations. He does not claim a break exists.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046935",
    "t": 1797472545.3237555
@@ -471,7 +478,7 @@
    "yes": 45.5,
    "day": -8.0,
    "week": -15.0,
-   "volume": 210654,
+   "volume": 210659,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
