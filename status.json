@@ -1,5 +1,5 @@
 {
- "updated": 1797518402,
+ "updated": 1797518701,
  "levels": [
   "green",
   "watch",
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 27.5,
-   "day": -1.5,
-   "week": -3.0,
+   "yes": 27.0,
+   "day": -2.0,
+   "week": -3.5,
    "volume": 6718,
    "closed": false,
    "disputed": false,
@@ -588,9 +588,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 29.5,
-   "day": 0.5,
-   "week": 3.5,
+   "yes": 32.5,
+   "day": 3.5,
+   "week": 6.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
