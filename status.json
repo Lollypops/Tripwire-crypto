@@ -1,5 +1,5 @@
 {
- "updated": 1797510601,
+ "updated": 1797518102,
  "levels": [
   "green",
   "watch",
@@ -448,7 +448,7 @@
    "yes": 8.5,
    "day": 0.0,
    "week": 1.0,
-   "volume": 119887,
+   "volume": 122094,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -468,7 +468,7 @@
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by mid-2027 (thin)",
    "yes": 15.5,
-   "day": 0.5,
+   "day": -2.0,
    "week": 2.0,
    "volume": 12814,
    "closed": false,
@@ -478,10 +478,10 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 27.0,
-   "day": -1.0,
-   "week": -3.5,
-   "volume": 6667,
+   "yes": 27.5,
+   "day": -1.5,
+   "week": -3.0,
+   "volume": 6718,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/secp256k1-broken-by",
@@ -490,7 +490,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 45.5,
-   "day": -7.0,
+   "day": -5.0,
    "week": -5.0,
    "volume": 210751,
    "closed": false,
@@ -512,7 +512,7 @@
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 13.5,
-   "day": 2.0,
+   "day": 1.0,
    "week": 3.0,
    "volume": 662674,
    "closed": false,
@@ -588,14 +588,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 37.0,
-   "day": 6.0,
-   "week": 11.0,
+   "yes": 29.5,
+   "day": 0.5,
+   "week": 3.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "green"
   }
  ],
  "btcpq": [
