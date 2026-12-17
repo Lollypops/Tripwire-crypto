@@ -1,5 +1,5 @@
 {
- "updated": 1797521401,
+ "updated": 1797521702,
  "levels": [
   "green",
   "watch",
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 27.5,
-   "day": -7.0,
-   "week": -1.0,
+   "yes": 27.0,
+   "day": -7.5,
+   "week": -1.5,
    "volume": 6718,
    "closed": false,
    "disputed": false,
@@ -490,7 +490,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 45.5,
-   "day": -2.5,
+   "day": -1.0,
    "week": -2.5,
    "volume": 210751,
    "closed": false,
@@ -588,9 +588,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 43.5,
-   "day": -6.5,
-   "week": 18.0,
+   "yes": 40.5,
+   "day": -6.0,
+   "week": 15.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
