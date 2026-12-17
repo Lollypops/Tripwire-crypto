@@ -1,5 +1,5 @@
 {
- "updated": 1797501602,
+ "updated": 1797501902,
  "levels": [
   "green",
   "watch",
@@ -315,6 +315,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A theory paper gives a faster unconditional classical algorithm (about p^{1/3}) for finding a non-scalar supersingular endomorphism, which is still exponential and is not presented as a break.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3298",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on a thread about a claimed elliptic curve discrete log advance says government attempts to suppress cryptography research are ill-advised and that the answer is building more secure schemes. They report no break themselves.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -340,13 +347,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/1630",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter poses a hypothetical about whether someone holding a proof of an RSA or discrete log break should release it, without reporting any actual break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046834",
      "opus_confidence": null
     }
    ],
