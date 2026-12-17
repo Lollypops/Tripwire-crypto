@@ -1,5 +1,5 @@
 {
- "updated": 1797518102,
+ "updated": 1797518402,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on a thread about a claimed AI-assisted advance on elliptic curve discrete log explains the underlying 'spectral space' mathematics and announces a forthcoming manuscript, without asserting a practical break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046952",
+     "opus_confidence": null
+    },
+    {
      "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
      "level": "claimed",
      "source": "Bruce Schneier",
@@ -82,16 +89,14 @@
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046939",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter (Scott Michael, not Aaronson) relays that the linked tweets claim a new elliptic-curve discrete log method beating Pollard's rho, but only for 16,384-bit curves, not the 256/384-bit sizes used in practice.",
-     "level": "claimed",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046938",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on a thread about a claimed AI-assisted advance on elliptic curve discrete log explains the underlying 'spectral space' mathematics and announces a forthcoming manuscript, without asserting a practical break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046952"
+    },
     {
      "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log was resubmitted under a different title on hexagonmath.org.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046948"
-    },
-    {
-     "summary": "Aaronson's comment on his post about Kaiyi Zhang's AI-assisted advance on elliptic curve discrete log is general commentary on AI and math, with only a hypothetical prompt for an L[1/2] ECDLP algorithm and no claim of an actual break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046941"
     }
    ],
    "world": "Minicrypt"
