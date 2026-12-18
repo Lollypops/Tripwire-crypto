@@ -397,9 +397,9 @@
     <tr><td>Pace</td><td>Could be small steps (10%, 11%, 12%...) or big jumps (10%, 20%, 40%...). Maths breakthroughs often come in leaps, and AI is speeding them up.</td><td>Visible milestones: qubit counts and error rates</td></tr>
     <tr><td>Warning time</td><td>Weeks to months, maybe none, and with no visible hardware</td><td>Months to years. The physical build is slow, but AI tools are speeding up the theory, such as cutting how many qubits an attack needs.</td></tr>
     <tr><td>Who else gets it</td><td>Anyone, once open-source AI models can find what the frontier labs found. Then it is public, and the labs' restrictions no longer protect anyone.</td><td>Only the few states that can build the hardware</td></tr>
-    <tr><td>Hits</td><td>secp256k1, maybe P-521</td><td>All elliptic curves, P-521 included</td></tr>
+    <tr><td>Hits</td><td>secp256k1, maybe P-521</td><td>All elliptic curves in the end. secp256k1 falls first. P-521 needs a much bigger machine: roughly twice the error-corrected qubits and several times more steps.</td></tr>
     <tr><td>Spared</td><td>SHA-256 hash signatures</td><td>SHA-256 (Grover's algorithm gives only a weak speed-up)</td></tr>
-    <tr><td>Defence</td><td>Move coins to bc1z addresses before a break. SHRINCS signatures should hold; P-521 on its own may not.</td><td>Move coins to bc1z addresses before a break. SHRINCS signatures should hold; P-521 on its own would not.</td></tr>
+    <tr><td>Defence</td><td>Move coins to bc1z addresses before a break. SHRINCS signatures should hold; P-521 on its own may not.</td><td>Move coins to bc1z addresses before a break. SHRINCS signatures should hold. P-521 on its own buys time: it should survive an early machine only just big enough for secp256k1, but not a large one.</td></tr>
     <tr><td>Outcome</td><td>Exposed public keys drained fast</td><td>Exposed public keys drained over time</td></tr>
   </table>
   <p class="sub" id="pq-sha"><span class="badge b-own">Our hypothesis</span> <b>A SHA-256 break is different: there is no safe harbour.</b> Every escape route above relies on hashes. If SHA-256 broke, mining and the hash-based signatures would fail together. That is why the <a href="#hashsmash">HashSmash board</a> matters: it tracks attacks on SHA-256 itself.</p>
