@@ -1,5 +1,5 @@
 {
- "updated": 1797621602,
+ "updated": 1797621901,
  "levels": [
   "green",
   "watch",
@@ -480,7 +480,7 @@
    "yes": 65.5,
    "day": 19.5,
    "week": 13.5,
-   "volume": 271327,
+   "volume": 271339,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -543,6 +543,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: SHRINICS Signing Performance on Hardware Wallets",
+   "url": "https://delvingbitcoin.org/t/shrinics-signing-performance-on-hardware-wallets/3809",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797617745.0
+  },
   {
    "title": "Delving Bitcoin: SHRINCS SF+SL Key Review",
    "url": "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
@@ -654,14 +662,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797247877.0
-  },
-  {
-   "title": "Delving Bitcoin: Subject: Question About the Technical Direction of Bitcoin\u2019s Post-Quantum Upgrade",
-   "url": "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797223228.0
   }
  ],
  "official": [
