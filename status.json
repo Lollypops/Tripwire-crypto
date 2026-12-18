@@ -1,5 +1,5 @@
 {
- "updated": 1797554102,
+ "updated": 1797554401,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog, in a thread about a claimed advance on elliptic curve discrete log, asks whether ECDLP can now be assumed to be in P, citing the Bitcoin community taking the issue more seriously.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046997",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Aaronson's blog discusses the preprints on a claimed elliptic curve discrete log advance, noting that the tensor geometry framework has little detail beyond Theorem 1.1, without asserting a real break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046968",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on a blog thread about an AI-assisted advance on elliptic curve discrete log offers general remarks on how AI produces Lean proofs, without reporting or assessing a break themselves.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046962",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog, in a thread about a claimed advance on elliptic curve discrete log, asks whether ECDLP can now be assumed to be in P, citing the Bitcoin community taking the issue more seriously.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2046997"
+    },
     {
      "summary": "A commenter on Aaronson's blog discusses the preprints on a claimed elliptic curve discrete log advance, noting that the tensor geometry framework has little detail beyond Theorem 1.1, without asserting a real break.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's blog thanks him for a clear post on a recent paper claiming an advance on elliptic curve discrete log, but gives no details and makes no claim of a break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046970"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log has drawn no advisories from Bitcoin, the NSA, CAs or AI labs, and says something seems amiss.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046964"
     }
    ],
    "world": "Minicrypt"
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 29.0,
-   "day": -5.5,
-   "week": 0.5,
+   "yes": 29.5,
+   "day": -5.0,
+   "week": 1.0,
    "volume": 6896,
    "closed": false,
    "disputed": false,
