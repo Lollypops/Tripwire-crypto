@@ -1,5 +1,5 @@
 {
- "updated": 1797637801,
+ "updated": 1797638101,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ordinary commenter on a blog thread about a reported advance on elliptic curve discrete log asks how significant an improved log-rank barrier of sqrt(r) - epsilon is, without claiming a break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047075",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog asks whether an arXiv paper claiming an advance on elliptic curve discrete log (by Kaiyi Zhang and GPT) is real, and gives no assessment of their own.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047023",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog relays a paper by Eike Kiltz that reportedly improves the complexity estimate in Kaiyi Zhang's claimed elliptic curve discrete log advance, lowering sqrt{12} to 2.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047002",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ordinary commenter on a blog thread about a reported advance on elliptic curve discrete log asks how significant an improved log-rank barrier of sqrt(r) - epsilon is, without claiming a break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047075"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog asks whether an arXiv paper claiming an advance on elliptic curve discrete log (by Kaiyi Zhang and GPT) is real, and gives no assessment of their own.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "A sarcastic comment on Scott Aaronson's blog post about a purported AI-assisted advance on elliptic curve discrete log, mocking the hype and suggesting the work be submitted to PoC||GTFO.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047063"
-    },
-    {
-     "summary": "An ordinary commenter on Scott Aaronson's thread about a reported elliptic-curve discrete log advance accuses the author of enjoying frightening people, without reporting or assessing any break themselves.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047046"
     }
    ],
    "world": "Minicrypt"
@@ -325,6 +325,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on a thread about an ECDLP advance warns in general terms that cryptography being broken too soon could undermine AI's promised economic gains. They give no specifics about a break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047071",
+     "opus_confidence": null
+    },
+    {
      "summary": "Aaronson dismisses an unnamed paper discussed in a thread about an elliptic curve discrete log advance, saying it fails his crackpot filter, and does not treat it as a credible break.",
      "level": "none",
      "source": "Scott Aaronson",
@@ -351,16 +358,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046899",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter asks, as a hypothetical, whether halving a constant (\u221a12) in a cryptographers' statement would effectively break Bitcoin for someone with $100M, and claims no break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10494#comment-2046849",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on a thread about an ECDLP advance warns in general terms that cryptography being broken too soon could undermine AI's promised economic gains. They give no specifics about a break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047071"
+    },
     {
      "summary": "A commenter on a thread about a claimed elliptic curve discrete log advance says government attempts to suppress cryptography research are ill-advised and that the answer is building more secure schemes. They report no break themselves.",
      "level": "rumour",
@@ -370,11 +375,6 @@
      "summary": "An eprint paper claims a classical quasipolynomial-time distinguisher against Goppa-based Classic McEliece that applies to NIST parameter sets, plus heuristic key-recovery and decryption attacks that are not yet practical.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/1630"
-    },
-    {
-     "summary": "A commenter speculates about what an alleged 'cryptographic crisis' announcement could mean and lists possible broken assumptions, treating the announcement only as a premise and offering no evidence of a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10454#comment-2046548"
     }
    ],
    "world": ""
