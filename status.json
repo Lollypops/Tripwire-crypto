@@ -1,5 +1,5 @@
 {
- "updated": 1797626701,
+ "updated": 1797627001,
  "levels": [
   "green",
   "watch",
@@ -544,6 +544,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: SHRINCS/SLH-DSA: How to 'Splain your RandGen",
+   "url": "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797622817.0
+  },
+  {
    "title": "Delving Bitcoin: SHRINCS Signing Performance on Hardware Wallets",
    "url": "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
    "status": "discussion",
@@ -654,14 +662,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797253505.0
-  },
-  {
-   "title": "Delving Bitcoin: SHRINCS: subaccounts for stateful signatures after a seed restore",
-   "url": "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797248409.0
   }
  ],
  "official": [
