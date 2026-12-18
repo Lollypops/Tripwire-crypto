@@ -1,5 +1,5 @@
 {
- "updated": 1797594002,
+ "updated": 1797594302,
  "levels": [
   "green",
   "watch",
@@ -164,6 +164,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper presents improved collision attacks on step-reduced SHA-512 (36-39 steps) using a time-memory tradeoff, including a concrete 36-step collision; full SHA-512 is not threatened.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3005",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper presents improved reduced-round collision attacks on the Hirose double-block-length hash constructions Romulus-H and HCF-AES-256, which is routine cryptanalysis and not a break of full-round primitives.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -190,16 +197,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3174",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog questions how AI could 'break' a cryptographic hash by guessing plausible inputs, and echoes another commenter's speculation that the real breakthrough might be SHA-256 collision construction, with no evidence offered.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045370",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An eprint paper presents improved collision attacks on step-reduced SHA-512 (36-39 steps) using a time-memory tradeoff, including a concrete 36-step collision; full SHA-512 is not threatened.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3005"
+    },
     {
      "summary": "An eprint paper claims the first practical collision attack on 45-step reduced-round RIPEMD-160, extending the previous result by three steps; this is a reduced-round result, not a break of the full hash.",
      "level": "claimed",
