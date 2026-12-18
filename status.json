@@ -1,5 +1,5 @@
 {
- "updated": 1797623401,
+ "updated": 1797623702,
  "levels": [
   "green",
   "watch",
@@ -480,7 +480,7 @@
    "yes": 65.5,
    "day": 19.5,
    "week": 13.5,
-   "volume": 271339,
+   "volume": 271367,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -543,6 +543,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: SHRINCS Signing Performance on Hardware Wallets",
+   "url": "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797617745.0
+  },
   {
    "title": "Delving Bitcoin: SHRINICS Signing Performance on Hardware Wallets",
    "url": "https://delvingbitcoin.org/t/shrinics-signing-performance-on-hardware-wallets/3809",
@@ -654,14 +662,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797248409.0
-  },
-  {
-   "title": "Delving Bitcoin: Hiding PQC delegation in EC private keys",
-   "url": "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797247877.0
   }
  ],
  "official": [
