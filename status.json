@@ -1,5 +1,5 @@
 {
- "updated": 1797552301,
+ "updated": 1797552602,
  "levels": [
   "green",
   "watch",
@@ -447,7 +447,7 @@
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
    "yes": 8.5,
    "day": 0.0,
-   "week": 1.0,
+   "week": 0.0,
    "volume": 125119,
    "closed": false,
    "disputed": false,
@@ -491,7 +491,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 45.5,
    "day": 0.0,
-   "week": -2.0,
+   "week": -1.5,
    "volume": 210915,
    "closed": false,
    "disputed": false,
@@ -588,9 +588,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 35.5,
-   "day": -9.5,
-   "week": 9.5,
+   "yes": 36.0,
+   "day": -9.0,
+   "week": 10.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
