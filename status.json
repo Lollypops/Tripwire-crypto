@@ -1,5 +1,5 @@
 {
- "updated": 1797588301,
+ "updated": 1797588602,
  "levels": [
   "green",
   "watch",
@@ -446,24 +446,24 @@
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
    "yes": 8.5,
-   "day": 0.0,
+   "day": -6.5,
    "week": 0.0,
    "volume": 125298,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
    "yes": 9.5,
-   "day": 0.0,
+   "day": -5.0,
    "week": -3.0,
    "volume": 104559,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by mid-2027 (thin)",
@@ -589,13 +589,13 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 30.5,
-   "day": -4.0,
+   "day": -7.0,
    "week": 6.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "green"
+   "flag": "amber"
   }
  ],
  "btcpq": [
