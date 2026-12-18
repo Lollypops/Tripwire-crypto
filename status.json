@@ -1,5 +1,5 @@
 {
- "updated": 1797576901,
+ "updated": 1797577201,
  "levels": [
   "green",
   "watch",
@@ -588,14 +588,14 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 31.5,
-   "day": -10.0,
-   "week": 5.5,
+   "yes": 30.5,
+   "day": -11.0,
+   "week": 4.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "amber"
+   "flag": "red"
   }
  ],
  "btcpq": [
