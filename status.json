@@ -1,5 +1,5 @@
 {
- "updated": 1797598201,
+ "updated": 1797598502,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "The comment sits in a thread about a claimed GPT-assisted advance on elliptic curve discrete log, but its own content is about a Yang-Mills mass gap idea, so it adds no crypto information.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047023",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog relays a paper by Eike Kiltz that reportedly improves the complexity estimate in Kaiyi Zhang's claimed elliptic curve discrete log advance, lowering sqrt{12} to 2.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046981",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog thanks him for a clear post on a recent paper claiming an advance on elliptic curve discrete log, but gives no details and makes no claim of a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046970",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "The comment sits in a thread about a claimed GPT-assisted advance on elliptic curve discrete log, but its own content is about a Yang-Mills mass gap idea, so it adds no crypto information.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047023"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog relays a paper by Eike Kiltz that reportedly improves the complexity estimate in Kaiyi Zhang's claimed elliptic curve discrete log advance, lowering sqrt{12} to 2.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's blog, in a thread about a claimed advance on elliptic curve discrete log, asks whether ECDLP can now be assumed to be in P, citing the Bitcoin community taking the issue more seriously.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046997"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog discusses the preprints on a claimed elliptic curve discrete log advance, noting that the tensor geometry framework has little detail beyond Theorem 1.1, without asserting a real break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046981"
     }
    ],
    "world": "Minicrypt"
@@ -114,6 +114,13 @@
    "level": "green",
    "note": "",
    "latest": [
+    {
+     "summary": "A commenter on Aaronson's blog, replying to a post about a claimed elliptic curve discrete log advance, argues that a secp256k1 weakness would be survivable because hashed Bitcoin addresses hide the public key until the first spend.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047018",
+     "opus_confidence": null
+    },
     {
      "summary": "A commenter on Aaronson's blog discussing a claimed ECDLP advance says Bitcoin's margin is thin, but cites a note concluding the approach will never beat Pollard's rho on 256-bit curves.",
      "level": "rumour",
@@ -141,16 +148,14 @@
      "source": "x:@nic_carter",
      "link": "https://x.com/nic_carter/status/2129628135503372726",
      "opus_confidence": 85
-    },
-    {
-     "summary": "A retweet of a report that Bitcoin Core developers are prioritizing post-quantum signature availability. This is migration planning, not a claim or evidence of a break, and the retweeting author adds no comment or endorsement.",
-     "level": "none",
-     "source": "Yehuda Lindell",
-     "link": "https://x.com/LindellYehuda/status/2129258266177749430",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Aaronson's blog, replying to a post about a claimed elliptic curve discrete log advance, argues that a secp256k1 weakness would be survivable because hashed Bitcoin addresses hide the public key until the first spend.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047018"
+    },
     {
      "summary": "A commenter on Aaronson's blog discussing a claimed ECDLP advance says Bitcoin's margin is thin, but cites a note concluding the approach will never beat Pollard's rho on 256-bit curves.",
      "level": "rumour",
@@ -494,10 +499,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 68.0,
-   "day": 22.5,
-   "week": 13.5,
-   "volume": 268290,
+   "yes": 64.5,
+   "day": 19.0,
+   "week": 10.0,
+   "volume": 268833,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
