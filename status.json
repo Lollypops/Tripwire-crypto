@@ -1,5 +1,5 @@
 {
- "updated": 1797622501,
+ "updated": 1797622801,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ordinary commenter on Scott Aaronson's thread about a reported elliptic-curve discrete log advance accuses the author of enjoying frightening people, without reporting or assessing any break themselves.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047046",
+     "opus_confidence": null
+    },
+    {
      "summary": "The comment sits in a thread about a claimed GPT-assisted advance on elliptic curve discrete log, but its own content is about a Yang-Mills mass gap idea, so it adds no crypto information.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046997",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Aaronson's blog discusses the preprints on a claimed elliptic curve discrete log advance, noting that the tensor geometry framework has little detail beyond Theorem 1.1, without asserting a real break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046981",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ordinary commenter on Scott Aaronson's thread about a reported elliptic-curve discrete log advance accuses the author of enjoying frightening people, without reporting or assessing any break themselves.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047046"
+    },
     {
      "summary": "The comment sits in a thread about a claimed GPT-assisted advance on elliptic curve discrete log, but its own content is about a Yang-Mills mass gap idea, so it adds no crypto information.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's blog relays a paper by Eike Kiltz that reportedly improves the complexity estimate in Kaiyi Zhang's claimed elliptic curve discrete log advance, lowering sqrt{12} to 2.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047002"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog, in a thread about a claimed advance on elliptic curve discrete log, asks whether ECDLP can now be assumed to be in P, citing the Bitcoin community taking the issue more seriously.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046997"
     }
    ],
    "world": "Minicrypt"
