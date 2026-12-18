@@ -287,6 +287,10 @@
     <summary>Read more</summary>
     <p class="sub">Bitcoin's signatures rest on an elliptic curve (secp256k1). The two threats differ in who, how fast and how much warning we get, but they lead to the same migration path and the same fight over old coins. The <a href="#pq-map">break-paths map</a> below shows both threats side by side with the way out. These are schedules and scenarios, not forecasts of when anything breaks. Other blockchains and the banks are on <a href="#others">Breaking everything else</a>.</p>
   </details>
+  <figure class="frame" style="max-width:420px;margin:18px auto">
+    <img src="coasterguy.gif" loading="lazy" width="640" height="640" style="width:100%;height:auto;border-radius:12px" alt="Animated cartoon of the Bitcoin Roller Coaster Guy, riding a roller coaster with his arms in the air.">
+    <figcaption class="cap">Confidence is the roller coaster: the price can plunge on fear alone. Art: <a href="https://bitcoincoaster.com/" target="_blank" rel="noopener">Bitcoin Roller Coaster Guy by Marcus Connor</a>.</figcaption>
+  </figure>
   <figure class="frame" id="pq-map">
     <a href="breakpaths.webp" target="_blank" rel="noopener" title="Open the map full size"><img src="breakpaths.webp" loading="lazy" width="1599" height="899" alt="Map of Bitcoin's break paths as of December 2026. Left, in amber, a maths break driven by AI: frontier AI labs, new number theory, weeks to months of warning, hits secp256k1 and maybe P-521, spares SHA-256 hash signatures, and exposed public keys are drained fast. Right, in cyan, a quantum break: nation-state labs running Shor's algorithm, years of warning, hits all elliptic curves, spares SHA-256, and exposed keys are drained over time. Centre, the shared migration path: joint statement in December, BIPs due late January 2027, a new bc1z address that shows only a Merkle root, two spending leaves (P-521 curve and SHRINCS hash signatures), optional double-bagging with an old-curve signature, and target activation as soon as ready. Bottom, the old coins decision for about 2 to 3 million BTC including Satoshi's: do nothing, freeze under BIP-361, freeze and give to miners, freeze with recovery, or the Hourglass one-output-per-block limit. Exchanges may taint stolen coins anyway. OG Bitcoiners argue property rights and no freeze; institutions argue protect the price and freeze. A separate red box: a SHA-256 break breaks mining and hash signatures, with no safe harbour. Signals to watch: 2009 coins move, exchange cold wallets migrate, HashSmash frontier jumps."></a>
     <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels on this tab and on Fixing Bitcoin say which is which.</figcaption>
@@ -336,10 +340,6 @@
   <g class="am"><rect x="350" y="487" width="14" height="14" rx="3"/></g><text class="s" x="372" y="498" fill="#9aa0a8">Main outcome</text>
   </svg>
   </div>
-  <figure class="frame" style="max-width:420px;margin:18px auto">
-    <img src="coasterguy.gif" loading="lazy" width="640" height="640" style="width:100%;height:auto;border-radius:12px" alt="Animated cartoon of the Bitcoin Roller Coaster Guy, riding a roller coaster with his arms in the air.">
-    <figcaption class="cap">Confidence is the roller coaster: the price can plunge on fear alone. Art: <a href="https://bitcoincoaster.com/" target="_blank" rel="noopener">Bitcoin Roller Coaster Guy by Marcus Connor</a>.</figcaption>
-  </figure>
   <p class="sub small"><span class="badge b-own">Our hypothesis</span> A maths break is sudden and could come with no warning. Quantum progress is gradual and public, so it can be watched. The two are linked: a maths result can cut the quantum effort needed, so both timelines shrink together. Coins whose public keys are already on the chain are open to theft as soon as a break exists. Other coins are at risk only between sending a transaction and its confirmation. How many coins that adds up to depends on how severe the break is and how far migration has got when it lands.</p>
   </div>
 </details>
