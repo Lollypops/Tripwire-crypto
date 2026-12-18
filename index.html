@@ -296,7 +296,7 @@
     <p class="sub">Bitcoin's signatures rest on an elliptic curve (secp256k1). The two threats differ in who, how fast and how much warning we get, but they lead to the same migration path and the same fight over old coins. The <a href="#pq-map">break-paths map</a> below shows both threats side by side with the way out. These are schedules and scenarios, not forecasts of when anything breaks. Other blockchains and the banks are on <a href="#others">Breaking everything else</a>.</p>
   </details>
   <figure class="frame" id="pq-map">
-    <a href="breakpaths.webp" target="_blank" rel="noopener" title="Open the map full size"><img src="breakpaths.webp" loading="lazy" width="1599" height="899" alt="Map of Bitcoin's break paths as of December 2026. Left, in amber, a maths break driven by AI: frontier AI labs, new number theory, weeks to months of warning, hits secp256k1 and maybe P-521, spares SHA-256 hash signatures, and exposed public keys are drained fast. Right, in cyan, a quantum break: nation-state labs running Shor's algorithm, years of warning, hits all elliptic curves, spares SHA-256, and exposed keys are drained over time. Centre, the shared migration path: joint statement in December, BIPs due late January 2027, a new bc1z address that shows only a Merkle root, two spending leaves (P-521 curve and SHRINCS hash signatures), a built-in canary point, optional double-bagging with an old-curve signature, and target activation mid-2027. Bottom, the old coins decision for about 2 to 3 million BTC including Satoshi's: do nothing, freeze under BIP-361, freeze and give to miners, freeze with recovery, or the Hourglass one-output-per-block limit. Exchanges may taint stolen coins anyway. OG Bitcoiners argue property rights and no freeze; institutions argue protect the price and freeze. A separate red box: a SHA-256 break breaks mining and hash signatures, with no safe harbour. Signals to watch: canary point moves, 2009 coins move, exchange cold wallets migrate, HashSmash frontier jumps."></a>
+    <a href="breakpaths.webp" target="_blank" rel="noopener" title="Open the map full size"><img src="breakpaths.webp" loading="lazy" width="1599" height="899" alt="Map of Bitcoin's break paths as of December 2026. Left, in amber, a maths break driven by AI: frontier AI labs, new number theory, weeks to months of warning, hits secp256k1 and maybe P-521, spares SHA-256 hash signatures, and exposed public keys are drained fast. Right, in cyan, a quantum break: nation-state labs running Shor's algorithm, years of warning, hits all elliptic curves, spares SHA-256, and exposed keys are drained over time. Centre, the shared migration path: joint statement in December, BIPs due late January 2027, a new bc1z address that shows only a Merkle root, two spending leaves (P-521 curve and SHRINCS hash signatures), optional double-bagging with an old-curve signature, and target activation as soon as ready. Bottom, the old coins decision for about 2 to 3 million BTC including Satoshi's: do nothing, freeze under BIP-361, freeze and give to miners, freeze with recovery, or the Hourglass one-output-per-block limit. Exchanges may taint stolen coins anyway. OG Bitcoiners argue property rights and no freeze; institutions argue protect the price and freeze. A separate red box: a SHA-256 break breaks mining and hash signatures, with no safe harbour. Signals to watch: 2009 coins move, exchange cold wallets migrate, HashSmash frontier jumps."></a>
     <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels on this tab and on Fixing Bitcoin say which is which.</figcaption>
   </figure>
 <details class="panel" id="pq-threatmodel">
@@ -399,7 +399,7 @@
     <tr><td>Who else gets it</td><td>Anyone, once open-source AI models can find what the frontier labs found. Then it is public, and the labs' restrictions no longer protect anyone.</td><td>Only the few states that can build the hardware</td></tr>
     <tr><td>Hits</td><td>secp256k1, maybe P-521</td><td>All elliptic curves, P-521 included</td></tr>
     <tr><td>Spared</td><td>SHA-256 hash signatures</td><td>SHA-256 (Grover's algorithm gives only a weak speed-up)</td></tr>
-    <tr><td>Defence</td><td>Canary coins move, so the curve leaves freeze</td><td>Canary coins move, so the curve leaves freeze</td></tr>
+    <tr><td>Defence</td><td>Move coins to bc1z addresses before a break. SHRINCS signatures should hold; P-521 on its own may not.</td><td>Move coins to bc1z addresses before a break. SHRINCS signatures should hold; P-521 on its own would not.</td></tr>
     <tr><td>Outcome</td><td>Exposed public keys drained fast</td><td>Exposed public keys drained over time</td></tr>
   </table>
   <p class="sub" id="pq-sha"><span class="badge b-own">Our hypothesis</span> <b>A SHA-256 break is different: there is no safe harbour.</b> Every escape route above relies on hashes. If SHA-256 broke, mining and the hash-based signatures would fail together. That is why the <a href="#hashsmash">HashSmash board</a> matters: it tracks attacks on SHA-256 itself.</p>
@@ -431,7 +431,7 @@
       <td>Exchanges must decide whether to freeze or blacklist stolen coins. Bitcoin must decide whether to freeze old exposed coins before this group can reach them.</td></tr>
     <tr><td>Insiders and leaks<br><small>Staff, contractors, stolen AI models</small></td>
       <td><span class="lv md">Finds it: medium</span><span class="lv hi">Steals: high</span><br>Every group that is briefed widens the circle. A lab employee, a contractor, or someone who steals a model that can reproduce the result could carry the method out before anyone has migrated.</td>
-      <td>Targeted theft that skips the canary and goes straight for large exposed wallets, so it gets a head start. It could look like a normal transfer at first.</td>
+      <td>Targeted theft that goes straight for large exposed wallets, so it gets a head start. It could look like a normal transfer at first.</td>
       <td>Keep the gap between the private finding and a public migration as short as possible. Labs decide how tightly they control the result and the models that found it.</td></tr>
     <tr><td>Criminal gangs<br><small>Ransomware and fraud groups</small></td>
       <td><span class="lv lo">Finds it: very low</span><span class="lv hi">Steals: very high</span><br>They will not find it, but once working tools leak or get published they have the money, the computers and the ways to launder coins.</td>
@@ -439,7 +439,7 @@
       <td>How fast wallets and exchanges move to new addresses, and whether they pause withdrawals while that happens.</td></tr>
     <tr><td>"Randomers"<br><small>Independent researchers, hobbyists, puzzle hunters</small></td>
       <td><span class="lv lo">Finds it: low</span><span class="lv md">Steals: medium</span><br>A lone researcher could publish a partial result. Once a paper or code is public, anyone with a decent computer can try it, and some will.</td>
-      <td>A noisy free-for-all: the Bitcoin puzzle wallets and canary coins go first, then any exposed coins. Each theft is smaller, but there are many, and the panic is public.</td>
+      <td>A noisy free-for-all: the Bitcoin puzzle wallets go first, then any exposed coins. Each theft is smaller, but there are many, and the panic is public.</td>
       <td>Whether to publish a full method or a warning only. The day full details come out is the most dangerous day, unless coins have already moved.</td></tr>
   </table>
   <p class="sub"><b>What decides who can do it: how cheap the break is.</b></p>
@@ -481,7 +481,6 @@
   <summary><span class="ptitle">Signals to watch</span><span class="pmeta">What would tell us a break has started</span></summary>
   <div class="pbody">
   <ul class="bpl">
-    <li><b>The canary point moves.</b> Only possible once the canary exists, after activation.</li>
     <li><b>Coins from 2009 move.</b> Satoshi-era coins with exposed keys waking up. Not tracked by this page yet.</li>
     <li><b>Exchange cold wallets migrate.</b> A sign that big holders expect a break. Not tracked by this page yet.</li>
     <li><b>The HashSmash frontier jumps.</b> Tracked: see the <a href="#hashsmash">HashSmash board</a>.</li>
@@ -508,7 +507,10 @@
   </style>
   <p class="sub"><span class="badge b-claim">Unverified claim</span> Based on what Rob Hamilton of Anchorwatch said on the True North podcast. The grid is our arrangement of his points, not his own chart.</p>
   <div id="rr-wrap">
-  <svg id="rr-svg" viewBox="0 0 1185 765" role="img" aria-labelledby="rr-t rr-d"><title id="rr-t">Bitcoin upgrade roadmap, from Rob Hamilton's interview</title><desc id="rr-d">Now, Dec 2026: technical, SHRINCS agreed (Extra curve debated); social, Rival proposals (Debated in public); code, BIP-363 assigned (SHRINCS spec); implementation, Test network (SHRINCSnet, AI review). By end Jan, 2027: technical, Bundle the parts (Hash sigs, bc1z, curve); social, Compare specs (More than one likely); code, BIPs due (Core group target); implementation, Try it out (Test wallets, Lightning). Then, No date given: technical, Security review (Developers, AI agents); social, Reach consensus (On one bundle); code, Final software (Patches to Core); implementation, Wallets prepare (Hardware, custodians). Activation, No date given: technical, Soft fork (New bc1z addresses); social, Choose to move (Long window); code, Activation client (Settings undecided); implementation, Coins move (In waves). 1 to 2 years, after activation: technical, Keep improving (Smaller signatures); social, Stay ready (Plan the next upgrade); code, Wallet standards (New backup methods); implementation, New normal (Self-custody settles).</desc>
+  <svg id="rr-svg" viewBox="-62 0 1247 765" role="img" aria-labelledby="rr-t rr-d"><title id="rr-t">Bitcoin upgrade roadmap, from Rob Hamilton's interview</title><desc id="rr-d">Now, Dec 2026: technical, SHRINCS agreed (Extra curve debated); social, Rival proposals (Debated in public); code, BIP-363 assigned (SHRINCS spec); implementation, Test network (SHRINCSnet, AI review). By end Jan, 2027: technical, Bundle the parts (Hash sigs, bc1z, curve); social, Compare specs (More than one likely); code, BIPs due (Core group target); implementation, Try it out (Test wallets, Lightning). Then, length unknown: technical, Security review (Developers, AI agents); social, Reach consensus (On one bundle); code, Final software (Patches to Core); implementation, Wallets prepare (Hardware, custodians). There is a strong push to activate quickly. Activation, as soon as it is ready: technical, Soft fork (New bc1z addresses); social, Choose to move (Long window); code, Activation client (Settings undecided); implementation, Coins move (In waves). 1 to 2 years, after activation: technical, Keep improving (Smaller signatures); social, Stay ready (Plan the next upgrade); code, Wallet standards (New backup methods); implementation, New normal (Self-custody settles).</desc>
+  <defs><marker id="rr-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#f9a825"/></marker></defs>
+  <line x1="4" y1="66" x2="4" y2="598" stroke="#f9a825" stroke-width="5" marker-end="url(#rr-arrow)"/>
+  <text class="h" transform="translate(-22 332) rotate(-90)" fill="#ffe082">Strong push to activate quickly</text>
   <text class="c" x="329" y="44">Technical</text>
   <text class="c" x="566" y="44">Social</text>
   <text class="c" x="803" y="44">Code</text>
@@ -523,12 +525,12 @@
   <rect x="453" y="204" width="227" height="117" rx="12" fill="#2b4f42" stroke="#6fa08c"/><text class="h" x="566" y="256" fill="#b9ead3">Compare specs</text><text class="s" x="566" y="288" fill="#8fcbb0">More than one likely</text>
   <rect x="690" y="204" width="227" height="117" rx="12" fill="#642b3f" stroke="#b87a90"/><text class="h" x="803" y="256" fill="#f6c3d3">BIPs due</text><text class="s" x="803" y="288" fill="#dd9bb1">Core group target</text>
   <rect x="927" y="204" width="227" height="117" rx="12" fill="#6b3217" stroke="#c08a63"/><text class="h" x="1040" y="256" fill="#f8cfae">Try it out</text><text class="s" x="1040" y="288" fill="#e0a57d">Test wallets, Lightning</text>
-  <rect x="28" y="344" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="396" fill="#e2e0d8">Then</text><text class="s" x="111" y="428" fill="#bdbbb3">No date given</text>
+  <rect x="28" y="344" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="396" fill="#e2e0d8">Then</text><text class="s" x="111" y="428" fill="#bdbbb3">Length unknown</text>
   <rect x="216" y="344" width="227" height="117" rx="12" fill="#3f3585" stroke="#8f86d8"/><text class="h" x="329" y="396" fill="#d9d4ff">Security review</text><text class="s" x="329" y="428" fill="#b3abef">Developers, AI agents</text>
   <rect x="453" y="344" width="227" height="117" rx="12" fill="#2b4f42" stroke="#6fa08c"/><text class="h" x="566" y="396" fill="#b9ead3">Reach consensus</text><text class="s" x="566" y="428" fill="#8fcbb0">On one bundle</text>
   <rect x="690" y="344" width="227" height="117" rx="12" fill="#642b3f" stroke="#b87a90"/><text class="h" x="803" y="396" fill="#f6c3d3">Final software</text><text class="s" x="803" y="428" fill="#dd9bb1">Patches to Core</text>
   <rect x="927" y="344" width="227" height="117" rx="12" fill="#6b3217" stroke="#c08a63"/><text class="h" x="1040" y="396" fill="#f8cfae">Wallets prepare</text><text class="s" x="1040" y="428" fill="#e0a57d">Hardware, custodians</text>
-  <rect x="28" y="484" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="536" fill="#e2e0d8">Activation</text><text class="s" x="111" y="568" fill="#bdbbb3">No date given</text>
+  <rect x="28" y="484" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="536" fill="#e2e0d8">Activation</text><text class="s" x="111" y="568" fill="#bdbbb3">As soon as ready</text>
   <rect x="216" y="484" width="227" height="117" rx="12" fill="#3f3585" stroke="#8f86d8"/><text class="h" x="329" y="536" fill="#d9d4ff">Soft fork</text><text class="s" x="329" y="568" fill="#b3abef">New bc1z addresses</text>
   <rect x="453" y="484" width="227" height="117" rx="12" fill="#2b4f42" stroke="#6fa08c"/><text class="h" x="566" y="536" fill="#b9ead3">Choose to move</text><text class="s" x="566" y="568" fill="#8fcbb0">Long window</text>
   <rect x="690" y="484" width="227" height="117" rx="12" fill="#642b3f" stroke="#b87a90"/><text class="h" x="803" y="536" fill="#f6c3d3">Activation client</text><text class="s" x="803" y="568" fill="#dd9bb1">Settings undecided</text>
@@ -542,7 +544,8 @@
   </div>
   <ul class="bpl">
     <li><b>One firm date.</b> The core working group aims to publish its BIPs by the end of January 2027. Anyone else can put forward their own.</li>
-    <li><b>No activation date.</b> He says it is too early to settle how to activate before the software is ready. An earlier version of this roadmap, from an Unchained conversation, put activation in 2028 or later.</li>
+    <li><b>There is a strong motive to activate quickly.</b> Rob calls it "wartime Bitcoin". Holders and the market are asking for the protection, and people need years to move their coins, so the sooner it starts the better. He thinks Bitcoin could upgrade before the big tech companies finish their own move.</li>
+    <li><b>The timings are fuzzy.</b> Nobody knows how long each stage will take, and the code still has to be reviewed properly. An earlier version of this roadmap, from an Unchained conversation, put activation in 2028 or later.</li>
     <li><b>Work overlaps.</b> Teams are already writing and testing code while the specs are debated, so the steps may not take turns.</li>
     <li><b>After activation.</b> He expects large holders to move quickly, and wallets to take a year or two to settle. Why some coins still get left behind is under <a href="#pq-remainder">Migration leaves a remainder</a>.</li>
   </ul>
