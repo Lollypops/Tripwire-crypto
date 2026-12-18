@@ -1,5 +1,5 @@
 {
- "updated": 1797608101,
+ "updated": 1797608402,
  "levels": [
   "green",
   "watch",
@@ -502,7 +502,7 @@
    "yes": 65.0,
    "day": 19.5,
    "week": 12.0,
-   "volume": 271071,
+   "volume": 271085,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -599,16 +599,24 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 30.0,
-   "day": -10.5,
+   "day": -10.0,
    "week": 6.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "red"
+   "flag": "amber"
   }
  ],
  "btcpq": [
+  {
+   "title": "bip-0360.mediawiki: bip360: clarify tree hashing and script validation (#2413)",
+   "url": "https://github.com/bitcoin/bips/commit/1520e170e6a3754924acaf6402bfb400a0f51c7b",
+   "status": "commit",
+   "kind": "BIP text change",
+   "what": "new",
+   "t": 1797608037.0
+  },
   {
    "title": "Delving Bitcoin: Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
    "url": "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771",
@@ -720,14 +728,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797218932.0
-  },
-  {
-   "title": "Delving Bitcoin: Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
-   "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797111600.0
   }
  ],
  "official": [
