@@ -242,26 +242,18 @@
     </div>
   </div>
 
-  <details class="panel" id="xfold">
-    <summary><span class="ptitle">What the experts are saying</span><span class="pmeta" id="xcount">Loading…</span></summary>
-    <div class="pbody"><div id="watch"></div></div>
-  </details>
-
   <details class="panel" id="markets" hidden>
     <summary><span class="ptitle">What the betting markets say</span><span class="pmeta" id="mcount">Loading…</span></summary>
     <div class="pbody">
       <p class="sub small"><span class="badge b-primary">Primary source</span> Live odds from Polymarket. These are real-money bets, mostly ones with more than $100k traded, but treat them as a rough signal, not a forecast. Not betting advice. The coloured bar shows the 24-hour move: red is more than 10 points, amber is 5 to 10, green is under 5.</p>
       <div id="mlist"></div>
-      <p class="sub small">The secp256k1 market settles Yes on a public key-recovery demonstration, a peer-reviewed paper in named venues, a written statement from a named official body, or two major outlets calling it broken. The second and third are tracked in <a href="#official">Official statements and peer-reviewed papers</a>.</p>
+      <p class="sub small">The secp256k1 market settles Yes on a public key-recovery demonstration, a peer-reviewed paper in named venues, a written statement from a named official body, or two major outlets calling it broken. The second and third are tracked in <a href="#official">Official statements and peer-reviewed papers</a>, under Links and about.</p>
     </div>
   </details>
 
-  <details class="panel" id="official">
-    <summary><span class="ptitle">Official statements and peer-reviewed papers</span><span class="pmeta" id="ocount">Loading…</span></summary>
-    <div class="pbody">
-      <p class="sub small"><span class="badge b-primary">Primary source</span> What would actually settle the question. We watch the official bodies and the peer-reviewed venues that the "secp256k1 broken by" market counts: NIST, CISA, the UK's NCSC, Germany's BSI and the IACR, plus the Journal of Cryptology, CRYPTO, EUROCRYPT, ASIACRYPT, IEEE S&amp;P, USENIX Security, ACM CCS, Nature, Science and PNAS. CIRG has its own watcher. The NSA and France's ANSSI block automated readers, so we cannot check them here. A statement that uses break wording raises its card to "Watching". A paper with break wording raises it to "Watch", because many papers attack reduced or toy versions. Most items here are routine.</p>
-      <div id="olist"></div>
-    </div>
+  <details class="panel" id="xfold">
+    <summary><span class="ptitle">What the experts are saying</span><span class="pmeta" id="xcount">Loading…</span></summary>
+    <div class="pbody"><div id="watch"></div></div>
   </details>
 
   <details class="panel" id="watching">
@@ -538,7 +530,7 @@
 </details>
 
 <details class="panel" id="pq-waystone">
-  <summary><span class="ptitle">Waystone: the current proposal</span><span class="pmeta">Pieter Wuille's revised plan, 17 December 2026. Mandatory Tripwire is dropped</span></summary>
+  <summary><span class="ptitle">Waystone: the current proposal for a new signature scheme</span><span class="pmeta">Pieter Wuille's revised plan, 17 December 2026. Mandatory Tripwire is dropped</span></summary>
   <div class="pbody">
   <p class="sub"><span class="badge b-primary">Primary source</span> Posted by Pieter Wuille (sipa) on Delving Bitcoin on 17 December 2026, as a revision of the earlier design after a week of feedback. <a href="https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" target="_blank" rel="noopener">Read the proposal</a>.</p>
   <figure class="frame">
@@ -611,35 +603,6 @@
   </div>
 </details>
 
-<details class="panel" id="pq-unupgraded">
-  <summary><span class="ptitle">Coins that never upgrade their signatures</span><span class="pmeta">What happens to coins left on today's signatures, lost or not</span></summary>
-  <div class="pbody">
-  <p class="sub">Upgrading means moving coins to a new bc1z address that uses quantum-safe signatures (see <a href="#pq-waystone">Waystone</a>). It is opt-in: nothing moves coins for you. This panel is about every coin that stays behind, not just the lost ones in <a href="#pq-oldcoins">the old coins decision</a> above. Plenty of those coins have owners who are alive and just haven't got round to it.</p>
-
-  <p><b>Under the current plan, nothing happens to them by rule.</b> <span class="badge b-primary">Primary source</span> Waystone drops the planned switch-off of elliptic curves, and every developer camp agrees on never freezing old coins (goal 3 in <a href="#pq-camps">the camps</a>). Old signatures stay valid indefinitely. Coins that don't upgrade are exactly as safe as secp256k1 is, no more.</p>
-
-  <p><b>So what happens depends on whether, and how, the curve breaks.</b> <span class="badge b-own">Our hypothesis</span></p>
-  <ul class="bpl">
-    <li><b>No break:</b> nothing. Old coins keep working, as they do today. That is the bet the "no freeze" side is making.</li>
-    <li><b>Break, public key already on the chain</b> (about 6.93 million BTC, from the chart above: old pay-to-public-key outputs, reused addresses and Taproot "bc1p" addresses, which show their key directly). An attacker can work out the private key from the chain alone, at leisure. These are drained first: fast after a maths break, over time after a quantum one.</li>
-    <li><b>Break, key still hidden</b> (about 13.09 million BTC in ordinary addresses never spent from). The address holds only a hash of the key, so these are safe while they sit still. The trouble comes when the owner finally tries to move them: spending reveals the key, and the payment waits about 10 minutes before it is in a block. An attacker who can crack the key in that window can send a competing payment with a higher fee and take the coins.</li>
-  </ul>
-
-  <p><b>The trap: waiting too long can mean you can't upgrade at all.</b> <span class="badge b-own">Our hypothesis</span> Upgrading is itself a spend from the old address, so it reveals the key too. Before a break, that is harmless. After a fast break, the act of upgrading becomes the moment you're robbed. Coins that didn't move in time may be stuck: safe only as long as they never move. A slow quantum break would leave a window to move, getting shorter as the machines speed up. A sudden maths break might leave none.</p>
-
-  <p><b>What could change this.</b> <span class="badge b-claim">Unverified claim</span> Several ideas are on the table but not in Waystone:</p>
-  <ul class="bpl">
-    <li><b>An opt-in tripwire, added later:</b> Waystone leaves room for one as a separate change. A signal that the curve has broken could switch off old signatures, which turns "not upgraded" into "frozen".</li>
-    <li><b>A deadline freeze (BIP-361 sunset):</b> after a set date, old signatures stop working. Coins that didn't upgrade become unspendable, unless there is a recovery route.</li>
-    <li><b>Recovery by seed phrase:</b> owners of hidden-key coins prove they hold the seed the key came from, without revealing the key, and move the coins safely even after a break. This would rescue live owners who were late, but not lost coins.</li>
-    <li><b>Hourglass:</b> one old output spent per block. It slows a drain of exposed coins but doesn't stop a race on a hidden-key coin being moved.</li>
-  </ul>
-
-  <p class="sub"><span class="badge b-own">Our hypothesis</span> <b>What it means for a holder:</b> coins in an address that has never sent anything are the safer place to wait, and reusing an address gives up that protection. Once bc1z addresses exist and wallets support them, upgrading early costs one transaction fee. Upgrading late may cost the coins. Not financial advice.</p>
-  <p class="sub"><b>How we'd see it happening:</b> after activation, watch how much of the supply moves into bc1z addresses, whether exchange cold wallets migrate, and whether long-dormant coins start moving (see <a href="#markets">the Satoshi markets</a> on Today).</p>
-  </div>
-</details>
-
 <details class="panel" id="pq-remainder">
   <summary><span class="ptitle">Migration leaves a remainder</span><span class="pmeta">Why any practical break, even a slow one, means some theft</span></summary>
   <div class="pbody">
@@ -709,6 +672,35 @@
     <li><b>A slow break is a trickle that becomes a flood.</b> At first an attack is barely practical, so only one or two high-value targets are hit. That is few coins, but it could badly knock confidence. Then attacks get better and more people try them, so the thefts speed up.</li>
   </ul>
   <p><b>So:</b> in any practical break, even a slow one, there will be theft. Migration decides how much is stolen, not whether anything is. The only line with no theft is the one where the break never comes.</p>
+  </div>
+</details>
+
+<details class="panel" id="pq-unupgraded">
+  <summary><span class="ptitle">Coins that never upgrade their signatures</span><span class="pmeta">What happens to coins left on today's signatures, lost or not</span></summary>
+  <div class="pbody">
+  <p class="sub">Upgrading means moving coins to a new bc1z address that uses quantum-safe signatures (see <a href="#pq-waystone">Waystone</a>). It is opt-in: nothing moves coins for you. This panel is about every coin that stays behind, not just the lost ones in <a href="#pq-oldcoins">the old coins decision</a> above. Plenty of those coins have owners who are alive and just haven't got round to it.</p>
+
+  <p><b>Under the current plan, nothing happens to them by rule.</b> <span class="badge b-primary">Primary source</span> Waystone drops the planned switch-off of elliptic curves, and every developer camp agrees on never freezing old coins (goal 3 in <a href="#pq-camps">the camps</a>). Old signatures stay valid indefinitely. Coins that don't upgrade are exactly as safe as secp256k1 is, no more.</p>
+
+  <p><b>So what happens depends on whether, and how, the curve breaks.</b> <span class="badge b-own">Our hypothesis</span></p>
+  <ul class="bpl">
+    <li><b>No break:</b> nothing. Old coins keep working, as they do today. That is the bet the "no freeze" side is making.</li>
+    <li><b>Break, public key already on the chain</b> (about 6.93 million BTC, from the chart in <a href="#pq-oldcoins">the old coins decision</a>: old pay-to-public-key outputs, reused addresses and Taproot "bc1p" addresses, which show their key directly). An attacker can work out the private key from the chain alone, at leisure. These are drained first: fast after a maths break, over time after a quantum one.</li>
+    <li><b>Break, key still hidden</b> (about 13.09 million BTC in ordinary addresses never spent from). The address holds only a hash of the key, so these are safe while they sit still. The trouble comes when the owner finally tries to move them: spending reveals the key, and the payment waits about 10 minutes before it is in a block. An attacker who can crack the key in that window can send a competing payment with a higher fee and take the coins.</li>
+  </ul>
+
+  <p><b>The trap: waiting too long can mean you can't upgrade at all.</b> <span class="badge b-own">Our hypothesis</span> Upgrading is itself a spend from the old address, so it reveals the key too. Before a break, that is harmless. After a fast break, the act of upgrading becomes the moment you're robbed. Coins that didn't move in time may be stuck: safe only as long as they never move. A slow quantum break would leave a window to move, getting shorter as the machines speed up. A sudden maths break might leave none.</p>
+
+  <p><b>What could change this.</b> <span class="badge b-claim">Unverified claim</span> Several ideas are on the table but not in Waystone:</p>
+  <ul class="bpl">
+    <li><b>An opt-in tripwire, added later:</b> Waystone leaves room for one as a separate change. A signal that the curve has broken could switch off old signatures, which turns "not upgraded" into "frozen".</li>
+    <li><b>A deadline freeze (BIP-361 sunset):</b> after a set date, old signatures stop working. Coins that didn't upgrade become unspendable, unless there is a recovery route.</li>
+    <li><b>Recovery by seed phrase:</b> owners of hidden-key coins prove they hold the seed the key came from, without revealing the key, and move the coins safely even after a break. This would rescue live owners who were late, but not lost coins.</li>
+    <li><b>Hourglass:</b> one old output spent per block. It slows a drain of exposed coins but doesn't stop a race on a hidden-key coin being moved.</li>
+  </ul>
+
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> <b>What it means for a holder:</b> coins in an address that has never sent anything are the safer place to wait, and reusing an address gives up that protection. Once bc1z addresses exist and wallets support them, upgrading early costs one transaction fee. Upgrading late may cost the coins. Not financial advice.</p>
+  <p class="sub"><b>How we'd see it happening:</b> after activation, watch how much of the supply moves into bc1z addresses, whether exchange cold wallets migrate, and whether long-dormant coins start moving (see <a href="#markets">the Satoshi markets</a> on Today).</p>
   </div>
 </details>
 
@@ -1104,6 +1096,14 @@
   <h2>Useful links</h2>
   <p class="sub">Everything this page reads or cites, in one place. Links open the original source.</p>
 </section>
+
+<details class="panel" id="official">
+    <summary><span class="ptitle">Official statements and peer-reviewed papers</span><span class="pmeta" id="ocount">Loading…</span></summary>
+    <div class="pbody">
+      <p class="sub small"><span class="badge b-primary">Primary source</span> What would actually settle the question. We watch the official bodies and the peer-reviewed venues that the "secp256k1 broken by" market counts: NIST, CISA, the UK's NCSC, Germany's BSI and the IACR, plus the Journal of Cryptology, CRYPTO, EUROCRYPT, ASIACRYPT, IEEE S&amp;P, USENIX Security, ACM CCS, Nature, Science and PNAS. CIRG has its own watcher. The NSA and France's ANSSI block automated readers, so we cannot check them here. A statement that uses break wording raises its card on Today to "Watching". A paper with break wording raises it to "Watch", because many papers attack reduced or toy versions. Most items here are routine.</p>
+      <div id="olist"></div>
+    </div>
+  </details>
 
 <details class="panel" id="ln-post-quantum-trackers">
   <summary><span class="ptitle">Post-quantum trackers</span><span class="pmeta">8 links · Other people&#x27;s scorecards of blockchain readiness</span></summary>
