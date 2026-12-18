@@ -1,5 +1,5 @@
 {
- "updated": 1797557701,
+ "updated": 1797558001,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog relays a paper by Eike Kiltz that reportedly improves the complexity estimate in Kaiyi Zhang's claimed elliptic curve discrete log advance, lowering sqrt{12} to 2.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047002",
+     "opus_confidence": null
+    },
+    {
      "summary": "Aaronson, replying to a commenter on a post about Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, says ECDLP-256 can no longer be safely assumed hard for the foreseeable future, though its ultimate classical complexity is still unknown.",
      "level": "credible",
      "source": "Scott Aaronson",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046970",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog notes that Kaiyi Zhang's claimed advance on elliptic curve discrete log has drawn no advisories from Bitcoin, the NSA, CAs or AI labs, and says something seems amiss.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046964",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog relays a paper by Eike Kiltz that reportedly improves the complexity estimate in Kaiyi Zhang's claimed elliptic curve discrete log advance, lowering sqrt{12} to 2.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047002"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog, in a thread about a claimed advance on elliptic curve discrete log, asks whether ECDLP can now be assumed to be in P, citing the Bitcoin community taking the issue more seriously.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Aaronson's blog discusses the preprints on a claimed elliptic curve discrete log advance, noting that the tensor geometry framework has little detail beyond Theorem 1.1, without asserting a real break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046981"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog thanks him for a clear post on a recent paper claiming an advance on elliptic curve discrete log, but gives no details and makes no claim of a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046970"
     }
    ],
    "world": "Minicrypt"
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 29.5,
-   "day": -5.0,
-   "week": 1.0,
+   "yes": 29.0,
+   "day": -5.5,
+   "week": 0.5,
    "volume": 6896,
    "closed": false,
    "disputed": false,
@@ -502,7 +502,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 8.8,
    "day": 0.1,
-   "week": -3.6,
+   "week": -3.7,
    "volume": 120402,
    "closed": false,
    "disputed": false,
@@ -588,9 +588,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 35.5,
-   "day": -7.0,
-   "week": 9.5,
+   "yes": 34.5,
+   "day": -9.0,
+   "week": 8.5,
    "volume": 5100,
    "closed": false,
    "disputed": false,
