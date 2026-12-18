@@ -454,7 +454,7 @@
 <div class="tabp" id="tab-fixing" data-tab="fixing" hidden>
 <section id="fix" style="padding:16px 0 24px">
   <h2>Fixing Bitcoin: the way out, and the fight over old coins</h2>
-  <p class="sub">Whichever way the maths breaks, the fix is the same: move coins to new addresses that use quantum-safe signatures. Two questions are still open: <b>how fast Bitcoin can agree the upgrade</b>, and <b>what happens to old coins that nobody moves</b>. What could break it is on <a href="#bitcoin">Breaking Bitcoin</a>.</p>
+  <p class="sub">Whichever way the maths breaks, the fix is the same: move coins to new addresses that use quantum-safe signatures. Two questions are still open: <b>how fast Bitcoin can agree the upgrade</b>, and <b><a href="#pq-unupgraded">what happens to old coins that nobody moves</a></b>. What could break it is on <a href="#bitcoin">Breaking Bitcoin</a>.</p>
   <figure class="frame" id="pq-map">
     <a href="breakpaths.webp" target="_blank" rel="noopener" title="Open the map full size"><img src="breakpaths.webp" loading="lazy" width="1599" height="899" alt="Map of Bitcoin's break paths as of December 2026. Left, in amber, a maths break driven by AI: frontier AI labs, new number theory, weeks to months of warning, hits secp256k1 and maybe P-521, spares SHA-256 hash signatures, and exposed public keys are drained fast. Right, in cyan, a quantum break: nation-state labs running Shor's algorithm, years of warning, hits all elliptic curves, spares SHA-256, and exposed keys are drained over time. Centre, the shared migration path: joint statement in December, BIPs due late January 2027, a new bc1z address that shows only a Merkle root, two spending leaves (P-521 curve and SHRINCS hash signatures), a built-in canary point, optional double-bagging with an old-curve signature, and target activation mid-2027. Bottom, the old coins decision for about 2 to 3 million BTC including Satoshi's: do nothing, freeze under BIP-361, freeze and give to miners, freeze with recovery, or the Hourglass one-output-per-block limit. Exchanges may taint stolen coins anyway. OG Bitcoiners argue property rights and no freeze; institutions argue protect the price and freeze. A separate red box: a SHA-256 break breaks mining and hash signatures, with no safe harbour. Signals to watch: canary point moves, 2009 coins move, exchange cold wallets migrate, HashSmash frontier jumps."></a>
     <figcaption class="cap">Break-paths map, December 2026. Tap to open full size. It mixes our own reasoning with unverified claims about the proposals; the panels on this tab and on Breaking Bitcoin say which is which.</figcaption>
@@ -530,6 +530,35 @@
     <li><b>Hourglass:</b> allow only one old output to be spent per block, which slows any drain.</li>
   </ul>
   <p class="sub"><span class="badge b-own">Our hypothesis</span> The two camps: <b>OG Bitcoiners</b> argue property rights and no freeze; <b>institutions</b> argue protecting the price and a freeze. Whatever is chosen, exchanges may refuse ("taint") stolen coins anyway.</p>
+  </div>
+</details>
+
+<details class="panel" id="pq-unupgraded">
+  <summary><span class="ptitle">Coins that never upgrade their signatures</span><span class="pmeta">What happens to coins left on today's signatures, lost or not</span></summary>
+  <div class="pbody">
+  <p class="sub">Upgrading means moving coins to a new bc1z address that uses quantum-safe signatures (see <a href="#pq-waystone">Waystone</a>). It is opt-in: nothing moves coins for you. This panel is about every coin that stays behind, not just the lost ones in <a href="#pq-oldcoins">the old coins decision</a> above. Plenty of those coins have owners who are alive and just haven't got round to it.</p>
+
+  <p><b>Under the current plan, nothing happens to them by rule.</b> <span class="badge b-primary">Primary source</span> Waystone drops the planned switch-off of elliptic curves, and every developer camp agrees on never freezing old coins (goal 3 in <a href="#pq-camps">the camps</a>). Old signatures stay valid indefinitely. Coins that don't upgrade are exactly as safe as secp256k1 is, no more.</p>
+
+  <p><b>So what happens depends on whether, and how, the curve breaks.</b> <span class="badge b-own">Our hypothesis</span></p>
+  <ul class="bpl">
+    <li><b>No break:</b> nothing. Old coins keep working, as they do today. That is the bet the "no freeze" side is making.</li>
+    <li><b>Break, public key already on the chain</b> (about 6.93 million BTC, from the chart above: old pay-to-public-key outputs, reused addresses and Taproot "bc1p" addresses, which show their key directly). An attacker can work out the private key from the chain alone, at leisure. These are drained first: fast after a maths break, over time after a quantum one.</li>
+    <li><b>Break, key still hidden</b> (about 13.09 million BTC in ordinary addresses never spent from). The address holds only a hash of the key, so these are safe while they sit still. The trouble comes when the owner finally tries to move them: spending reveals the key, and the payment waits about 10 minutes before it is in a block. An attacker who can crack the key in that window can send a competing payment with a higher fee and take the coins.</li>
+  </ul>
+
+  <p><b>The trap: waiting too long can mean you can't upgrade at all.</b> <span class="badge b-own">Our hypothesis</span> Upgrading is itself a spend from the old address, so it reveals the key too. Before a break, that is harmless. After a fast break, the act of upgrading becomes the moment you're robbed. Coins that didn't move in time may be stuck: safe only as long as they never move. A slow quantum break would leave a window to move, getting shorter as the machines speed up. A sudden maths break might leave none.</p>
+
+  <p><b>What could change this.</b> <span class="badge b-claim">Unverified claim</span> Several ideas are on the table but not in Waystone:</p>
+  <ul class="bpl">
+    <li><b>An opt-in tripwire, added later:</b> Waystone leaves room for one as a separate change. A signal that the curve has broken could switch off old signatures, which turns "not upgraded" into "frozen".</li>
+    <li><b>A deadline freeze (BIP-361 sunset):</b> after a set date, old signatures stop working. Coins that didn't upgrade become unspendable, unless there is a recovery route.</li>
+    <li><b>Recovery by seed phrase:</b> owners of hidden-key coins prove they hold the seed the key came from, without revealing the key, and move the coins safely even after a break. This would rescue live owners who were late, but not lost coins.</li>
+    <li><b>Hourglass:</b> one old output spent per block. It slows a drain of exposed coins but doesn't stop a race on a hidden-key coin being moved.</li>
+  </ul>
+
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> <b>What it means for a holder:</b> coins in an address that has never sent anything are the safer place to wait, and reusing an address gives up that protection. Once bc1z addresses exist and wallets support them, upgrading early costs one transaction fee. Upgrading late may cost the coins. Not financial advice.</p>
+  <p class="sub"><b>How we'd see it happening:</b> after activation, watch how much of the supply moves into bc1z addresses, whether exchange cold wallets migrate, and whether long-dormant coins start moving (see <a href="#markets">the Satoshi markets</a> on Today).</p>
   </div>
 </details>
 
