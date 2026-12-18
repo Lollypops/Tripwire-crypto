@@ -349,6 +349,43 @@
 </details>
 
 
+<details class="panel" id="pq-stolen">
+  <summary><span class="ptitle">Stolen coins: the slope decides the damage</span><span class="pmeta">A gentle drain might be survivable. A sharp one could break confidence in Bitcoin</span></summary>
+  <div class="pbody">
+  <style>
+    #st-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}
+    #st-svg{display:block;width:100%;min-width:600px;max-width:820px;height:auto}
+    #st-svg text{font-family:system-ui,sans-serif}
+    #st-svg .h{font-size:14px;font-weight:700;fill:#e6e6e6} #st-svg .s{font-size:12px;font-weight:400;fill:#9aa0a8}
+    #st-svg .ax{stroke:#3a3f4a;stroke-width:1;fill:none}
+  </style>
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> If the curve breaks, coins that were never moved to safe addresses can be stolen. How many are taken matters, but how fast they go may matter more, because speed is what breaks confidence.</p>
+  <div id="st-wrap">
+  <svg id="st-svg" viewBox="0 0 680 325" role="img" aria-labelledby="st-t st-d"><title id="st-t">Stolen coins: the slope decides the damage</title><desc id="st-d">Two charts side by side, each showing the pot of about 2.7 million BTC assumed lost, draining after a break. On the left, a slow break: a gentle slope at first that steepens later, leaving time to react. On the right, a fast break: the pot drops almost straight down, leaving no time to react.</desc>
+  <text class="h" x="340" y="26" text-anchor="middle" style="font-size:16px">Stolen coins: the slope decides the damage</text>
+  <text class="h" x="190" y="60" text-anchor="middle" style="fill:#c3d3ff">Slow break (quantum)</text><text class="s" x="190" y="77" text-anchor="middle">A trickle that becomes a flood</text>
+  <text class="h" x="520" y="60" text-anchor="middle" style="fill:#ffe082">Fast break (maths)</text><text class="s" x="520" y="77" text-anchor="middle">One sharp day</text>
+  <rect x="60" y="92" width="260" height="150" fill="#252a34"/><rect x="390" y="92" width="260" height="150" fill="#252a34"/>
+  <path d="M60 92 C150 95 250 130 320 205 L320 92 Z" fill="#6a1616"/><path d="M390 92 C398 92 412 226 432 230 L650 233 L650 92 Z" fill="#6a1616"/>
+  <path class="ax" d="M60 92 L60 242 L320 242"/><path class="ax" d="M390 92 L390 242 L650 242"/>
+  <path d="M60 92 C150 95 250 130 320 205" fill="none" stroke="#2f5fd0" stroke-width="3"/><path d="M390 92 C398 92 412 226 432 230 L650 233" fill="none" stroke="#f9a825" stroke-width="3"/>
+  <text class="s" x="54" y="97" text-anchor="end">~2.7M</text><text class="s" x="54" y="246" text-anchor="end">0</text><text class="s" x="384" y="97" text-anchor="end">~2.7M</text><text class="s" x="384" y="246" text-anchor="end">0</text>
+  <text class="h" x="284" y="122" text-anchor="middle" style="fill:#ffb3b3">Stolen</text><text class="h" x="540" y="165" text-anchor="middle" style="fill:#ffb3b3">Stolen</text>
+  <text class="s" x="140" y="190" text-anchor="middle">Not yet stolen</text>
+  <text class="s" x="190" y="259" text-anchor="middle">Time after the break</text><text class="s" x="520" y="259" text-anchor="middle">Time after the break</text>
+  <text class="h" x="190" y="290" text-anchor="middle">Gentle slope: confidence may hold</text><text class="s" x="190" y="308" text-anchor="middle">Time to react, move coins and agree a fix</text>
+  <text class="h" x="520" y="290" text-anchor="middle">Sharp slope: confidence may break</text><text class="s" x="520" y="308" text-anchor="middle">No time to react before the coins are gone</text>
+  </svg>
+  </div>
+  <p class="cap">Our sketch, not to scale. ~2.7M BTC is an estimate of coins assumed lost. Nobody knows the real number, and other coins that had not moved could be stolen too.</p>
+  <ul class="bpl">
+    <li><b>Gentle slope: bad, but not so bad.</b> Thefts come a few at a time. Holders can move, developers can respond, and the market can absorb the stolen coins.</li>
+    <li><b>Sharp slope: quite bad.</b> A large number of coins goes at once. Nobody has time to react, stolen coins may be dumped on the market, and people may doubt every coin, not just the exposed ones.</li>
+    <li><b>Gentle is not safe.</b> Even one or two early high-value thefts could knock confidence, and a slow break can steepen as attacks improve.</li>
+  </ul>
+  <p>Why some coins always get left behind is under <a href="#pq-remainder">Migration leaves a remainder</a> on Fixing Bitcoin.</p>
+  </div>
+</details>
 <details class="panel" id="pq-paths">
   <summary><span class="ptitle">Maths breaks: new maths versus quicker quantum</span><span class="pmeta">A maths break (AI) may give weeks of warning, or none; a quantum break gives months to years. Both end with exposed keys drained</span></summary>
   <div class="pbody">
@@ -496,20 +533,30 @@
   </div>
 </details>
 <details class="panel" id="pq-camps">
-  <summary><span class="ptitle">Where the developers stand on the plan</span><span class="pmeta">A detailed map of the camps and the six design goals, 15 December 2026, by Ryan Gentry</span></summary>
+  <summary><span class="ptitle">Where the developers stand on the plan</span><span class="pmeta">Five of six design goals settled, one still open. Ryan Gentry's map of the camps, 18 December 2026</span></summary>
   <div class="pbody">
-  <p class="sub"><span class="badge b-expert">Expert opinion</span> Ryan Gentry's assessment of the current plan, in more detail than the roadmap above. <a href="https://x.com/RyanTheGentry/status/2132849925952061664" target="_blank" rel="noopener">Read his update on X</a>.</p>
-  <p style="margin:12px 0 18px;line-height:1.55;color:#e6e2d3"><b>Where consensus stands.</b> Every camp already agrees on goals 1 to 3: a permanent SHA-256 anchor through SHRINCS, a SegWit-native P2MR (bc1z) address, and never freezing old coins. Goal 4 is converging on optional P-521, after Gregory Maxwell backed it and Hashcover co-author @reardencode said "hashcover+P521 seems to be where this is all headed." Only goals 5 and 6 are still open (whether new addresses exclude the old curve on its own, and whether Tripwire is mandatory), and the core working group, including Pieter Wuille and @TheBlueMatt, has yet to publish its revised proposal.</p>
-  <p class="sub"><b>Update, 17 December:</b> the core group has now published its revision, <a href="#pq-waystone">Waystone</a>. It drops mandatory Tripwire, which settles goal 6, but still keeps standalone secp256k1 out of new addresses, so goal 5 stays open.</p>
+  <p class="sub"><span class="badge b-expert">Expert opinion</span> Ryan Gentry's reading of the debate after <a href="#pq-waystone">Waystone</a> was published. <a href="https://x.com/RyanTheGentry/status/2133967057754472508" target="_blank" rel="noopener">Read his 18 December update on X</a>.</p>
+  <p style="margin:12px 0 18px;line-height:1.55;color:#e6e2d3"><b>Where consensus stands.</b> Goals 1 to 4 are now agreed by both main proposals, Waystone and Hashcover + P-521: a permanent SHA-256 anchor through SHRINCS (BIP-363), a SegWit-native P2MR (bc1z) address, never freezing old coins, and optional P-521 for everyday use. Goal 6, the mandatory Tripwire, has been dropped. Only goal 5 is still open.</p>
+  <p><b>The open question: should bc1z allow today's curve on its own?</b></p>
+  <ul class="bpl">
+    <li><b>Waystone says no.</b> Its backers think a secp256k1 break by the end of 2027 is plausible enough to move everyday holders now. People reuse addresses, which exposes their keys anyway, so the rule should be simple: if the address starts with bc1z, it is stronger than today's curve.</li>
+    <li><b>Hashcover + P-521 says yes.</b> Its backers want users to choose. They say a ban is "consensus paternalism" that makes people pay for bigger signatures before they can get the other protections. Wallets could set safe defaults instead.</li>
+  </ul>
+  <p><b>Who moved:</b></p>
+  <ul class="bpl">
+    <li><b>Towards Waystone:</b> @benthecarman ("I fully support this") and @IIICapital, who likes how simple it is for ordinary users.</li>
+    <li><b>Away from Hashcover:</b> @giacomozucco left on 15 December over its interest in adding P-521.</li>
+    <li><b>A warning:</b> @rusty_twit says that making SHRINCS optional could mean another painful migration if Bitcoin ever has to leave P-521.</li>
+  </ul>
   <figure class="frame">
-    <a href="161226roadmap.webp" target="_blank" rel="noopener" title="Open full size"><img src="161226roadmap.webp" loading="lazy" width="1200" height="758" style="width:100%;height:auto;border-radius:12px" alt="Grid of Bitcoin developer camps on the post-quantum plan, by threat horizon and fork philosophy, as of 15 December. 1, Systemic Guardrails (high, near-term threat; consensus guardrails): P2MR plus SHRINCS plus P-521 with a mandatory Tripwire, to stop an elliptic-curve break stranding millions of BTC and a coin-freeze civil war; awaiting a second spec. Names include Pieter Wuille and @TheBlueMatt. 2, Fast Neutral Primitives (high threat; user choice): secp256k1 plus SHRINCS plus optional P-521 and opt-in Tripwire, backed by gmaxwell; @reardencode said he is fine with P-521. 3, Skeptical or minimalist (low threat; neutral primitives): shipped Hashcover, P2MR plus SHRINCS keeping secp256k1, open to optional P-521. The fourth box, low threat with consensus guardrails, is empty: nobody pushes urgent 2027 guardrails if they think a break is years away. The note says the real problem is information asymmetry from the AI labs and NSA, not bad faith."></a>
+    <a href="181226factions.webp" target="_blank" rel="noopener" title="Open full size"><img src="181226factions.webp" loading="lazy" width="1600" height="1011" style="width:100%;height:auto;border-radius:12px" alt="Grid of Bitcoin developer camps as of 18 December, by threat horizon and fork philosophy. 1, Waystone (near-term threat; consensus guardrails): dropped mandatory Tripwire and required SHRINCS, keeps P-521 and hybrids. Names include Pieter Wuille, @TheBlueMatt, @darosior, @murchandamus and @rusty_twit. 2, Hashcover plus P-521 (near-term threat; neutral primitives): accepts optional P-521 and SHRINCS while keeping secp256k1 on its own. Names include gmaxwell, @reardencode, @dario_nakamoto, @adam3us and @Rob1Ham. 3, Skeptical or minimalist (threat years away; neutral primitives): agrees on goals 1 to 3 but opposes rushing P-521. Names include @giacomozucco, @jamesob, Gigi and @jimmysong. The fourth box is empty: nobody pushes urgent 2027 guardrails if they think a break is years away. @benthecarman and @IIICapital are shown moving towards Waystone."></a>
     <figcaption class="cap">The camps: how soon each side expects a break, against how much it wants built into the rules. Tap to open full size.</figcaption>
   </figure>
   <figure class="frame">
-    <a href="161226roadmap2.webp" target="_blank" rel="noopener" title="Open full size"><img src="161226roadmap2.webp" loading="lazy" width="1200" height="789" style="width:100%;height:auto;border-radius:12px" alt="Table of six design goals comparing the core developers' plan with the Hashcover plus P-521 side. Already aligned, goals 1 to 3: a SHA-256 permanent anchor using SHRINCS; shipping inside SegWit rules with a P2MR bc1z address; never freezing legacy coins, as an opt-in output type only. Converging this week, goal 4: everyday usability, with Hashcover moving to optional P-521, backed by gmaxwell. Remaining gap, goals 5 and 6: the core developers want to exclude standalone secp256k1 from bc1z and require a Tripwire canary that signals a future elliptic-curve disable; the Hashcover side keeps secp256k1 inside P2MR and keeps Tripwire opt-in only."></a>
-    <figcaption class="cap">The six design goals: three agreed, one converging, two still split (whether to keep the old curve inside new addresses, and whether Tripwire is mandatory). Tap to open full size.</figcaption>
+    <a href="181226goals.webp" target="_blank" rel="noopener" title="Open full size"><img src="181226goals.webp" loading="lazy" width="1600" height="1053" style="width:100%;height:auto;border-radius:12px" alt="Table of six design goals comparing Waystone with Hashcover plus P-521, 18 December. Aligned, goals 1 to 4: a SHA-256 permanent anchor using SHRINCS, shipping inside SegWit rules with a P2MR bc1z address, never freezing legacy coins, and usable everyday wallets through optional P-521. Only remaining gap, goal 5, moving off secp256k1: Waystone disallows secp256k1 on its own inside bc1z; Hashcover plus P-521 allows it. Goal 6, the mandatory Tripwire, is marked removed."></a>
+    <figcaption class="cap">The six design goals: four agreed, one open, one dropped. Tap to open full size.</figcaption>
   </figure>
-  <p class="cap">Graphics: <a href="https://x.com/RyanTheGentry/status/2132849925952061664" target="_blank" rel="noopener">@RyanTheGentry</a>, 15 December 2026. His reading of public discussions, not checked by us.</p>
+  <p class="cap">Graphics: <a href="https://x.com/RyanTheGentry/status/2133967057754472508" target="_blank" rel="noopener">@RyanTheGentry</a>, 18 December 2026. His reading of public discussions, not checked by us. This replaces his <a href="https://x.com/RyanTheGentry/status/2132849925952061664" target="_blank" rel="noopener">15 December version</a>.</p>
   </div>
 </details>
 
