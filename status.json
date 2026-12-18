@@ -1,5 +1,5 @@
 {
- "updated": 1797621302,
+ "updated": 1797621602,
  "levels": [
   "green",
   "watch",
@@ -544,6 +544,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: SHRINCS SF+SL Key Review",
+   "url": "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797617690.0
+  },
+  {
    "title": "bip-0360.mediawiki: bip360: clarify tree hashing and script validation (#2413)",
    "url": "https://github.com/bitcoin/bips/commit/1520e170e6a3754924acaf6402bfb400a0f51c7b",
    "status": "commit",
@@ -654,14 +662,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797223228.0
-  },
-  {
-   "title": "Delving Bitcoin: P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
-   "url": "https://delvingbitcoin.org/t/p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output/3650",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797218932.0
   }
  ],
  "official": [
