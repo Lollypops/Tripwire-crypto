@@ -1,5 +1,5 @@
 {
- "updated": 1797598801,
+ "updated": 1797599101,
  "levels": [
   "green",
   "watch",
@@ -489,7 +489,7 @@
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
    "yes": 28.5,
-   "day": 1.5,
+   "day": 1.0,
    "week": 0.0,
    "volume": 6936,
    "closed": false,
@@ -544,7 +544,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
    "yes": 3.1,
-   "day": 0.8,
+   "day": 0.9,
    "week": 0.4,
    "volume": 33572,
    "closed": false,
