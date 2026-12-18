@@ -1,5 +1,5 @@
 {
- "updated": 1797611401,
+ "updated": 1797611702,
  "levels": [
   "green",
   "watch",
@@ -489,7 +489,7 @@
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
    "yes": 28.5,
-   "day": -1.0,
+   "day": -0.5,
    "week": 0.0,
    "volume": 6936,
    "closed": false,
@@ -576,10 +576,10 @@
   },
   {
    "label": "A fast (polynomial-time) factoring method for ordinary computers is found, by end of 2027",
-   "yes": 16.5,
+   "yes": 16.0,
    "day": 0.0,
-   "week": -4.0,
-   "volume": 48603,
+   "week": -4.5,
+   "volume": 48682,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-a-polynomial-time-classical-factoring-algorithm-be-found-byptptpt",
