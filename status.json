@@ -1,5 +1,5 @@
 {
- "updated": 1797554401,
+ "updated": 1797554701,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Aaronson, replying to a commenter on a post about Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, says ECDLP-256 can no longer be safely assumed hard for the foreseeable future, though its ultimate classical complexity is still unknown.",
+     "level": "credible",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047000",
+     "opus_confidence": 70
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog, in a thread about a claimed advance on elliptic curve discrete log, asks whether ECDLP can now be assumed to be in P, citing the Bitcoin community taking the issue more seriously.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -81,13 +88,6 @@
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046964",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter relays that a new paper builds on the Kaiyi Zhang/GPT elliptic curve discrete log advance and claims an L[1/2, 2] subexponential algorithm, though with a large hidden constant.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046968",
      "opus_confidence": null
     }
    ],
@@ -372,6 +372,13 @@
  },
  "watch": [
   {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
+   "summary": "Aaronson, replying to a commenter on a post about Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, says ECDLP-256 can no longer be safely assumed hard for the foreseeable future, though its ultimate classical complexity is still unknown.",
+   "link": "https://scottaaronson.blog/?p=10496#comment-2047000",
+   "t": 1797554440.2426727
+  },
+  {
    "expert": "Bruce Schneier",
    "card": "ECC",
    "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
@@ -433,13 +440,6 @@
    "summary": "A commenter named Scott Caveny (not Aaronson) reacts to a reported elliptic curve discrete log advance by suggesting a long BTC put ladder, which is market speculation and not a claim of a break.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046907",
    "t": 1797461443.9060192
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "Scott Aaronson blogs about a reported advance by Kaiyi Zhang (with GPT) on elliptic curve discrete log, which he heard from colleagues and which is already circulating on Hacker News; the snippet gives no verification or urging of action.",
-   "link": "https://scottaaronson.blog/?p=10496",
-   "t": 1797447330.4638865
   }
  ],
  "markets": [
