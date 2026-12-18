@@ -1,5 +1,5 @@
 {
- "updated": 1797612301,
+ "updated": 1797612602,
  "levels": [
   "green",
   "watch",
@@ -476,28 +476,6 @@
    "flag": "green"
   },
   {
-   "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by mid-2027 (thin)",
-   "yes": 16.0,
-   "day": 0.5,
-   "week": 3.5,
-   "volume": 12919,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/secp256k1-broken-by",
-   "flag": "green"
-  },
-  {
-   "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
-   "yes": 28.5,
-   "day": -0.5,
-   "week": 0.0,
-   "volume": 6936,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/secp256k1-broken-by",
-   "flag": "green"
-  },
-  {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 65.0,
    "day": 19.5,
@@ -542,28 +520,6 @@
    "flag": "green"
   },
   {
-   "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
-   "yes": 3.1,
-   "day": 0.9,
-   "week": 0.4,
-   "volume": 33572,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
-   "flag": "green"
-  },
-  {
-   "label": "A quantum computer breaks a Bitcoin key, by end of 2027",
-   "yes": 7.5,
-   "day": 0.0,
-   "week": 0.0,
-   "volume": 34072,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/quantum-breaks-bitcoin-by",
-   "flag": "green"
-  },
-  {
    "label": "RSA-2048 is factored, by end of 2027",
    "yes": 14.5,
    "day": 0.0,
@@ -575,50 +531,6 @@
    "flag": "green"
   },
   {
-   "label": "A fast (polynomial-time) factoring method for ordinary computers is found, by end of 2027",
-   "yes": 16.0,
-   "day": 0.0,
-   "week": -4.5,
-   "volume": 48682,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/will-a-polynomial-time-classical-factoring-algorithm-be-found-byptptpt",
-   "flag": "green"
-  },
-  {
-   "label": "A SHA-256 collision is published, by end of 2027 (thin)",
-   "yes": 8.5,
-   "day": 0.0,
-   "week": -1.0,
-   "volume": 6386,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/sha-256-collision-released-byptptpt",
-   "flag": "green"
-  },
-  {
-   "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 30.0,
-   "day": -10.5,
-   "week": 6.0,
-   "volume": 5100,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
-   "flag": "red"
-  },
-  {
-   "label": "BIP-360 code is merged into Bitcoin Core, by end of 2027 (thin)",
-   "yes": 45.5,
-   "day": 7.5,
-   "week": 7.0,
-   "volume": 6154,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/bip-360-merged-into-bitcoin-core-by",
-   "flag": "amber"
-  },
-  {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
    "yes": 50.5,
    "day": 10.5,
@@ -628,28 +540,6 @@
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
    "flag": "red"
-  },
-  {
-   "label": "Ethereum's cryptography is broken, by end of 2027 (thin)",
-   "yes": 9.5,
-   "day": -4.5,
-   "week": 0.0,
-   "volume": 16418,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/ethereum-cryptography-broken-by",
-   "flag": "green"
-  },
-  {
-   "label": "Ethereum activates quantum-resistant signatures, by end of 2027",
-   "yes": 85.0,
-   "day": 0.5,
-   "week": 11.5,
-   "volume": 38730,
-   "closed": false,
-   "disputed": false,
-   "url": "https://polymarket.com/event/ethereum-quantum-resistant-signature-upgrade-activated-by",
-   "flag": "green"
   }
  ],
  "btcpq": [
