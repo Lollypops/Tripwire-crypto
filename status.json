@@ -1,5 +1,5 @@
 {
- "updated": 1797591601,
+ "updated": 1797591902,
  "levels": [
   "green",
   "watch",
@@ -446,24 +446,24 @@
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
    "yes": 7.5,
-   "day": -5.0,
+   "day": -1.0,
    "week": -1.0,
    "volume": 126824,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
    "yes": 9.5,
-   "day": -6.0,
+   "day": -2.0,
    "week": -3.0,
    "volume": 104559,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by mid-2027 (thin)",
@@ -479,7 +479,7 @@
   {
    "label": "Bitcoin's elliptic curve (secp256k1) is shown to be broken, by end of 2027 (thin)",
    "yes": 28.5,
-   "day": 0.0,
+   "day": 0.5,
    "week": 0.0,
    "volume": 6936,
    "closed": false,
@@ -501,7 +501,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 9.2,
-   "day": 0.4,
+   "day": 0.5,
    "week": -3.2,
    "volume": 120562,
    "closed": false,
@@ -512,7 +512,7 @@
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 12.5,
-   "day": 0.0,
+   "day": -1.0,
    "week": -1.0,
    "volume": 674123,
    "closed": false,
@@ -534,7 +534,7 @@
   {
    "label": "A quantum computer breaks a Bitcoin key, by end of March 2027",
    "yes": 3.1,
-   "day": 0.9,
+   "day": 0.8,
    "week": 0.4,
    "volume": 33572,
    "closed": false,
@@ -566,9 +566,9 @@
   },
   {
    "label": "A fast (polynomial-time) factoring method for ordinary computers is found, by end of 2027",
-   "yes": 16.0,
+   "yes": 15.5,
    "day": 0.0,
-   "week": -4.5,
+   "week": -5.0,
    "volume": 48557,
    "closed": false,
    "disputed": false,
@@ -589,7 +589,7 @@
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
    "yes": 30.5,
-   "day": -6.0,
+   "day": -7.5,
    "week": 6.5,
    "volume": 5100,
    "closed": false,
