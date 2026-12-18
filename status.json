@@ -1,5 +1,5 @@
 {
- "updated": 1797611101,
+ "updated": 1797611401,
  "levels": [
   "green",
   "watch",
@@ -576,9 +576,9 @@
   },
   {
    "label": "A fast (polynomial-time) factoring method for ordinary computers is found, by end of 2027",
-   "yes": 16.0,
+   "yes": 16.5,
    "day": 0.0,
-   "week": -4.5,
+   "week": -4.0,
    "volume": 48603,
    "closed": false,
    "disputed": false,
