@@ -1,5 +1,5 @@
 {
- "updated": 1797559202,
+ "updated": 1797559501,
  "levels": [
   "green",
   "watch",
@@ -492,7 +492,7 @@
    "yes": 45.5,
    "day": 0.0,
    "week": -1.5,
-   "volume": 210915,
+   "volume": 210922,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -500,9 +500,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 8.7,
+   "yes": 8.6,
    "day": -0.1,
-   "week": -3.8,
+   "week": -3.9,
    "volume": 120422,
    "closed": false,
    "disputed": false,
@@ -588,9 +588,9 @@
   },
   {
    "label": "Bitcoin activates BIP-360 (hides public keys), by end of 2027 (thin)",
-   "yes": 34.5,
-   "day": -9.0,
-   "week": 8.5,
+   "yes": 33.0,
+   "day": -9.5,
+   "week": 7.0,
    "volume": 5100,
    "closed": false,
    "disputed": false,
