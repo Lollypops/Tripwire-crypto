@@ -498,11 +498,54 @@
   <p class="sub">Whichever way the maths breaks, the fix is the same: move coins to new addresses that use quantum-safe signatures. Two questions are still open: <b>how fast Bitcoin can agree the upgrade</b>, and <b><a href="#pq-unupgraded">what happens to old coins that nobody moves</a></b>. What could break it is on <a href="#bitcoin">Breaking Bitcoin</a>.</p>
 
 <details class="panel" id="pq-bitcoin">
-  <summary><span class="ptitle">Rough overview of roadmap in development</span><span class="pmeta">Our summary of an Unchained conversation, December 2026. Unverified.</span></summary>
+  <summary><span class="ptitle">Rough overview of roadmap in development</span><span class="pmeta">Our summary of Rob Hamilton's True North interview, December 2026. Unverified.</span></summary>
   <div class="pbody">
-  <figure class="frame">
-    <img src="btcroadmap.webp" loading="lazy" style="width:100%;height:auto;border-radius:12px" alt="Timeline grid of the path forward for Bitcoin, in four columns: technical, social, code and implementation. January 2027: draft post-quantum schemes, a developer meeting to pick one or two, write specs on the mailing list, open funding. April 2027: pick one scheme after benchmarking size, reach consensus on size, fees and coins, release reference code, industry hardware and software tests. September 2027: cryptographers audit the scheme, advocacy to rally implementers, hardware wallet signing support, ecosystem tests about 90% done. 2028 onwards: activation, likely as a soft fork, the community sets a deadline, wallet and payment infrastructure upgrades, and users migrate over years, with some coins lost.">
-  </figure>
+  <style>
+    #rr-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}
+    #rr-svg{display:block;width:100%;min-width:620px;height:auto}
+    #rr-svg text{font-family:system-ui,sans-serif;text-anchor:middle}
+    #rr-svg .c{font-size:25px;font-weight:600;fill:#f2f2f2} #rr-svg .h{font-size:21px;font-weight:600} #rr-svg .s{font-size:17.5px;font-weight:400}
+  </style>
+  <p class="sub"><span class="badge b-claim">Unverified claim</span> Based on what Rob Hamilton of Anchorwatch said on the True North podcast. The grid is our arrangement of his points, not his own chart.</p>
+  <div id="rr-wrap">
+  <svg id="rr-svg" viewBox="0 0 1185 765" role="img" aria-labelledby="rr-t rr-d"><title id="rr-t">Bitcoin upgrade roadmap, from Rob Hamilton's interview</title><desc id="rr-d">Now, Dec 2026: technical, SHRINCS agreed (Extra curve debated); social, Rival proposals (Debated in public); code, BIP-363 assigned (SHRINCS spec); implementation, Test network (SHRINCSnet, AI review). By end Jan, 2027: technical, Bundle the parts (Hash sigs, bc1z, curve); social, Compare specs (More than one likely); code, BIPs due (Core group target); implementation, Try it out (Test wallets, Lightning). Then, No date given: technical, Security review (Developers, AI agents); social, Reach consensus (On one bundle); code, Final software (Patches to Core); implementation, Wallets prepare (Hardware, custodians). Activation, No date given: technical, Soft fork (New bc1z addresses); social, Choose to move (Long window); code, Activation client (Settings undecided); implementation, Coins move (In waves). 1 to 2 years, after activation: technical, Keep improving (Smaller signatures); social, Stay ready (Plan the next upgrade); code, Wallet standards (New backup methods); implementation, New normal (Self-custody settles).</desc>
+  <text class="c" x="329" y="44">Technical</text>
+  <text class="c" x="566" y="44">Social</text>
+  <text class="c" x="803" y="44">Code</text>
+  <text class="c" x="1040" y="44">Implementation</text>
+  <rect x="28" y="64" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="116" fill="#e2e0d8">Now</text><text class="s" x="111" y="148" fill="#bdbbb3">Dec 2026</text>
+  <rect x="216" y="64" width="227" height="117" rx="12" fill="#3f3585" stroke="#8f86d8"/><text class="h" x="329" y="116" fill="#d9d4ff">SHRINCS agreed</text><text class="s" x="329" y="148" fill="#b3abef">Extra curve debated</text>
+  <rect x="453" y="64" width="227" height="117" rx="12" fill="#2b4f42" stroke="#6fa08c"/><text class="h" x="566" y="116" fill="#b9ead3">Rival proposals</text><text class="s" x="566" y="148" fill="#8fcbb0">Debated in public</text>
+  <rect x="690" y="64" width="227" height="117" rx="12" fill="#642b3f" stroke="#b87a90"/><text class="h" x="803" y="116" fill="#f6c3d3">BIP-363 assigned</text><text class="s" x="803" y="148" fill="#dd9bb1">SHRINCS spec</text>
+  <rect x="927" y="64" width="227" height="117" rx="12" fill="#6b3217" stroke="#c08a63"/><text class="h" x="1040" y="116" fill="#f8cfae">Test network</text><text class="s" x="1040" y="148" fill="#e0a57d">SHRINCSnet, AI review</text>
+  <rect x="28" y="204" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="256" fill="#e2e0d8">By end Jan</text><text class="s" x="111" y="288" fill="#bdbbb3">2027</text>
+  <rect x="216" y="204" width="227" height="117" rx="12" fill="#3f3585" stroke="#8f86d8"/><text class="h" x="329" y="256" fill="#d9d4ff">Bundle the parts</text><text class="s" x="329" y="288" fill="#b3abef">Hash sigs, bc1z, curve</text>
+  <rect x="453" y="204" width="227" height="117" rx="12" fill="#2b4f42" stroke="#6fa08c"/><text class="h" x="566" y="256" fill="#b9ead3">Compare specs</text><text class="s" x="566" y="288" fill="#8fcbb0">More than one likely</text>
+  <rect x="690" y="204" width="227" height="117" rx="12" fill="#642b3f" stroke="#b87a90"/><text class="h" x="803" y="256" fill="#f6c3d3">BIPs due</text><text class="s" x="803" y="288" fill="#dd9bb1">Core group target</text>
+  <rect x="927" y="204" width="227" height="117" rx="12" fill="#6b3217" stroke="#c08a63"/><text class="h" x="1040" y="256" fill="#f8cfae">Try it out</text><text class="s" x="1040" y="288" fill="#e0a57d">Test wallets, Lightning</text>
+  <rect x="28" y="344" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="396" fill="#e2e0d8">Then</text><text class="s" x="111" y="428" fill="#bdbbb3">No date given</text>
+  <rect x="216" y="344" width="227" height="117" rx="12" fill="#3f3585" stroke="#8f86d8"/><text class="h" x="329" y="396" fill="#d9d4ff">Security review</text><text class="s" x="329" y="428" fill="#b3abef">Developers, AI agents</text>
+  <rect x="453" y="344" width="227" height="117" rx="12" fill="#2b4f42" stroke="#6fa08c"/><text class="h" x="566" y="396" fill="#b9ead3">Reach consensus</text><text class="s" x="566" y="428" fill="#8fcbb0">On one bundle</text>
+  <rect x="690" y="344" width="227" height="117" rx="12" fill="#642b3f" stroke="#b87a90"/><text class="h" x="803" y="396" fill="#f6c3d3">Final software</text><text class="s" x="803" y="428" fill="#dd9bb1">Patches to Core</text>
+  <rect x="927" y="344" width="227" height="117" rx="12" fill="#6b3217" stroke="#c08a63"/><text class="h" x="1040" y="396" fill="#f8cfae">Wallets prepare</text><text class="s" x="1040" y="428" fill="#e0a57d">Hardware, custodians</text>
+  <rect x="28" y="484" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="536" fill="#e2e0d8">Activation</text><text class="s" x="111" y="568" fill="#bdbbb3">No date given</text>
+  <rect x="216" y="484" width="227" height="117" rx="12" fill="#3f3585" stroke="#8f86d8"/><text class="h" x="329" y="536" fill="#d9d4ff">Soft fork</text><text class="s" x="329" y="568" fill="#b3abef">New bc1z addresses</text>
+  <rect x="453" y="484" width="227" height="117" rx="12" fill="#2b4f42" stroke="#6fa08c"/><text class="h" x="566" y="536" fill="#b9ead3">Choose to move</text><text class="s" x="566" y="568" fill="#8fcbb0">Long window</text>
+  <rect x="690" y="484" width="227" height="117" rx="12" fill="#642b3f" stroke="#b87a90"/><text class="h" x="803" y="536" fill="#f6c3d3">Activation client</text><text class="s" x="803" y="568" fill="#dd9bb1">Settings undecided</text>
+  <rect x="927" y="484" width="227" height="117" rx="12" fill="#6b3217" stroke="#c08a63"/><text class="h" x="1040" y="536" fill="#f8cfae">Coins move</text><text class="s" x="1040" y="568" fill="#e0a57d">In waves</text>
+  <rect x="28" y="624" width="166" height="117" rx="12" fill="#40403e" stroke="#85857f"/><text class="h" x="111" y="676" fill="#e2e0d8">1 to 2 years</text><text class="s" x="111" y="708" fill="#bdbbb3">after activation</text>
+  <rect x="216" y="624" width="227" height="117" rx="12" fill="#3f3585" stroke="#8f86d8"/><text class="h" x="329" y="676" fill="#d9d4ff">Keep improving</text><text class="s" x="329" y="708" fill="#b3abef">Smaller signatures</text>
+  <rect x="453" y="624" width="227" height="117" rx="12" fill="#2b4f42" stroke="#6fa08c"/><text class="h" x="566" y="676" fill="#b9ead3">Stay ready</text><text class="s" x="566" y="708" fill="#8fcbb0">Plan the next upgrade</text>
+  <rect x="690" y="624" width="227" height="117" rx="12" fill="#642b3f" stroke="#b87a90"/><text class="h" x="803" y="676" fill="#f6c3d3">Wallet standards</text><text class="s" x="803" y="708" fill="#dd9bb1">New backup methods</text>
+  <rect x="927" y="624" width="227" height="117" rx="12" fill="#6b3217" stroke="#c08a63"/><text class="h" x="1040" y="676" fill="#f8cfae">New normal</text><text class="s" x="1040" y="708" fill="#e0a57d">Self-custody settles</text>
+  </svg>
+  </div>
+  <ul class="bpl">
+    <li><b>One firm date.</b> The core working group aims to publish its BIPs by the end of January 2027. Anyone else can put forward their own.</li>
+    <li><b>No activation date.</b> He says it is too early to settle how to activate before the software is ready. An earlier version of this roadmap, from an Unchained conversation, put activation in 2028 or later.</li>
+    <li><b>Work overlaps.</b> Teams are already writing and testing code while the specs are debated, so the steps may not take turns.</li>
+    <li><b>After activation.</b> He expects large holders to move quickly, and wallets to take a year or two to settle. Why some coins still get left behind is under <a href="#pq-remainder">Migration leaves a remainder</a>.</li>
+  </ul>
   </div>
 </details>
 
