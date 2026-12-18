@@ -1,5 +1,5 @@
 {
- "updated": 1797612001,
+ "updated": 1797612301,
  "levels": [
   "green",
   "watch",
@@ -524,7 +524,7 @@
    "yes": 12.5,
    "day": -1.0,
    "week": -2.5,
-   "volume": 674238,
+   "volume": 674309,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -606,6 +606,50 @@
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-bip-360-implemented-in-2026",
    "flag": "red"
+  },
+  {
+   "label": "BIP-360 code is merged into Bitcoin Core, by end of 2027 (thin)",
+   "yes": 45.5,
+   "day": 7.5,
+   "week": 7.0,
+   "volume": 6154,
+   "closed": false,
+   "disputed": false,
+   "url": "https://polymarket.com/event/bip-360-merged-into-bitcoin-core-by",
+   "flag": "amber"
+  },
+  {
+   "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
+   "yes": 50.5,
+   "day": 10.5,
+   "week": 23.0,
+   "volume": 98811,
+   "closed": false,
+   "disputed": false,
+   "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
+   "flag": "red"
+  },
+  {
+   "label": "Ethereum's cryptography is broken, by end of 2027 (thin)",
+   "yes": 9.5,
+   "day": -4.5,
+   "week": 0.0,
+   "volume": 16418,
+   "closed": false,
+   "disputed": false,
+   "url": "https://polymarket.com/event/ethereum-cryptography-broken-by",
+   "flag": "green"
+  },
+  {
+   "label": "Ethereum activates quantum-resistant signatures, by end of 2027",
+   "yes": 85.0,
+   "day": 0.5,
+   "week": 11.5,
+   "volume": 38730,
+   "closed": false,
+   "disputed": false,
+   "url": "https://polymarket.com/event/ethereum-quantum-resistant-signature-upgrade-activated-by",
+   "flag": "green"
   }
  ],
  "btcpq": [
