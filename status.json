@@ -1,5 +1,5 @@
 {
- "updated": 1797692701,
+ "updated": 1797693002,
  "levels": [
   "green",
   "watch",
@@ -479,7 +479,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 66.5,
    "day": 1.5,
-   "week": 8.0,
+   "week": 14.0,
    "volume": 273379,
    "closed": false,
    "disputed": false,
@@ -501,7 +501,7 @@
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 12.5,
    "day": 0.0,
-   "week": 0.0,
+   "week": -1.0,
    "volume": 676237,
    "closed": false,
    "disputed": false,
@@ -535,7 +535,7 @@
    "yes": 53.5,
    "day": 11.5,
    "week": 26.0,
-   "volume": 99526,
+   "volume": 99531,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
