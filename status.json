@@ -1,5 +1,5 @@
 {
- "updated": 1797718201,
+ "updated": 1797718501,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on a thread about a reported elliptic curve discrete log advance argues about how to model the data and says they would revisit in four months, without claiming or verifying a break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047129",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter discusses Zhang's claimed subexponential elliptic-curve discrete log algorithm, citing Gemini's estimates of impractically huge costs for 256-bit curves (2^9700 or more bit operations) and speculating that optimization could improve them.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047075",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog asks whether an arXiv paper claiming an advance on elliptic curve discrete log (by Kaiyi Zhang and GPT) is real, and gives no assessment of their own.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047062",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on a thread about a reported elliptic curve discrete log advance argues about how to model the data and says they would revisit in four months, without claiming or verifying a break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047129"
+    },
     {
      "summary": "A commenter discusses Zhang's claimed subexponential elliptic-curve discrete log algorithm, citing Gemini's estimates of impractically huge costs for 256-bit curves (2^9700 or more bit operations) and speculating that optimization could improve them.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "A commenter relays a Gemini analysis saying Zhang's claimed asymptotic improvement on elliptic curve discrete log only beats Pollard's rho at impractically huge curve sizes, so it poses no practical threat.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047114"
-    },
-    {
-     "summary": "An ordinary commenter on a blog thread about a reported advance on elliptic curve discrete log asks how significant an improved log-rank barrier of sqrt(r) - epsilon is, without claiming a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047075"
     }
    ],
    "world": "Minicrypt"
@@ -325,6 +325,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog links a self-published PDF audit of the three NIST 2024 post-quantum standards, with no specific break stated in the text.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047133",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter asks in general terms whether efficient cryptography can stay viable against arbitrarily intelligent adversaries, without reporting or relaying any specific break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047135",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on a thread about an ECDLP advance warns in general terms that cryptography being broken too soon could undermine AI's promised economic gains. They give no specifics about a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -344,23 +358,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3298",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on a thread about a claimed elliptic curve discrete log advance says government attempts to suppress cryptography research are ill-advised and that the answer is building more secure schemes. They report no break themselves.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046920",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates that proprietary AI companies might be motivated to break internet encryption and privately demonstrate it to governments to justify regulation, which is a hypothetical rather than a report of an actual break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046899",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog links a self-published PDF audit of the three NIST 2024 post-quantum standards, with no specific break stated in the text.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047133"
+    },
     {
      "summary": "A commenter on a thread about an ECDLP advance warns in general terms that cryptography being broken too soon could undermine AI's promised economic gains. They give no specifics about a break.",
      "level": "rumour",
@@ -370,11 +375,6 @@
      "summary": "A commenter on a thread about a claimed elliptic curve discrete log advance says government attempts to suppress cryptography research are ill-advised and that the answer is building more secure schemes. They report no break themselves.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2046920"
-    },
-    {
-     "summary": "An eprint paper claims a classical quasipolynomial-time distinguisher against Goppa-based Classic McEliece that applies to NIST parameter sets, plus heuristic key-recovery and decryption attacks that are not yet practical.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/1630"
     }
    ],
    "world": ""
