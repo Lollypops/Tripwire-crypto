@@ -206,6 +206,11 @@
         <details class="dr">
           <summary><span class="badge b-primary">Primary source</span><b>The labs are locking the research down</b><span class="dl">Both labs say their AI, for customers and their own staff, won't help build new attacks.</span></summary>
           <p>The same statement says both companies are "increasing safeguards around our commercial and internal models", so the AI won't help develop new attacks on widely used cryptography, whether the user is a customer or their own staff. They have "restricted access to these findings". <span class="badge b-claim">Unverified claim</span> Reports say Anthropic's usage policy has banned using Claude to develop new ways to break widely used cryptography since 8 December, with no exemption for verified security researchers. On 11 December more than 200 cryptographers, including Martin Hellman, Bruce Schneier and Dan Boneh, signed an open letter asking for controlled access. The NSA is reported to be weighing limits on AI-powered cryptography research. <a href="https://news.sulat.com/2026/12/13/cryptographers-open-letter/" target="_blank" rel="noopener">Open letter report</a></p>
+          <p><span class="badge b-claim">Unverified claim</span> <b>19 December:</b> Matthew Green (Johns Hopkins) posted that Astra 6.3 "is now prevented from doing cryptanalysis" through both the API and Codex, on "both symmetric and public-key topics". He linked to CryptoScan, which asks AI models to review claimed attacks and records who answers. In his screenshot Astra 6.3 answered 8 of 52 questions, Claude Fable 5.2 answered 2 of 15 and Gemini 4 Carbon answered 44 of 52. So the lockdown is not the same everywhere. An answer only means the model replied, not that it was right or found an attack.</p>
+          <figure class="frame" style="max-width:420px;margin:14px auto">
+            <a href="191226cryptoscan.webp" target="_blank" rel="noopener" title="Open full size"><img src="191226cryptoscan.webp" loading="lazy" width="1000" height="1628" style="width:100%;height:auto;border-radius:12px" alt="CryptoScan table of AI model replies on cryptanalysis topics. On the elliptic-curve discrete log, the problem behind Bitcoin's signatures, Astra 6.3 declined all four rounds, Claude Fable 5.2 refused the first round so later rounds were not reached, and Gemini 4 Carbon answered three rounds and hit a token limit on the other. On Decision LWE, a lattice problem, Astra declined all four rounds, Claude refused the first and Gemini answered all four."></a>
+            <figcaption class="cap">Who still answers? The top rows cover the elliptic-curve problem behind Bitcoin's signatures. Source: <a href="https://x.com/matthew_d_green/status/2134256917065191520" target="_blank" rel="noopener">Matthew Green's post</a> · <a href="https://bitsofwork.org/cryptoscan.html" target="_blank" rel="noopener">CryptoScan</a></figcaption>
+          </figure>
         </details>
         <details class="dr">
           <summary><span class="badge b-verified">Independently verified</span><b>Governments say move now</b><span class="dl">The NSA says move to post-quantum “immediately”, and does not blame quantum computers.</span></summary>
@@ -1207,9 +1212,10 @@
   </div>
 </details>
 <details class="panel" id="ln-posts-and-charts-we-cite">
-  <summary><span class="ptitle">Posts and charts we cite</span><span class="pmeta">4 links · Original posts behind the charts on this page</span></summary>
+  <summary><span class="ptitle">Posts and charts we cite</span><span class="pmeta">5 links · Original posts behind the charts on this page</span></summary>
   <div class="pbody">
   <ul class="links">
+      <li><a href="https://x.com/matthew_d_green/status/2134256917065191520" target="_blank" rel="noopener">AI models declining cryptanalysis questions (@matthew_d_green)</a> <span class="lnote">19 December 2026, citing CryptoScan.</span></li>
       <li><a href="https://pasqualepillitteri.it/en/news/39229/bitcoin-developers-post-quantum-proposals-january" target="_blank" rel="noopener">Nine Bitcoin developers on post-quantum proposals</a> <span class="lnote">News report, December 2026.</span></li>
       <li><a href="https://x.com/apruden08/status/2127508281056981300" target="_blank" rel="noopener">Post-quantum target dates chart (@apruden08)</a></li>
       <li><a href="https://x.com/ercwl/status/2127101184595087754" target="_blank" rel="noopener">CIRG members on breaking secp256k1 (@ercwl)</a></li>
