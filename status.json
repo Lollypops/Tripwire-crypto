@@ -1,5 +1,5 @@
 {
- "updated": 1797700801,
+ "updated": 1797701102,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter discusses Zhang's claimed subexponential elliptic-curve discrete log algorithm, citing Gemini's estimates of impractically huge costs for 256-bit curves (2^9700 or more bit operations) and speculating that optimization could improve them.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047121",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on a post about an AI-assisted elliptic curve discrete log advance dismisses fears of a 'Chernobyl-like' incident as fear mongering, with no new claim of a break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047062",
      "opus_confidence": null
-    },
-    {
-     "summary": "A sarcastic comment on Scott Aaronson's blog post about a purported AI-assisted advance on elliptic curve discrete log, mocking the hype and suggesting the work be submitted to PoC||GTFO.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047063",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter discusses Zhang's claimed subexponential elliptic-curve discrete log algorithm, citing Gemini's estimates of impractically huge costs for 256-bit curves (2^9700 or more bit operations) and speculating that optimization could improve them.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047121"
+    },
     {
      "summary": "A commenter relays a Gemini analysis saying Zhang's claimed asymptotic improvement on elliptic curve discrete log only beats Pollard's rho at impractically huge curve sizes, so it poses no practical threat.",
      "level": "claimed",
@@ -101,11 +106,6 @@
      "summary": "An ordinary commenter on a blog thread about a reported advance on elliptic curve discrete log asks how significant an improved log-rank barrier of sqrt(r) - epsilon is, without claiming a break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047075"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog asks whether an arXiv paper claiming an advance on elliptic curve discrete log (by Kaiyi Zhang and GPT) is real, and gives no assessment of their own.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047062"
     }
    ],
    "world": "Minicrypt"
@@ -455,9 +455,9 @@
  "markets": [
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
-   "yes": 8.5,
-   "day": 1.0,
-   "week": 2.0,
+   "yes": 8.0,
+   "day": 0.5,
+   "week": 1.5,
    "volume": 131378,
    "closed": false,
    "disputed": false,
@@ -480,7 +480,7 @@
    "yes": 66.5,
    "day": 1.0,
    "week": 14.0,
-   "volume": 273830,
+   "volume": 273870,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
