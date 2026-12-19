@@ -1,5 +1,5 @@
 {
- "updated": 1797711302,
+ "updated": 1797711602,
  "levels": [
   "green",
   "watch",
@@ -544,6 +544,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Hashstone: Hashcover + P-521",
+   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797707464.0
+  },
+  {
    "title": "Delving Bitcoin: New Pos-Quantum Future",
    "url": "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
    "status": "discussion",
@@ -654,14 +662,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797322042.0
-  },
-  {
-   "title": "Delving Bitcoin: Tripwire Vault - An application-layer, opt-in mechanism for disabling ECC spending paths",
-   "url": "https://delvingbitcoin.org/t/tripwire-vault-an-application-layer-opt-in-mechanism-for-disabling-ecc-spending-paths/3698",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797311654.0
   }
  ],
  "official": [
