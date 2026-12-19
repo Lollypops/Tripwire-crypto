@@ -1,5 +1,5 @@
 {
- "updated": 1797720601,
+ "updated": 1797720902,
  "levels": [
   "green",
   "watch",
@@ -443,13 +443,6 @@
    "summary": "Scott Aaronson, replying in a thread on Kaiyi Zhang's (and GPT's) elliptic curve discrete log advance, says a commenter's explanation of it is correct as far as he knows. He does not say it is a practical break.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046922",
    "t": 1797466860.9700537
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "A commenter named Scott Caveny (not Aaronson) reacts to a reported elliptic curve discrete log advance by suggesting a long BTC put ladder, which is market speculation and not a claim of a break.",
-   "link": "https://scottaaronson.blog/?p=10496#comment-2046907",
-   "t": 1797461443.9060192
   }
  ],
  "markets": [
