@@ -1,5 +1,5 @@
 {
- "updated": 1797692101,
+ "updated": 1797692401,
  "levels": [
   "green",
   "watch",
@@ -544,6 +544,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: New Quantum Future",
+   "url": "https://delvingbitcoin.org/t/new-quantum-future/3827",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797688387.0
+  },
+  {
    "title": "Delving Bitcoin: SHRINCS/SLH-DSA: How to 'Splain your RandGen",
    "url": "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
    "status": "discussion",
@@ -654,14 +662,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797274989.0
-  },
-  {
-   "title": "Delving Bitcoin: Recovering PSBT approval state after wallet or coordinator loss",
-   "url": "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797253505.0
   }
  ],
  "official": [
