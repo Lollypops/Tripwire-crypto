@@ -1,5 +1,5 @@
 {
- "updated": 1797699601,
+ "updated": 1797699901,
  "levels": [
   "green",
   "watch",
@@ -458,7 +458,7 @@
    "yes": 8.5,
    "day": 1.0,
    "week": 2.0,
-   "volume": 131372,
+   "volume": 131378,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -469,7 +469,7 @@
    "yes": 12.5,
    "day": 3.0,
    "week": 2.0,
-   "volume": 116861,
+   "volume": 116864,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -478,7 +478,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 66.5,
-   "day": 1.5,
+   "day": 1.0,
    "week": 14.0,
    "volume": 273830,
    "closed": false,
