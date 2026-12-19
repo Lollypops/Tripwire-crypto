@@ -1,5 +1,5 @@
 {
- "updated": 1797708602,
+ "updated": 1797708902,
  "levels": [
   "green",
   "watch",
@@ -455,9 +455,9 @@
  "markets": [
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
-   "yes": 8.0,
-   "day": 0.5,
-   "week": 1.5,
+   "yes": 7.5,
+   "day": 0.0,
+   "week": 1.0,
    "volume": 131378,
    "closed": false,
    "disputed": false,
@@ -466,9 +466,9 @@
   },
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
-   "yes": 12.5,
+   "yes": 12.0,
    "day": 3.0,
-   "week": 2.0,
+   "week": 1.5,
    "volume": 116869,
    "closed": false,
    "disputed": false,
@@ -499,9 +499,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 13.0,
+   "yes": 13.5,
    "day": 0.0,
-   "week": -0.5,
+   "week": 0.0,
    "volume": 676960,
    "closed": false,
    "disputed": false,
