@@ -1,5 +1,5 @@
 {
- "updated": 1797717001,
+ "updated": 1797717302,
  "levels": [
   "green",
   "watch",
@@ -477,9 +477,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 63.0,
-   "day": -2.5,
-   "week": 4.5,
+   "yes": 62.5,
+   "day": -3.0,
+   "week": 4.0,
    "volume": 280949,
    "closed": false,
    "disputed": false,
