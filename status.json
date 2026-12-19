@@ -1,5 +1,5 @@
 {
- "updated": 1797695402,
+ "updated": 1797695702,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on a post about an AI-assisted elliptic curve discrete log advance dismisses fears of a 'Chernobyl-like' incident as fear mongering, with no new claim of a break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047111",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A commenter relays a Gemini analysis saying Zhang's claimed asymptotic improvement on elliptic curve discrete log only beats Pollard's rho at impractically huge curve sizes, so it poses no practical threat.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047114",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ordinary commenter on a blog thread about a reported advance on elliptic curve discrete log asks how significant an improved log-rank barrier of sqrt(r) - epsilon is, without claiming a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -75,23 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047063",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ordinary commenter on Scott Aaronson's thread about a reported elliptic-curve discrete log advance accuses the author of enjoying frightening people, without reporting or assessing any break themselves.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047046",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The comment sits in a thread about a claimed GPT-assisted advance on elliptic curve discrete log, but its own content is about a Yang-Mills mass gap idea, so it adds no crypto information.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047023",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter relays a Gemini analysis saying Zhang's claimed asymptotic improvement on elliptic curve discrete log only beats Pollard's rho at impractically huge curve sizes, so it poses no practical threat.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047114"
+    },
     {
      "summary": "An ordinary commenter on a blog thread about a reported advance on elliptic curve discrete log asks how significant an improved log-rank barrier of sqrt(r) - epsilon is, without claiming a break.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "A commenter on Scott Aaronson's blog asks whether an arXiv paper claiming an advance on elliptic curve discrete log (by Kaiyi Zhang and GPT) is real, and gives no assessment of their own.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047062"
-    },
-    {
-     "summary": "A sarcastic comment on Scott Aaronson's blog post about a purported AI-assisted advance on elliptic curve discrete log, mocking the hype and suggesting the work be submitted to PoC||GTFO.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047063"
     }
    ],
    "world": "Minicrypt"
@@ -502,7 +502,7 @@
    "yes": 12.5,
    "day": 0.0,
    "week": -1.0,
-   "volume": 676237,
+   "volume": 676337,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
