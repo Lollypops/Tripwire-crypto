@@ -1,5 +1,5 @@
 {
- "updated": 1797692401,
+ "updated": 1797692701,
  "levels": [
   "green",
   "watch",
@@ -480,7 +480,7 @@
    "yes": 66.5,
    "day": 1.5,
    "week": 8.0,
-   "volume": 273359,
+   "volume": 273379,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -535,7 +535,7 @@
    "yes": 53.5,
    "day": 11.5,
    "week": 26.0,
-   "volume": 99521,
+   "volume": 99526,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
@@ -543,6 +543,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: New Pos-Quantum Future",
+   "url": "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797688387.0
+  },
   {
    "title": "Delving Bitcoin: New Quantum Future",
    "url": "https://delvingbitcoin.org/t/new-quantum-future/3827",
@@ -654,14 +662,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797311654.0
-  },
-  {
-   "title": "Delving Bitcoin: OP_ROTATEKEYVERIFY: Making address reuse safe against slow quantum/ai attacks",
-   "url": "https://delvingbitcoin.org/t/op-rotatekeyverify-making-address-reuse-safe-against-slow-quantum-ai-attacks/3686",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797274989.0
   }
  ],
  "official": [
