@@ -1,5 +1,5 @@
 {
- "updated": 1797798001,
+ "updated": 1797798301,
  "levels": [
   "green",
   "watch",
@@ -444,9 +444,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 15.0,
-   "day": 1.5,
-   "week": 1.0,
+   "yes": 15.5,
+   "day": 2.0,
+   "week": 1.5,
    "volume": 742879,
    "closed": false,
    "disputed": false,
@@ -455,10 +455,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 18.0,
-   "day": 1.5,
-   "week": 0.5,
-   "volume": 362677,
+   "yes": 18.5,
+   "day": 2.0,
+   "week": 1.0,
+   "volume": 363177,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -480,7 +480,7 @@
    "yes": 58.5,
    "day": -1.0,
    "week": 18.0,
-   "volume": 105376,
+   "volume": 105388,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
