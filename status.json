@@ -1,5 +1,5 @@
 {
- "updated": 1797733502,
+ "updated": 1797733801,
  "levels": [
   "green",
   "watch",
@@ -414,13 +414,6 @@
    "summary": "Aaronson's comment on his post about Kaiyi Zhang's AI-assisted advance on elliptic curve discrete log is general commentary on AI and math, with only a hypothetical prompt for an L[1/2] ECDLP algorithm and no claim of an actual break.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046941",
    "t": 1797474928.714427
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "A commenter (Scott Gabriel, not Aaronson) notes an AI-assisted result improving discrete log in characteristic-2 fields from quasipolynomial to polynomial time, but says those fields are barely used in cryptography, so practical impact is minimal.",
-   "link": "https://scottaaronson.blog/?p=10496#comment-2046939",
-   "t": 1797474330.1658049
   }
  ],
  "markets": [
