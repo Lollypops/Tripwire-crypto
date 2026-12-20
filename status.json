@@ -1,5 +1,5 @@
 {
- "updated": 1797734101,
+ "updated": 1797734401,
  "levels": [
   "green",
   "watch",
@@ -407,13 +407,6 @@
    "summary": "Schneier relays two new published cryptanalytic results against elliptic curves (Zhang, then an improvement by Kiltz), with Ptacek noting the attack is impractical as stated but would endanger P-256 and secp256k1 if the constant improves.",
    "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
    "t": 1797509444.3745608
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "Aaronson's comment on his post about Kaiyi Zhang's AI-assisted advance on elliptic curve discrete log is general commentary on AI and math, with only a hypothetical prompt for an L[1/2] ECDLP algorithm and no claim of an actual break.",
-   "link": "https://scottaaronson.blog/?p=10496#comment-2046941",
-   "t": 1797474928.714427
   }
  ],
  "markets": [
