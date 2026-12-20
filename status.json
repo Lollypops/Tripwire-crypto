@@ -1,5 +1,5 @@
 {
- "updated": 1797731702,
+ "updated": 1797732001,
  "levels": [
   "green",
   "watch",
@@ -415,13 +415,6 @@
    "summary": "A commenter (Scott Michael, not Aaronson) relays that the linked tweets claim a new elliptic-curve discrete log method beating Pollard's rho, but only for 16,384-bit curves, not the 256/384-bit sizes used in practice.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046938",
    "t": 1797474025.9420774
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "Replying to a commenter in a thread about a claimed advance on elliptic curve discrete log, Scott Aaronson says a 'by 2029' timeline for a break now feels slow to him, which suggests he has shortened his expectations. He does not claim a break exists.",
-   "link": "https://scottaaronson.blog/?p=10496#comment-2046935",
-   "t": 1797472545.3237555
   }
  ],
  "markets": [
