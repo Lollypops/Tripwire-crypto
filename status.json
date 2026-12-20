@@ -1,5 +1,5 @@
 {
- "updated": 1797726002,
+ "updated": 1797726302,
  "levels": [
   "green",
   "watch",
@@ -429,20 +429,6 @@
    "summary": "A commenter named Scott Dudley (not Aaronson) on Aaronson's blog says that, if correct, a new AI-assisted elliptic curve discrete log approach improved its constants in a day, bringing it closer to competing with Pollard's rho on 256-bit ECC.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046928",
    "t": 1797471329.8271139
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "The commenter, apparently Aaronson replying to a reader, says Kaiyi Zhang's reported elliptic-curve discrete log advance might beat Pollard's rho for ECDSA with one or two new ideas, while denying it proves more than that.",
-   "link": "https://scottaaronson.blog/?p=10496#comment-2046921",
-   "t": 1797466869.7804945
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "Scott Aaronson, replying in a thread on Kaiyi Zhang's (and GPT's) elliptic curve discrete log advance, says a commenter's explanation of it is correct as far as he knows. He does not say it is a practical break.",
-   "link": "https://scottaaronson.blog/?p=10496#comment-2046922",
-   "t": 1797466860.9700537
   }
  ],
  "markets": [
