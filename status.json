@@ -1,5 +1,5 @@
 {
- "updated": 1797791701,
+ "updated": 1797792002,
  "levels": [
   "green",
   "watch",
@@ -489,6 +489,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Querying For Balances Without Public Keys",
+   "url": "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797787953.0
+  },
+  {
    "title": "Delving Bitcoin: Goldilocks Proposal for Post Quantum",
    "url": "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
    "status": "discussion",
@@ -599,14 +607,6 @@
    "kind": "BIP text change",
    "what": "new",
    "t": 1797358925.0
-  },
-  {
-   "title": "Delving Bitcoin: Could someone run a paired SHRINCS benchmark on a Jade Plus?",
-   "url": "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797336412.0
   }
  ],
  "official": [
