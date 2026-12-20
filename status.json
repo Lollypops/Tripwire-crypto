@@ -1,5 +1,5 @@
 {
- "updated": 1797725401,
+ "updated": 1797725702,
  "levels": [
   "green",
   "watch",
@@ -450,7 +450,7 @@
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
    "yes": 7.5,
    "day": 0.0,
-   "week": 1.0,
+   "week": 0.0,
    "volume": 131378,
    "closed": false,
    "disputed": false,
@@ -472,7 +472,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 60.5,
    "day": -6.0,
-   "week": 2.0,
+   "week": 0.0,
    "volume": 283226,
    "closed": false,
    "disputed": false,
