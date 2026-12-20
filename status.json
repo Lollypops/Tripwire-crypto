@@ -1,5 +1,5 @@
 {
- "updated": 1797798901,
+ "updated": 1797799201,
  "levels": [
   "green",
   "watch",
@@ -458,7 +458,7 @@
    "yes": 18.5,
    "day": 2.0,
    "week": 1.0,
-   "volume": 363177,
+   "volume": 363186,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -477,17 +477,25 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 58.5,
-   "day": -1.0,
-   "week": 18.0,
-   "volume": 105388,
+   "yes": 54.0,
+   "day": -5.5,
+   "week": 13.5,
+   "volume": 106843,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "green"
+   "flag": "amber"
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Private proofs of P2MR spending rules before the first deposit",
+   "url": "https://delvingbitcoin.org/t/private-proofs-of-p2mr-spending-rules-before-the-first-deposit/3861",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797795091.0
+  },
   {
    "title": "Delving Bitcoin: Querying For Balances Without Public Keys",
    "url": "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858",
@@ -599,14 +607,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797444837.0
-  },
-  {
-   "title": "bip-0360.mediawiki: BIP 360: Minor change to P2MR witness detail size explanation (#2406)",
-   "url": "https://github.com/bitcoin/bips/commit/c383715916d7c25d3840c9689b9c03eb00cfbfe4",
-   "status": "commit",
-   "kind": "BIP text change",
-   "what": "new",
-   "t": 1797358925.0
   }
  ],
  "official": [
