@@ -1,5 +1,5 @@
 {
- "updated": 1797732901,
+ "updated": 1797733202,
  "levels": [
   "green",
   "watch",
@@ -282,6 +282,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter relays a secondhand claim that RH and a P vs NP-related result are being withheld over cryptography concerns, and speculates about a P=NP proof and NSA knowledge, with no evidence given.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047143",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter who runs a prediction-market site discusses how to write resolution rules for P vs NP markets and notes that recent AI results on VP vs VNP do not settle P vs NP; no break is claimed.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -308,16 +315,15 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10379#comment-2045382",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author claims to have a proof that P=NP, with a paper and LEAN formalization committed via a SHAvite-3 hash, but the hash value is empty and nothing is verifiable, so it reads as a probable joke or troll.",
-     "level": "claimed",
-     "source": "x:@CryptoOrrDun",
-     "link": "https://x.com/CryptoOrrDun/status/2127516519240233272",
-     "opus_confidence": null
     }
    ],
-   "research": [],
+   "research": [
+    {
+     "summary": "A commenter relays a secondhand claim that RH and a P vs NP-related result are being withheld over cryptography concerns, and speculates about a P=NP proof and NSA knowledge, with no evidence given.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047143"
+    }
+   ],
    "world": ""
   },
   "general": {
@@ -509,6 +515,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Goldilocks Proposal for Post Quantum",
+   "url": "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797729120.0
+  },
+  {
    "title": "Delving Bitcoin: Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
    "url": "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
    "status": "discussion",
@@ -619,14 +633,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797336412.0
-  },
-  {
-   "title": "Delving Bitcoin: Quality Assurance in Bitcoin's Post-Quantum Efforts",
-   "url": "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797330546.0
   }
  ],
  "official": [
