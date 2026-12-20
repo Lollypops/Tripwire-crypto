@@ -1,5 +1,5 @@
 {
- "updated": 1797786301,
+ "updated": 1797786601,
  "levels": [
   "green",
   "watch",
@@ -401,7 +401,7 @@
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
    "yes": 7.5,
-   "day": -1.0,
+   "day": -0.5,
    "week": 0.0,
    "volume": 131644,
    "closed": false,
@@ -478,7 +478,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
    "yes": 58.5,
-   "day": 3.0,
+   "day": 2.0,
    "week": 18.0,
    "volume": 105276,
    "closed": false,
