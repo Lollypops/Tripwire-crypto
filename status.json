@@ -1,5 +1,5 @@
 {
- "updated": 1797799501,
+ "updated": 1797799801,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter, who says they are no expert, cites a paper claiming subexponential-time ECDLP without galactic constants as evidence of continued progress. They also speculate about AI and NSA knowledge.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047195",
+     "opus_confidence": null
+    },
+    {
+     "summary": "A comment on a thread about a reported (GPT-assisted) advance on elliptic curve discrete log, but it only tweaks wording about which OpenAI model is meant and gives no details or claim of a break.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047198",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter arguing a P=NP proof couldn't stay secret mentions in passing that a recent improvement on elliptic curve discrete log algorithms leaked within weeks, with no details or sourcing.",
      "level": "rumour",
      "source": "Scott Aaronson",
@@ -75,37 +89,23 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047121",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on a post about an AI-assisted elliptic curve discrete log advance dismisses fears of a 'Chernobyl-like' incident as fear mongering, with no new claim of a break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047111",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter relays a Gemini analysis saying Zhang's claimed asymptotic improvement on elliptic curve discrete log only beats Pollard's rho at impractically huge curve sizes, so it poses no practical threat.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047114",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "A commenter, who says they are no expert, cites a paper claiming subexponential-time ECDLP without galactic constants as evidence of continued progress. They also speculate about AI and NSA knowledge.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047195"
+    },
+    {
+     "summary": "A comment on a thread about a reported (GPT-assisted) advance on elliptic curve discrete log, but it only tweaks wording about which OpenAI model is meant and gives no details or claim of a break.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047198"
+    },
+    {
      "summary": "A commenter arguing a P=NP proof couldn't stay secret mentions in passing that a recent improvement on elliptic curve discrete log algorithms leaked within weeks, with no details or sourcing.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10506#comment-2047146"
-    },
-    {
-     "summary": "A commenter on a thread about a reported elliptic curve discrete log advance argues about how to model the data and says they would revisit in four months, without claiming or verifying a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047129"
-    },
-    {
-     "summary": "A commenter discusses Zhang's claimed subexponential elliptic-curve discrete log algorithm, citing Gemini's estimates of impractically huge costs for 256-bit curves (2^9700 or more bit operations) and speculating that optimization could improve them.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047121"
     }
    ],
    "world": "Minicrypt"
