@@ -1,5 +1,5 @@
 {
- "updated": 1797732301,
+ "updated": 1797732602,
  "levels": [
   "green",
   "watch",
@@ -509,6 +509,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+   "url": "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797728460.0
+  },
+  {
    "title": "Delving Bitcoin: Hashstone: Hashcover + P-521",
    "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
    "status": "discussion",
@@ -619,14 +627,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797330546.0
-  },
-  {
-   "title": "Delving Bitcoin: A directory of post-quantum proposals and prototypes (pqbitcoin.fans)",
-   "url": "https://delvingbitcoin.org/t/a-directory-of-post-quantum-proposals-and-prototypes-pqbitcoin-fans/3703",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797322042.0
   }
  ],
  "official": [
