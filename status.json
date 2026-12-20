@@ -1,5 +1,5 @@
 {
- "updated": 1797799801,
+ "updated": 1797800101,
  "levels": [
   "green",
   "watch",
@@ -444,10 +444,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 14.5,
-   "day": 1.0,
-   "week": 0.5,
-   "volume": 742916,
+   "yes": 15.5,
+   "day": 2.0,
+   "week": 1.5,
+   "volume": 770403,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -458,7 +458,7 @@
    "yes": 18.5,
    "day": 2.0,
    "week": 1.0,
-   "volume": 363186,
+   "volume": 364186,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -488,6 +488,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: A cryptographic bill of materials (CBOM) for Bitcoin Core v32.1",
+   "url": "https://delvingbitcoin.org/t/a-cryptographic-bill-of-materials-cbom-for-bitcoin-core-v32-1/3862",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797796085.0
+  },
   {
    "title": "Delving Bitcoin: Private proofs of P2MR spending rules before the first deposit",
    "url": "https://delvingbitcoin.org/t/private-proofs-of-p2mr-spending-rules-before-the-first-deposit/3861",
@@ -599,14 +607,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797447491.0
-  },
-  {
-   "title": "Delving Bitcoin: CRABS: An idea for dealerless coalition signatures for SHRINCS",
-   "url": "https://delvingbitcoin.org/t/crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs/3754",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797444837.0
   }
  ],
  "official": [
