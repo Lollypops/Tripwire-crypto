@@ -1,5 +1,5 @@
 {
- "updated": 1797809401,
+ "updated": 1797809701,
  "levels": [
   "green",
   "watch",
@@ -423,7 +423,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 54.0,
-   "day": -7.0,
+   "day": -6.5,
    "week": -4.5,
    "volume": 290302,
    "closed": false,
@@ -488,6 +488,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Bitcoin quantum upgrade",
+   "url": "https://delvingbitcoin.org/t/bitcoin-quantum-upgrade/3867",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797805600.0
+  },
   {
    "title": "Delving Bitcoin: [BIP drafts] Opcode-free hash locks + Trifold hash-based signatures \u2014 running on a live fork",
    "url": "https://delvingbitcoin.org/t/bip-drafts-opcode-free-hash-locks-trifold-hash-based-signatures-running-on-a-live-fork/3863",
@@ -599,14 +607,6 @@
    "kind": "BIP text change",
    "what": "new",
    "t": 1797608037.0
-  },
-  {
-   "title": "Delving Bitcoin: Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
-   "url": "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797502302.0
   }
  ],
  "official": [
