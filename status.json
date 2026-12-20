@@ -1,5 +1,5 @@
 {
- "updated": 1797733202,
+ "updated": 1797733502,
  "levels": [
   "green",
   "watch",
@@ -56,6 +56,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter arguing a P=NP proof couldn't stay secret mentions in passing that a recent improvement on elliptic curve discrete log algorithms leaked within weeks, with no details or sourcing.",
+     "level": "rumour",
+     "source": "Scott Aaronson",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047146",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on a thread about a reported elliptic curve discrete log advance argues about how to model the data and says they would revisit in four months, without claiming or verifying a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -82,16 +89,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047114",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ordinary commenter on a blog thread about a reported advance on elliptic curve discrete log asks how significant an improved log-rank barrier of sqrt(r) - epsilon is, without claiming a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047075",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter arguing a P=NP proof couldn't stay secret mentions in passing that a recent improvement on elliptic curve discrete log algorithms leaked within weeks, with no details or sourcing.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047146"
+    },
     {
      "summary": "A commenter on a thread about a reported elliptic curve discrete log advance argues about how to model the data and says they would revisit in four months, without claiming or verifying a break.",
      "level": "rumour",
@@ -101,11 +106,6 @@
      "summary": "A commenter discusses Zhang's claimed subexponential elliptic-curve discrete log algorithm, citing Gemini's estimates of impractically huge costs for 256-bit curves (2^9700 or more bit operations) and speculating that optimization could improve them.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047121"
-    },
-    {
-     "summary": "A commenter relays a Gemini analysis saying Zhang's claimed asymptotic improvement on elliptic curve discrete log only beats Pollard's rho at impractically huge curve sizes, so it poses no practical threat.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047114"
     }
    ],
    "world": "Minicrypt"
@@ -390,6 +390,13 @@
   {
    "expert": "Scott Aaronson",
    "card": "ECC",
+   "summary": "A commenter arguing a P=NP proof couldn't stay secret mentions in passing that a recent improvement on elliptic curve discrete log algorithms leaked within weeks, with no details or sourcing.",
+   "link": "https://scottaaronson.blog/?p=10506#comment-2047146",
+   "t": 1797733230.134259
+  },
+  {
+   "expert": "Scott Aaronson",
+   "card": "ECC",
    "summary": "Aaronson, replying to a commenter on a post about Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, says ECDLP-256 can no longer be safely assumed hard for the foreseeable future, though its ultimate classical complexity is still unknown.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2047000",
    "t": 1797554440.2426727
@@ -414,13 +421,6 @@
    "summary": "A commenter (Scott Gabriel, not Aaronson) notes an AI-assisted result improving discrete log in characteristic-2 fields from quasipolynomial to polynomial time, but says those fields are barely used in cryptography, so practical impact is minimal.",
    "link": "https://scottaaronson.blog/?p=10496#comment-2046939",
    "t": 1797474330.1658049
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "A commenter (Scott Michael, not Aaronson) relays that the linked tweets claim a new elliptic-curve discrete log method beating Pollard's rho, but only for 16,384-bit curves, not the 256/384-bit sizes used in practice.",
-   "link": "https://scottaaronson.blog/?p=10496#comment-2046938",
-   "t": 1797474025.9420774
   }
  ],
  "markets": [
