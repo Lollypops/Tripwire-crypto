@@ -1,5 +1,5 @@
 {
- "updated": 1797769201,
+ "updated": 1797769502,
  "levels": [
   "green",
   "watch",
@@ -209,11 +209,6 @@
      "summary": "An eprint paper presents improved collision attacks on step-reduced SHA-512 (36-39 steps) using a time-memory tradeoff, including a concrete 36-step collision; full SHA-512 is not threatened.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3005"
-    },
-    {
-     "summary": "An eprint paper claims the first practical collision attack on 45-step reduced-round RIPEMD-160, extending the previous result by three steps; this is a reduced-round result, not a break of the full hash.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3312"
     }
    ],
    "world": ""
@@ -430,7 +425,7 @@
    "yes": 55.5,
    "day": -11.0,
    "week": -3.0,
-   "volume": 288547,
+   "volume": 288582,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
