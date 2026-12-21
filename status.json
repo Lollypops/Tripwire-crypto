@@ -1,5 +1,5 @@
 {
- "updated": 1797838502,
+ "updated": 1797838802,
  "levels": [
   "green",
   "watch",
@@ -437,10 +437,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 18.5,
-   "day": 5.0,
-   "week": 4.5,
-   "volume": 818808,
+   "yes": 19.0,
+   "day": 5.5,
+   "week": 5.0,
+   "volume": 819238,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -481,6 +481,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
+   "url": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797834626.0
+  },
   {
    "title": "Delving Bitcoin: UR3: repair frames for animated QR codes, for post-quantum PSBTs",
    "url": "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868",
@@ -592,14 +600,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797617745.0
-  },
-  {
-   "title": "Delving Bitcoin: SHRINCS SF+SL Key Review",
-   "url": "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797617690.0
   }
  ],
  "official": [
