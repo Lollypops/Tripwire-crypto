@@ -1,5 +1,5 @@
 {
- "updated": 1797840001,
+ "updated": 1797840301,
  "levels": [
   "green",
   "watch",
@@ -418,7 +418,7 @@
    "yes": 53.5,
    "day": -8.0,
    "week": -5.0,
-   "volume": 290303,
+   "volume": 290321,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -448,9 +448,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 25.0,
+   "yes": 24.5,
    "day": 3.5,
-   "week": 7.5,
+   "week": 7.0,
    "volume": 379309,
    "closed": false,
    "disputed": true,
