@@ -1,5 +1,5 @@
 {
- "updated": 1797834601,
+ "updated": 1797834901,
  "levels": [
   "green",
   "watch",
@@ -440,7 +440,7 @@
    "yes": 21.0,
    "day": 7.5,
    "week": 7.0,
-   "volume": 817120,
+   "volume": 817165,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -448,9 +448,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 27.0,
+   "yes": 26.5,
    "day": 3.5,
-   "week": 9.5,
+   "week": 9.0,
    "volume": 379024,
    "closed": false,
    "disputed": true,
@@ -462,7 +462,7 @@
    "yes": 14.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 347075,
+   "volume": 347085,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
