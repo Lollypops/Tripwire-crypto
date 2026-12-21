@@ -1,5 +1,5 @@
 {
- "updated": 1797856501,
+ "updated": 1797856801,
  "levels": [
   "green",
   "watch",
@@ -223,6 +223,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper presents chord reduction and chord sieve, faster box-enumeration algorithms for lattice attacks, up to 29x faster than existing enumeration; this is an incremental algorithmic improvement, not a break of lattice schemes.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3087",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint paper claims to extend a quasi-polynomial-time quantum attack on search Ring-LWE to subfields of smooth-degree cyclotomic fields, which would weaken some lattice-based schemes.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -248,13 +255,6 @@
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2025/859",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims decision-level distinguishing attacks on Known-Covariance Ring/Module-LWE at even moduli, a nonstandard LWE variant. It explicitly disclaims key recovery and any contradiction of standard search-hardness evidence.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3290",
      "opus_confidence": null
     }
    ],
@@ -453,9 +453,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 26.0,
+   "yes": 25.5,
    "day": 3.5,
-   "week": 8.5,
+   "week": 8.0,
    "volume": 391744,
    "closed": false,
    "disputed": true,
