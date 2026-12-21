@@ -1,5 +1,5 @@
 {
- "updated": 1797858301,
+ "updated": 1797858602,
  "levels": [
   "green",
   "watch",
@@ -456,7 +456,7 @@
    "yes": 25.5,
    "day": 3.5,
    "week": 8.0,
-   "volume": 392015,
+   "volume": 392028,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -486,6 +486,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: P2QOP: Closing Notes and Unfinished Work",
+   "url": "https://delvingbitcoin.org/t/p2qop-closing-notes-and-unfinished-work/3884",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797854473.0
+  },
   {
    "title": "Delving Bitcoin: Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
    "url": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881",
@@ -593,14 +601,6 @@
   {
    "title": "Delving Bitcoin: SHRINCS Signing Performance on Hardware Wallets",
    "url": "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797617745.0
-  },
-  {
-   "title": "Delving Bitcoin: SHRINICS Signing Performance on Hardware Wallets",
-   "url": "https://delvingbitcoin.org/t/shrinics-signing-performance-on-hardware-wallets/3809",
    "status": "discussion",
    "kind": "discussion",
    "what": "new",
