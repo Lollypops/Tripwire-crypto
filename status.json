@@ -1,5 +1,5 @@
 {
- "updated": 1797863702,
+ "updated": 1797864001,
  "levels": [
   "green",
   "watch",
@@ -442,10 +442,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 17.5,
+   "yes": 18.0,
    "day": 1.5,
-   "week": 3.0,
-   "volume": 898656,
+   "week": 3.5,
+   "volume": 899732,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -486,6 +486,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Q-Day: a simulator for teaching post-quantum signatures and Bitcoin migration trade-offs",
+   "url": "https://delvingbitcoin.org/t/q-day-a-simulator-for-teaching-post-quantum-signatures-and-bitcoin-migration-trade-offs/3885",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797860051.0
+  },
   {
    "title": "Delving Bitcoin: P2QOP: Closing Notes and Unfinished Work",
    "url": "https://delvingbitcoin.org/t/p2qop-closing-notes-and-unfinished-work/3884",
@@ -597,14 +605,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797622817.0
-  },
-  {
-   "title": "Delving Bitcoin: SHRINCS Signing Performance on Hardware Wallets",
-   "url": "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797617745.0
   }
  ],
  "official": [
