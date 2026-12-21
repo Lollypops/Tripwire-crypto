@@ -1,5 +1,5 @@
 {
- "updated": 1797854701,
+ "updated": 1797855002,
  "levels": [
   "green",
   "watch",
@@ -169,6 +169,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims practical collisions for step-reduced RIPEMD-160 (up to 51 of 80 steps), extending the prior 45-step result, but the full hash function is not broken.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3360",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint paper presents improved collision attacks on step-reduced SHA-512 (36-39 steps) using a time-memory tradeoff, including a concrete 36-step collision; full SHA-512 is not threatened.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -195,16 +202,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3229",
      "opus_confidence": null
-    },
-    {
-     "summary": "Paper presents improved Dixon resultant algorithms that speed up algebraic attacks on reduced-round Poseidon CICO problems, including three CICO-2 systems from Ethereum bounty instances, but does not break the full-round hash.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3174",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims practical collisions for step-reduced RIPEMD-160 (up to 51 of 80 steps), extending the prior 45-step result, but the full hash function is not broken.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3360"
+    },
     {
      "summary": "An eprint paper presents improved collision attacks on step-reduced SHA-512 (36-39 steps) using a time-memory tradeoff, including a concrete 36-step collision; full SHA-512 is not threatened.",
      "level": "claimed",
@@ -451,7 +456,7 @@
    "yes": 27.0,
    "day": 3.5,
    "week": 9.5,
-   "volume": 391574,
+   "volume": 391674,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
