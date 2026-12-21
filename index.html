@@ -435,6 +435,21 @@
   </div>
 </details>
 
+<details class="panel" id="pq-miners">
+  <summary><span class="ptitle">If the curve breaks, miners pick the winner</span><span class="pmeta">Owner and thief can both spend the same coin. Whoever mines the block decides which one counts</span></summary>
+  <div class="pbody">
+  <p class="sub"><span class="badge b-own">Our hypothesis</span> Once someone can work out a private key, the owner and the thief can both sign a valid spend of the same coin. The network can't tell them apart, so the choice falls to the miner who wins the block.</p>
+  <figure class="frame">
+    <a href="minerpower.webp" target="_blank" rel="noopener" title="Open full size"><img src="minerpower.webp" loading="lazy" width="1600" height="1010" style="width:100%;height:auto;border-radius:12px" alt="Diagram of miner power after an elliptic curve break. The real owner and an attacker both try to spend one exposed coin, raising their fees towards its full value. A miner or pool chooses what goes into the blocks it wins, but can't control other miners' blocks without a majority. Four possible outcomes: 1, open fee auction, where the highest fee wins and miners collect most of the coin's value, restrained by a price collapse that hurts miners too. 2, rescue sweep, where miners move exposed coins to a custodian who returns them to owners with proof, restrained by users rejecting it with a fork. 3, miner takes the coin, where a miner who can also work out the key pays itself, restrained by rivals doing the same. 4, full lockdown, where a majority blocks outside transactions and sweeps every coin it can, restrained by miners defecting and users forking away."></a>
+    <figcaption class="cap">Our own scenario, not a forecast. Tap to open full size.</figcaption>
+  </figure>
+  <ul class="bpl">
+    <li><b>One miner is enough for outcomes 1 and 3.</b> It only has to win the block. A rescue sweep needs wide cooperation, and a lockdown needs a lasting majority of the mining power.</li>
+    <li><b>The restraints are weak.</b> A price collapse hurts all miners together, but a single miner still gains by taking a huge fee now.</li>
+  </ul>
+  </div>
+</details>
+
 <details class="panel" id="voices">
   <summary><span class="ptitle">What cryptographers have said about breaking Bitcoin's curve</span><span class="pmeta">Seven members of the Cryptography Incident Review Group. No public change of view found as of 16 December</span></summary>
   <div class="pbody">
