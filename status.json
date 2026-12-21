@@ -1,5 +1,5 @@
 {
- "updated": 1797853202,
+ "updated": 1797853501,
  "levels": [
   "green",
   "watch",
@@ -418,7 +418,7 @@
    "yes": 54.5,
    "day": -1.0,
    "week": -4.0,
-   "volume": 292299,
+   "volume": 292349,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -437,10 +437,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 16.5,
+   "yes": 17.5,
    "day": 1.5,
-   "week": 2.0,
-   "volume": 866916,
+   "week": 3.0,
+   "volume": 872818,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -448,10 +448,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 22.5,
+   "yes": 24.0,
    "day": 3.5,
-   "week": 5.0,
-   "volume": 387380,
+   "week": 6.5,
+   "volume": 387540,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
