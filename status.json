@@ -1,5 +1,5 @@
 {
- "updated": 1797813602,
+ "updated": 1797813901,
  "levels": [
   "green",
   "watch",
@@ -52,7 +52,7 @@
    "world": ""
   },
   "ECC": {
-   "level": "amber",
+   "level": "watch",
    "note": "",
    "latest": [
     {
@@ -388,13 +388,6 @@
    "summary": "A commenter arguing a P=NP proof couldn't stay secret mentions in passing that a recent improvement on elliptic curve discrete log algorithms leaked within weeks, with no details or sourcing.",
    "link": "https://scottaaronson.blog/?p=10506#comment-2047146",
    "t": 1797733230.134259
-  },
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "Aaronson, replying to a commenter on a post about Kaiyi Zhang's (and GPT's) advance on elliptic curve discrete log, says ECDLP-256 can no longer be safely assumed hard for the foreseeable future, though its ultimate classical complexity is still unknown.",
-   "link": "https://scottaaronson.blog/?p=10496#comment-2047000",
-   "t": 1797554440.2426727
   }
  ],
  "markets": [
