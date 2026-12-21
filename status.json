@@ -1,5 +1,5 @@
 {
- "updated": 1797817502,
+ "updated": 1797817801,
  "levels": [
   "green",
   "watch",
@@ -437,20 +437,20 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 16.5,
-   "day": 3.0,
-   "week": 2.5,
-   "volume": 782418,
+   "yes": 18.5,
+   "day": 5.0,
+   "week": 4.5,
+   "volume": 786117,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 22.5,
+   "yes": 23.0,
    "day": 3.5,
-   "week": 5.0,
+   "week": 5.5,
    "volume": 371252,
    "closed": false,
    "disputed": true,
@@ -481,6 +481,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: UR3: repair frames for animated QR codes, for post-quantum PSBTs",
+   "url": "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797813822.0
+  },
   {
    "title": "Delving Bitcoin: Bitcoin quantum upgrade",
    "url": "https://delvingbitcoin.org/t/bitcoin-quantum-upgrade/3867",
@@ -592,14 +600,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797617690.0
-  },
-  {
-   "title": "bip-0360.mediawiki: bip360: clarify tree hashing and script validation (#2413)",
-   "url": "https://github.com/bitcoin/bips/commit/1520e170e6a3754924acaf6402bfb400a0f51c7b",
-   "status": "commit",
-   "kind": "BIP text change",
-   "what": "new",
-   "t": 1797608037.0
   }
  ],
  "official": [
