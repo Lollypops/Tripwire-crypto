@@ -1,5 +1,5 @@
 {
- "updated": 1797888001,
+ "updated": 1797888302,
  "levels": [
   "green",
   "watch",
@@ -223,6 +223,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter on Scott Aaronson's blog relays a claimed paper, attributed to Anthropic, giving a subexponential-time quantum algorithm for the supersingular endomorphism ring problem, which would hurt isogeny-based post-quantum schemes such as SQIsign. The link is to an unfamiliar domain and the claim is unverified.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047250",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint paper presents chord reduction and chord sieve, faster box-enumeration algorithms for lattice attacks, up to 29x faster than existing enumeration; this is an incremental algorithmic improvement, not a break of lattice schemes.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -249,16 +256,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2024/1769",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper gives a provable LWE dual attack with modulus switching and CRT secret recovery, but its updated experiments show no reduction in estimated attack cost, so there is no practical break of Kyber or Dilithium.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2025/859",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A commenter on Scott Aaronson's blog relays a claimed paper, attributed to Anthropic, giving a subexponential-time quantum algorithm for the supersingular endomorphism ring problem, which would hurt isogeny-based post-quantum schemes such as SQIsign. The link is to an unfamiliar domain and the claim is unverified.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047250"
+    },
     {
      "summary": "An eprint paper claims to extend a quasi-polynomial-time quantum attack on search Ring-LWE to subfields of smooth-degree cyclotomic fields, which would weaken some lattice-based schemes.",
      "level": "claimed",
@@ -268,11 +273,6 @@
      "summary": "Eprint paper claims cryptanalysis of VDOO, a niche Rainbow-like multivariate post-quantum signature scheme, showing all proposed parameters miss their claimed NIST security levels; it does not affect lattice schemes or standardized algorithms.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/2178"
-    },
-    {
-     "summary": "An ePrint paper claims decision-level distinguishing attacks on Known-Covariance Ring/Module-LWE at even moduli, a nonstandard LWE variant. It explicitly disclaims key recovery and any contradiction of standard search-hardness evidence.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3290"
     }
    ],
    "world": ""
