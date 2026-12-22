@@ -1,5 +1,5 @@
 {
- "updated": 1797940802,
+ "updated": 1797941101,
  "levels": [
   "green",
   "watch",
@@ -401,7 +401,7 @@
    "yes": 7.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 133511,
+   "volume": 133726,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -443,7 +443,7 @@
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 17.5,
-   "day": 0.0,
+   "day": 2.0,
    "week": 5.0,
    "volume": 935833,
    "closed": false,
@@ -454,7 +454,7 @@
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 25.5,
-   "day": -1.5,
+   "day": -0.5,
    "week": 9.0,
    "volume": 402773,
    "closed": false,
