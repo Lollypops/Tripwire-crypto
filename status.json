@@ -1,5 +1,5 @@
 {
- "updated": 1797957902,
+ "updated": 1797958202,
  "levels": [
   "green",
   "watch",
@@ -487,6 +487,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Freestone: opt-in Tripwire per leaf on top of Hashstone?",
+   "url": "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797954123.0
+  },
+  {
    "title": "Delving Bitcoin: Exact blockspace lower bounds for mainnet P2MR migration (block 961,000 census)",
    "url": "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951",
    "status": "discussion",
@@ -597,14 +605,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797728460.0
-  },
-  {
-   "title": "Delving Bitcoin: Hashstone: Hashcover + P-521",
-   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797707464.0
   }
  ],
  "official": [
