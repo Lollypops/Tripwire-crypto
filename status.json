@@ -1,5 +1,5 @@
 {
- "updated": 1797975902,
+ "updated": 1797976202,
  "levels": [
   "green",
   "watch",
@@ -498,6 +498,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Waycover: a stricter P2MR wallet default for the next few years",
+   "url": "https://delvingbitcoin.org/t/waycover-a-stricter-p2mr-wallet-default-for-the-next-few-years/3967",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797972174.0
+  },
+  {
    "title": "Delving Bitcoin: Bitcoin Quantum Parachute (BQP): a dormant emergency plan for the quantum transition",
    "url": "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958",
    "status": "discussion",
@@ -608,14 +616,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797787953.0
-  },
-  {
-   "title": "Delving Bitcoin: Goldilocks Proposal for Post Quantum",
-   "url": "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797729120.0
   }
  ],
  "official": [
