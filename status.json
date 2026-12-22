@@ -1,5 +1,5 @@
 {
- "updated": 1797967501,
+ "updated": 1797967801,
  "levels": [
   "green",
   "watch",
@@ -223,6 +223,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "A paper finds precision gaps in the provable-security analysis of HAETAE's hyperball sampler, proves at most 3 bits of security loss under four constraints, and reports fixes already adopted by the HAETAE team. It describes no practical break.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3515",
+     "opus_confidence": null
+    },
+    {
+     "summary": "An eprint generalizes Regev's quantum reduction to Learning With Orbits, identifying a source of hardness for post-quantum problems and giving a sub-exponential quantum sampler for a code-isometry setting, but it does not claim a break of any scheme.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3518",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog relays a claimed paper, attributed to Anthropic, giving a subexponential-time quantum algorithm for the supersingular endomorphism ring problem, which would hurt isogeny-based post-quantum schemes such as SQIsign. The link is to an unfamiliar domain and the claim is unverified.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -241,20 +255,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3208",
-     "opus_confidence": null
-    },
-    {
-     "summary": "Eprint paper claims cryptanalysis of VDOO, a niche Rainbow-like multivariate post-quantum signature scheme, showing all proposed parameters miss their claimed NIST security levels; it does not affect lattice schemes or standardized algorithms.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/2178",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper gives the first formal random-oracle-model security proof of Falcon via R\u00e9nyi divergence, concluding Falcon-512 only barely meets its 120-bit target and Falcon-1024 meets its claimed level; no break is reported.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2024/1769",
      "opus_confidence": null
     }
    ],
