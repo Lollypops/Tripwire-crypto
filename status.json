@@ -1,5 +1,5 @@
 {
- "updated": 1797905401,
+ "updated": 1797905701,
  "levels": [
   "green",
   "watch",
@@ -331,6 +331,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter dismisses a 'cryptocalypse' as overblown, sarcastically suggesting a switch from elliptic curve cryptography to RSA, without reporting any actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047262",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter on Scott Aaronson's blog links a self-published PDF audit of the three NIST 2024 post-quantum standards, with no specific break stated in the text.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -356,13 +363,6 @@
      "level": "none",
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047069",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A theory paper gives a faster unconditional classical algorithm (about p^{1/3}) for finding a non-scalar supersingular endomorphism, which is still exponential and is not presented as a break.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3298",
      "opus_confidence": null
     }
    ],
