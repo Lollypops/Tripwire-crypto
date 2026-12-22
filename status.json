@@ -1,5 +1,5 @@
 {
- "updated": 1797971701,
+ "updated": 1797972001,
  "levels": [
   "green",
   "watch",
@@ -62,6 +62,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims an unconditional cube-root discrete log algorithm in the pairing target group, which would weaken pairing-based curves such as BLS12-381, BN and BLS24, though the authors say memory requirements keep practical deployments protected.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3546",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter says a new Anthropic algorithm casts substantial uncertainty on isogeny-based (elliptic-curve) post-quantum cryptography, and mentions recent elliptic-curve developments, without giving details or confirming a break.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -88,16 +95,14 @@
      "source": "Scott Aaronson",
      "link": "https://scottaaronson.blog/?p=10506#comment-2047146",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on a thread about a reported elliptic curve discrete log advance argues about how to model the data and says they would revisit in four months, without claiming or verifying a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047129",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims an unconditional cube-root discrete log algorithm in the pairing target group, which would weaken pairing-based curves such as BLS12-381, BN and BLS24, though the authors say memory requirements keep practical deployments protected.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3546"
+    },
     {
      "summary": "A commenter says a new Anthropic algorithm casts substantial uncertainty on isogeny-based (elliptic-curve) post-quantum cryptography, and mentions recent elliptic-curve developments, without giving details or confirming a break.",
      "level": "rumour",
@@ -107,11 +112,6 @@
      "summary": "A commenter, who says they are no expert, cites a paper claiming subexponential-time ECDLP without galactic constants as evidence of continued progress. They also speculate about AI and NSA knowledge.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047195"
-    },
-    {
-     "summary": "A comment on a thread about a reported (GPT-assisted) advance on elliptic curve discrete log, but it only tweaks wording about which OpenAI model is meant and gives no details or claim of a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047198"
     }
    ],
    "world": "Minicrypt"
@@ -453,10 +453,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 16.5,
-   "day": 0.0,
-   "week": 4.0,
-   "volume": 976917,
+   "yes": 18.0,
+   "day": 1.5,
+   "week": 5.5,
+   "volume": 987119,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
