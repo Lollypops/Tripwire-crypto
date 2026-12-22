@@ -1,5 +1,5 @@
 {
- "updated": 1797941101,
+ "updated": 1797941402,
  "levels": [
   "green",
   "watch",
@@ -475,10 +475,10 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 53.0,
-   "day": -2.5,
-   "week": 13.5,
-   "volume": 109066,
+   "yes": 51.0,
+   "day": -4.5,
+   "week": 11.5,
+   "volume": 109083,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
