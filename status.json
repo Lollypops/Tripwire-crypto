@@ -1,5 +1,5 @@
 {
- "updated": 1797899402,
+ "updated": 1797899702,
  "levels": [
   "green",
   "watch",
@@ -421,7 +421,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 54.5,
-   "day": 0.5,
+   "day": 1.0,
    "week": -1.0,
    "volume": 294117,
    "closed": false,
@@ -442,9 +442,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 19.5,
-   "day": 3.0,
-   "week": 6.0,
+   "yes": 19.0,
+   "day": 2.5,
+   "week": 5.5,
    "volume": 922792,
    "closed": false,
    "disputed": false,
@@ -454,7 +454,7 @@
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 24.5,
-   "day": 3.0,
+   "day": 1.5,
    "week": 7.0,
    "volume": 397982,
    "closed": false,
