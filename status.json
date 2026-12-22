@@ -1,5 +1,5 @@
 {
- "updated": 1797955501,
+ "updated": 1797955802,
  "levels": [
   "green",
   "watch",
@@ -420,10 +420,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 72.0,
-   "day": 17.5,
-   "week": 18.5,
-   "volume": 330456,
+   "yes": 71.5,
+   "day": 17.0,
+   "week": 18.0,
+   "volume": 330478,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -443,7 +443,7 @@
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 17.5,
-   "day": 0.0,
+   "day": 1.0,
    "week": 5.0,
    "volume": 967665,
    "closed": false,
@@ -486,6 +486,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Exact blockspace lower bounds for mainnet P2MR migration (block 961,000 census)",
+   "url": "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797951699.0
+  },
   {
    "title": "Delving Bitcoin: Washstone: secp160k1/192k1 canary wallets for pre-quantum alignment",
    "url": "https://delvingbitcoin.org/t/washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment/3942",
@@ -597,14 +605,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797707464.0
-  },
-  {
-   "title": "Delving Bitcoin: New Pos-Quantum Future",
-   "url": "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797688387.0
   }
  ],
  "official": [
