@@ -1,5 +1,5 @@
 {
- "updated": 1797919201,
+ "updated": 1797919502,
  "levels": [
   "green",
   "watch",
@@ -422,7 +422,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 54.5,
    "day": 1.0,
-   "week": -1.0,
+   "week": 0.0,
    "volume": 294294,
    "closed": false,
    "disputed": false,
@@ -454,7 +454,7 @@
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 26.5,
-   "day": 1.0,
+   "day": 0.0,
    "week": 9.0,
    "volume": 401933,
    "closed": false,
@@ -486,6 +486,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Hybrid Post-Quantum BOLT 8",
+   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797915385.0
+  },
   {
    "title": "Delving Bitcoin: Q-Day: a simulator for teaching post-quantum signatures and Bitcoin migration trade-offs",
    "url": "https://delvingbitcoin.org/t/q-day-a-simulator-for-teaching-post-quantum-signatures-and-bitcoin-migration-trade-offs/3885",
@@ -597,14 +605,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797688387.0
-  },
-  {
-   "title": "Delving Bitcoin: SHRINCS/SLH-DSA: How to 'Splain your RandGen",
-   "url": "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797622817.0
   }
  ],
  "official": [
