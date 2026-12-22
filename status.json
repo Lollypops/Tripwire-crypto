@@ -1,5 +1,5 @@
 {
- "updated": 1797943801,
+ "updated": 1797944101,
  "levels": [
   "green",
   "watch",
@@ -487,6 +487,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Washstone: secp160k1/192k1 canary wallets for pre-quantum alignment",
+   "url": "https://delvingbitcoin.org/t/washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment/3942",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1797940042.0
+  },
+  {
    "title": "Delving Bitcoin: Hybrid Post-Quantum BOLT 8",
    "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921",
    "status": "discussion",
@@ -593,14 +601,6 @@
   {
    "title": "Delving Bitcoin: New Pos-Quantum Future",
    "url": "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797688387.0
-  },
-  {
-   "title": "Delving Bitcoin: New Quantum Future",
-   "url": "https://delvingbitcoin.org/t/new-quantum-future/3827",
    "status": "discussion",
    "kind": "discussion",
    "what": "new",
