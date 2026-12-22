@@ -1,5 +1,5 @@
 {
- "updated": 1797965402,
+ "updated": 1797965701,
  "levels": [
   "green",
   "watch",
@@ -401,7 +401,7 @@
    "yes": 7.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 135341,
+   "volume": 135360,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -420,9 +420,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 64.5,
-   "day": 10.0,
-   "week": 11.0,
+   "yes": 64.0,
+   "day": 9.5,
+   "week": 10.5,
    "volume": 350417,
    "closed": false,
    "disputed": false,
@@ -431,7 +431,7 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 9.7,
+   "yes": 9.6,
    "day": 0.0,
    "week": 2.4,
    "volume": 123164,
@@ -456,7 +456,7 @@
    "yes": 26.5,
    "day": 1.0,
    "week": 9.0,
-   "volume": 403050,
+   "volume": 403130,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
