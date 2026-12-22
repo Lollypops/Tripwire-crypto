@@ -1,5 +1,5 @@
 {
- "updated": 1797900302,
+ "updated": 1797900601,
  "levels": [
   "green",
   "watch",
@@ -412,7 +412,7 @@
    "yes": 13.5,
    "day": 1.0,
    "week": 3.0,
-   "volume": 120360,
+   "volume": 120366,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -453,10 +453,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 24.5,
-   "day": 1.5,
-   "week": 7.0,
-   "volume": 397982,
+   "yes": 25.5,
+   "day": 2.5,
+   "week": 8.0,
+   "volume": 398062,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
