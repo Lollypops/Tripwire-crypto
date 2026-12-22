@@ -1,5 +1,5 @@
 {
- "updated": 1797959101,
+ "updated": 1797959401,
  "levels": [
   "green",
   "watch",
@@ -420,9 +420,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 71.0,
-   "day": 16.5,
-   "week": 17.5,
+   "yes": 68.5,
+   "day": 14.0,
+   "week": 15.0,
    "volume": 344009,
    "closed": false,
    "disputed": false,
@@ -445,7 +445,7 @@
    "yes": 17.5,
    "day": 1.0,
    "week": 5.0,
-   "volume": 975658,
+   "volume": 975936,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
