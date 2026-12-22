@@ -1,5 +1,5 @@
 {
- "updated": 1797979502,
+ "updated": 1797979801,
  "levels": [
   "green",
   "watch",
@@ -342,6 +342,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper demonstrates practical flash and cache-collision timing side-channel attacks that recover AES keys from microcontrollers using about 750 traces, with countermeasures noted.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/2673",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter dismisses a 'cryptocalypse' as overblown, sarcastically suggesting a switch from elliptic curve cryptography to RSA, without reporting any actual break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -368,16 +375,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047071",
      "opus_confidence": null
-    },
-    {
-     "summary": "Aaronson dismisses an unnamed paper discussed in a thread about an elliptic curve discrete log advance, saying it fails his crackpot filter, and does not treat it as a credible break.",
-     "level": "none",
-     "source": "Scott Aaronson",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047069",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper demonstrates practical flash and cache-collision timing side-channel attacks that recover AES keys from microcontrollers using about 750 traces, with countermeasures noted.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/2673"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog links a self-published PDF audit of the three NIST 2024 post-quantum standards, with no specific break stated in the text.",
      "level": "rumour",
@@ -387,11 +392,6 @@
      "summary": "A commenter on a thread about an ECDLP advance warns in general terms that cryptography being broken too soon could undermine AI's promised economic gains. They give no specifics about a break.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047071"
-    },
-    {
-     "summary": "A commenter on a thread about a claimed elliptic curve discrete log advance says government attempts to suppress cryptography research are ill-advised and that the answer is building more secure schemes. They report no break themselves.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046920"
     }
    ],
    "world": ""
@@ -431,10 +431,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 71.5,
-   "day": 17.0,
-   "week": 18.0,
-   "volume": 363941,
+   "yes": 75.0,
+   "day": 20.5,
+   "week": 21.5,
+   "volume": 365632,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -453,9 +453,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 18.5,
-   "day": -0.5,
-   "week": 6.0,
+   "yes": 18.0,
+   "day": -1.0,
+   "week": 5.5,
    "volume": 995319,
    "closed": false,
    "disputed": false,
@@ -486,10 +486,10 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 51.5,
+   "yes": 52.0,
    "day": -4.0,
-   "week": 12.0,
-   "volume": 109083,
+   "week": 12.5,
+   "volume": 109133,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
