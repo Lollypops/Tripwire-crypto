@@ -1,5 +1,5 @@
 {
- "updated": 1797960001,
+ "updated": 1797960301,
  "levels": [
   "green",
   "watch",
@@ -420,14 +420,14 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
-   "yes": 66.0,
-   "day": 11.5,
-   "week": 12.5,
-   "volume": 344609,
+   "yes": 59.5,
+   "day": 5.0,
+   "week": 6.0,
+   "volume": 346670,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-   "flag": "red"
+   "flag": "amber"
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
