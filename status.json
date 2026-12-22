@@ -1,5 +1,5 @@
 {
- "updated": 1797968101,
+ "updated": 1797968401,
  "levels": [
   "green",
   "watch",
@@ -175,6 +175,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims a practical semi-free-start collision on 40-step reduced SHA-256, extending the previous 39-step record by one step; this is not a break of full SHA-256.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3538",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims practical collisions for step-reduced RIPEMD-160 (up to 51 of 80 steps), extending the prior 45-step result, but the full hash function is not broken.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -201,16 +208,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3312",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims a practical preimage attack on the 31-step reduced MD5 compression function at about 2^32 cost, and states it does not extend to 32 steps or affect full MD5.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3229",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims a practical semi-free-start collision on 40-step reduced SHA-256, extending the previous 39-step record by one step; this is not a break of full SHA-256.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3538"
+    },
     {
      "summary": "An ePrint paper claims practical collisions for step-reduced RIPEMD-160 (up to 51 of 80 steps), extending the prior 45-step result, but the full hash function is not broken.",
      "level": "claimed",
