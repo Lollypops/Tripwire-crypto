@@ -1,5 +1,5 @@
 {
- "updated": 1797999602,
+ "updated": 1797999902,
  "levels": [
   "green",
   "watch",
@@ -175,6 +175,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims improved algebraic collision, preimage and Gr\u00f6bner-basis attacks on reduced-round Poseidon2 variants (Goldilocks and KoalaBear/M31 instances), not on the full-round hash.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3510",
+     "opus_confidence": null
+    },
+    {
      "summary": "A theoretical eprint proves a 2^{2n/3} lower bound on preimage attacks against the XOR combiner of HAIFA hash functions in ideal models, narrowing the gap to the best known 2^{5n/6} attack; this is not a practical break.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -201,16 +208,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3005",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper presents improved reduced-round collision attacks on the Hirose double-block-length hash constructions Romulus-H and HCF-AES-256, which is routine cryptanalysis and not a break of full-round primitives.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3332",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims improved algebraic collision, preimage and Gr\u00f6bner-basis attacks on reduced-round Poseidon2 variants (Goldilocks and KoalaBear/M31 instances), not on the full-round hash.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3510"
+    },
     {
      "summary": "An ePrint paper claims a practical semi-free-start collision on 40-step reduced SHA-256, extending the previous 39-step record by one step; this is not a break of full SHA-256.",
      "level": "claimed",
@@ -220,11 +225,6 @@
      "summary": "An ePrint paper claims practical collisions for step-reduced RIPEMD-160 (up to 51 of 80 steps), extending the prior 45-step result, but the full hash function is not broken.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3360"
-    },
-    {
-     "summary": "An eprint paper presents improved collision attacks on step-reduced SHA-512 (36-39 steps) using a time-memory tradeoff, including a concrete 36-step collision; full SHA-512 is not threatened.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3005"
     }
    ],
    "world": ""
@@ -435,8 +435,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 9.0,
-   "day": 46.2,
-   "week": 47.2,
+   "day": 46.4,
+   "week": 47.4,
    "volume": 123213,
    "closed": false,
    "disputed": false,
@@ -470,7 +470,7 @@
    "yes": 14.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 348135,
+   "volume": 348162,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
