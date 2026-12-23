@@ -1,5 +1,5 @@
 {
- "updated": 1798038302,
+ "updated": 1798038601,
  "levels": [
   "green",
   "watch",
@@ -424,8 +424,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 100.0,
-   "day": 32.5,
-   "week": 49.5,
+   "day": 21.4,
+   "week": 50.9,
    "volume": 1078764,
    "closed": false,
    "disputed": false,
@@ -435,7 +435,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 13.2,
-   "day": 3.4,
+   "day": 3.5,
    "week": 4.5,
    "volume": 124163,
    "closed": false,
