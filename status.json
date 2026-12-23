@@ -1,5 +1,5 @@
 {
- "updated": 1798016702,
+ "updated": 1798017001,
  "levels": [
   "green",
   "watch",
@@ -434,21 +434,21 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 14.3,
-   "day": 4.7,
-   "week": 5.6,
+   "yes": 14.9,
+   "day": 5.2,
+   "week": 6.2,
    "volume": 123273,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 16.5,
-   "day": -1.0,
-   "week": 5.0,
-   "volume": 1007370,
+   "yes": 17.5,
+   "day": 0.0,
+   "week": 6.0,
+   "volume": 1007914,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
