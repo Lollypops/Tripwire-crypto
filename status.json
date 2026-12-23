@@ -1,5 +1,5 @@
 {
- "updated": 1798027501,
+ "updated": 1798027802,
  "levels": [
   "green",
   "watch",
@@ -415,7 +415,7 @@
    "yes": 13.5,
    "day": 0.0,
    "week": 3.0,
-   "volume": 120366,
+   "volume": 120596,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -459,7 +459,7 @@
    "yes": 26.5,
    "day": 1.0,
    "week": 9.0,
-   "volume": 410008,
+   "volume": 410010,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -479,8 +479,8 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
    "yes": 57.0,
-   "day": 5.0,
-   "week": 17.5,
+   "day": 5.5,
+   "week": 16.5,
    "volume": 111497,
    "closed": false,
    "disputed": false,
