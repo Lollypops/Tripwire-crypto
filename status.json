@@ -1,5 +1,5 @@
 {
- "updated": 1797993901,
+ "updated": 1797994202,
  "levels": [
   "green",
   "watch",
@@ -404,7 +404,7 @@
    "yes": 6.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 141312,
+   "volume": 141332,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -435,8 +435,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 9.0,
-   "day": 45.1,
-   "week": 46.4,
+   "day": 45.5,
+   "week": 46.7,
    "volume": 123213,
    "closed": false,
    "disputed": false,
