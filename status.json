@@ -1,5 +1,5 @@
 {
- "updated": 1797992402,
+ "updated": 1797992701,
  "levels": [
   "green",
   "watch",
@@ -58,7 +58,7 @@
    "world": ""
   },
   "ECC": {
-   "level": "watch",
+   "level": "green",
    "note": "",
    "latest": [
     {
@@ -114,7 +114,7 @@
      "link": "https://scottaaronson.blog/?p=10496#comment-2047195"
     }
    ],
-   "world": "Minicrypt"
+   "world": ""
   },
   "secp256k1": {
    "level": "green",
@@ -175,6 +175,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A theoretical eprint proves a 2^{2n/3} lower bound on preimage attacks against the XOR combiner of HAIFA hash functions in ideal models, narrowing the gap to the best known 2^{5n/6} attack; this is not a practical break.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3553",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims a practical semi-free-start collision on 40-step reduced SHA-256, extending the previous 39-step record by one step; this is not a break of full SHA-256.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -200,13 +207,6 @@
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3332",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper claims the first practical collision attack on 45-step reduced-round RIPEMD-160, extending the previous result by three steps; this is a reduced-round result, not a break of the full hash.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3312",
      "opus_confidence": null
     }
    ],
@@ -397,15 +397,7 @@
    "world": ""
   }
  },
- "watch": [
-  {
-   "expert": "Scott Aaronson",
-   "card": "ECC",
-   "summary": "A commenter arguing a P=NP proof couldn't stay secret mentions in passing that a recent improvement on elliptic curve discrete log algorithms leaked within weeks, with no details or sourcing.",
-   "link": "https://scottaaronson.blog/?p=10506#comment-2047146",
-   "t": 1797733230.134259
-  }
- ],
+ "watch": [],
  "markets": [
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
