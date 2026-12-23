@@ -1,5 +1,5 @@
 {
- "updated": 1798047901,
+ "updated": 1798048202,
  "levels": [
   "green",
   "watch",
@@ -234,6 +234,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper presents Split-Sieve attacks that lower classical Core-SVP security estimates for ML-DSA-65 and ML-DSA-87 by several bits relative to the Dilithium randomized-basis benchmark, though the estimates remain well above practical attack levels.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3399",
+     "opus_confidence": null
+    },
+    {
      "summary": "A paper finds precision gaps in the provable-security analysis of HAETAE's hyperball sampler, proves at most 3 bits of security loss under four constraints, and reports fixes already adopted by the HAETAE team. It describes no practical break.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -260,16 +267,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3087",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper claims to extend a quasi-polynomial-time quantum attack on search Ring-LWE to subfields of smooth-degree cyclotomic fields, which would weaken some lattice-based schemes.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3208",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An eprint paper presents Split-Sieve attacks that lower classical Core-SVP security estimates for ML-DSA-65 and ML-DSA-87 by several bits relative to the Dilithium randomized-basis benchmark, though the estimates remain well above practical attack levels.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3399"
+    },
     {
      "summary": "A commenter on Scott Aaronson's blog relays a claimed paper, attributed to Anthropic, giving a subexponential-time quantum algorithm for the supersingular endomorphism ring problem, which would hurt isogeny-based post-quantum schemes such as SQIsign. The link is to an unfamiliar domain and the claim is unverified.",
      "level": "claimed",
@@ -279,11 +284,6 @@
      "summary": "An eprint paper claims to extend a quasi-polynomial-time quantum attack on search Ring-LWE to subfields of smooth-degree cyclotomic fields, which would weaken some lattice-based schemes.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3208"
-    },
-    {
-     "summary": "Eprint paper claims cryptanalysis of VDOO, a niche Rainbow-like multivariate post-quantum signature scheme, showing all proposed parameters miss their claimed NIST security levels; it does not affect lattice schemes or standardized algorithms.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/2178"
     }
    ],
    "world": ""
@@ -434,10 +434,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 13.0,
-   "day": 3.3,
-   "week": 4.3,
-   "volume": 124163,
+   "yes": 13.6,
+   "day": 3.9,
+   "week": 4.9,
+   "volume": 124200,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
