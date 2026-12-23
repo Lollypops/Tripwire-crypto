@@ -1,5 +1,5 @@
 {
- "updated": 1797985802,
+ "updated": 1797986102,
  "levels": [
   "green",
   "watch",
@@ -443,8 +443,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 9.0,
-   "day": 42.6,
-   "week": 43.8,
+   "day": 42.7,
+   "week": 43.9,
    "volume": 123213,
    "closed": false,
    "disputed": false,
@@ -454,7 +454,7 @@
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 18.5,
-   "day": -1.0,
+   "day": -0.5,
    "week": 7.0,
    "volume": 998319,
    "closed": false,
@@ -465,7 +465,7 @@
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 27.5,
-   "day": 3.0,
+   "day": 2.0,
    "week": 9.0,
    "volume": 408694,
    "closed": false,
