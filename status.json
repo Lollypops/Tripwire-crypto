@@ -1,5 +1,5 @@
 {
- "updated": 1798054501,
+ "updated": 1798054801,
  "levels": [
   "green",
   "watch",
@@ -424,7 +424,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 100.0,
-   "day": 35.9,
+   "day": 31.9,
    "week": 54.9,
    "volume": 1089273,
    "closed": false,
@@ -434,9 +434,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 13.2,
-   "day": 3.6,
-   "week": 4.5,
+   "yes": 13.4,
+   "day": 3.8,
+   "week": 4.7,
    "volume": 124200,
    "closed": false,
    "disputed": false,
@@ -446,7 +446,7 @@
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 19.0,
-   "day": 1.5,
+   "day": 2.5,
    "week": 6.5,
    "volume": 1039091,
    "closed": false,
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 57.5,
-   "day": 6.0,
-   "week": 17.0,
+   "yes": 58.0,
+   "day": 6.5,
+   "week": 17.5,
    "volume": 114270,
    "closed": false,
    "disputed": false,
