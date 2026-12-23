@@ -1,5 +1,5 @@
 {
- "updated": 1798009502,
+ "updated": 1798009802,
  "levels": [
   "green",
   "watch",
@@ -435,8 +435,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 20.4,
-   "day": 21.9,
-   "week": 22.9,
+   "day": 21.2,
+   "week": 22.2,
    "volume": 123253,
    "closed": false,
    "disputed": false,
@@ -459,7 +459,7 @@
    "yes": 26.5,
    "day": 0.0,
    "week": 9.0,
-   "volume": 409145,
+   "volume": 409216,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
