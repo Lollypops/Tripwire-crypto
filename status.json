@@ -1,5 +1,5 @@
 {
- "updated": 1798036202,
+ "updated": 1798036501,
  "levels": [
   "green",
   "watch",
@@ -424,7 +424,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an elliptic-curve weakness, by end of March 2027",
    "yes": 100.0,
-   "day": 45.5,
+   "day": 32.5,
    "week": 49.5,
    "volume": 1076694,
    "closed": false,
@@ -434,10 +434,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 13.2,
+   "yes": 13.3,
    "day": 3.5,
-   "week": 4.5,
-   "volume": 124146,
+   "week": 4.6,
+   "volume": 124163,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -448,7 +448,7 @@
    "yes": 18.5,
    "day": 1.0,
    "week": 6.0,
-   "volume": 1008991,
+   "volume": 1009002,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -456,10 +456,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 26.5,
-   "day": 0.0,
+   "yes": 27.0,
+   "day": 0.5,
    "week": 9.0,
-   "volume": 412187,
+   "volume": 412194,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
