@@ -1,5 +1,5 @@
 {
- "updated": 1798049701,
+ "updated": 1798050002,
  "levels": [
   "green",
   "watch",
@@ -478,9 +478,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 60.0,
-   "day": 8.5,
-   "week": 19.5,
+   "yes": 59.5,
+   "day": 8.0,
+   "week": 19.0,
    "volume": 113614,
    "closed": false,
    "disputed": false,
