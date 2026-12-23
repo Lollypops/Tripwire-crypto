@@ -1,5 +1,5 @@
 {
- "updated": 1798066202,
+ "updated": 1798066502,
  "levels": [
   "green",
   "watch",
@@ -161,11 +161,6 @@
      "summary": "A commenter on Aaronson's blog, replying to a post about a claimed elliptic curve discrete log advance, argues that a secp256k1 weakness would be survivable because hashed Bitcoin addresses hide the public key until the first spend.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047018"
-    },
-    {
-     "summary": "A commenter on Aaronson's blog discussing a claimed ECDLP advance says Bitcoin's margin is thin, but cites a note concluding the approach will never beat Pollard's rho on 256-bit curves.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2046911"
     }
    ],
    "world": ""
@@ -434,9 +429,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 13.6,
-   "day": 4.0,
-   "week": 4.9,
+   "yes": 13.4,
+   "day": 3.8,
+   "week": 4.7,
    "volume": 124320,
    "closed": false,
    "disputed": false,
@@ -470,7 +465,7 @@
    "yes": 14.5,
    "day": 0.0,
    "week": 0.0,
-   "volume": 348162,
+   "volume": 348169,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
