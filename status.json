@@ -1,5 +1,5 @@
 {
- "updated": 1798017001,
+ "updated": 1798017302,
  "levels": [
   "green",
   "watch",
@@ -434,9 +434,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 14.9,
-   "day": 5.2,
-   "week": 6.2,
+   "yes": 15.6,
+   "day": 5.9,
+   "week": 6.9,
    "volume": 123273,
    "closed": false,
    "disputed": false,
