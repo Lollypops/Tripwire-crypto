@@ -1,5 +1,5 @@
 {
- "updated": 1798042801,
+ "updated": 1798043102,
  "levels": [
   "green",
   "watch",
@@ -490,6 +490,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: JPEG-resistance bounds for PQ witness data: ML-DSA-65, SLH-DSA-128f and SHRINCS, with a consensus-verifiable ML-DSA public-key check",
+   "url": "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798039091.0
+  },
+  {
    "title": "Delving Bitcoin: How much of the UTXO set could pay for its own SHRINCS spend?",
    "url": "https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977",
    "status": "discussion",
@@ -600,14 +608,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797796085.0
-  },
-  {
-   "title": "Delving Bitcoin: Private proofs of P2MR spending rules before the first deposit",
-   "url": "https://delvingbitcoin.org/t/private-proofs-of-p2mr-spending-rules-before-the-first-deposit/3861",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797795091.0
   }
  ],
  "official": [
