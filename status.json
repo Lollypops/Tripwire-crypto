@@ -1,5 +1,5 @@
 {
- "updated": 1798036801,
+ "updated": 1798037101,
  "levels": [
   "green",
   "watch",
@@ -175,6 +175,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims the first practical semi-free-start collisions on reduced-round SHA-256 (40 and 43 of 64 steps), which is a cryptanalytic advance on a step-reduced variant and not a full break.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3415",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims improved algebraic collision, preimage and Gr\u00f6bner-basis attacks on reduced-round Poseidon2 variants (Goldilocks and KoalaBear/M31 instances), not on the full-round hash.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -201,16 +208,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3360",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper presents improved collision attacks on step-reduced SHA-512 (36-39 steps) using a time-memory tradeoff, including a concrete 36-step collision; full SHA-512 is not threatened.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3005",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims the first practical semi-free-start collisions on reduced-round SHA-256 (40 and 43 of 64 steps), which is a cryptanalytic advance on a step-reduced variant and not a full break.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3415"
+    },
     {
      "summary": "An ePrint paper claims improved algebraic collision, preimage and Gr\u00f6bner-basis attacks on reduced-round Poseidon2 variants (Goldilocks and KoalaBear/M31 instances), not on the full-round hash.",
      "level": "claimed",
@@ -220,11 +225,6 @@
      "summary": "An ePrint paper claims a practical semi-free-start collision on 40-step reduced SHA-256, extending the previous 39-step record by one step; this is not a break of full SHA-256.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3538"
-    },
-    {
-     "summary": "An ePrint paper claims practical collisions for step-reduced RIPEMD-160 (up to 51 of 80 steps), extending the prior 45-step result, but the full hash function is not broken.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3360"
     }
    ],
    "world": ""
