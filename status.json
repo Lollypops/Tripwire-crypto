@@ -1,5 +1,5 @@
 {
- "updated": 1798011601,
+ "updated": 1798011901,
  "levels": [
   "green",
   "watch",
@@ -426,7 +426,7 @@
    "yes": 100.0,
    "day": 45.5,
    "week": 47.4,
-   "volume": 413883,
+   "volume": 414983,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
@@ -434,10 +434,10 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 30.0,
-   "day": 20.3,
-   "week": 21.3,
-   "volume": 123253,
+   "yes": 28.4,
+   "day": 18.8,
+   "week": 19.7,
+   "volume": 123273,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
