@@ -1,5 +1,5 @@
 {
- "updated": 1798111801,
+ "updated": 1798112102,
  "levels": [
   "green",
   "watch",
@@ -410,7 +410,7 @@
    "yes": 13.5,
    "day": 0.0,
    "week": 2.0,
-   "volume": 120631,
+   "volume": 120632,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -429,9 +429,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 19.1,
-   "day": 3.7,
-   "week": 10.4,
+   "yes": 19.4,
+   "day": 1.4,
+   "week": 10.6,
    "volume": 124484,
    "closed": false,
    "disputed": false,
@@ -440,9 +440,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 16.5,
-   "day": -2.0,
-   "week": 3.0,
+   "yes": 17.0,
+   "day": -1.5,
+   "week": 3.5,
    "volume": 1058943,
    "closed": false,
    "disputed": false,
