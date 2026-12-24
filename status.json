@@ -1,5 +1,5 @@
 {
- "updated": 1798135202,
+ "updated": 1798135502,
  "levels": [
   "green",
   "watch",
@@ -409,7 +409,7 @@
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
    "yes": 13.5,
    "day": 0.0,
-   "week": 2.0,
+   "week": 4.0,
    "volume": 120632,
    "closed": false,
    "disputed": false,
@@ -441,8 +441,8 @@
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 17.5,
-   "day": -1.0,
-   "week": 5.0,
+   "day": -2.0,
+   "week": 4.5,
    "volume": 1069332,
    "closed": false,
    "disputed": false,
