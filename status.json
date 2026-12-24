@@ -1,5 +1,5 @@
 {
- "updated": 1798145102,
+ "updated": 1798145402,
  "levels": [
   "green",
   "watch",
@@ -430,8 +430,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 11.2,
-   "day": -1.8,
-   "week": 2.6,
+   "day": -1.9,
+   "week": 2.5,
    "volume": 125282,
    "closed": false,
    "disputed": false,
@@ -440,10 +440,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 17.5,
-   "day": -2.0,
-   "week": 4.5,
-   "volume": 1069615,
+   "yes": 16.5,
+   "day": -3.0,
+   "week": 3.5,
+   "volume": 1080643,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -454,7 +454,7 @@
    "yes": 25.5,
    "day": -1.0,
    "week": 8.0,
-   "volume": 421641,
+   "volume": 422356,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -473,14 +473,14 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 61.0,
-   "day": 2.0,
-   "week": 21.5,
-   "volume": 117306,
+   "yes": 65.0,
+   "day": 6.0,
+   "week": 25.5,
+   "volume": 119497,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
-   "flag": "green"
+   "flag": "amber"
   }
  ],
  "btcpq": [
