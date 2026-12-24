@@ -1,5 +1,5 @@
 {
- "updated": 1798098302,
+ "updated": 1798098601,
  "levels": [
   "green",
   "watch",
@@ -288,6 +288,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter shares a 2019 paper suggesting P=NP would imply statements resembling large cardinal consistency results, so it may be hard to prove in ZFC; this is general commentary, not a break claim.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047392",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter relays a secondhand claim that RH and a P vs NP-related result are being withheld over cryptography concerns, and speculates about a P=NP proof and NSA knowledge, with no evidence given.",
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -313,13 +320,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10405#comment-2045503",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on a post titled 'HOLY SHIT...' asks Scott Aaronson how likely P = NP now is, which hints at a surprising result but gives no claim, evidence or details.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10379#comment-2045382",
      "opus_confidence": null
     }
    ],
