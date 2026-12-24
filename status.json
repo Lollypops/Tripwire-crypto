@@ -1,5 +1,5 @@
 {
- "updated": 1798114202,
+ "updated": 1798114501,
  "levels": [
   "green",
   "watch",
@@ -337,6 +337,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Schneier relays a critical review of Anthropic's 222 AI-assisted cryptography papers, which finds mostly impractical or flawed results and no real break of any tracked assumption.",
+     "level": "none",
+     "source": "Bruce Schneier",
+     "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper demonstrates practical flash and cache-collision timing side-channel attacks that recover AES keys from microcontrollers using about 750 traces, with countermeasures noted.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -362,13 +369,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047135",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on a thread about an ECDLP advance warns in general terms that cryptography being broken too soon could undermine AI's promised economic gains. They give no specifics about a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047071",
      "opus_confidence": null
     }
    ],
@@ -430,8 +430,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 19.1,
-   "day": 1.6,
-   "week": 10.4,
+   "day": 1.5,
+   "week": 10.3,
    "volume": 124484,
    "closed": false,
    "disputed": false,
