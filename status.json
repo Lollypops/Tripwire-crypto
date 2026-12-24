@@ -1,5 +1,5 @@
 {
- "updated": 1798105202,
+ "updated": 1798105501,
  "levels": [
   "green",
   "watch",
@@ -440,10 +440,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 17.5,
-   "day": -1.0,
-   "week": 4.0,
-   "volume": 1049403,
+   "yes": 17.0,
+   "day": -1.5,
+   "week": 3.5,
+   "volume": 1058941,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -451,10 +451,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 26.5,
-   "day": 0.0,
-   "week": 9.0,
-   "volume": 415829,
+   "yes": 26.0,
+   "day": -0.5,
+   "week": 8.5,
+   "volume": 416161,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
