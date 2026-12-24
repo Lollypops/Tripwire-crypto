@@ -1,5 +1,5 @@
 {
- "updated": 1798110902,
+ "updated": 1798111202,
  "levels": [
   "green",
   "watch",
@@ -170,6 +170,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A theoretical eprint proves lower bounds on the one-wayness of the SHA-3 sponge against quantum-advice adversaries, showing advice does not beat Grover/BHT-style search, so it reports no break or weakening.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3559",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims the first practical semi-free-start collisions on reduced-round SHA-256 (40 and 43 of 64 steps), which is a cryptanalytic advance on a step-reduced variant and not a full break.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -195,13 +202,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3538",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims practical collisions for step-reduced RIPEMD-160 (up to 51 of 80 steps), extending the prior 45-step result, but the full hash function is not broken.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3360",
      "opus_confidence": null
     }
    ],
@@ -429,8 +429,8 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 19.3,
-   "day": 3.9,
+   "yes": 19.2,
+   "day": 3.8,
    "week": 10.5,
    "volume": 124484,
    "closed": false,
