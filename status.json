@@ -1,5 +1,5 @@
 {
- "updated": 1798126501,
+ "updated": 1798126802,
  "levels": [
   "green",
   "watch",
@@ -62,6 +62,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A pingback comment on Scott Aaronson's blog summarizes Kaiyi Zhang's claimed new elliptic-curve discrete-log method, with a loose estimate of about 2^151 operations for a 256-bit curve, which is still infeasible but below the generic ~2^128 bound.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047399",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter reports an independently derived, ChatGPT-assisted classical L[1/2] subexponential ECDLP algorithm similar to Zhang's, and cautions it is galactic at 256-1024 bits with no practical threat.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -88,16 +95,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047195",
      "opus_confidence": null
-    },
-    {
-     "summary": "A comment on a thread about a reported (GPT-assisted) advance on elliptic curve discrete log, but it only tweaks wording about which OpenAI model is meant and gives no details or claim of a break.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047198",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A pingback comment on Scott Aaronson's blog summarizes Kaiyi Zhang's claimed new elliptic-curve discrete-log method, with a loose estimate of about 2^151 operations for a 256-bit curve, which is still infeasible but below the generic ~2^128 bound.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10496#comment-2047399"
+    },
     {
      "summary": "A commenter reports an independently derived, ChatGPT-assisted classical L[1/2] subexponential ECDLP algorithm similar to Zhang's, and cautions it is galactic at 256-1024 bits with no practical threat.",
      "level": "claimed",
@@ -107,11 +112,6 @@
      "summary": "An ePrint paper claims an unconditional cube-root discrete log algorithm in the pairing target group, which would weaken pairing-based curves such as BLS12-381, BN and BLS24, though the authors say memory requirements keep practical deployments protected.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3546"
-    },
-    {
-     "summary": "A commenter says a new Anthropic algorithm casts substantial uncertainty on isogeny-based (elliptic-curve) post-quantum cryptography, and mentions recent elliptic-curve developments, without giving details or confirming a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10506#comment-2047268"
     }
    ],
    "world": ""
@@ -229,6 +229,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A feed snippet refers to a quantum algorithm attacking lattices, with its two steps described by a Cornell cryptographer, but the title says it does not break ML-KEM.",
+     "level": "claimed",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2047406",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper presents a practical randomized Nearest-Colattice CVP algorithm and cost estimator for forgery attacks on lattice signatures such as Dilithium, finding that batch forgery raises cost only slightly. It is routine cryptanalysis tooling and reports no break.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -255,16 +262,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3518",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog relays a claimed paper, attributed to Anthropic, giving a subexponential-time quantum algorithm for the supersingular endomorphism ring problem, which would hurt isogeny-based post-quantum schemes such as SQIsign. The link is to an unfamiliar domain and the claim is unverified.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10506#comment-2047250",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A feed snippet refers to a quantum algorithm attacking lattices, with its two steps described by a Cornell cryptographer, but the title says it does not break ML-KEM.",
+     "level": "claimed",
+     "link": "https://scottaaronson.blog/?p=10405#comment-2047406"
+    },
     {
      "summary": "An eprint paper presents Split-Sieve attacks that lower classical Core-SVP security estimates for ML-DSA-65 and ML-DSA-87 by several bits relative to the Dilithium randomized-basis benchmark, though the estimates remain well above practical attack levels.",
      "level": "claimed",
@@ -274,11 +279,6 @@
      "summary": "A commenter on Scott Aaronson's blog relays a claimed paper, attributed to Anthropic, giving a subexponential-time quantum algorithm for the supersingular endomorphism ring problem, which would hurt isogeny-based post-quantum schemes such as SQIsign. The link is to an unfamiliar domain and the claim is unverified.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10506#comment-2047250"
-    },
-    {
-     "summary": "An eprint paper claims to extend a quasi-polynomial-time quantum attack on search Ring-LWE to subfields of smooth-degree cyclotomic fields, which would weaken some lattice-based schemes.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3208"
     }
    ],
    "world": ""
@@ -429,9 +429,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 11.5,
-   "day": -1.8,
-   "week": 2.8,
+   "yes": 11.6,
+   "day": -1.7,
+   "week": 2.9,
    "volume": 125282,
    "closed": false,
    "disputed": false,
