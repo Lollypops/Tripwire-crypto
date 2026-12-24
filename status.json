@@ -1,5 +1,5 @@
 {
- "updated": 1798088701,
+ "updated": 1798089001,
  "levels": [
   "green",
   "watch",
@@ -430,7 +430,7 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 21.9,
-   "day": -35.9,
+   "day": -23.6,
    "week": 13.2,
    "volume": 124479,
    "closed": false,
@@ -476,7 +476,7 @@
    "yes": 61.5,
    "day": 6.5,
    "week": 21.0,
-   "volume": 116928,
+   "volume": 116933,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
