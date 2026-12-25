@@ -1,5 +1,5 @@
 {
- "updated": 1798191901,
+ "updated": 1798192201,
  "levels": [
   "green",
   "watch",
@@ -229,6 +229,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper builds CKKS-style FHE over non-cyclotomic root-subset fields to avoid previously published quantum attacks that exploit field towers in certain RLWE instances. It is a design response, not a new break.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3369",
+     "opus_confidence": null
+    },
+    {
      "summary": "A feed snippet refers to a quantum algorithm attacking lattices, with its two steps described by a Cornell cryptographer, but the title says it does not break ML-KEM.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -255,16 +262,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3515",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint generalizes Regev's quantum reduction to Learning With Orbits, identifying a source of hardness for post-quantum problems and giving a sub-exponential quantum sampler for a code-isometry setting, but it does not claim a break of any scheme.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3518",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper builds CKKS-style FHE over non-cyclotomic root-subset fields to avoid previously published quantum attacks that exploit field towers in certain RLWE instances. It is a design response, not a new break.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3369"
+    },
     {
      "summary": "A feed snippet refers to a quantum algorithm attacking lattices, with its two steps described by a Cornell cryptographer, but the title says it does not break ML-KEM.",
      "level": "claimed",
@@ -274,11 +279,6 @@
      "summary": "An eprint paper presents Split-Sieve attacks that lower classical Core-SVP security estimates for ML-DSA-65 and ML-DSA-87 by several bits relative to the Dilithium randomized-basis benchmark, though the estimates remain well above practical attack levels.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3399"
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog relays a claimed paper, attributed to Anthropic, giving a subexponential-time quantum algorithm for the supersingular endomorphism ring problem, which would hurt isogeny-based post-quantum schemes such as SQIsign. The link is to an unfamiliar domain and the claim is unverified.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10506#comment-2047250"
     }
    ],
    "world": ""
