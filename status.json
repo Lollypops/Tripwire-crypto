@@ -1,5 +1,5 @@
 {
- "updated": 1798206002,
+ "updated": 1798206302,
  "levels": [
   "green",
   "watch",
@@ -164,6 +164,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A preliminary ePrint paper reports practical semi-free-start collisions on step-reduced SHA-256 (41-45 steps) and SHA-512 (41-44 steps), well short of the full 64 and 80 steps.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3586",
+     "opus_confidence": null
+    },
+    {
      "summary": "A theoretical eprint proves lower bounds on the one-wayness of the SHA-3 sponge against quantum-advice adversaries, showing advice does not beat Grover/BHT-style search, so it reports no break or weakening.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -190,16 +197,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3553",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims a practical semi-free-start collision on 40-step reduced SHA-256, extending the previous 39-step record by one step; this is not a break of full SHA-256.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3538",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A preliminary ePrint paper reports practical semi-free-start collisions on step-reduced SHA-256 (41-45 steps) and SHA-512 (41-44 steps), well short of the full 64 and 80 steps.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3586"
+    },
     {
      "summary": "An ePrint paper claims the first practical semi-free-start collisions on reduced-round SHA-256 (40 and 43 of 64 steps), which is a cryptanalytic advance on a step-reduced variant and not a full break.",
      "level": "claimed",
@@ -209,11 +214,6 @@
      "summary": "An ePrint paper claims improved algebraic collision, preimage and Gr\u00f6bner-basis attacks on reduced-round Poseidon2 variants (Goldilocks and KoalaBear/M31 instances), not on the full-round hash.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3510"
-    },
-    {
-     "summary": "An ePrint paper claims a practical semi-free-start collision on 40-step reduced SHA-256, extending the previous 39-step record by one step; this is not a break of full SHA-256.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3538"
     }
    ],
    "world": ""
@@ -423,9 +423,9 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 13.9,
-   "day": -5.1,
-   "week": 4.7,
+   "yes": 14.0,
+   "day": -5.0,
+   "week": 4.8,
    "volume": 126538,
    "closed": false,
    "disputed": false,
