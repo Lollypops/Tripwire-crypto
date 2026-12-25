@@ -1,5 +1,5 @@
 {
- "updated": 1798242601,
+ "updated": 1798242901,
  "levels": [
   "green",
   "watch",
@@ -376,11 +376,6 @@
      "summary": "A commenter on Scott Aaronson's blog links a self-published PDF audit of the three NIST 2024 post-quantum standards, with no specific break stated in the text.",
      "level": "rumour",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047133"
-    },
-    {
-     "summary": "A commenter on a thread about an ECDLP advance warns in general terms that cryptography being broken too soon could undermine AI's promised economic gains. They give no specifics about a break.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047071"
     }
    ],
    "world": ""
