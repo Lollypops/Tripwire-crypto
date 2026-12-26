@@ -1,5 +1,5 @@
 {
- "updated": 1798244401,
+ "updated": 1798244701,
  "levels": [
   "green",
   "watch",
@@ -331,6 +331,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims meet-in-the-middle preimage attacks on full-round AES-192/256 hashing modes (DM/MMO) and key-recovery attacks on reduced-round AES-192/256, all with only marginal gains over brute force and no practical threat.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3425",
+     "opus_confidence": null
+    },
+    {
      "summary": "Schneier relays a critical review of Anthropic's 222 AI-assisted cryptography papers, which finds mostly impractical or flawed results and no real break of any tracked assumption.",
      "level": "none",
      "source": "Bruce Schneier",
@@ -357,16 +364,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047133",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter asks in general terms whether efficient cryptography can stay viable against arbitrarily intelligent adversaries, without reporting or relaying any specific break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047135",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims meet-in-the-middle preimage attacks on full-round AES-192/256 hashing modes (DM/MMO) and key-recovery attacks on reduced-round AES-192/256, all with only marginal gains over brute force and no practical threat.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3425"
+    },
     {
      "summary": "An ePrint paper demonstrates practical flash and cache-collision timing side-channel attacks that recover AES keys from microcontrollers using about 750 traces, with countermeasures noted.",
      "level": "claimed",
