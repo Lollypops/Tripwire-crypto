@@ -1,5 +1,5 @@
 {
- "updated": 1798298401,
+ "updated": 1798298701,
  "levels": [
   "green",
   "watch",
@@ -12,6 +12,13 @@
    "level": "green",
    "note": "",
    "latest": [
+    {
+     "summary": "An eprint paper presents lattice-based attacks that factor the modulus of RSA variants (Gaussian integer and cubic Pell constructions) when the secret exponent is small or partial key information is known.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/1137",
+     "opus_confidence": null
+    },
     {
      "summary": "An ePrint paper proposes lattice-based partial key exposure attacks on a family of RSA-like cryptosystems (Galois-field generalizations of RSA), which could factor the modulus if certain conditions hold.",
      "level": "rumour",
@@ -39,16 +46,14 @@
      "source": "x:@rynorhn",
      "link": "https://x.com/rynorhn/status/2128949058609774710",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter speculates, from a secondhand claim that the Cloudflare CEO said RSA is 'currently' impacted, that AI has found a classical break of RSA (factoring in P, BPP=BQP or P=NP) that a nation state may be exploiting, but offers no evidence.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10430#comment-2045825",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An eprint paper presents lattice-based attacks that factor the modulus of RSA variants (Gaussian integer and cubic Pell constructions) when the secret exponent is small or partial key information is known.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/1137"
+    },
     {
      "summary": "An ePrint paper proposes lattice-based partial key exposure attacks on a family of RSA-like cryptosystems (Galois-field generalizations of RSA), which could factor the modulus if certain conditions hold.",
      "level": "rumour",
@@ -472,10 +477,10 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 61.0,
-   "day": -4.0,
-   "week": 4.5,
-   "volume": 126452,
+   "yes": 62.0,
+   "day": -3.0,
+   "week": 5.5,
+   "volume": 126889,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
