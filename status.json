@@ -1,5 +1,5 @@
 {
- "updated": 1798300802,
+ "updated": 1798301101,
  "levels": [
   "green",
   "watch",
@@ -292,6 +292,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates abstractly that if P = NP, the algorithm could not be galactic; this is general intuition with no claim of a break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047511",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter shares a 2019 paper suggesting P=NP would imply statements resembling large cardinal consistency results, so it may be hard to prove in ZFC; this is general commentary, not a break claim.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -317,13 +324,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045808",
-     "opus_confidence": null
-    },
-    {
-     "summary": "The author clarifies that his earlier 'HOLY SHIT' reaction was about progress on the matrix multiplication exponent and circuit lower bounds making a P\u2260NP proof look realistic, not about any break of RSA or other cryptography.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2045503",
      "opus_confidence": null
     }
    ],
@@ -477,9 +477,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 62.0,
-   "day": -3.0,
-   "week": 5.5,
+   "yes": 62.5,
+   "day": -2.5,
+   "week": 6.0,
    "volume": 126889,
    "closed": false,
    "disputed": false,
