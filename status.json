@@ -1,5 +1,5 @@
 {
- "updated": 1798326001,
+ "updated": 1798326302,
  "levels": [
   "green",
   "watch",
@@ -484,6 +484,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Case for VAULT in the Post-Quantum migration era",
+   "url": "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798322156.0
+  },
+  {
    "title": "Delving Bitcoin: JPEG-resistance bounds for PQ witness data: ML-DSA-65, SLH-DSA-128f and SHRINCS, with a consensus-verifiable ML-DSA public-key check",
    "url": "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992",
    "status": "discussion",
@@ -594,14 +602,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797796596.0
-  },
-  {
-   "title": "Delving Bitcoin: A cryptographic bill of materials (CBOM) for Bitcoin Core v32.1",
-   "url": "https://delvingbitcoin.org/t/a-cryptographic-bill-of-materials-cbom-for-bitcoin-core-v32-1/3862",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797796085.0
   }
  ],
  "official": [
