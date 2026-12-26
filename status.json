@@ -1,5 +1,5 @@
 {
- "updated": 1798287601,
+ "updated": 1798287902,
  "levels": [
   "green",
   "watch",
@@ -12,6 +12,13 @@
    "level": "green",
    "note": "",
    "latest": [
+    {
+     "summary": "An ePrint paper proposes lattice-based partial key exposure attacks on a family of RSA-like cryptosystems (Galois-field generalizations of RSA), which could factor the modulus if certain conditions hold.",
+     "level": "rumour",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2024/2065",
+     "opus_confidence": null
+    },
     {
      "summary": "An anonymous commenter asks, with a link to an unverified preprint, whether integer factorization is in PPAD under deterministic reductions. This is a complexity-classification question, not a claimed break of factoring-based cryptography.",
      "level": "none",
@@ -39,16 +46,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10430#comment-2045825",
      "opus_confidence": null
-    },
-    {
-     "summary": "Complexity theorist Ryan Williams says he doesn't know what is going on with apparent RSA-2048 break chatter and asks people to stop messaging him, so he neither endorses nor evaluates any claim.",
-     "level": "rumour",
-     "source": "Ryan Williams",
-     "link": "https://x.com/rrwilliams/status/2128572917168418863",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper proposes lattice-based partial key exposure attacks on a family of RSA-like cryptosystems (Galois-field generalizations of RSA), which could factor the modulus if certain conditions hold.",
+     "level": "rumour",
+     "link": "https://eprint.iacr.org/2024/2065"
+    },
     {
      "summary": "An ePrint paper reports experimental findings that LLL reduction can factor unbalanced integers and claims RSA complexity could be much lower than expected, with no concrete break shown.",
      "level": "claimed",
@@ -423,14 +428,14 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 9.0,
-   "day": -4.9,
-   "week": -0.2,
+   "yes": 8.9,
+   "day": -5.0,
+   "week": -0.4,
    "volume": 128337,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
