@@ -1,5 +1,5 @@
 {
- "updated": 1798359002,
+ "updated": 1798359301,
  "levels": [
   "green",
   "watch",
@@ -292,6 +292,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter speculates that P=NP might imply the consistency of a large cardinal axiom, so any constants would be astronomically large, and says P\u2260NP is the most likely outcome; this is general commentary and reports no break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047538",
+     "opus_confidence": null
+    },
+    {
      "summary": "A commenter muses hypothetically about how Scott Aaronson would handle a formally verified P=NP proof conditional on a large cardinal axiom, without reporting any actual break.",
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -317,13 +324,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10506#comment-2047392",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter relays a secondhand claim that RH and a P vs NP-related result are being withheld over cryptography concerns, and speculates about a P=NP proof and NSA knowledge, with no evidence given.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10506#comment-2047143",
      "opus_confidence": null
     }
    ],
