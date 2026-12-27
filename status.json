@@ -1,5 +1,5 @@
 {
- "updated": 1798394701,
+ "updated": 1798395002,
  "levels": [
   "green",
   "watch",
@@ -390,7 +390,7 @@
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
    "yes": 6.5,
-   "day": -1.0,
+   "day": -0.5,
    "week": -1.0,
    "volume": 153131,
    "closed": false,
@@ -423,8 +423,8 @@
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 7.0,
-   "day": -1.9,
-   "week": -2.2,
+   "day": -1.8,
+   "week": -2.6,
    "volume": 128813,
    "closed": false,
    "disputed": false,
@@ -435,7 +435,7 @@
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 15.5,
    "day": -2.0,
-   "week": 2.0,
+   "week": 0.0,
    "volume": 1362447,
    "closed": false,
    "disputed": false,
@@ -446,7 +446,7 @@
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 23.5,
    "day": 0.0,
-   "week": 5.5,
+   "week": 5.0,
    "volume": 438626,
    "closed": false,
    "disputed": true,
