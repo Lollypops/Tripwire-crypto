@@ -1,5 +1,5 @@
 {
- "updated": 1798337702,
+ "updated": 1798338001,
  "levels": [
   "green",
   "watch",
@@ -327,13 +327,7 @@
      "opus_confidence": null
     }
    ],
-   "research": [
-    {
-     "summary": "A commenter relays a secondhand claim that RH and a P vs NP-related result are being withheld over cryptography concerns, and speculates about a P=NP proof and NSA knowledge, with no evidence given.",
-     "level": "rumour",
-     "link": "https://scottaaronson.blog/?p=10506#comment-2047143"
-    }
-   ],
+   "research": [],
    "world": ""
   },
   "general": {
@@ -472,9 +466,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 62.5,
-   "day": -6.0,
-   "week": 3.0,
+   "yes": 62.0,
+   "day": -6.5,
+   "week": 2.5,
    "volume": 126889,
    "closed": false,
    "disputed": false,
