@@ -1,5 +1,5 @@
 {
- "updated": 1798345502,
+ "updated": 1798345801,
  "levels": [
   "green",
   "watch",
@@ -292,6 +292,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A commenter muses hypothetically about how Scott Aaronson would handle a formally verified P=NP proof conditional on a large cardinal axiom, without reporting any actual break.",
+     "level": "none",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047531",
+     "opus_confidence": null
+    },
+    {
      "summary": "Scott Aaronson comments in a hypothetical discussion about the exponent a polynomial-time algorithm would have if P=NP, and says he doesn't consider P=NP likely; this is not a report of a break.",
      "level": "none",
      "source": "Scott Aaronson",
@@ -317,13 +324,6 @@
      "level": "rumour",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10506#comment-2047143",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter who runs a prediction-market site discusses how to write resolution rules for P vs NP markets and notes that recent AI results on VP vs VNP do not settle P vs NP; no break is claimed.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10362#comment-2046153",
      "opus_confidence": null
     }
    ],
