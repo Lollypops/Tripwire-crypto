@@ -1,5 +1,5 @@
 {
- "updated": 1798332002,
+ "updated": 1798332301,
  "levels": [
   "green",
   "watch",
@@ -233,6 +233,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper gives tighter linear-loss security reductions from self-target problems to MLWE for lattice signatures such as ML-DSA, with no attack or break reported.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3637",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper builds CKKS-style FHE over non-cyclotomic root-subset fields to avoid previously published quantum attacks that exploit field towers in certain RLWE instances. It is a design response, not a new break.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -258,13 +265,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3399",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A paper finds precision gaps in the provable-security analysis of HAETAE's hyperball sampler, proves at most 3 bits of security loss under four constraints, and reports fixes already adopted by the HAETAE team. It describes no practical break.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3515",
      "opus_confidence": null
     }
    ],
@@ -442,7 +442,7 @@
    "yes": 18.5,
    "day": 1.0,
    "week": 5.0,
-   "volume": 1320900,
+   "volume": 1321495,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
