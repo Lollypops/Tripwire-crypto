@@ -1,5 +1,5 @@
 {
- "updated": 1798419301,
+ "updated": 1798419602,
  "levels": [
   "green",
   "watch",
@@ -478,6 +478,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: RegScript: A formally verified, register-based Bitcoin Script upgrade for post-quantum signatures",
+   "url": "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798415440.0
+  },
+  {
    "title": "Delving Bitcoin: [BIP Draft] P2MR fields for PSBT",
    "url": "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051",
    "status": "discussion",
@@ -588,14 +596,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797813822.0
-  },
-  {
-   "title": "Delving Bitcoin: Bitcoin quantum upgrade",
-   "url": "https://delvingbitcoin.org/t/bitcoin-quantum-upgrade/3867",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797805600.0
   }
  ],
  "official": [
