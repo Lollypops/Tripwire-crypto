@@ -1,5 +1,5 @@
 {
- "updated": 1798472702,
+ "updated": 1798473002,
  "levels": [
   "green",
   "watch",
@@ -478,6 +478,22 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Rate-limit exposed-key coins after the sunset instead of freezing them",
+   "url": "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798468987.0
+  },
+  {
+   "title": "Delving Bitcoin: Completing Waystone (P2MR): Post-Quantum Non-Aggregation, Two TRUC Policy Cliffs, and a Pure-Hash Fix for OP_CCV",
+   "url": "https://delvingbitcoin.org/t/completing-waystone-p2mr-post-quantum-non-aggregation-two-truc-policy-cliffs-and-a-pure-hash-fix-for-op-ccv/4061",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798468955.0
+  },
+  {
    "title": "Delving Bitcoin: RegScript: A formally verified, register-based Bitcoin Script upgrade for post-quantum signatures",
    "url": "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
    "status": "discussion",
@@ -580,22 +596,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797854473.0
-  },
-  {
-   "title": "Delving Bitcoin: Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
-   "url": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797834626.0
-  },
-  {
-   "title": "Delving Bitcoin: UR3: repair frames for animated QR codes, for post-quantum PSBTs",
-   "url": "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797813822.0
   }
  ],
  "official": [
