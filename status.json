@@ -1,5 +1,5 @@
 {
- "updated": 1798491901,
+ "updated": 1798492202,
  "levels": [
   "green",
   "watch",
@@ -435,7 +435,7 @@
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 16.0,
    "day": 0.5,
-   "week": -0.5,
+   "week": -3.5,
    "volume": 1475542,
    "closed": false,
    "disputed": false,
