@@ -1,5 +1,5 @@
 {
- "updated": 1798483802,
+ "updated": 1798484102,
  "levels": [
   "green",
   "watch",
@@ -436,7 +436,7 @@
    "yes": 15.5,
    "day": 0.0,
    "week": -1.0,
-   "volume": 1440151,
+   "volume": 1440216,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -466,10 +466,10 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 62.0,
-   "day": 0.5,
-   "week": 6.5,
-   "volume": 130211,
+   "yes": 61.5,
+   "day": 0.0,
+   "week": 6.0,
+   "volume": 130216,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-implemented-in-2026",
