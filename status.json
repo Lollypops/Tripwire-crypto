@@ -1,5 +1,5 @@
 {
- "updated": 1798582201,
+ "updated": 1798582502,
  "levels": [
   "green",
   "watch",
@@ -468,6 +468,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Evaluating SHRINCS on DIY Hardware Wallets (Part 1): Signing Performance, Optimizations, and Stateful Counter Constraints",
+   "url": "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798578548.0
+  },
+  {
    "title": "Delving Bitcoin: Post-Quantum Payjoin Message Encryption",
    "url": "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090",
    "status": "discussion",
@@ -578,14 +586,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797915385.0
-  },
-  {
-   "title": "Delving Bitcoin: Q-Day: a simulator for teaching post-quantum signatures and Bitcoin migration trade-offs",
-   "url": "https://delvingbitcoin.org/t/q-day-a-simulator-for-teaching-post-quantum-signatures-and-bitcoin-migration-trade-offs/3885",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797860051.0
   }
  ],
  "official": [
