@@ -1,5 +1,5 @@
 {
- "updated": 1798584601,
+ "updated": 1798584901,
  "levels": [
   "green",
   "watch",
@@ -223,6 +223,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims a polynomial-time quantum algorithm for the Dihedral Coset Problem, which via reductions would break SVP approximations and LWE; the proof has been disputed by a rebuttal preprint and revised several times.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/1591",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper gives tighter linear-loss security reductions from self-target problems to MLWE for lattice signatures such as ML-DSA, with no attack or break reported.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -249,16 +256,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2025/1176",
      "opus_confidence": null
-    },
-    {
-     "summary": "An eprint paper presents Split-Sieve attacks that lower classical Core-SVP security estimates for ML-DSA-65 and ML-DSA-87 by several bits relative to the Dilithium randomized-basis benchmark, though the estimates remain well above practical attack levels.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3399",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims a polynomial-time quantum algorithm for the Dihedral Coset Problem, which via reductions would break SVP approximations and LWE; the proof has been disputed by a rebuttal preprint and revised several times.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/1591"
+    },
     {
      "summary": "An ePrint paper builds CKKS-style FHE over non-cyclotomic root-subset fields to avoid previously published quantum attacks that exploit field towers in certain RLWE instances. It is a design response, not a new break.",
      "level": "claimed",
@@ -268,11 +273,6 @@
      "summary": "A feed snippet refers to a quantum algorithm attacking lattices, with its two steps described by a Cornell cryptographer, but the title says it does not break ML-KEM.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10405#comment-2047406"
-    },
-    {
-     "summary": "An eprint paper presents Split-Sieve attacks that lower classical Core-SVP security estimates for ML-DSA-65 and ML-DSA-87 by several bits relative to the Dilithium randomized-basis benchmark, though the estimates remain well above practical attack levels.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3399"
     }
    ],
    "world": ""
