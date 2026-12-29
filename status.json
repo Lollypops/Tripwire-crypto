@@ -1,5 +1,5 @@
 {
- "updated": 1798576501,
+ "updated": 1798576802,
  "levels": [
   "green",
   "watch",
@@ -112,11 +112,6 @@
      "summary": "A commenter reports an independently derived, ChatGPT-assisted classical L[1/2] subexponential ECDLP algorithm similar to Zhang's, and cautions it is galactic at 256-1024 bits with no practical threat.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047386"
-    },
-    {
-     "summary": "An ePrint paper claims an unconditional cube-root discrete log algorithm in the pairing target group, which would weaken pairing-based curves such as BLS12-381, BN and BLS24, though the authors say memory requirements keep practical deployments protected.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3546"
     }
    ],
    "world": ""
