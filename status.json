@@ -1,5 +1,5 @@
 {
- "updated": 1798572302,
+ "updated": 1798572601,
  "levels": [
   "green",
   "watch",
@@ -455,7 +455,7 @@
   },
   {
    "label": "RSA-2048 is factored, by end of 2027",
-   "yes": 16.5,
+   "yes": 16.0,
    "day": 0.0,
    "week": 0.0,
    "volume": 368757,
@@ -466,9 +466,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 61.5,
-   "day": 0.0,
-   "week": 10.0,
+   "yes": 61.0,
+   "day": -0.5,
+   "week": 9.5,
    "volume": 130221,
    "closed": false,
    "disputed": false,
