@@ -1,5 +1,5 @@
 {
- "updated": 1798567201,
+ "updated": 1798567501,
  "levels": [
   "green",
   "watch",
@@ -424,7 +424,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 7.5,
    "day": 0.0,
-   "week": -2.2,
+   "week": -2.1,
    "volume": 128813,
    "closed": false,
    "disputed": false,
@@ -435,7 +435,7 @@
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 16.0,
    "day": 0.5,
-   "week": -1.5,
+   "week": -2.0,
    "volume": 1587181,
    "closed": false,
    "disputed": false,
@@ -447,7 +447,7 @@
    "yes": 22.0,
    "day": -1.5,
    "week": -4.5,
-   "volume": 456595,
+   "volume": 456600,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
