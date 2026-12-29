@@ -1,5 +1,5 @@
 {
- "updated": 1798584301,
+ "updated": 1798584601,
  "levels": [
   "green",
   "watch",
@@ -365,11 +365,6 @@
      "summary": "An ePrint paper claims meet-in-the-middle preimage attacks on full-round AES-192/256 hashing modes (DM/MMO) and key-recovery attacks on reduced-round AES-192/256, all with only marginal gains over brute force and no practical threat.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3425"
-    },
-    {
-     "summary": "An ePrint paper demonstrates practical flash and cache-collision timing side-channel attacks that recover AES keys from microcontrollers using about 750 traces, with countermeasures noted.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/2673"
     }
    ],
    "world": ""
