@@ -1,5 +1,5 @@
 {
- "updated": 1798565702,
+ "updated": 1798566002,
  "levels": [
   "green",
   "watch",
@@ -478,6 +478,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Post-Quantum Payjoin Message Encryption",
+   "url": "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798561840.0
+  },
+  {
    "title": "Delving Bitcoin: Rate-limit exposed-key coins after the sunset instead of freezing them",
    "url": "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062",
    "status": "discussion",
@@ -588,14 +596,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797860051.0
-  },
-  {
-   "title": "Delving Bitcoin: P2QOP: Closing Notes and Unfinished Work",
-   "url": "https://delvingbitcoin.org/t/p2qop-closing-notes-and-unfinished-work/3884",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797854473.0
   }
  ],
  "official": [
