@@ -1,5 +1,5 @@
 {
- "updated": 1798545902,
+ "updated": 1798546201,
  "levels": [
   "green",
   "watch",
@@ -335,6 +335,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "Schneier says he is not very worried about AI breaking current cryptography, since conventional software security is far weaker, and cites Gutmann's essay on long-lived weak DKIM RSA keys.",
+     "level": "none",
+     "source": "Bruce Schneier",
+     "link": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims meet-in-the-middle preimage attacks on full-round AES-192/256 hashing modes (DM/MMO) and key-recovery attacks on reduced-round AES-192/256, all with only marginal gains over brute force and no practical threat.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -360,13 +367,6 @@
      "level": "none",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10506#comment-2047262",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter on Scott Aaronson's blog links a self-published PDF audit of the three NIST 2024 post-quantum standards, with no specific break stated in the text.",
-     "level": "rumour",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047133",
      "opus_confidence": null
     }
    ],
@@ -446,7 +446,7 @@
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 21.5,
    "day": -2.0,
-   "week": -4.0,
+   "week": -5.0,
    "volume": 455028,
    "closed": false,
    "disputed": true,
