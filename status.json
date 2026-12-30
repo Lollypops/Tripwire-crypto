@@ -1,5 +1,5 @@
 {
- "updated": 1798668302,
+ "updated": 1798668602,
  "levels": [
   "green",
   "watch",
@@ -574,6 +574,28 @@
   }
  ],
  "official": [
+  {
+   "kind": "official",
+   "source": "NIST CSRC",
+   "cards": [
+    "general"
+   ],
+   "title": "Cryptographic Algorithm Transition Timelines",
+   "url": "https://csrc.nist.gov/news",
+   "strong": false,
+   "t": 1798668340
+  },
+  {
+   "kind": "official",
+   "source": "NIST CSRC",
+   "cards": [
+    "general"
+   ],
+   "title": "A new joint U.S. Government statement prioritizes the migration to post-quantum cryptography, and NIST has accelerated its timelines for transitioning away from quantum-vulnerable cryptographic algorithms.",
+   "url": "https://csrc.nist.gov/news",
+   "strong": false,
+   "t": 1798668340
+  },
   {
    "kind": "official",
    "source": "NIST",
