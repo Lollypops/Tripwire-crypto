@@ -1,5 +1,5 @@
 {
- "updated": 1798666502,
+ "updated": 1798666802,
  "levels": [
   "green",
   "watch",
@@ -453,6 +453,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft & Reference Implementation)",
+   "url": "https://delvingbitcoin.org/t/introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation/4113",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798662706.0
+  },
+  {
    "title": "Delving Bitcoin: Predicated SHRINCS",
    "url": "https://delvingbitcoin.org/t/predicated-shrincs/4111",
    "status": "discussion",
@@ -563,14 +571,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797954123.0
-  },
-  {
-   "title": "Delving Bitcoin: Exact blockspace lower bounds for mainnet P2MR migration (block 961,000 census)",
-   "url": "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797951699.0
   }
  ],
  "official": [
