@@ -1,5 +1,5 @@
 {
- "updated": 1798668602,
+ "updated": 1798668901,
  "levels": [
   "green",
   "watch",
@@ -422,7 +422,7 @@
    "yes": 22.5,
    "day": 0.0,
    "week": -4.0,
-   "volume": 459480,
+   "volume": 459620,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -604,6 +604,17 @@
    ],
    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
    "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+   "strong": false,
+   "t": 1798628400
+  },
+  {
+   "kind": "official",
+   "source": "UK NCSC",
+   "cards": [
+    "general"
+   ],
+   "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+   "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
    "strong": false,
    "t": 1798628400
   },
