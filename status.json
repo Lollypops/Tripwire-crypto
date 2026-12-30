@@ -1,5 +1,5 @@
 {
- "updated": 1798662301,
+ "updated": 1798662602,
  "levels": [
   "green",
   "watch",
@@ -453,6 +453,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Should P2MR support odd-valued leaf versions?",
+   "url": "https://delvingbitcoin.org/t/should-p2mr-support-odd-valued-leaf-versions/4107",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798658524.0
+  },
+  {
    "title": "Delving Bitcoin: Evaluating SHRINCS on DIY Hardware Wallets (Part 1): Signing Performance, Optimizations, and Stateful Counter Constraints",
    "url": "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092",
    "status": "discussion",
@@ -563,14 +571,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797940042.0
-  },
-  {
-   "title": "Delving Bitcoin: Hybrid Post-Quantum BOLT 8",
-   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797915385.0
   }
  ],
  "official": [
