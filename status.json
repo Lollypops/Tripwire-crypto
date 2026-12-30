@@ -1,5 +1,5 @@
 {
- "updated": 1798665002,
+ "updated": 1798665301,
  "levels": [
   "green",
   "watch",
@@ -453,6 +453,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Predicated SHRINCS",
+   "url": "https://delvingbitcoin.org/t/predicated-shrincs/4111",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798661366.0
+  },
+  {
    "title": "Delving Bitcoin: Should P2MR support odd-valued leaf versions?",
    "url": "https://delvingbitcoin.org/t/should-p2mr-support-odd-valued-leaf-versions/4107",
    "status": "discussion",
@@ -563,14 +571,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797951699.0
-  },
-  {
-   "title": "Delving Bitcoin: Washstone: secp160k1/192k1 canary wallets for pre-quantum alignment",
-   "url": "https://delvingbitcoin.org/t/washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment/3942",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797940042.0
   }
  ],
  "official": [
