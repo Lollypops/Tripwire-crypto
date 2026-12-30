@@ -1,5 +1,5 @@
 {
- "updated": 1798667701,
+ "updated": 1798668002,
  "levels": [
   "green",
   "watch",
@@ -574,6 +574,17 @@
   }
  ],
  "official": [
+  {
+   "kind": "official",
+   "source": "NIST",
+   "cards": [
+    "general"
+   ],
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+   "strong": false,
+   "t": 1798628400
+  },
   {
    "kind": "official",
    "source": "UK NCSC",
