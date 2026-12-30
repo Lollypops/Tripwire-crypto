@@ -1,5 +1,5 @@
 {
- "updated": 1798616102,
+ "updated": 1798616401,
  "levels": [
   "green",
   "watch",
@@ -435,8 +435,8 @@
   },
   {
    "label": "RSA-2048 is factored, by end of 2027",
-   "yes": 16.0,
-   "day": 1.0,
+   "yes": 15.0,
+   "day": 0.0,
    "week": 0.0,
    "volume": 368920,
    "closed": false,
