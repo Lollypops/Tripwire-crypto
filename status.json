@@ -1,5 +1,5 @@
 {
- "updated": 1798641602,
+ "updated": 1798641901,
  "levels": [
   "green",
   "watch",
@@ -204,11 +204,6 @@
      "summary": "A preliminary ePrint paper reports practical semi-free-start collisions on step-reduced SHA-256 (41-45 steps) and SHA-512 (41-44 steps), well short of the full 64 and 80 steps.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3586"
-    },
-    {
-     "summary": "An ePrint paper claims the first practical semi-free-start collisions on reduced-round SHA-256 (40 and 43 of 64 steps), which is a cryptanalytic advance on a step-reduced variant and not a full break.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3415"
     }
    ],
    "world": ""
@@ -416,7 +411,7 @@
    "yes": 15.5,
    "day": 0.0,
    "week": -2.5,
-   "volume": 1598867,
+   "volume": 1600772,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
