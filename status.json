@@ -1,5 +1,5 @@
 {
- "updated": 1798604401,
+ "updated": 1798604701,
  "levels": [
   "green",
   "watch",
@@ -209,11 +209,6 @@
      "summary": "An ePrint paper claims the first practical semi-free-start collisions on reduced-round SHA-256 (40 and 43 of 64 steps), which is a cryptanalytic advance on a step-reduced variant and not a full break.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3415"
-    },
-    {
-     "summary": "An ePrint paper claims improved algebraic collision, preimage and Gr\u00f6bner-basis attacks on reduced-round Poseidon2 variants (Goldilocks and KoalaBear/M31 instances), not on the full-round hash.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3510"
     }
    ],
    "world": ""
