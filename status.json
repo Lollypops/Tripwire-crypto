@@ -1,5 +1,5 @@
 {
- "updated": 1798668901,
+ "updated": 1798669201,
  "levels": [
   "green",
   "watch",
@@ -615,6 +615,17 @@
    ],
    "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
    "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   "strong": false,
+   "t": 1798628400
+  },
+  {
+   "kind": "official",
+   "source": "CISA",
+   "cards": [
+    "general"
+   ],
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
    "strong": false,
    "t": 1798628400
   },
