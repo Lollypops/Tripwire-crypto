@@ -1,5 +1,5 @@
 {
- "updated": 1798735801,
+ "updated": 1798736101,
  "levels": [
   "green",
   "watch",
@@ -428,9 +428,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 17.5,
-   "day": 2.0,
-   "week": 0.0,
+   "yes": 18.0,
+   "day": 2.5,
+   "week": 0.5,
    "volume": 1707884,
    "closed": false,
    "disputed": false,
@@ -439,14 +439,14 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 27.0,
-   "day": 4.5,
-   "week": 1.5,
+   "yes": 27.5,
+   "day": 5.0,
+   "week": 2.0,
    "volume": 521759,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
-   "flag": "green"
+   "flag": "amber"
   },
   {
    "label": "RSA-2048 is factored, by end of 2027",
@@ -461,9 +461,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 64.5,
-   "day": 4.0,
-   "week": 4.0,
+   "yes": 64.0,
+   "day": 3.5,
+   "week": 3.5,
    "volume": 136053,
    "closed": false,
    "disputed": false,
