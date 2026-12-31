@@ -1,5 +1,5 @@
 {
- "updated": 1798682401,
+ "updated": 1798682701,
  "levels": [
   "green",
   "watch",
@@ -12,6 +12,13 @@
    "level": "green",
    "note": "",
    "latest": [
+    {
+     "summary": "An ePrint paper adapts the Heninger-Shacham partial-key-recovery algorithm to recover two RSA private keys from a degraded XOR of them, which affects some key storage formats when a passphrase is reused, but it does not break RSA or factoring itself.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3665",
+     "opus_confidence": null
+    },
     {
      "summary": "An eprint paper presents lattice-based attacks that factor the modulus of RSA variants (Gaussian integer and cubic Pell constructions) when the secret exponent is small or partial key information is known.",
      "level": "claimed",
@@ -39,16 +46,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3522",
      "opus_confidence": null
-    },
-    {
-     "summary": "The author quotes Martin Shkreli saying P=BQP would break RSA, with no verifiable evidence of an actual proof or break, and the 'it's so over' reaction reads as meme-style hyperbole.",
-     "level": "rumour",
-     "source": "x:@rynorhn",
-     "link": "https://x.com/rynorhn/status/2128949058609774710",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper adapts the Heninger-Shacham partial-key-recovery algorithm to recover two RSA private keys from a degraded XOR of them, which affects some key storage formats when a passphrase is reused, but it does not break RSA or factoring itself.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3665"
+    },
     {
      "summary": "An eprint paper presents lattice-based attacks that factor the modulus of RSA variants (Gaussian integer and cubic Pell constructions) when the secret exponent is small or partial key information is known.",
      "level": "claimed",
@@ -320,6 +325,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A theoretical eprint paper tightens one-way-to-hiding reductions in the quantum random oracle model, improving security proofs for KEMs and NIKE, with no break or weakening of any assumption claimed.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3664",
+     "opus_confidence": null
+    },
+    {
      "summary": "Schneier says he is not very worried about AI breaking current cryptography, since conventional software security is far weaker, and cites Gutmann's essay on long-lived weak DKIM RSA keys.",
      "level": "none",
      "source": "Bruce Schneier",
@@ -345,13 +357,6 @@
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/2673",
-     "opus_confidence": null
-    },
-    {
-     "summary": "A commenter dismisses a 'cryptocalypse' as overblown, sarcastically suggesting a switch from elliptic curve cryptography to RSA, without reporting any actual break.",
-     "level": "none",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10506#comment-2047262",
      "opus_confidence": null
     }
    ],
