@@ -1,5 +1,5 @@
 {
- "updated": 1798701301,
+ "updated": 1798701601,
  "levels": [
   "green",
   "watch",
@@ -473,6 +473,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
+   "url": "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798697642.0
+  },
+  {
    "title": "Delving Bitcoin: What is the shape of Bitcoin's full PQ migration?",
    "url": "https://delvingbitcoin.org/t/what-is-the-shape-of-bitcoins-full-pq-migration/4135",
    "status": "discussion",
@@ -583,14 +591,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797972174.0
-  },
-  {
-   "title": "Delving Bitcoin: Bitcoin Quantum Parachute (BQP): a dormant emergency plan for the quantum transition",
-   "url": "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797958769.0
   }
  ],
  "official": [
