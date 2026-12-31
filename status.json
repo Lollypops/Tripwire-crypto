@@ -1,5 +1,5 @@
 {
- "updated": 1798717502,
+ "updated": 1798717801,
  "levels": [
   "green",
   "watch",
@@ -228,6 +228,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper presents side-channel attacks on ML-DSA that recover the secret key from very noisy single-bit leakage of the mask vector, needing fewer than 1000 signatures in the best case.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/580",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper presents a single-trace side-channel attack on constant-time fixed-point Falcon FFT implementations, with full key recovery in simulation and on an ARM Cortex-M4. It targets implementations, not the underlying lattice hardness.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -254,16 +261,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/1591",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper gives tighter linear-loss security reductions from self-target problems to MLWE for lattice signatures such as ML-DSA, with no attack or break reported.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3637",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper presents side-channel attacks on ML-DSA that recover the secret key from very noisy single-bit leakage of the mask vector, needing fewer than 1000 signatures in the best case.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/580"
+    },
     {
      "summary": "An ePrint paper presents a single-trace side-channel attack on constant-time fixed-point Falcon FFT implementations, with full key recovery in simulation and on an ARM Cortex-M4. It targets implementations, not the underlying lattice hardness.",
      "level": "claimed",
@@ -273,11 +278,6 @@
      "summary": "An ePrint paper presents counterexamples and attacks against the all-product LWE assumption behind Diamond iO, a lattice-based obfuscation scheme, at the proposed parameters, though not at parameters that ensure correctness.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3682"
-    },
-    {
-     "summary": "An ePrint paper claims a polynomial-time quantum algorithm for the Dihedral Coset Problem, which via reductions would break SVP approximations and LWE; the proof has been disputed by a rebuttal preprint and revised several times.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/1591"
     }
    ],
    "world": ""
@@ -330,6 +330,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "A self-described non-expert commenter links an NSA/USG joint statement on post-quantum cryptography and asks whether it hints at cryptographic proofs or breakthroughs AI labs may be holding.",
+     "level": "rumour",
+     "source": "https://scottaaronson.blog/?feed=comments-rss2",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047659",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper cuts the circuit depth of quantum information-set decoding attacks on code-based cryptosystems by orders of magnitude, an incremental cost improvement rather than a break.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -356,16 +363,14 @@
      "source": "Bruce Schneier",
      "link": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims meet-in-the-middle preimage attacks on full-round AES-192/256 hashing modes (DM/MMO) and key-recovery attacks on reduced-round AES-192/256, all with only marginal gains over brute force and no practical threat.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3425",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "A self-described non-expert commenter links an NSA/USG joint statement on post-quantum cryptography and asks whether it hints at cryptographic proofs or breakthroughs AI labs may be holding.",
+     "level": "rumour",
+     "link": "https://scottaaronson.blog/?p=10506#comment-2047659"
+    },
     {
      "summary": "An eprint paper claims a new meet-in-the-middle attack on full-round AES-256 at about 2^251.5-2^253.5 time, slightly below the prior biclique bound of 2^254.40, plus attacks on 11-round AES-192 and reduced-round AES-based hashing, none of which is practically feasible.",
      "level": "claimed",
@@ -439,9 +444,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 30.0,
-   "day": 7.5,
-   "week": 4.5,
+   "yes": 30.5,
+   "day": 8.0,
+   "week": 5.0,
    "volume": 513483,
    "closed": false,
    "disputed": true,
