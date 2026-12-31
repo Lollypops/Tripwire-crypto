@@ -1,5 +1,5 @@
 {
- "updated": 1798745101,
+ "updated": 1798745401,
  "levels": [
   "green",
   "watch",
@@ -419,7 +419,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 7.8,
    "day": 0.1,
-   "week": -3.3,
+   "week": -3.2,
    "volume": 128830,
    "closed": false,
    "disputed": false,
@@ -472,6 +472,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: Efficient post-quantum block compression algorithms",
+   "url": "https://delvingbitcoin.org/t/efficient-post-quantum-block-compression-algorithms/4161",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798741334.0
+  },
   {
    "title": "Delving Bitcoin: A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
    "url": "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141",
@@ -583,14 +591,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797991125.0
-  },
-  {
-   "title": "Delving Bitcoin: Waycover: a stricter P2MR wallet default for the next few years",
-   "url": "https://delvingbitcoin.org/t/waycover-a-stricter-p2mr-wallet-default-for-the-next-few-years/3967",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797972174.0
   }
  ],
  "official": [
