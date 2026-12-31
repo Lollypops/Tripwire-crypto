@@ -1,5 +1,5 @@
 {
- "updated": 1798679701,
+ "updated": 1798680001,
  "levels": [
   "green",
   "watch",
@@ -164,6 +164,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint paper presents improved key-recovery attacks on round-reduced (7-round) Ascon AEAD variants using a new break-fix conditional cube strategy, which does not threaten the full-round cipher.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2024/743",
+     "opus_confidence": null
+    },
+    {
      "summary": "A preliminary ePrint paper reports practical semi-free-start collisions on step-reduced SHA-256 (41-45 steps) and SHA-512 (41-44 steps), well short of the full 64 and 80 steps.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -190,16 +197,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3510",
      "opus_confidence": null
-    },
-    {
-     "summary": "A theoretical eprint proves a 2^{2n/3} lower bound on preimage attacks against the XOR combiner of HAIFA hash functions in ideal models, narrowing the gap to the best known 2^{5n/6} attack; this is not a practical break.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3553",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An eprint paper presents improved key-recovery attacks on round-reduced (7-round) Ascon AEAD variants using a new break-fix conditional cube strategy, which does not threaten the full-round cipher.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2024/743"
+    },
     {
      "summary": "A preliminary ePrint paper reports practical semi-free-start collisions on step-reduced SHA-256 (41-45 steps) and SHA-512 (41-44 steps), well short of the full 64 and 80 steps.",
      "level": "claimed",
