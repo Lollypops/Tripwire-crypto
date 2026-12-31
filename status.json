@@ -1,5 +1,5 @@
 {
- "updated": 1798737301,
+ "updated": 1798737601,
  "levels": [
   "green",
   "watch",
@@ -439,14 +439,14 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 28.0,
-   "day": 5.5,
-   "week": 2.5,
-   "volume": 521759,
+   "yes": 24.5,
+   "day": 2.0,
+   "week": -1.0,
+   "volume": 524403,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
-   "flag": "amber"
+   "flag": "green"
   },
   {
    "label": "RSA-2048 is factored, by end of 2027",
