@@ -1,5 +1,5 @@
 {
- "updated": 1798686602,
+ "updated": 1798686901,
  "levels": [
   "green",
   "watch",
@@ -223,6 +223,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper presents a faster deterministic LLL-type lattice reduction algorithm with improved bit complexity bounds, including for q-ary lattices; this is an algorithmic efficiency improvement, not a break of lattice cryptography.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3679",
+     "opus_confidence": null
+    },
+    {
+     "summary": "An ePrint paper presents counterexamples and attacks against the all-product LWE assumption behind Diamond iO, a lattice-based obfuscation scheme, at the proposed parameters, though not at parameters that ensure correctness.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3682",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper claims a polynomial-time quantum algorithm for the Dihedral Coset Problem, which via reductions would break SVP approximations and LWE; the proof has been disputed by a rebuttal preprint and revised several times.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -242,23 +256,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3369",
      "opus_confidence": null
-    },
-    {
-     "summary": "A feed snippet refers to a quantum algorithm attacking lattices, with its two steps described by a Cornell cryptographer, but the title says it does not break ML-KEM.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2047406",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper presents a practical randomized Nearest-Colattice CVP algorithm and cost estimator for forgery attacks on lattice signatures such as Dilithium, finding that batch forgery raises cost only slightly. It is routine cryptanalysis tooling and reports no break.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2025/1176",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper presents counterexamples and attacks against the all-product LWE assumption behind Diamond iO, a lattice-based obfuscation scheme, at the proposed parameters, though not at parameters that ensure correctness.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3682"
+    },
     {
      "summary": "An ePrint paper claims a polynomial-time quantum algorithm for the Dihedral Coset Problem, which via reductions would break SVP approximations and LWE; the proof has been disputed by a rebuttal preprint and revised several times.",
      "level": "claimed",
@@ -268,11 +273,6 @@
      "summary": "An ePrint paper builds CKKS-style FHE over non-cyclotomic root-subset fields to avoid previously published quantum attacks that exploit field towers in certain RLWE instances. It is a design response, not a new break.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3369"
-    },
-    {
-     "summary": "A feed snippet refers to a quantum algorithm attacking lattices, with its two steps described by a Cornell cryptographer, but the title says it does not break ML-KEM.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10405#comment-2047406"
     }
    ],
    "world": ""
@@ -429,9 +429,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 30.0,
-   "day": 7.5,
-   "week": 3.5,
+   "yes": 30.5,
+   "day": 8.0,
+   "week": 4.0,
    "volume": 504023,
    "closed": false,
    "disputed": true,
