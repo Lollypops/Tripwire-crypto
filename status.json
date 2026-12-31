@@ -1,5 +1,5 @@
 {
- "updated": 1798690501,
+ "updated": 1798690801,
  "levels": [
   "green",
   "watch",
@@ -72,6 +72,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims conditional subexponential-time algorithms for prime-field elliptic curve discrete logarithms, but the authors say deployed curves remain far below the crossover sizes, so there is no practical threat, and key steps are unproven.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3711",
+     "opus_confidence": null
+    },
+    {
      "summary": "A pingback comment on Scott Aaronson's blog summarizes Kaiyi Zhang's claimed new elliptic-curve discrete-log method, with a loose estimate of about 2^151 operations for a 256-bit curve, which is still infeasible but below the generic ~2^128 bound.",
      "level": "claimed",
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
@@ -98,16 +105,14 @@
      "source": "https://scottaaronson.blog/?feed=comments-rss2",
      "link": "https://scottaaronson.blog/?p=10506#comment-2047268",
      "opus_confidence": null
-    },
-    {
-     "summary": "A commenter, who says they are no expert, cites a paper claiming subexponential-time ECDLP without galactic constants as evidence of continued progress. They also speculate about AI and NSA knowledge.",
-     "level": "claimed",
-     "source": "https://scottaaronson.blog/?feed=comments-rss2",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047195",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper claims conditional subexponential-time algorithms for prime-field elliptic curve discrete logarithms, but the authors say deployed curves remain far below the crossover sizes, so there is no practical threat, and key steps are unproven.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3711"
+    },
     {
      "summary": "A pingback comment on Scott Aaronson's blog summarizes Kaiyi Zhang's claimed new elliptic-curve discrete-log method, with a loose estimate of about 2^151 operations for a 256-bit curve, which is still infeasible but below the generic ~2^128 bound.",
      "level": "claimed",
@@ -439,10 +444,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 35.0,
-   "day": 12.5,
-   "week": 8.5,
-   "volume": 506005,
+   "yes": 34.5,
+   "day": 12.0,
+   "week": 8.0,
+   "volume": 506254,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
