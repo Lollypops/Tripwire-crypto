@@ -1,5 +1,5 @@
 {
- "updated": 1798693201,
+ "updated": 1798693501,
  "levels": [
   "green",
   "watch",
@@ -117,11 +117,6 @@
      "summary": "A pingback comment on Scott Aaronson's blog summarizes Kaiyi Zhang's claimed new elliptic-curve discrete-log method, with a loose estimate of about 2^151 operations for a 256-bit curve, which is still infeasible but below the generic ~2^128 bound.",
      "level": "claimed",
      "link": "https://scottaaronson.blog/?p=10496#comment-2047399"
-    },
-    {
-     "summary": "A commenter reports an independently derived, ChatGPT-assisted classical L[1/2] subexponential ECDLP algorithm similar to Zhang's, and cautions it is galactic at 256-1024 bits with no practical threat.",
-     "level": "claimed",
-     "link": "https://scottaaronson.blog/?p=10496#comment-2047386"
     }
    ],
    "world": ""
