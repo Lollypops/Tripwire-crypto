@@ -1,5 +1,5 @@
 {
- "updated": 1798689601,
+ "updated": 1798689902,
  "levels": [
   "green",
   "watch",
@@ -325,6 +325,20 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper cuts the circuit depth of quantum information-set decoding attacks on code-based cryptosystems by orders of magnitude, an incremental cost improvement rather than a break.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3692",
+     "opus_confidence": null
+    },
+    {
+     "summary": "An eprint paper claims a new meet-in-the-middle attack on full-round AES-256 at about 2^251.5-2^253.5 time, slightly below the prior biclique bound of 2^254.40, plus attacks on 11-round AES-192 and reduced-round AES-based hashing, none of which is practically feasible.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3697",
+     "opus_confidence": null
+    },
+    {
      "summary": "A theoretical eprint paper tightens one-way-to-hiding reductions in the quantum random oracle model, improving security proofs for KEMs and NIKE, with no break or weakening of any assumption claimed.",
      "level": "none",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -344,23 +358,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3425",
      "opus_confidence": null
-    },
-    {
-     "summary": "Schneier relays a critical review of Anthropic's 222 AI-assisted cryptography papers, which finds mostly impractical or flawed results and no real break of any tracked assumption.",
-     "level": "none",
-     "source": "Bruce Schneier",
-     "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper demonstrates practical flash and cache-collision timing side-channel attacks that recover AES keys from microcontrollers using about 750 traces, with countermeasures noted.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/2673",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An eprint paper claims a new meet-in-the-middle attack on full-round AES-256 at about 2^251.5-2^253.5 time, slightly below the prior biclique bound of 2^254.40, plus attacks on 11-round AES-192 and reduced-round AES-based hashing, none of which is practically feasible.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3697"
+    },
     {
      "summary": "An ePrint paper claims meet-in-the-middle preimage attacks on full-round AES-192/256 hashing modes (DM/MMO) and key-recovery attacks on reduced-round AES-192/256, all with only marginal gains over brute force and no practical threat.",
      "level": "claimed",
@@ -418,10 +423,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
-   "yes": 15.5,
-   "day": 0.0,
-   "week": -3.0,
-   "volume": 1601499,
+   "yes": 16.5,
+   "day": 1.0,
+   "week": -2.0,
+   "volume": 1602367,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -429,10 +434,10 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 34.0,
-   "day": 11.5,
-   "week": 7.5,
-   "volume": 505072,
+   "yes": 34.5,
+   "day": 12.0,
+   "week": 8.0,
+   "volume": 505322,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -462,6 +467,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: What is the shape of Bitcoin's full PQ migration?",
+   "url": "https://delvingbitcoin.org/t/what-is-the-shape-of-bitcoins-full-pq-migration/4135",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798685748.0
+  },
   {
    "title": "Delving Bitcoin: Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft & Reference Implementation)",
    "url": "https://delvingbitcoin.org/t/introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation/4113",
@@ -573,14 +586,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1797958769.0
-  },
-  {
-   "title": "Delving Bitcoin: Freestone: opt-in Tripwire per leaf on top of Hashstone?",
-   "url": "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797954123.0
   }
  ],
  "official": [
