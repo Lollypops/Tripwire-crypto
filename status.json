@@ -1,5 +1,5 @@
 {
- "updated": 1798690202,
+ "updated": 1798690501,
  "levels": [
   "green",
   "watch",
@@ -169,6 +169,27 @@
    "note": "",
    "latest": [
     {
+     "summary": "An ePrint paper claims a practical collision attack on the full 64-step RIPEMD-128, with an estimated cost of 2^60.55 compression function evaluations and a verified three-block colliding pair.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3700",
+     "opus_confidence": null
+    },
+    {
+     "summary": "An ePrint paper presents new meet-in-the-middle preimage attacks on reduced-round (up to 5 of 24 rounds) SHA-3 and Xoodyak-XOF, which improve on prior results but are far from a break of the full hash functions.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3702",
+     "opus_confidence": null
+    },
+    {
+     "summary": "Eprint paper presents improved preimage attacks on round-reduced Ascon-XOF128 (up to 6 rounds) and Ascon-Hash256 (up to 7 rounds), far short of the full 12-round design and with no practical break of the full hash.",
+     "level": "none",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3705",
+     "opus_confidence": null
+    },
+    {
      "summary": "An eprint paper presents improved key-recovery attacks on round-reduced (7-round) Ascon AEAD variants using a new break-fix conditional cube strategy, which does not threaten the full-round cipher.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -181,39 +202,23 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3586",
      "opus_confidence": null
-    },
-    {
-     "summary": "A theoretical eprint proves lower bounds on the one-wayness of the SHA-3 sponge against quantum-advice adversaries, showing advice does not beat Grover/BHT-style search, so it reports no break or weakening.",
-     "level": "none",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3559",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims the first practical semi-free-start collisions on reduced-round SHA-256 (40 and 43 of 64 steps), which is a cryptanalytic advance on a step-reduced variant and not a full break.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3415",
-     "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims improved algebraic collision, preimage and Gr\u00f6bner-basis attacks on reduced-round Poseidon2 variants (Goldilocks and KoalaBear/M31 instances), not on the full-round hash.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3510",
-     "opus_confidence": null
     }
    ],
    "research": [
     {
+     "summary": "An ePrint paper claims a practical collision attack on the full 64-step RIPEMD-128, with an estimated cost of 2^60.55 compression function evaluations and a verified three-block colliding pair.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3700"
+    },
+    {
+     "summary": "An ePrint paper presents new meet-in-the-middle preimage attacks on reduced-round (up to 5 of 24 rounds) SHA-3 and Xoodyak-XOF, which improve on prior results but are far from a break of the full hash functions.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3702"
+    },
+    {
      "summary": "An eprint paper presents improved key-recovery attacks on round-reduced (7-round) Ascon AEAD variants using a new break-fix conditional cube strategy, which does not threaten the full-round cipher.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2024/743"
-    },
-    {
-     "summary": "A preliminary ePrint paper reports practical semi-free-start collisions on step-reduced SHA-256 (41-45 steps) and SHA-512 (41-44 steps), well short of the full 64 and 80 steps.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3586"
     }
    ],
    "world": ""
@@ -222,6 +227,13 @@
    "level": "green",
    "note": "",
    "latest": [
+    {
+     "summary": "An ePrint paper presents a single-trace side-channel attack on constant-time fixed-point Falcon FFT implementations, with full key recovery in simulation and on an ARM Cortex-M4. It targets implementations, not the underlying lattice hardness.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3703",
+     "opus_confidence": null
+    },
     {
      "summary": "An ePrint paper presents a faster deterministic LLL-type lattice reduction algorithm with improved bit complexity bounds, including for q-ary lattices; this is an algorithmic efficiency improvement, not a break of lattice cryptography.",
      "level": "none",
@@ -249,16 +261,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3637",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper builds CKKS-style FHE over non-cyclotomic root-subset fields to avoid previously published quantum attacks that exploit field towers in certain RLWE instances. It is a design response, not a new break.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/3369",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An ePrint paper presents a single-trace side-channel attack on constant-time fixed-point Falcon FFT implementations, with full key recovery in simulation and on an ARM Cortex-M4. It targets implementations, not the underlying lattice hardness.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3703"
+    },
     {
      "summary": "An ePrint paper presents counterexamples and attacks against the all-product LWE assumption behind Diamond iO, a lattice-based obfuscation scheme, at the proposed parameters, though not at parameters that ensure correctness.",
      "level": "claimed",
@@ -268,11 +278,6 @@
      "summary": "An ePrint paper claims a polynomial-time quantum algorithm for the Dihedral Coset Problem, which via reductions would break SVP approximations and LWE; the proof has been disputed by a rebuttal preprint and revised several times.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/1591"
-    },
-    {
-     "summary": "An ePrint paper builds CKKS-style FHE over non-cyclotomic root-subset fields to avoid previously published quantum attacks that exploit field towers in certain RLWE instances. It is a design response, not a new break.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3369"
     }
    ],
    "world": ""
