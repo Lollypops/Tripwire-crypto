@@ -1,5 +1,5 @@
 {
- "updated": 1798795201,
+ "updated": 1798795502,
  "levels": [
   "green",
   "watch",
@@ -395,8 +395,8 @@
   },
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
-   "yes": 14.0,
-   "day": -0.5,
+   "yes": 14.5,
+   "day": 0.0,
    "week": 1.0,
    "volume": 135891,
    "closed": false,
@@ -442,7 +442,7 @@
    "yes": 23.5,
    "day": -3.0,
    "week": -2.0,
-   "volume": 534492,
+   "volume": 534596,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
