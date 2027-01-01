@@ -1,5 +1,5 @@
 {
- "updated": 1798763702,
+ "updated": 1798764001,
  "levels": [
   "green",
   "watch",
@@ -473,6 +473,14 @@
  ],
  "btcpq": [
   {
+   "title": "Delving Bitcoin: Silent Payments v1: surviving a secp256k1 break",
+   "url": "https://delvingbitcoin.org/t/silent-payments-v1-surviving-a-secp256k1-break/4171",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798759993.0
+  },
+  {
    "title": "Delving Bitcoin: Efficient post-quantum block compression algorithms",
    "url": "https://delvingbitcoin.org/t/efficient-post-quantum-block-compression-algorithms/4161",
    "status": "discussion",
@@ -583,14 +591,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1798039091.0
-  },
-  {
-   "title": "Delving Bitcoin: How much of the UTXO set could pay for its own SHRINCS spend?",
-   "url": "https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1797991125.0
   }
  ],
  "official": [
