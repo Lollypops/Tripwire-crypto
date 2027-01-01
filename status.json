@@ -1,5 +1,5 @@
 {
- "updated": 1798823701,
+ "updated": 1798824002,
  "levels": [
   "green",
   "watch",
@@ -398,7 +398,7 @@
    "yes": 13.5,
    "day": -1.0,
    "week": 1.0,
-   "volume": 138006,
+   "volume": 138059,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -472,6 +472,14 @@
   }
  ],
  "btcpq": [
+  {
+   "title": "Delving Bitcoin: How can Bitcoin add new signatures without splitting the chain? SHRINCS and P-521 verification, proved in C and in Rust",
+   "url": "https://delvingbitcoin.org/t/how-can-bitcoin-add-new-signatures-without-splitting-the-chain-shrincs-and-p-521-verification-proved-in-c-and-in-rust/4187",
+   "status": "discussion",
+   "kind": "discussion",
+   "what": "new",
+   "t": 1798819871.0
+  },
   {
    "title": "Delving Bitcoin: Freeze pre-2011 untouched coins before quantum does it for us",
    "url": "https://delvingbitcoin.org/t/freeze-pre-2011-untouched-coins-before-quantum-does-it-for-us/4181",
@@ -583,14 +591,6 @@
    "kind": "discussion",
    "what": "new",
    "t": 1798415440.0
-  },
-  {
-   "title": "Delving Bitcoin: [BIP Draft] P2MR fields for PSBT",
-   "url": "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051",
-   "status": "discussion",
-   "kind": "discussion",
-   "what": "new",
-   "t": 1798413121.0
   }
  ],
  "official": [
