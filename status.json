@@ -1,5 +1,5 @@
 {
- "updated": 1798778102,
+ "updated": 1798778401,
  "levels": [
   "green",
   "watch",
@@ -398,7 +398,7 @@
    "yes": 14.5,
    "day": 0.0,
    "week": 1.0,
-   "volume": 135851,
+   "volume": 135891,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/bitcoin-cryptography-broken-by",
@@ -439,9 +439,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 25.0,
-   "day": -7.5,
-   "week": -0.5,
+   "yes": 24.5,
+   "day": -8.0,
+   "week": -1.0,
    "volume": 532181,
    "closed": false,
    "disputed": true,
@@ -450,8 +450,8 @@
   },
   {
    "label": "RSA-2048 is factored, by end of 2027",
-   "yes": 15.0,
-   "day": 0.0,
+   "yes": 15.5,
+   "day": 0.5,
    "week": 0.0,
    "volume": 369130,
    "closed": false,
