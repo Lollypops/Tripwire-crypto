@@ -1,5 +1,5 @@
 {
- "updated": 1798768501,
+ "updated": 1798768801,
  "levels": [
   "green",
   "watch",
@@ -223,6 +223,13 @@
    "note": "",
    "latest": [
     {
+     "summary": "An eprint claims a polynomial-time key-recovery attack on the noise-refreshing step of Diamond iO, a lattice-based indistinguishability obfuscation candidate, under rank and decoding conditions.",
+     "level": "claimed",
+     "source": "https://eprint.iacr.org/rss/rss.xml",
+     "link": "https://eprint.iacr.org/2026/3718",
+     "opus_confidence": null
+    },
+    {
      "summary": "An ePrint paper presents side-channel attacks on ML-DSA that recover the secret key from very noisy single-bit leakage of the mask vector, needing fewer than 1000 signatures in the best case.",
      "level": "claimed",
      "source": "https://eprint.iacr.org/rss/rss.xml",
@@ -249,16 +256,14 @@
      "source": "https://eprint.iacr.org/rss/rss.xml",
      "link": "https://eprint.iacr.org/2026/3682",
      "opus_confidence": null
-    },
-    {
-     "summary": "An ePrint paper claims a polynomial-time quantum algorithm for the Dihedral Coset Problem, which via reductions would break SVP approximations and LWE; the proof has been disputed by a rebuttal preprint and revised several times.",
-     "level": "claimed",
-     "source": "https://eprint.iacr.org/rss/rss.xml",
-     "link": "https://eprint.iacr.org/2026/1591",
-     "opus_confidence": null
     }
    ],
    "research": [
+    {
+     "summary": "An eprint claims a polynomial-time key-recovery attack on the noise-refreshing step of Diamond iO, a lattice-based indistinguishability obfuscation candidate, under rank and decoding conditions.",
+     "level": "claimed",
+     "link": "https://eprint.iacr.org/2026/3718"
+    },
     {
      "summary": "An ePrint paper presents side-channel attacks on ML-DSA that recover the secret key from very noisy single-bit leakage of the mask vector, needing fewer than 1000 signatures in the best case.",
      "level": "claimed",
@@ -268,11 +273,6 @@
      "summary": "An ePrint paper presents a single-trace side-channel attack on constant-time fixed-point Falcon FFT implementations, with full key recovery in simulation and on an ARM Cortex-M4. It targets implementations, not the underlying lattice hardness.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3703"
-    },
-    {
-     "summary": "An ePrint paper presents counterexamples and attacks against the all-product LWE assumption behind Diamond iO, a lattice-based obfuscation scheme, at the proposed parameters, though not at parameters that ensure correctness.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3682"
     }
    ],
    "world": ""
@@ -395,8 +395,8 @@
   },
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
-   "yes": 14.0,
-   "day": -0.5,
+   "yes": 14.5,
+   "day": 0.0,
    "week": 1.0,
    "volume": 135851,
    "closed": false,
@@ -419,7 +419,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 7.8,
    "day": 0.1,
-   "week": -6.4,
+   "week": -6.3,
    "volume": 128830,
    "closed": false,
    "disputed": false,
@@ -442,7 +442,7 @@
    "yes": 25.0,
    "day": 2.5,
    "week": -0.5,
-   "volume": 532135,
+   "volume": 532149,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -450,10 +450,10 @@
   },
   {
    "label": "RSA-2048 is factored, by end of 2027",
-   "yes": 15.0,
-   "day": 0.0,
+   "yes": 15.5,
+   "day": 0.5,
    "week": 0.0,
-   "volume": 369120,
+   "volume": 369130,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
