@@ -1,5 +1,5 @@
 {
- "updated": 1798787101,
+ "updated": 1798787401,
  "levels": [
   "green",
   "watch",
@@ -439,9 +439,9 @@
   },
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
-   "yes": 25.0,
-   "day": -2.0,
-   "week": -0.5,
+   "yes": 24.5,
+   "day": -2.5,
+   "week": -1.0,
    "volume": 532181,
    "closed": false,
    "disputed": true,
@@ -450,8 +450,8 @@
   },
   {
    "label": "RSA-2048 is factored, by end of 2027",
-   "yes": 15.0,
-   "day": 0.0,
+   "yes": 15.5,
+   "day": 0.5,
    "week": 0.0,
    "volume": 369130,
    "closed": false,
