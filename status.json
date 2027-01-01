@@ -1,5 +1,5 @@
 {
- "updated": 1798811701,
+ "updated": 1798812002,
  "levels": [
   "green",
   "watch",
@@ -431,7 +431,7 @@
    "yes": 17.5,
    "day": 1.0,
    "week": -0.5,
-   "volume": 1767519,
+   "volume": 1769919,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -442,7 +442,7 @@
    "yes": 26.5,
    "day": -2.5,
    "week": 2.0,
-   "volume": 545785,
+   "volume": 545817,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
