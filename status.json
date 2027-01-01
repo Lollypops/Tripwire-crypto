@@ -1,5 +1,5 @@
 {
- "updated": 1798835402,
+ "updated": 1798835701,
  "levels": [
   "green",
   "watch",
@@ -419,7 +419,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 7.5,
    "day": -0.4,
-   "week": -2.0,
+   "week": -1.9,
    "volume": 128930,
    "closed": false,
    "disputed": false,
@@ -453,7 +453,7 @@
    "yes": 13.5,
    "day": -2.0,
    "week": 0.0,
-   "volume": 385961,
+   "volume": 386075,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
