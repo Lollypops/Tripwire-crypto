@@ -1,5 +1,5 @@
 {
- "updated": 1798849202,
+ "updated": 1798849501,
  "levels": [
   "green",
   "watch",
@@ -370,11 +370,6 @@
      "summary": "An eprint paper claims a new meet-in-the-middle attack on full-round AES-256 at about 2^251.5-2^253.5 time, slightly below the prior biclique bound of 2^254.40, plus attacks on 11-round AES-192 and reduced-round AES-based hashing, none of which is practically feasible.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3697"
-    },
-    {
-     "summary": "An ePrint paper claims meet-in-the-middle preimage attacks on full-round AES-192/256 hashing modes (DM/MMO) and key-recovery attacks on reduced-round AES-192/256, all with only marginal gains over brute force and no practical threat.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/3425"
     }
    ],
    "world": ""
@@ -417,8 +412,8 @@
   },
   {
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
-   "yes": 7.8,
-   "day": 0.0,
+   "yes": 7.7,
+   "day": -0.1,
    "week": -1.6,
    "volume": 128930,
    "closed": false,
@@ -431,7 +426,7 @@
    "yes": 17.5,
    "day": -0.5,
    "week": 0.0,
-   "volume": 1798805,
+   "volume": 1798811,
    "closed": false,
    "disputed": false,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
@@ -442,7 +437,7 @@
    "yes": 26.5,
    "day": 2.5,
    "week": 2.0,
-   "volume": 562207,
+   "volume": 562707,
    "closed": false,
    "disputed": true,
    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
