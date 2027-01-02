@@ -1,5 +1,5 @@
 {
- "updated": 1798892402,
+ "updated": 1798892702,
  "levels": [
   "green",
   "watch",
@@ -58,11 +58,6 @@
      "summary": "An eprint paper presents lattice-based attacks that factor the modulus of RSA variants (Gaussian integer and cubic Pell constructions) when the secret exponent is small or partial key information is known.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/1137"
-    },
-    {
-     "summary": "An ePrint paper proposes lattice-based partial key exposure attacks on a family of RSA-like cryptosystems (Galois-field generalizations of RSA), which could factor the modulus if certain conditions hold.",
-     "level": "rumour",
-     "link": "https://eprint.iacr.org/2024/2065"
     }
    ],
    "world": ""
