@@ -1,5 +1,5 @@
 {
- "updated": 1798887602,
+ "updated": 1798887901,
  "levels": [
   "green",
   "watch",
@@ -380,7 +380,7 @@
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by mid-2027",
    "yes": 5.5,
-   "day": -1.0,
+   "day": -0.5,
    "week": 0.0,
    "volume": 188552,
    "closed": false,
@@ -391,7 +391,7 @@
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
    "yes": 12.5,
-   "day": -1.5,
+   "day": -1.0,
    "week": 1.0,
    "volume": 139430,
    "closed": false,
