@@ -1,5 +1,5 @@
 {
- "updated": 1798870201,
+ "updated": 1798870502,
  "levels": [
   "green",
   "watch",
@@ -414,7 +414,7 @@
    "label": "Cloudflare's 2 December warning is confirmed as an RSA weakness, by end of March 2027",
    "yes": 7.5,
    "day": -0.2,
-   "week": -1.7,
+   "week": -1.6,
    "volume": 128930,
    "closed": false,
    "disputed": false,
@@ -458,7 +458,7 @@
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
    "yes": 67.0,
    "day": 3.0,
-   "week": -0.5,
+   "week": 6.5,
    "volume": 136955,
    "closed": false,
    "disputed": false,
