@@ -1,5 +1,5 @@
 {
- "updated": 1798884002,
+ "updated": 1798884302,
  "levels": [
   "green",
   "watch",
@@ -391,7 +391,7 @@
   {
    "label": "Coins are stolen by breaking Bitcoin's cryptography, by end of 2027",
    "yes": 12.5,
-   "day": -2.0,
+   "day": -1.5,
    "week": 1.0,
    "volume": 139430,
    "closed": false,
@@ -435,7 +435,7 @@
   {
    "label": "Any of Satoshi's coins move, by end of 2027 (could also be Satoshi)",
    "yes": 26.5,
-   "day": 3.0,
+   "day": -2.0,
    "week": 2.0,
    "volume": 593151,
    "closed": false,
@@ -456,9 +456,9 @@
   },
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
-   "yes": 67.0,
-   "day": 3.5,
-   "week": 5.5,
+   "yes": 68.0,
+   "day": 4.5,
+   "week": 6.5,
    "volume": 136955,
    "closed": false,
    "disputed": false,
