@@ -1,5 +1,5 @@
 {
- "updated": 1798903201,
+ "updated": 1798903501,
  "levels": [
   "green",
   "watch",
@@ -53,11 +53,6 @@
      "summary": "An ePrint paper adapts the Heninger-Shacham partial-key-recovery algorithm to recover two RSA private keys from a degraded XOR of them, which affects some key storage formats when a passphrase is reused, but it does not break RSA or factoring itself.",
      "level": "claimed",
      "link": "https://eprint.iacr.org/2026/3665"
-    },
-    {
-     "summary": "An eprint paper presents lattice-based attacks that factor the modulus of RSA variants (Gaussian integer and cubic Pell constructions) when the secret exponent is small or partial key information is known.",
-     "level": "claimed",
-     "link": "https://eprint.iacr.org/2026/1137"
     }
    ],
    "world": ""
