@@ -1,5 +1,5 @@
 {
- "updated": 1798894801,
+ "updated": 1798895102,
  "levels": [
   "green",
   "watch",
@@ -419,7 +419,7 @@
   {
    "label": "Any of Satoshi's coins move, by mid-2027 (could also be Satoshi)",
    "yes": 17.5,
-   "day": 0.0,
+   "day": -0.5,
    "week": 2.0,
    "volume": 1810434,
    "closed": false,
@@ -452,7 +452,7 @@
   {
    "label": "Bitcoin activates a quantum-resistant upgrade, by end of 2027",
    "yes": 68.0,
-   "day": 4.5,
+   "day": 4.0,
    "week": 7.0,
    "volume": 136967,
    "closed": false,
